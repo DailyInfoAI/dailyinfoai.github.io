@@ -1,0 +1,1707 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T21:09:52Z",
+ "window_start": "2026-12-21T16:00:00Z",
+ "window_end": "2026-12-22T16:00:00Z",
+ "timezone": "America/Vancouver",
+ "model": "claude-sonnet-5-6",
+ "item_count": 199,
+ "sources": {
+  "CNBC Earnings": 1,
+  "CNBC Finance": 4,
+  "CNBC Technology": 17,
+  "CNBC Top": 42,
+  "Fed": 1,
+  "MarketWatch Top": 29,
+  "PR Newswire M&A": 44,
+  "SEC Press": 2,
+  "WSJ Markets": 59
+ },
+ "report": {
+  "headline": "Congress passes chip export curbs, hitting semiconductor stocks as the 10-year yield holds above 5%",
+  "overview": "Congress sent President Trump a package of AI chip and chipmaking equipment export restrictions on Monday after a 331-0 House vote. Chip stocks fell on Tuesday, and Nasdaq and S&P 500 futures pointed lower after four straight sessions of gains.\n\nRates remain the other pressure point. The 10-year Treasury yield is just above 5%, traders price a high chance of another Fed rate hike in January, and November PCE inflation data is due Wednesday.\n\nElsewhere, attacks on shipping in the Middle East are supporting oil, investors are watching credit markets for strain tied to AI spending, and the Fed held the extra capital requirement for the biggest banks at 2026 levels through 2027.",
+  "top_stories": [
+   {
+    "title": "Congress passes chip export controls; semiconductor stocks fall",
+    "summary": "The House voted 331-0 on Monday to pass three measures the Senate had approved unanimously, sending them to Trump. They would codify bans on exporting the most powerful AI chips to China and other adversaries, let Congress review and block certain licenses, restrict chipmaking equipment sales and require anti-diversion security features. ASML said the bill could weaken its ability to meet servicing obligations in China and speed development of alternatives there. CNBC reported Tuesday declines of about 6% for AMD, 4% for Nvidia and Micron, and more than 4% for Intel and ASML's U.S. shares; it also said S&P Global cut Nvidia's long-term credit rating to AA- from AA.",
+    "why_it_matters": "The restrictions reach both AI chip designers and equipment makers, and the sector had been leading the market rebound. MarketWatch reports analysts think China may wait before retaliating.",
+    "importance": "high",
+    "tickers": [
+     "NVDA",
+     "AMD",
+     "MU",
+     "INTC",
+     "ASML",
+     "AVGO",
+     "TSM"
+    ],
+    "news_ids": [
+     79,
+     10,
+     554,
+     5786,
+     7356,
+     6658,
+     7365,
+     8307
+    ],
+    "extra_sources": []
+   },
+   {
+    "title": "10-year yield stays above 5% ahead of PCE inflation data",
+    "summary": "The 10-year yield was about 5.01% early Tuesday, with the 2-year near 4.85% and the 30-year near 5.41%. The Fed raised its target range to 4.00%-4.25% in December, and CME FedWatch showed an 85% chance of another quarter-point hike in January. New York Fed President John Williams said last week that AI-driven demand is pushing up prices and will likely require higher rates. Economists polled by Dow Jones expect Wednesday's November PCE index to be flat on the month and up 3.7% from a year earlier.",
+    "why_it_matters": "PCE is the Fed's preferred inflation gauge, and yields at these levels raise borrowing costs and compete with stocks for investor money.",
+    "importance": "high",
+    "tickers": [],
+    "news_ids": [
+     83,
+     6153,
+     114,
+     40
+    ],
+    "extra_sources": []
+   },
+   {
+    "title": "Credit markets flash caution on the AI buildout",
+    "summary": "The Wall Street Journal reports that elevated bond yield premiums reflect the risk of the AI investment boom turning into a bust, and that stock investors are uneasy about weak enthusiasm in credit. It also reports that Oracle says its data center build-out is funded, but getting repaid depends on OpenAI, its biggest AI customer. Separately, CNBC's Investing Club reports that Apollo reinstated a 5% redemption cap on its $25 billion Apollo Debt Solutions private credit fund, with investors receiving about 84% of what they asked to withdraw.",
+    "why_it_matters": "Stocks have rallied while credit has not confirmed the optimism, and AI spending increasingly depends on financing and a few large customers.",
+    "importance": "medium",
+    "tickers": [
+     "ORCL",
+     "APO"
+    ],
+    "news_ids": [
+     24,
+     22,
+     7744,
+     7187,
+     9262
+    ],
+    "extra_sources": []
+   },
+   {
+    "title": "Oil rises on shipping attacks as Iran war shows no sign of ending",
+    "summary": "Crude settled higher on Monday as increasing attacks on Middle East shipping outweighed surplus concerns, and CNBC reported WTI up again Tuesday on attacks in the Strait of Hormuz. Secretary of State Marco Rubio said the U.S. is no closer to resolving the conflict with Iran. The annual defense bill stalled in the Senate, 56-42, short of the 60 votes needed, as Democrats sought limits on Trump's authority to strike Iran further.",
+    "why_it_matters": "Continued disruption around Hormuz is a supply risk for oil and a possible source of further inflation pressure.",
+    "importance": "medium",
+    "tickers": [],
+    "news_ids": [
+     54,
+     97,
+     2875,
+     100,
+     2486,
+     9262
+    ],
+    "extra_sources": []
+   },
+   {
+    "title": "Fed holds big-bank capital surcharge at 2026 levels through 2027",
+    "summary": "The Federal Reserve Board said the additional capital requirement for the largest and most complex banks will stay at 2026 levels through December 31, 2027. Its revised rule, finalized earlier in December, takes effect January 1, 2028. The Fed said the step will prevent unnecessary volatility in capital requirements. The Journal reports that banks including JPMorgan and Bank of America would otherwise have had to hold more capital in the new year.",
+    "why_it_matters": "The largest banks avoid a higher capital requirement next year.",
+    "importance": "medium",
+    "tickers": [
+     "JPM",
+     "BAC"
+    ],
+    "news_ids": [
+     1,
+     470
+    ],
+    "extra_sources": []
+   },
+   {
+    "title": "Anthropic and OpenAI roll out more models; Anthropic slips below $2 trillion",
+    "summary": "Both AI labs announced new models on Monday, including OpenAI's Voyager program offering a model called GPT-Ada to select companies, as debate over AI safety intensifies. Anthropic's shares fell on their first day in the Nasdaq-100, taking its market value back below $2 trillion one session after it first closed above that level. The stock had jumped 12% on Friday.",
+    "why_it_matters": "Anthropic's index membership means many index fund investors now own it, so its swings affect them directly.",
+    "importance": "medium",
+    "tickers": [],
+    "news_ids": [
+     542,
+     85,
+     8144,
+     11,
+     21,
+     558,
+     95
+    ],
+    "extra_sources": []
+   }
+  ],
+  "sections": [
+   {
+    "name": "Markets and Macro",
+    "items": [
+     {
+      "text": "U.S. stocks rose modestly on Monday, extending last week's rebound, though AI worries persisted. Nasdaq futures fell Tuesday on the chip bills.",
+      "news_ids": [
+       42,
+       39,
+       6658,
+       9262
+      ]
+     },
+     {
+      "text": "The DXY dollar index is up about 8% this year, on track for its best year since 2015. The Journal warns a strong dollar will dent corporate profits.",
+      "news_ids": [
+       9412,
+       23
+      ]
+     },
+     {
+      "text": "Citi says earnings estimate revisions have slowed markedly this quarter, removing some support for stocks; strong fourth-quarter results in January could help.",
+      "news_ids": [
+       6998
+      ]
+     },
+     {
+      "text": "Gold fell for a second session Monday as yields rose, and declined further in Asian trade on expectations of more Fed hikes.",
+      "news_ids": [
+       55,
+       1940
+      ]
+     },
+     {
+      "text": "A Barclays survey of about 300 investors found 73% expect the AI capital spending boom to peak by 2028, while respondents remain bullish on AI returns.",
+      "news_ids": [
+       8075
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Fed and Policy",
+    "items": [
+     {
+      "text": "Congress passed a bill banning prediction market event contracts tied to terrorism, death, war and military operations.",
+      "news_ids": [
+       87
+      ]
+     },
+     {
+      "text": "The SEC said last week it rescinded Regulation NMS Rule 611, which restricted trade-throughs, and Rule 610(e), which limited locked markets.",
+      "news_ids": [
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Technology",
+    "items": [
+     {
+      "text": "Amazon struck its first shopping partnership with an outside AI agent, startup Instinct, reversing its block on such agents. Purchases are still completed on Amazon's site or app.",
+      "news_ids": [
+       91,
+       93
+      ]
+     },
+     {
+      "text": "MarketWatch reports that Alphabet's stock got a lift from a run of AI launches, including Gemini Agent.",
+      "news_ids": [
+       13
+      ]
+     },
+     {
+      "text": "AST SpaceMobile shares jumped on a link-up with a joint venture of AT&T, Verizon and T-Mobile.",
+      "news_ids": [
+       12
+      ]
+     },
+     {
+      "text": "Nvidia CEO Jensen Huang, facing a scandal tied to chip customer Megaspeed, told employees he will work to regain their trust. Megaspeed could face further action in Singapore.",
+      "news_ids": [
+       541,
+       550,
+       79
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Deals and M&A",
+    "items": [
+     {
+      "text": "Chubb agreed to buy ASSA Seguros, a Central American insurer, for $1.2 billion.",
+      "news_ids": [
+       9158
+      ]
+     },
+     {
+      "text": "DuPont will buy healthcare packaging company Nelipak from Kohlberg for about $1.63 billion in cash.",
+      "news_ids": [
+       41,
+       152
+      ]
+     },
+     {
+      "text": "Capital One will buy Cars.com for $17 a share in cash, about $993 million, with closing expected in the first quarter of 2027. Cars.com rose nearly 32% Monday.",
+      "news_ids": [
+       101
+      ]
+     },
+     {
+      "text": "Shell agreed to sell its stake in solar developer Silicon Ranch to Apollo-managed funds for $1.46 billion.",
+      "news_ids": [
+       8600,
+       8837
+      ]
+     },
+     {
+      "text": "SAP is in exclusive talks to buy AI planning company Pigment; a CNBC source puts the price at $3 billion.",
+      "news_ids": [
+       5696,
+       5837
+      ]
+     },
+     {
+      "text": "Access Industries agreed to buy Brian Roberts' Class B shares in Versant Media, giving it one-third of the voting power.",
+      "news_ids": [
+       8972,
+       9392,
+       9807
+      ]
+     },
+     {
+      "text": "Wendy's said it was the successful bidder for 163 Wendy's restaurants operated by Meritage Hospitality.",
+      "news_ids": [
+       9340
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Other",
+    "items": [
+     {
+      "text": "Berkshire Hathaway disclosed late Friday that it added more than 5 million Delta Air Lines shares since September 30, taking its stake above 10%.",
+      "news_ids": [
+       106
+      ]
+     },
+     {
+      "text": "California sued DraftKings, alleging its fantasy games are illegal sports betting; the company says they are legal games of skill.",
+      "news_ids": [
+       9262
+      ]
+     },
+     {
+      "text": "Nike ended its lifetime endorsement deal with Kevin Durant.",
+      "news_ids": [
+       80,
+       9262
+      ]
+     },
+     {
+      "text": "Royal Philips settled with the Justice Department over medical device risks, and the largest U.S. electric grid warned of outages.",
+      "news_ids": [
+       8307
+      ]
+     }
+    ]
+   }
+  ],
+  "watch_today": [
+   "December consumer confidence, due Tuesday at 10 a.m. ET.",
+   "Whether Trump signs the chip export package, and whether China responds.",
+   "November PCE inflation on Wednesday; economists expect 3.7% year over year.",
+   "Weekly jobless claims on Thursday, with CNBC reporting an early 2 p.m. ET close for Christmas Eve.",
+   "Further attacks on shipping in the Strait of Hormuz and their effect on oil."
+  ]
+ },
+ "items": [
+  {
+   "id": 113,
+   "source": "CNBC Finance",
+   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "published_at": "2026-12-18T17:11:02Z"
+  },
+  {
+   "id": 64,
+   "source": "WSJ Markets",
+   "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+   "url": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
+   "published_at": "2026-12-18T19:00:00Z"
+  },
+  {
+   "id": 562,
+   "source": "CNBC Technology",
+   "title": "Google launches Gemini Helium AI model that can cut coding costs",
+   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+   "published_at": "2026-12-18T19:20:57Z"
+  },
+  {
+   "id": 560,
+   "source": "CNBC Technology",
+   "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+   "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+   "published_at": "2026-12-18T19:25:48Z"
+  },
+  {
+   "id": 114,
+   "source": "CNBC Finance",
+   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "published_at": "2026-12-18T19:54:20Z"
+  },
+  {
+   "id": 559,
+   "source": "CNBC Technology",
+   "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+   "published_at": "2026-12-18T19:58:58Z"
+  },
+  {
+   "id": 57,
+   "source": "WSJ Markets",
+   "title": "U.S. Natural Gas Futures End Week With Losses",
+   "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-selling-db3783e2?mod=rss_markets_main",
+   "published_at": "2026-12-18T20:30:00Z"
+  },
+  {
+   "id": 56,
+   "source": "WSJ Markets",
+   "title": "Oil Futures End Week Higher on Stepped-Up Middle East Tensions",
+   "url": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4?mod=rss_markets_main",
+   "published_at": "2026-12-18T20:52:00Z"
+  },
+  {
+   "id": 6,
+   "source": "SEC Press",
+   "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "published_at": "2026-12-18T21:12:39Z"
+  },
+  {
+   "id": 564,
+   "source": "CNBC Technology",
+   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+   "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+   "published_at": "2026-12-18T21:26:06Z"
+  },
+  {
+   "id": 565,
+   "source": "CNBC Technology",
+   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "published_at": "2026-12-18T21:27:34Z"
+  },
+  {
+   "id": 69,
+   "source": "WSJ Markets",
+   "title": "Stocks Gain To Close out the Week",
+   "url": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?mod=rss_markets_main",
+   "published_at": "2026-12-18T21:31:00Z"
+  },
+  {
+   "id": 33,
+   "source": "WSJ Markets",
+   "title": "How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme",
+   "url": "https://www.wsj.com/finance/banking/how-two-citigroup-employees-pushed-the-bank-into-a-1-billion-russian-scheme-46e0bb5b?mod=rss_markets_main",
+   "published_at": "2026-12-18T21:32:00Z"
+  },
+  {
+   "id": 561,
+   "source": "CNBC Technology",
+   "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+   "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+   "published_at": "2026-12-18T21:38:05Z"
+  },
+  {
+   "id": 558,
+   "source": "CNBC Technology",
+   "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+   "published_at": "2026-12-18T22:13:40Z"
+  },
+  {
+   "id": 59,
+   "source": "WSJ Markets",
+   "title": "WSJ Dollar Index Rises 0.69% This Week to 100.65",
+   "url": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
+   "published_at": "2026-12-18T22:36:00Z"
+  },
+  {
+   "id": 46,
+   "source": "WSJ Markets",
+   "title": "Housing Looks Awful. These Housing-Related Stocks Don’t.",
+   "url": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211?mod=rss_markets_main",
+   "published_at": "2026-12-18T22:39:00Z"
+  },
+  {
+   "id": 112,
+   "source": "CNBC Finance",
+   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+   "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+   "published_at": "2026-12-18T22:43:03Z"
+  },
+  {
+   "id": 32,
+   "source": "WSJ Markets",
+   "title": "The Risk-Loving Lehman Alums Taking London Finance by Storm",
+   "url": "https://www.wsj.com/finance/investing/the-risk-loving-lehman-alums-taking-london-finance-by-storm-3aa6df21?mod=rss_markets_main",
+   "published_at": "2026-12-19T00:00:00Z"
+  },
+  {
+   "id": 111,
+   "source": "CNBC Finance",
+   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+   "published_at": "2026-12-19T04:28:46Z"
+  },
+  {
+   "id": 557,
+   "source": "CNBC Technology",
+   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+   "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+   "published_at": "2026-12-19T06:00:01Z"
+  },
+  {
+   "id": 108,
+   "source": "CNBC Top",
+   "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+   "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+   "published_at": "2026-12-19T13:00:01Z"
+  },
+  {
+   "id": 105,
+   "source": "CNBC Top",
+   "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+   "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+   "published_at": "2026-12-19T14:30:01Z"
+  },
+  {
+   "id": 556,
+   "source": "CNBC Technology",
+   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+   "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+   "published_at": "2026-12-19T14:59:19Z"
+  },
+  {
+   "id": 126,
+   "source": "CNBC Earnings",
+   "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+   "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+   "published_at": "2026-12-19T18:19:58Z"
+  },
+  {
+   "id": 45,
+   "source": "WSJ Markets",
+   "title": "I Gave a Team of AI Agents $1,000 to Trade Stocks. They Lost a Third of It.",
+   "url": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main",
+   "published_at": "2026-12-20T00:00:00Z"
+  },
+  {
+   "id": 27,
+   "source": "WSJ Markets",
+   "title": "Nike’s Comeback Remains a Shot in the Dark",
+   "url": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=rss_markets_main",
+   "published_at": "2026-12-20T10:30:00Z"
+  },
+  {
+   "id": 68,
+   "source": "WSJ Markets",
+   "title": "Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence",
+   "url": "https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4?mod=rss_markets_main",
+   "published_at": "2026-12-20T12:02:00Z"
+  },
+  {
+   "id": 106,
+   "source": "CNBC Top",
+   "title": "New Berkshire buys push its Delta stake above 10%",
+   "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+   "published_at": "2026-12-20T12:30:21Z"
+  },
+  {
+   "id": 104,
+   "source": "CNBC Top",
+   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+   "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+   "published_at": "2026-12-20T12:45:45Z"
+  },
+  {
+   "id": 86,
+   "source": "CNBC Top",
+   "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+   "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+   "published_at": "2026-12-20T18:18:29Z"
+  },
+  {
+   "id": 553,
+   "source": "CNBC Technology",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "published_at": "2026-12-20T19:30:58Z"
+  },
+  {
+   "id": 554,
+   "source": "CNBC Technology",
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "published_at": "2026-12-20T20:06:14Z"
+  },
+  {
+   "id": 100,
+   "source": "CNBC Top",
+   "title": "Annual defense bill fails for first time in over six decades",
+   "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
+   "published_at": "2026-12-20T20:07:09Z"
+  },
+  {
+   "id": 48,
+   "source": "WSJ Markets",
+   "title": "Opinion | A Federal Reserve for Main Street",
+   "url": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main",
+   "published_at": "2026-12-20T21:44:00Z"
+  },
+  {
+   "id": 107,
+   "source": "CNBC Top",
+   "title": "SpaceX aborts Starship test flight due to fuel leak",
+   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "published_at": "2026-12-20T22:39:30Z"
+  },
+  {
+   "id": 63,
+   "source": "WSJ Markets",
+   "title": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers",
+   "url": "https://www.wsj.com/finance/a-4-billion-buyout-collapsed-in-a-wrangle-over-tougher-scrutiny-of-life-insurers-ed3729ac?mod=rss_markets_main",
+   "published_at": "2026-12-21T01:00:00Z"
+  },
+  {
+   "id": 26,
+   "source": "WSJ Markets",
+   "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
+   "url": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=rss_markets_main",
+   "published_at": "2026-12-21T02:21:00Z"
+  },
+  {
+   "id": 550,
+   "source": "CNBC Technology",
+   "title": "Nvidia customer Megaspeed could face further action in Singapore",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "published_at": "2026-12-21T03:38:01Z"
+  },
+  {
+   "id": 44,
+   "source": "WSJ Markets",
+   "title": "Asian Equities Rise Amid Improved AI Sentiment",
+   "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd?mod=rss_markets_main",
+   "published_at": "2026-12-21T04:45:00Z"
+  },
+  {
+   "id": 43,
+   "source": "WSJ Markets",
+   "title": "European Indexes Start Shortened Holiday Week Mostly Higher",
+   "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-2-led-by-electronics-technology-stocks-038f8592?mod=rss_markets_main",
+   "published_at": "2026-12-21T08:51:00Z"
+  },
+  {
+   "id": 20,
+   "source": "WSJ Markets",
+   "title": "Stock Market Today: Stocks Extend Winning Streak to Four Days",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main",
+   "published_at": "2026-12-21T10:02:57Z"
+  },
+  {
+   "id": 99,
+   "source": "CNBC Top",
+   "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+   "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+   "published_at": "2026-12-21T10:29:41Z"
+  },
+  {
+   "id": 24,
+   "source": "WSJ Markets",
+   "title": "Warning Signs in AI Debt Are Making Stock Investors Nervous",
+   "url": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_markets_main",
+   "published_at": "2026-12-21T10:30:00Z"
+  },
+  {
+   "id": 25,
+   "source": "WSJ Markets",
+   "title": "America’s Drugmakers Can’t Quit China",
+   "url": "https://www.wsj.com/health/pharma/americas-drugmakers-cant-quit-china-98509730?mod=rss_markets_main",
+   "published_at": "2026-12-21T10:30:00Z"
+  },
+  {
+   "id": 152,
+   "source": "PR Newswire M&A",
+   "title": "DuPont to Acquire Nelipak® Healthcare Packaging",
+   "url": "https://www.prnewswire.com/news-releases/dupont-to-acquire-nelipak-healthcare-packaging-302972350.html",
+   "published_at": "2026-12-21T11:00:00Z"
+  },
+  {
+   "id": 153,
+   "source": "PR Newswire M&A",
+   "title": "Hyperscale Data Announces Expiration of Exchange Offer",
+   "url": "https://www.prnewswire.com/news-releases/hyperscale-data-announces-expiration-of-exchange-offer-302972347.html",
+   "published_at": "2026-12-21T11:00:00Z"
+  },
+  {
+   "id": 449,
+   "source": "WSJ Markets",
+   "title": "When Investors Try To Make Sense of the Unpredictable",
+   "url": "https://www.wsj.com/finance/investing/when-investors-try-to-make-sense-of-the-unpredictable-3f586f3a?mod=rss_markets_main",
+   "published_at": "2026-12-21T11:25:00Z"
+  },
+  {
+   "id": 23,
+   "source": "WSJ Markets",
+   "title": "The Mighty Dollar Will Dent Corporate Profits",
+   "url": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9?mod=rss_markets_main",
+   "published_at": "2026-12-21T11:41:00Z"
+  },
+  {
+   "id": 41,
+   "source": "WSJ Markets",
+   "title": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
+   "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272?mod=rss_markets_main",
+   "published_at": "2026-12-21T12:01:00Z"
+  },
+  {
+   "id": 22,
+   "source": "WSJ Markets",
+   "title": "Daily Briefing: Wall Street’s Appetite for Life Insurers in Question After Failed Deal",
+   "url": "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main",
+   "published_at": "2026-12-21T12:06:00Z"
+  },
+  {
+   "id": 151,
+   "source": "PR Newswire M&A",
+   "title": "IM Cannabis Completes Acquisition of 51% of Space Defense Innovations for Approximately US$3.27 Million, Based on US$6.4 Million Valuation; SDI Operates in the European Tactical UAS Market",
+   "url": "https://www.prnewswire.com/news-releases/im-cannabis-completes-acquisition-of-51-of-space-defense-innovations-for-approximately-us3-27-million-based-on-us6-4-million-valuation-sdi-operates-in-the-european-tactical-uas-market-302972740.html",
+   "published_at": "2026-12-21T12:06:00Z"
+  },
+  {
+   "id": 551,
+   "source": "CNBC Technology",
+   "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "published_at": "2026-12-21T12:26:24Z"
+  },
+  {
+   "id": 150,
+   "source": "PR Newswire M&A",
+   "title": "FMC Corporation and Crystal Crop Protection Complete the Sale of FMC's India Commercial Business",
+   "url": "https://www.prnewswire.com/news-releases/fmc-corporation-and-crystal-crop-protection-complete-the-sale-of-fmcs-india-commercial-business-302972743.html",
+   "published_at": "2026-12-21T12:40:00Z"
+  },
+  {
+   "id": 95,
+   "source": "CNBC Top",
+   "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+   "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+   "published_at": "2026-12-21T13:15:01Z"
+  },
+  {
+   "id": 149,
+   "source": "PR Newswire M&A",
+   "title": "Blackstone-Backed Safe Harbor Expands Jersey Shore Presence in MidCap-Advised Deal",
+   "url": "https://www.prnewswire.com/news-releases/blackstone-backed-safe-harbor-expands-jersey-shore-presence-in-midcap-advised-deal-302972779.html",
+   "published_at": "2026-12-21T13:31:00Z"
+  },
+  {
+   "id": 148,
+   "source": "PR Newswire M&A",
+   "title": "TerraCap Management Acquires ~65k SF Industrial Property in Fort Lauderdale, FL",
+   "url": "https://www.prnewswire.com/news-releases/terracap-management-acquires-65k-sf-industrial-property-in-fort-lauderdale-fl-302972096.html",
+   "published_at": "2026-12-21T13:37:00Z"
+  },
+  {
+   "id": 146,
+   "source": "PR Newswire M&A",
+   "title": "K-12 Merger Provides Districts with a Seamless Connection Between Classroom Practice and College Readiness",
+   "url": "https://www.prnewswire.com/news-releases/k-12-merger-provides-districts-with-a-seamless-connection-between-classroom-practice-and-college-readiness-302972360.html",
+   "published_at": "2026-12-21T14:00:00Z"
+  },
+  {
+   "id": 147,
+   "source": "PR Newswire M&A",
+   "title": "PureStar Announces Acquisition of CORE Linen Services, Strengthening Healthcare Capabilities and Expanding Geographic Coverage",
+   "url": "https://www.prnewswire.com/news-releases/purestar-announces-acquisition-of-core-linen-services-strengthening-healthcare-capabilities-and-expanding-geographic-coverage-302972734.html",
+   "published_at": "2026-12-21T14:00:00Z"
+  },
+  {
+   "id": 98,
+   "source": "CNBC Top",
+   "title": "Duke signs jersey patch deal with AI startup Serval",
+   "url": "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html",
+   "published_at": "2026-12-21T14:00:02Z"
+  },
+  {
+   "id": 78,
+   "source": "WSJ Markets",
+   "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
+   "url": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
+   "published_at": "2026-12-21T14:01:00Z"
+  },
+  {
+   "id": 103,
+   "source": "CNBC Top",
+   "title": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
+   "url": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html",
+   "published_at": "2026-12-21T14:15:01Z"
+  },
+  {
+   "id": 145,
+   "source": "PR Newswire M&A",
+   "title": "Runway Growth Capital, BC Partners Credit, Mount Logan and Affiliated Purchasers Commence Tender Offer for Initially Up to 1,975,000 Shares of Runway Growth Finance Corp. (Nasdaq: RWAY) at $7.00 Per Share in Cash",
+   "url": "https://www.prnewswire.com/news-releases/runway-growth-capital-bc-partners-credit-mount-logan-and-affiliated-purchasers-commence-tender-offer-for-initially-up-to-1-975-000-shares-of-runway-growth-finance-corp-nasdaq-rway-at-7-00-per-share-in-cash-302972822.html",
+   "published_at": "2026-12-21T14:27:00Z"
+  },
+  {
+   "id": 85,
+   "source": "CNBC Top",
+   "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+   "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+   "published_at": "2026-12-21T14:37:49Z"
+  },
+  {
+   "id": 143,
+   "source": "PR Newswire M&A",
+   "title": "Boxwood Partners Advises HYVE Brand Concierge on its Sale to Concord, a Portfolio Company of Riverarch Equity Partners",
+   "url": "https://www.prnewswire.com/news-releases/boxwood-partners-advises-hyve-brand-concierge-on-its-sale-to-concord-a-portfolio-company-of-riverarch-equity-partners-302972837.html",
+   "published_at": "2026-12-21T14:49:00Z"
+  },
+  {
+   "id": 144,
+   "source": "PR Newswire M&A",
+   "title": "LongueVue Capital Announces the Successful Exit of ECA Medical, a Pioneer in Single-Use Surgical Instrumentation and Procedural Kits",
+   "url": "https://www.prnewswire.com/news-releases/longuevue-capital-announces-the-successful-exit-of-eca-medical-a-pioneer-in-single-use-surgical-instrumentation-and-procedural-kits-302972836.html",
+   "published_at": "2026-12-21T14:49:00Z"
+  },
+  {
+   "id": 84,
+   "source": "CNBC Top",
+   "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+   "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+   "published_at": "2026-12-21T15:09:00Z"
+  },
+  {
+   "id": 96,
+   "source": "CNBC Top",
+   "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+   "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+   "published_at": "2026-12-21T15:16:25Z"
+  },
+  {
+   "id": 141,
+   "source": "PR Newswire M&A",
+   "title": "NexPoint Capital, Inc. Announces Tender Offer for Common Stock",
+   "url": "https://www.prnewswire.com/news-releases/nexpoint-capital-inc-announces-tender-offer-for-common-stock-302972866.html",
+   "published_at": "2026-12-21T15:21:00Z"
+  },
+  {
+   "id": 142,
+   "source": "PR Newswire M&A",
+   "title": "Speedball Art Products Announces Acquisition of Borden & Riley®, Clearprint®, Higgins®, Koh-I-Noor® USA, and Turpenoid® Brands and Related Assets",
+   "url": "https://www.prnewswire.com/news-releases/speedball-art-products-announces-acquisition-of-borden--riley-clearprint-higgins-koh-i-noor-usa-and-turpenoid-brands-and-related-assets-302972867.html",
+   "published_at": "2026-12-21T15:21:00Z"
+  },
+  {
+   "id": 40,
+   "source": "WSJ Markets",
+   "title": "10-Year Treasury Yield Could Retest September Peak in Near Term, BMO Says",
+   "url": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
+   "published_at": "2026-12-21T15:32:00Z"
+  },
+  {
+   "id": 91,
+   "source": "CNBC Top",
+   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "published_at": "2026-12-21T15:53:48Z"
+  },
+  {
+   "id": 97,
+   "source": "CNBC Top",
+   "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "published_at": "2026-12-21T16:02:38Z"
+  },
+  {
+   "id": 58,
+   "source": "WSJ Markets",
+   "title": "Euro Could Struggle Against Dollar Due to Strong U.S. Economy",
+   "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca?mod=rss_markets_main",
+   "published_at": "2026-12-21T16:19:00Z"
+  },
+  {
+   "id": 5,
+   "source": "SEC Press",
+   "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+   "published_at": "2026-12-21T16:52:41Z"
+  },
+  {
+   "id": 140,
+   "source": "PR Newswire M&A",
+   "title": "Valmet establishes new share-based incentive plans for key employees and acquires own shares",
+   "url": "https://www.prnewswire.com/news-releases/valmet-establishes-new-share-based-incentive-plans-for-key-employees-and-acquires-own-shares-302972974.html",
+   "published_at": "2026-12-21T17:08:00Z"
+  },
+  {
+   "id": 139,
+   "source": "PR Newswire M&A",
+   "title": "BKF Acquires Otak, Creating Premier Western AEC Firm and Anchoring Transformational Year of Strategic Growth",
+   "url": "https://www.prnewswire.com/news-releases/bkf-acquires-otak-creating-premier-western-aec-firm-and-anchoring-transformational-year-of-strategic-growth-302972979.html",
+   "published_at": "2026-12-21T17:13:00Z"
+  },
+  {
+   "id": 94,
+   "source": "CNBC Top",
+   "title": "Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
+   "url": "https://www.cnbc.com/2026/12/21/sothebys-christies-post-record-2026-sales-as-collectibles-surge.html",
+   "published_at": "2026-12-21T17:51:04Z"
+  },
+  {
+   "id": 138,
+   "source": "PR Newswire M&A",
+   "title": "Sunbelt Solomon Acquires IOM Components, Adding Systems Integration and Engineered Power Distribution Capabilities",
+   "url": "https://www.prnewswire.com/news-releases/sunbelt-solomon-acquires-iom-components-adding-systems-integration-and-engineered-power-distribution-capabilities-302973013.html",
+   "published_at": "2026-12-21T17:56:00Z"
+  },
+  {
+   "id": 92,
+   "source": "CNBC Top",
+   "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+   "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+   "published_at": "2026-12-21T18:27:13Z"
+  },
+  {
+   "id": 137,
+   "source": "PR Newswire M&A",
+   "title": "Centroid to Sell TaylorMade to Group Led by Cynosure | Checketts Sports Capital, Entrada Legacy Partners, Main Street Advisors, and Bolt Ventures",
+   "url": "https://www.prnewswire.com/news-releases/centroid-to-sell-taylormade-to-group-led-by-cynosure--checketts-sports-capital-entrada-legacy-partners-main-street-advisors-and-bolt-ventures-302973045.html",
+   "published_at": "2026-12-21T18:29:00Z"
+  },
+  {
+   "id": 19,
+   "source": "MarketWatch Top",
+   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "published_at": "2026-12-21T18:32:00Z"
+  },
+  {
+   "id": 82,
+   "source": "CNBC Top",
+   "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+   "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+   "published_at": "2026-12-21T18:45:08Z"
+  },
+  {
+   "id": 18,
+   "source": "MarketWatch Top",
+   "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+   "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "published_at": "2026-12-21T19:08:00Z"
+  },
+  {
+   "id": 102,
+   "source": "CNBC Top",
+   "title": "How wealthy investors use stock market volatility to save on taxes",
+   "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+   "published_at": "2026-12-21T19:09:18Z"
+  },
+  {
+   "id": 136,
+   "source": "PR Newswire M&A",
+   "title": "Harbour Group's Symmons Acquires Seachrome",
+   "url": "https://www.prnewswire.com/news-releases/harbour-groups-symmons-acquires-seachrome-302972994.html",
+   "published_at": "2026-12-21T19:17:00Z"
+  },
+  {
+   "id": 17,
+   "source": "MarketWatch Top",
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "published_at": "2026-12-21T19:30:00Z"
+  },
+  {
+   "id": 55,
+   "source": "WSJ Markets",
+   "title": "Gold Futures Settle Lower As Yields Rise",
+   "url": "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930?mod=rss_markets_main",
+   "published_at": "2026-12-21T19:32:00Z"
+  },
+  {
+   "id": 42,
+   "source": "WSJ Markets",
+   "title": "U.S. Stocks Extend Winning Streak, but AI Jitters Persist",
+   "url": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82?mod=rss_markets_main",
+   "published_at": "2026-12-21T19:40:00Z"
+  },
+  {
+   "id": 89,
+   "source": "CNBC Top",
+   "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+   "url": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+   "published_at": "2026-12-21T19:52:12Z"
+  },
+  {
+   "id": 15,
+   "source": "MarketWatch Top",
+   "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+   "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+   "published_at": "2026-12-21T20:00:00Z"
+  },
+  {
+   "id": 16,
+   "source": "MarketWatch Top",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published_at": "2026-12-21T20:00:00Z"
+  },
+  {
+   "id": 93,
+   "source": "CNBC Top",
+   "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+   "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+   "published_at": "2026-12-21T20:03:45Z"
+  },
+  {
+   "id": 88,
+   "source": "CNBC Top",
+   "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+   "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+   "published_at": "2026-12-21T20:06:21Z"
+  },
+  {
+   "id": 135,
+   "source": "PR Newswire M&A",
+   "title": "WOODWARD PARK PARTNERS ADVISES BLACKEAGLE ENERGY SERVICES, A DESCO CORPORATION AFFILIATE, IN ITS SALE TO NORRIS ENERGY GROUP",
+   "url": "https://www.prnewswire.com/news-releases/woodward-park-partners-advises-blackeagle-energy-services-a-desco-corporation-affiliate-in-its-sale-to-norris-energy-group-302973106.html",
+   "published_at": "2026-12-21T20:07:00Z"
+  },
+  {
+   "id": 541,
+   "source": "CNBC Technology",
+   "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+   "published_at": "2026-12-21T20:09:14Z"
+  },
+  {
+   "id": 14,
+   "source": "MarketWatch Top",
+   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "published_at": "2026-12-21T20:15:00Z"
+  },
+  {
+   "id": 54,
+   "source": "WSJ Markets",
+   "title": "Crude Futures Settle Higher in Choppy Trade",
+   "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c?mod=rss_markets_main",
+   "published_at": "2026-12-21T20:37:00Z"
+  },
+  {
+   "id": 542,
+   "source": "CNBC Technology",
+   "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+   "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+   "published_at": "2026-12-21T20:57:21Z"
+  },
+  {
+   "id": 1,
+   "source": "Fed",
+   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "published_at": "2026-12-21T21:00:00Z"
+  },
+  {
+   "id": 81,
+   "source": "CNBC Top",
+   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "published_at": "2026-12-21T21:04:44Z"
+  },
+  {
+   "id": 101,
+   "source": "CNBC Top",
+   "title": "Capital One to buy Cars.com for about $993 million",
+   "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "published_at": "2026-12-21T21:05:55Z"
+  },
+  {
+   "id": 83,
+   "source": "CNBC Top",
+   "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "published_at": "2026-12-21T21:07:17Z"
+  },
+  {
+   "id": 134,
+   "source": "PR Newswire M&A",
+   "title": "Advantage Services Group Expands Mid-Atlantic Footprint with Acquisition of Cool Breeze",
+   "url": "https://www.prnewswire.com/news-releases/advantage-services-group-expands-mid-atlantic-footprint-with-acquisition-of-cool-breeze-302973095.html",
+   "published_at": "2026-12-21T21:10:00Z"
+  },
+  {
+   "id": 87,
+   "source": "CNBC Top",
+   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+   "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "published_at": "2026-12-21T21:13:10Z"
+  },
+  {
+   "id": 21,
+   "source": "WSJ Markets",
+   "title": "Stocks Climb but Tech Is Mixed",
+   "url": "https://www.wsj.com/finance/stocks/stocks-climb-but-tech-is-mixed-5c69f012?mod=rss_markets_main",
+   "published_at": "2026-12-21T21:24:00Z"
+  },
+  {
+   "id": 13,
+   "source": "MarketWatch Top",
+   "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+   "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+   "published_at": "2026-12-21T21:30:00Z"
+  },
+  {
+   "id": 12,
+   "source": "MarketWatch Top",
+   "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+   "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+   "published_at": "2026-12-21T21:32:00Z"
+  },
+  {
+   "id": 11,
+   "source": "MarketWatch Top",
+   "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+   "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+   "published_at": "2026-12-21T21:47:00Z"
+  },
+  {
+   "id": 90,
+   "source": "CNBC Top",
+   "title": "Christmas tree indicator points to cautious consumer spending",
+   "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "published_at": "2026-12-21T21:47:30Z"
+  },
+  {
+   "id": 39,
+   "source": "WSJ Markets",
+   "title": "U.S. Stocks Up as AI Rebound Resumes",
+   "url": "https://www.wsj.com/finance/stocks/u-s-stocks-up-as-ai-rebound-resumes-74a41b7a?mod=rss_markets_main",
+   "published_at": "2026-12-21T21:52:00Z"
+  },
+  {
+   "id": 47,
+   "source": "WSJ Markets",
+   "title": "Opinion | SPLC Gets a Taste of Its Own Medicine",
+   "url": "https://www.wsj.com/opinion/splc-gets-a-taste-of-its-own-medicine-334e5a9d?mod=rss_markets_main",
+   "published_at": "2026-12-21T22:00:00Z"
+  },
+  {
+   "id": 38,
+   "source": "WSJ Markets",
+   "title": "Tech, Media & Telecom Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-a689017a?mod=rss_markets_main",
+   "published_at": "2026-12-21T22:04:00Z"
+  },
+  {
+   "id": 53,
+   "source": "WSJ Markets",
+   "title": "Basic Materials Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-519c5117?mod=rss_markets_main",
+   "published_at": "2026-12-21T22:04:00Z"
+  },
+  {
+   "id": 37,
+   "source": "WSJ Markets",
+   "title": "Financial Services Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-69daf746?mod=rss_markets_main",
+   "published_at": "2026-12-21T22:06:00Z"
+  },
+  {
+   "id": 10,
+   "source": "MarketWatch Top",
+   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+   "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+   "published_at": "2026-12-21T22:07:00Z"
+  },
+  {
+   "id": 79,
+   "source": "CNBC Top",
+   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "published_at": "2026-12-21T22:08:11Z"
+  },
+  {
+   "id": 80,
+   "source": "CNBC Top",
+   "title": "Nike ends lifetime deal with Kevin Durant",
+   "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+   "published_at": "2026-12-21T22:08:34Z"
+  },
+  {
+   "id": 470,
+   "source": "WSJ Markets",
+   "title": "Bank of America, JPMorgan Capital Requirements Left Unchanged Ahead of New Rule",
+   "url": "https://www.wsj.com/finance/regulation/bank-of-america-jpmorgan-capital-requirements-left-unchanged-ahead-of-new-rule-75ce5c1f?mod=rss_markets_main",
+   "published_at": "2026-12-21T22:36:00Z"
+  },
+  {
+   "id": 792,
+   "source": "MarketWatch Top",
+   "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
+   "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+   "published_at": "2026-12-21T22:47:00Z"
+  },
+  {
+   "id": 1168,
+   "source": "MarketWatch Top",
+   "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+   "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+   "published_at": "2026-12-21T23:25:00Z"
+  },
+  {
+   "id": 1059,
+   "source": "CNBC Top",
+   "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+   "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+   "published_at": "2026-12-21T23:25:01Z"
+  },
+  {
+   "id": 1167,
+   "source": "MarketWatch Top",
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "published_at": "2026-12-21T23:30:00Z"
+  },
+  {
+   "id": 1400,
+   "source": "WSJ Markets",
+   "title": "Yen May Weaken Vs. Some Currencies Amid Risk Appetite",
+   "url": "https://www.wsj.com/finance/currencies/yen-may-weaken-vs-some-currencies-amid-risk-appetite-43112eea?mod=rss_markets_main",
+   "published_at": "2026-12-21T23:57:00Z"
+  },
+  {
+   "id": 1834,
+   "source": "CNBC Technology",
+   "title": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays",
+   "url": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html",
+   "published_at": "2026-12-22T00:12:34Z"
+  },
+  {
+   "id": 1930,
+   "source": "WSJ Markets",
+   "title": "Nikkei Falls 0.3%, Dragged by Chip-Related Stocks",
+   "url": "https://www.wsj.com/finance/stocks/nikkei-falls-0-3-dragged-by-chip-related-stocks-66c1c548?mod=rss_markets_main",
+   "published_at": "2026-12-22T00:56:00Z"
+  },
+  {
+   "id": 1940,
+   "source": "WSJ Markets",
+   "title": "Gold Drops; Fed Rate Hike Expectations Continue to Weigh",
+   "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-fed-rate-hike-expectations-continue-to-weigh-7fdaf409?mod=rss_markets_main",
+   "published_at": "2026-12-22T01:01:00Z"
+  },
+  {
+   "id": 2148,
+   "source": "CNBC Top",
+   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+   "published_at": "2026-12-22T01:14:14Z"
+  },
+  {
+   "id": 2486,
+   "source": "WSJ Markets",
+   "title": "Oil Futures Mixed as Markets Face Escalating Geopolitical Risks",
+   "url": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f?mod=rss_markets_main",
+   "published_at": "2026-12-22T01:58:00Z"
+  },
+  {
+   "id": 2605,
+   "source": "PR Newswire M&A",
+   "title": "Trident Maritime Systems Announces Strategic Divestiture of Lake Shore Systems",
+   "url": "https://www.prnewswire.com/news-releases/trident-maritime-systems-announces-strategic-divestiture-of-lake-shore-systems-302973245.html",
+   "published_at": "2026-12-22T01:58:00Z"
+  },
+  {
+   "id": 2471,
+   "source": "WSJ Markets",
+   "title": "Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion",
+   "url": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c?mod=rss_markets_main",
+   "published_at": "2026-12-22T02:00:00Z"
+  },
+  {
+   "id": 2657,
+   "source": "WSJ Markets",
+   "title": "Asian Equities Mixed as Investors Weigh Sustainability of AI Rally",
+   "url": "https://www.wsj.com/finance/stocks/asian-equities-mixed-as-investors-weigh-sustainability-of-ai-rally-bc5668c8?mod=rss_markets_main",
+   "published_at": "2026-12-22T02:13:00Z"
+  },
+  {
+   "id": 2786,
+   "source": "PR Newswire M&A",
+   "title": "Trident Maritime Systems Announces Strategic Divestiture of Lake Shore Systems",
+   "url": "https://www.prnewswire.com/news-releases/trident-maritime-systems-announces-strategic-divestiture-of-lake-shore-systems-302973250.html",
+   "published_at": "2026-12-22T02:16:00Z"
+  },
+  {
+   "id": 2875,
+   "source": "CNBC Top",
+   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "published_at": "2026-12-22T02:40:23Z"
+  },
+  {
+   "id": 3063,
+   "source": "CNBC Top",
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "published_at": "2026-12-22T02:48:32Z"
+  },
+  {
+   "id": 4707,
+   "source": "CNBC Top",
+   "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+   "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+   "published_at": "2026-12-22T06:00:01Z"
+  },
+  {
+   "id": 5337,
+   "source": "PR Newswire M&A",
+   "title": "SKF strengthens its lubrication business through acquisition in India",
+   "url": "https://www.prnewswire.com/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973421.html",
+   "published_at": "2026-12-22T06:49:00Z"
+  },
+  {
+   "id": 5336,
+   "source": "PR Newswire M&A",
+   "title": "SKF strengthens its lubrication business through acquisition in India",
+   "url": "https://www.prnewswire.com/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973423.html",
+   "published_at": "2026-12-22T06:54:00Z"
+  },
+  {
+   "id": 5518,
+   "source": "PR Newswire M&A",
+   "title": "Care Options for Kids Acquires Home to Stay, Expanding Home Nursing for Adults and Children",
+   "url": "https://www.prnewswire.com/news-releases/care-options-for-kids-acquires-home-to-stay-expanding-home-nursing-for-adults-and-children-302972786.html",
+   "published_at": "2026-12-22T07:15:00Z"
+  },
+  {
+   "id": 5517,
+   "source": "PR Newswire M&A",
+   "title": "Copenhagen Infrastructure Partners acquires 50% stake in 1.4 GW Scottish offshore wind project from SSE",
+   "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html",
+   "published_at": "2026-12-22T07:19:00Z"
+  },
+  {
+   "id": 5516,
+   "source": "PR Newswire M&A",
+   "title": "Copenhagen Infrastructure Partners acquires 50% stake in 1.4 GW Scottish offshore wind project from SSE",
+   "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973439.html",
+   "published_at": "2026-12-22T07:24:00Z"
+  },
+  {
+   "id": 5696,
+   "source": "PR Newswire M&A",
+   "title": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
+   "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+   "published_at": "2026-12-22T07:30:00Z"
+  },
+  {
+   "id": 5786,
+   "source": "CNBC Top",
+   "title": "U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "published_at": "2026-12-22T07:57:16Z"
+  },
+  {
+   "id": 5837,
+   "source": "CNBC Technology",
+   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+   "published_at": "2026-12-22T08:03:00Z"
+  },
+  {
+   "id": 6153,
+   "source": "CNBC Top",
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "published_at": "2026-12-22T08:42:47Z"
+  },
+  {
+   "id": 6658,
+   "source": "WSJ Markets",
+   "title": "Nasdaq Futures Fall as Congress Moves to Restrict Chip Exports",
+   "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main",
+   "published_at": "2026-12-22T09:37:00Z"
+  },
+  {
+   "id": 7365,
+   "source": "WSJ Markets",
+   "title": "Stock Market Today: Chip Restrictions Send Tech Stocks Lower",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
+   "published_at": "2026-12-22T09:56:07Z"
+  },
+  {
+   "id": 6811,
+   "source": "MarketWatch Top",
+   "title": "‘Million Dollar Listing’ star Josh Flagg’s real estate empire grows with a $17.2 million NYC purchase",
+   "url": "https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories",
+   "published_at": "2026-12-22T09:58:00Z"
+  },
+  {
+   "id": 6999,
+   "source": "MarketWatch Top",
+   "title": "The $537 million personal real-estate portfolio of Mark Zuckerberg and Priscilla Chan",
+   "url": "https://www.marketwatch.com/story/the-537-million-personal-real-estate-portfolio-of-mark-zuckerberg-and-priscilla-chan-490bd6ee?mod=mw_rss_topstories",
+   "published_at": "2026-12-22T10:05:00Z"
+  },
+  {
+   "id": 6998,
+   "source": "MarketWatch Top",
+   "title": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
+   "url": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
+   "published_at": "2026-12-22T10:13:00Z"
+  },
+  {
+   "id": 6997,
+   "source": "MarketWatch Top",
+   "title": "My friend of 35 years is obsessed with other people’s mortgages and house values. Is it time to end the friendship?",
+   "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "published_at": "2026-12-22T10:15:00Z"
+  },
+  {
+   "id": 6996,
+   "source": "MarketWatch Top",
+   "title": "Goldman’s economics team got more right than wrong — except the part that mattered most to your wallet",
+   "url": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
+   "published_at": "2026-12-22T10:18:00Z"
+  },
+  {
+   "id": 7187,
+   "source": "WSJ Markets",
+   "title": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.",
+   "url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4?mod=rss_markets_main",
+   "published_at": "2026-12-22T10:30:00Z"
+  },
+  {
+   "id": 7366,
+   "source": "WSJ Markets",
+   "title": "America’s Adversaries Are Building an Economy Beyond U.S. Reach",
+   "url": "https://www.wsj.com/articles/americas-adversaries-are-building-an-economy-beyond-u-s-reach-43dd6f7d?mod=rss_markets_main",
+   "published_at": "2026-12-22T10:53:00Z"
+  },
+  {
+   "id": 7356,
+   "source": "MarketWatch Top",
+   "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+   "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+   "published_at": "2026-12-22T10:57:00Z"
+  },
+  {
+   "id": 7355,
+   "source": "MarketWatch Top",
+   "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+   "url": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
+   "published_at": "2026-12-22T11:02:00Z"
+  },
+  {
+   "id": 7577,
+   "source": "WSJ Markets",
+   "title": "Energy & Utilities Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-f4f6f71c?mod=rss_markets_main",
+   "published_at": "2026-12-22T11:23:00Z"
+  },
+  {
+   "id": 7746,
+   "source": "WSJ Markets",
+   "title": "Auto & Transport Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/auto-transport-roundup-market-talk-ccb0514d?mod=rss_markets_main",
+   "published_at": "2026-12-22T11:26:00Z"
+  },
+  {
+   "id": 7744,
+   "source": "WSJ Markets",
+   "title": "Credit Markets Lack of Enthusiasm Worries Stock Investors",
+   "url": "https://www.wsj.com/finance/investing/credit-markets-lack-of-enthusiasm-worries-stock-investors-badd26be?mod=rss_markets_main",
+   "published_at": "2026-12-22T11:31:00Z"
+  },
+  {
+   "id": 7745,
+   "source": "WSJ Markets",
+   "title": "Health Care Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/health-care-roundup-market-talk-32134d0b?mod=rss_markets_main",
+   "published_at": "2026-12-22T11:31:00Z"
+  },
+  {
+   "id": 7875,
+   "source": "PR Newswire M&A",
+   "title": "Pye-Barker Fire & Safety Acquires Cache Valley Fire Protection, LLC., Expanding Fire Suppression Services in Utah, Idaho and Wyoming",
+   "url": "https://www.prnewswire.com/news-releases/pye-barker-fire--safety-acquires-cache-valley-fire-protection-llc-expanding-fire-suppression-services-in-utah-idaho-and-wyoming-302972997.html",
+   "published_at": "2026-12-22T11:33:00Z"
+  },
+  {
+   "id": 7726,
+   "source": "WSJ Markets",
+   "title": "Analysts Expect a 2027 Oil Glut. Not So Fast.",
+   "url": "https://www.wsj.com/finance/stocks/analysts-expect-a-2027-oil-glut-not-so-fast-1c57381e?mod=rss_markets_main",
+   "published_at": "2026-12-22T11:35:00Z"
+  },
+  {
+   "id": 7743,
+   "source": "WSJ Markets",
+   "title": "Tech, Media & Telecom Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d?mod=rss_markets_main",
+   "published_at": "2026-12-22T11:36:00Z"
+  },
+  {
+   "id": 7742,
+   "source": "WSJ Markets",
+   "title": "Financial Services Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-106feace?mod=rss_markets_main",
+   "published_at": "2026-12-22T11:42:00Z"
+  },
+  {
+   "id": 7937,
+   "source": "WSJ Markets",
+   "title": "Basic Materials Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-adf7ee09?mod=rss_markets_main",
+   "published_at": "2026-12-22T11:50:00Z"
+  },
+  {
+   "id": 8144,
+   "source": "CNBC Top",
+   "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+   "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+   "published_at": "2026-12-22T12:00:01Z"
+  },
+  {
+   "id": 8075,
+   "source": "MarketWatch Top",
+   "title": "Investors are bullish on AI returns — even as 73% think spending peaks in two years",
+   "url": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
+   "published_at": "2026-12-22T12:10:00Z"
+  },
+  {
+   "id": 8256,
+   "source": "MarketWatch Top",
+   "title": "Medicare Advantage’s biggest winner in 2026? Humana’s stock.",
+   "url": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+   "published_at": "2026-12-22T12:31:00Z"
+  },
+  {
+   "id": 8307,
+   "source": "WSJ Markets",
+   "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
+   "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=rss_markets_main",
+   "published_at": "2026-12-22T12:34:00Z"
+  },
+  {
+   "id": 8255,
+   "source": "MarketWatch Top",
+   "title": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
+   "url": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
+   "published_at": "2026-12-22T12:37:00Z"
+  },
+  {
+   "id": 8512,
+   "source": "CNBC Top",
+   "title": "Four investing themes emerging on Wall Street for 2027",
+   "url": "https://www.cnbc.com/2026/12/22/wall-street-investing-themes-2027.html",
+   "published_at": "2026-12-22T12:41:13Z"
+  },
+  {
+   "id": 8415,
+   "source": "PR Newswire M&A",
+   "title": "Secomea welcomes Eurazeo as new growth partner",
+   "url": "https://www.prnewswire.com/news-releases/secomea-welcomes-eurazeo-as-new-growth-partner-302973621.html",
+   "published_at": "2026-12-22T12:45:00Z"
+  },
+  {
+   "id": 8601,
+   "source": "PR Newswire M&A",
+   "title": "Secomea welcomes Eurazeo as new growth partner",
+   "url": "https://www.prnewswire.com/news-releases/secomea-welcomes-eurazeo-as-new-growth-partner-302973622.html",
+   "published_at": "2026-12-22T12:46:00Z"
+  },
+  {
+   "id": 8600,
+   "source": "PR Newswire M&A",
+   "title": "Shell signs agreement to sell shareholding in solar developer Silicon Ranch Corporation",
+   "url": "https://www.prnewswire.com/news-releases/shell-signs-agreement-to-sell-shareholding-in-solar-developer-silicon-ranch-corporation-302973349.html",
+   "published_at": "2026-12-22T13:00:00Z"
+  },
+  {
+   "id": 8441,
+   "source": "MarketWatch Top",
+   "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+   "url": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+   "published_at": "2026-12-22T13:01:00Z"
+  },
+  {
+   "id": 8440,
+   "source": "MarketWatch Top",
+   "title": "An S&P 500 drop of 12% usually triggers fund outflows. Here’s what kept investors from flinching this time.",
+   "url": "https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
+   "published_at": "2026-12-22T13:03:00Z"
+  },
+  {
+   "id": 8786,
+   "source": "PR Newswire M&A",
+   "title": "24 Seven Acquires Staffing Firm Ursus",
+   "url": "https://www.prnewswire.com/news-releases/24-seven-acquires-staffing-firm-ursus-302972155.html",
+   "published_at": "2026-12-22T13:06:00Z"
+  },
+  {
+   "id": 8696,
+   "source": "CNBC Top",
+   "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+   "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+   "published_at": "2026-12-22T13:12:44Z"
+  },
+  {
+   "id": 8785,
+   "source": "PR Newswire M&A",
+   "title": "AAR completes acquisition of controlling interest in MRO Holdings",
+   "url": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html",
+   "published_at": "2026-12-22T13:16:00Z"
+  },
+  {
+   "id": 8970,
+   "source": "PR Newswire M&A",
+   "title": "Bridge Green Upcycle acquires Ampersand Power Systems to advance energy storage with low-cost, domestically repurposed batteries",
+   "url": "https://www.prnewswire.com/news-releases/bridge-green-upcycle-acquires-ampersand-power-systems-to-advance-energy-storage-with-low-cost-domestically-repurposed-batteries-302973057.html",
+   "published_at": "2026-12-22T13:30:00Z"
+  },
+  {
+   "id": 8971,
+   "source": "PR Newswire M&A",
+   "title": "Verlinvest Extends Expiration of Technical Tender Offer to Obtain Remaining Regulatory Approvals",
+   "url": "https://www.prnewswire.com/news-releases/verlinvest-extends-expiration-of-technical-tender-offer-to-obtain-remaining-regulatory-approvals-302973620.html",
+   "published_at": "2026-12-22T13:30:00Z"
+  },
+  {
+   "id": 8972,
+   "source": "PR Newswire M&A",
+   "title": "Access Industries Affiliate to Buy BRCC's Versant Stake",
+   "url": "https://www.prnewswire.com/news-releases/access-industries-affiliate-to-buy-brccs-versant-stake-302973614.html",
+   "published_at": "2026-12-22T13:30:00Z"
+  },
+  {
+   "id": 8837,
+   "source": "WSJ Markets",
+   "title": "Shell to Sell Stake in Silicon Ranch to Apollo for $1.46 Billion",
+   "url": "https://www.wsj.com/business/energy-oil/shell-to-sell-stake-in-silicon-ranch-to-apollo-for-1-46-billion-4a69f35d?mod=rss_markets_main",
+   "published_at": "2026-12-22T13:35:00Z"
+  },
+  {
+   "id": 8995,
+   "source": "MarketWatch Top",
+   "title": "How Dell’s stock defied the doubters to become one of the S&P 500’s biggest winners this year",
+   "url": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
+   "published_at": "2026-12-22T14:00:00Z"
+  },
+  {
+   "id": 9156,
+   "source": "PR Newswire M&A",
+   "title": "Nickolas Asset Management, Sequent™ and MELDS™ Announce PMI Acquisition, Adding 120 Million Pounds of Annual U.S. Resin Capacity",
+   "url": "https://www.prnewswire.com/news-releases/nickolas-asset-management-sequent-and-melds-announce-pmi-acquisition-adding-120-million-pounds-of-annual-us-resin-capacity-302973222.html",
+   "published_at": "2026-12-22T14:00:00Z"
+  },
+  {
+   "id": 9157,
+   "source": "PR Newswire M&A",
+   "title": "United Capital Acquires Claris Advisors, a Third-Generation New Jersey Wealth Practice",
+   "url": "https://www.prnewswire.com/news-releases/united-capital-acquires-claris-advisors-a-third-generation-new-jersey-wealth-practice-302973646.html",
+   "published_at": "2026-12-22T14:00:00Z"
+  },
+  {
+   "id": 9158,
+   "source": "PR Newswire M&A",
+   "title": "Chubb to Acquire ASSA Seguros, Grupo ASSA's Insurance Business and the #1 Privately Held Insurer in Central America, for $1.2 Billion",
+   "url": "https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
+   "published_at": "2026-12-22T14:00:00Z"
+  },
+  {
+   "id": 9155,
+   "source": "PR Newswire M&A",
+   "title": "Sterling Organization Acquires Renaissance Creek, a Safeway-Anchored Center in Roseville, California",
+   "url": "https://www.prnewswire.com/news-releases/sterling-organization-acquires-renaissance-creek-a-safeway-anchored-center-in-roseville-california-302973674.html",
+   "published_at": "2026-12-22T14:04:00Z"
+  },
+  {
+   "id": 9262,
+   "source": "CNBC Top",
+   "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+   "url": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+   "published_at": "2026-12-22T14:06:24Z"
+  },
+  {
+   "id": 9340,
+   "source": "PR Newswire M&A",
+   "title": "THE WENDY'S COMPANY TO ACQUIRE 163 MERITAGE RESTAURANTS",
+   "url": "https://www.prnewswire.com/news-releases/the-wendys-company-to-acquire-163-meritage-restaurants-302973686.html",
+   "published_at": "2026-12-22T14:15:00Z"
+  },
+  {
+   "id": 9392,
+   "source": "WSJ Markets",
+   "title": "Access Industries to Buy Brian Roberts’s Stake in Versant Media",
+   "url": "https://www.wsj.com/business/deals/access-industries-to-buy-brian-robertss-stake-in-versant-media-0e7d7353?mod=rss_markets_main",
+   "published_at": "2026-12-22T14:29:00Z"
+  },
+  {
+   "id": 9412,
+   "source": "WSJ Markets",
+   "title": "Dollar on Track for Best Year Since 2015",
+   "url": "https://www.wsj.com/finance/currencies/dollar-on-track-for-best-year-since-2015-44f027f9?mod=rss_markets_main",
+   "published_at": "2026-12-22T14:30:00Z"
+  },
+  {
+   "id": 9407,
+   "source": "WSJ Markets",
+   "title": "U.S. Natural Gas Futures Recover Some Ground",
+   "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-recover-some-ground-c9ff47c8?mod=rss_markets_main",
+   "published_at": "2026-12-22T14:40:00Z"
+  },
+  {
+   "id": 9366,
+   "source": "MarketWatch Top",
+   "title": "You could have over $400 in unused perks hiding in your subscriptions",
+   "url": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
+   "published_at": "2026-12-22T14:45:00Z"
+  },
+  {
+   "id": 9711,
+   "source": "PR Newswire M&A",
+   "title": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price",
+   "url": "https://www.prnewswire.com/news-releases/zs-investigation-alert-sadis--goldberg-investigates-merger-of-zscaler-zs-with-crowdstrike-holdings-crwd-for-breaches-of-fiduciary-duties-and-unfair-price-302972971.html",
+   "published_at": "2026-12-22T15:00:00Z"
+  },
+  {
+   "id": 9710,
+   "source": "PR Newswire M&A",
+   "title": "Secomea da la bienvenida a Eurazeo como nuevo socio para su crecimiento",
+   "url": "https://www.prnewswire.com/news-releases/secomea-da-la-bienvenida-a-eurazeo-como-nuevo-socio-para-su-crecimiento-302973713.html",
+   "published_at": "2026-12-22T15:03:00Z"
+  },
+  {
+   "id": 9807,
+   "source": "CNBC Top",
+   "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+   "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+   "published_at": "2026-12-22T15:21:45Z"
+  },
+  {
+   "id": 9921,
+   "source": "MarketWatch Top",
+   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+   "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+   "published_at": "2026-12-22T15:29:00Z"
+  },
+  {
+   "id": 9920,
+   "source": "MarketWatch Top",
+   "title": "‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?",
+   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "published_at": "2026-12-22T15:31:00Z"
+  }
+ ]
+}
