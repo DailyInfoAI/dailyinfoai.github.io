@@ -143,6 +143,12 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
 .tilt.negative { color: var(--neg); }
 .latest .headline a { color: var(--text); }
 
+.verif { font-size: .82rem; font-weight: 600; margin: .2em 0 .9em; }
+.verif.ok { color: var(--muted); font-weight: 400; }
+.verif.ok::before { content: "\2713  "; color: var(--pos); font-weight: 700; }
+.verif.pending { display: inline-block; color: var(--l3); border: 1px solid var(--l3); border-radius: 4px; padding: 1px 8px; }
+@media (prefers-color-scheme: dark) { .verif.pending { color: #f0b860; border-color: #f0b860; } }
+
 .tiers { margin-top: 1.8em; }
 .tier {
   background: var(--surface); border: 1px solid var(--line); border-left: 5px solid var(--tc, var(--line));
