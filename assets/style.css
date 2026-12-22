@@ -183,6 +183,8 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
 .muted { color: var(--muted); font-size: .9rem; }
 .detail { padding: 0 16px 6px 38px; }
 .detail p:first-child { padding-left: 12px; border-left: 2px solid var(--line); }
+.points { margin: 0 0 .9em; padding-left: 1.2em; }
+.points li { margin-bottom: .4em; }
 .item.plain .sources { margin-bottom: 0; }
 
 .tierlist { list-style: none; padding: 0; margin: 1em 0; }
