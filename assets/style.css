@@ -129,16 +129,23 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
 .tier.high, .tierlist .high { --tc: var(--l4); }
 .tier.medium, .tierlist .medium { --tc: var(--l2); }
 .tier.low, .tierlist .low { --tc: var(--l1); }
-.tier summary, .item summary { cursor: pointer; list-style: none; }
-.tier summary::-webkit-details-marker, .item summary::-webkit-details-marker { display: none; }
+.tier summary { cursor: pointer; list-style: none; }
+.tier summary::-webkit-details-marker { display: none; }
 .tier > summary {
   display: grid; grid-template-columns: auto auto 1fr; gap: 2px 12px; align-items: baseline;
   padding: 14px 16px 14px 38px; position: relative;
 }
-.tier > summary::before, .item > summary::before {
+.tier > summary::before, .item > summary::before, .group > summary::before {
   content: "\25B8"; position: absolute; left: 14px; color: var(--muted); transition: transform .12s;
 }
-.tier[open] > summary::before, .item[open] > summary::before { transform: rotate(90deg); }
+.tier[open] > summary::before, .item[open] > summary::before, .group[open] > summary::before { transform: rotate(90deg); }
+.group { border-bottom: 1px solid var(--line); }
+.group:last-child { border-bottom: 0; }
+.group > summary { padding: 10px 16px 10px 38px; position: relative; background: var(--chip); }
+.group > summary::before { left: 16px; }
+.group[open] > summary { border-bottom: 1px solid var(--line); }
+.gname { font-weight: 600; margin-right: 6px; }
+.group .item:last-child { border-bottom: 0; }
 .tname { font-weight: 700; }
 .tcount { color: var(--muted); font-size: .85rem; white-space: nowrap; }
 .tsum { grid-column: 1 / -1; color: var(--text); }
@@ -166,5 +173,5 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
   .days a { grid-template-columns: auto 1fr; }
   .days .hl { grid-column: 1 / -1; grid-row: 2; }
   .tier > summary { padding-left: 34px; }
-  .item > summary, .item.plain, .detail { padding-left: 34px; padding-right: 12px; }
+  .item > summary, .item.plain, .detail, .group > summary { padding-left: 34px; padding-right: 12px; }
 }
