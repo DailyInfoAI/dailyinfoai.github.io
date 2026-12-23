@@ -186,6 +186,8 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
 .ititle { display: block; font-weight: 600; line-height: 1.35; }
 .item .tags { margin: .35em 0; align-items: center; }
 .isum { display: block; }
+.treason { display: block; font-size: .8rem; line-height: 1.4; color: var(--muted); margin: .15em 0 .1em; }
+.treason .label { font-weight: 600; text-transform: uppercase; letter-spacing: .04em; font-size: .7rem; margin-right: .3em; }
 .muted { color: var(--muted); font-size: .9rem; }
 .detail { padding: 0 16px 6px 38px; }
 .detail p:first-child { padding-left: 12px; border-left: 2px solid var(--line); }
