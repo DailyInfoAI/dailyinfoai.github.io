@@ -96,7 +96,7 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
 .archive h3 { font-family: inherit; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 1.6em 0 .4em; }
 .days { list-style: none; padding: 0; margin: 0; }
 .days li {
-  display: grid; grid-template-columns: 6.5em 7.5em 1fr; gap: 12px; align-items: baseline;
+  display: grid; grid-template-columns: 6.5em 7.5em 6em 1fr; gap: 12px; align-items: baseline;
   padding: 10px 0; border-bottom: 1px solid var(--line); position: relative;
 }
 .days a { color: var(--text); }
@@ -203,7 +203,7 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
 @media (max-width: 560px) {
   body { font-size: 16px; }
   h1 { font-size: 1.6rem; }
-  .days li { grid-template-columns: auto 1fr; }
+  .days li { grid-template-columns: auto auto 1fr; }
   .days .hl { grid-column: 1 / -1; grid-row: 2; }
   .tier > summary { padding-left: 34px; }
   .item > summary, .item.plain, .detail, .group > summary { padding-left: 34px; padding-right: 12px; }
