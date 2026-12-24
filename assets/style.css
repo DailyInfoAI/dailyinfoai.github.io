@@ -96,7 +96,7 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
 .archive h3 { font-family: inherit; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 1.6em 0 .4em; }
 .days { list-style: none; padding: 0; margin: 0; }
 .days li {
-  display: grid; grid-template-columns: 6.5em 7.5em 6em 1fr; gap: 12px; align-items: baseline;
+  display: grid; grid-template-columns: 6.5em 7.5em 1fr; gap: 6px 12px; align-items: baseline;
   padding: 10px 0; border-bottom: 1px solid var(--line); position: relative;
 }
 .days a { color: var(--text); }
@@ -104,6 +104,7 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
 .days .scale { position: static; }   /* the popover aligns to the row, so it stays on screen */
 .days .date { font-weight: 600; font-variant-numeric: tabular-nums; }
 .days .level { font-size: .78rem; }
+.days .hl { grid-column: 1 / -1; grid-row: 2; }   /* the headline sits under the date, level and tilt */
 
 /* Layered report: level badge, tilt, tier rows, items */
 .verdict { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: .8em 0 .7em; }
@@ -204,7 +205,6 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
   body { font-size: 16px; }
   h1 { font-size: 1.6rem; }
   .days li { grid-template-columns: auto auto 1fr; }
-  .days .hl { grid-column: 1 / -1; grid-row: 2; }
   .tier > summary { padding-left: 34px; }
   .item > summary, .item.plain, .detail, .group > summary { padding-left: 34px; padding-right: 12px; }
 }
