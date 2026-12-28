@@ -18,13 +18,13 @@
  "flat_band_pct": 0.3,
  "session": {
   "date": null,
-  "market_closed": null
+  "market_closed": true
  },
  "flags": {
-  "scored": null,
-  "not_scored_reason": null,
-  "in_track_record": null,
-  "not_in_record_reason": null
+  "scored": false,
+  "not_scored_reason": "market_closed_on_report_day",
+  "in_track_record": false,
+  "not_in_record_reason": "market_closed_on_report_day"
  },
  "indexes": [
   {
@@ -60,8 +60,8 @@
     "actual_move_level": null
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
+    "direction": "none",
+    "size": "none",
     "size_error_levels": null
    }
   },
@@ -98,8 +98,8 @@
     "actual_move_level": null
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
+    "direction": "none",
+    "size": "none",
     "size_error_levels": null
    }
   },
@@ -136,8 +136,8 @@
     "actual_move_level": null
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
+    "direction": "none",
+    "size": "none",
     "size_error_levels": null
    }
   },
@@ -174,8 +174,8 @@
     "actual_move_level": null
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
+    "direction": "none",
+    "size": "none",
     "size_error_levels": null
    }
   }
