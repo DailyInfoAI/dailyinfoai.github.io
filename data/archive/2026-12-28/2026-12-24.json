@@ -1,0 +1,2037 @@
+{
+ "schema_version": 2,
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T13:54:08Z",
+ "window_start": "2026-12-23T13:45:00Z",
+ "window_end": "2026-12-24T13:45:00Z",
+ "timezone": "America/New_York",
+ "display_timezone": "America/New_York",
+ "model": "claude-opus-5-6",
+ "item_count": 82,
+ "sources": {
+  "CNBC Economy": 1,
+  "CNBC Finance": 1,
+  "CNBC Top": 23,
+  "MarketWatch Top": 28,
+  "PR Newswire M&A": 14,
+  "WSJ Markets": 15
+ },
+ "report": {
+  "impact_level": 3,
+  "tilt": "positive",
+  "headline": "As of 8:31 a.m. ET Thursday, stock futures were up 0.2% to 0.3% pre-market, after a chip-led rebound lifted the S&P 500 0.8% at Wednesday's close. A six-month U.S.-China trade truce extension and cheaper oil outweighed core inflation at a three-year high of 3.4%, which kept the 10-year Treasury yield near 5.02% and a January Fed hike likely.",
+  "tiers": [
+   {
+    "tier": "high",
+    "summary": "Nvidia recovered most of Tuesday's loss, Brent crude settled down 3.5% on easing Iran fears, and Anthropic jumped 10.9% to regain a $2 trillion market value.",
+    "items": [
+     {
+      "title": "November PCE inflation ran hotter than expected",
+      "summary": "Core PCE, the Fed's preferred inflation gauge, rose 3.4% from a year earlier in November, a three-year high and above the 3.3% forecast. It strengthened the case for another rate hike in January.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       20041
+      ],
+      "detail": [
+       "Headline PCE rose 3.8% from a year earlier against a 3.7% consensus, and October was revised up to 3.9%.",
+       "The 10-year Treasury yield was 5.02% on Wednesday afternoon, up less than 1 basis point, while the 2-year rose 2 basis points to 4.863%.",
+       "CME FedWatch showed about an 85% chance of a quarter-point hike at the January 26-27 meeting, up from about 83% before the PCE report; that would take the target range to 4.25%-4.5%.",
+       "The Fed already raised rates by a quarter point earlier in December, and its policymakers signaled at least two more hikes in 2027.",
+       "Initial jobless claims were 181,000 for the week ended December 19, below the 190,000 expected, and third-quarter GDP growth was finalized at 4.3%."
+      ],
+      "extra_sources": [
+       {
+        "title": "CNBC: Core inflation accelerated to a three-year high, Fed's preferred measure shows",
+        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+       },
+       {
+        "title": "CNBC: 10-year Treasury yield rises to 5.02% as inflation remains elevated",
+        "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+       }
+      ],
+      "tier_reason": "Core PCE inflation rose to 3.4%, a three-year high, with the 10-year Treasury yield at 5.02% and the market-implied chance of a January Fed hike at about 85%.",
+      "link_ids": [
+       20041
+      ]
+     },
+     {
+      "title": "Chip rebound lifted U.S. stocks on Wednesday",
+      "summary": "The S&P 500 closed up 0.8% at 7,378.44 on Wednesday as Nvidia rose 4.4% to $140.81 and led chip stocks back from Tuesday's selloff.",
+      "tilt": "positive",
+      "tickers": [
+       "NVDA",
+       "AVGO",
+       "AMD",
+       "SPCX"
+      ],
+      "news_ids": [
+       23592,
+       23756
+      ],
+      "detail": [
+       "The Nasdaq Composite gained 1.1% to 25,028.96, and the Dow rose 0.7% to 50,106.46, its first close above 50,000 since December 9.",
+       "Broadcom rose 2.8% and AMD 2.5%, while Meta and Alphabet ended lower.",
+       "The rebound was linked to President Trump's reservations about signing a bill that tightens AI chip exports to China.",
+       "Reports that SpaceX plans to buy $250 billion of Nvidia chips also helped; SpaceX shares rose 3.0%.",
+       "Breadth was mixed: advancers led 2.11 to 1 on the NYSE, but decliners slightly outnumbered advancers on the Nasdaq.",
+       "Volume was a thin 12.53 billion shares, against a 20-day average of about 19 billion."
+      ],
+      "extra_sources": [
+       {
+        "title": "The Company Chronicle: Stocks close higher, Nvidia bounces 4.4%",
+        "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+       },
+       {
+        "title": "Reuters via NewsBreak: Wall St ends higher on Nvidia but trade choppy",
+        "url": "https://www.newsbreak.com/reuters-555486/5086948161297-wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution"
+       },
+       {
+        "title": "Yahoo Finance: Nvidia rises on reports of $250 billion SpaceX chip order",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html"
+       },
+       {
+        "title": "The Motley Fool: Stock Market Today, Dec. 23",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/"
+       }
+      ],
+      "tier_reason": "The Philadelphia Semiconductor index rose 1.7% and Nvidia 4.4% on Wednesday, one day after each fell 4.6%, lifting the Nasdaq Composite 1.1%.",
+      "link_ids": [
+       23592,
+       23756
+      ]
+     },
+     {
+      "title": "U.S. and China extended trade truce to July 10",
+      "summary": "Washington and Beijing extended their trade truce by six months, from January 10 to July 10, lowering the near-term risk of new tariffs. A pending U.S. chip export bill could still reopen the dispute.",
+      "tilt": "positive",
+      "tickers": [
+       "NVDA"
+      ],
+      "news_ids": [
+       23634
+      ],
+      "detail": [
+       "Both chambers of Congress have passed the bill, which would limit the administration's power to approve advanced AI chip sales to China.",
+       "Trump declined on Tuesday to commit to signing it, and warned early Wednesday that it could \"likely cause a large-scale trade war.\"",
+       "China's Commerce Ministry threatened retaliation, and Reuters reported Beijing is weighing wider rare-earth export curbs, possibly a full ban.",
+       "Still unresolved is a suspended U.S. rule on subsidiaries of blacklisted companies; that suspension expires January 10.",
+       "U.S. tariffs on Chinese goods had reached as high as 145% before the original truce in October 2025."
+      ],
+      "extra_sources": [],
+      "tier_reason": "Nvidia closed up 4.4% and chip stocks extended gains into Wednesday's close as traders weighed the truce and Trump's doubts about the export bill.",
+      "link_ids": [
+       23634
+      ]
+     },
+     {
+      "title": "Oil fell sharply as Iran strike fears eased",
+      "summary": "Brent settled down 3.5% at $90.65 on Wednesday after Trump signaled no immediate plans for more military action against Iran. Prices were mixed in thin overnight trading.",
+      "tilt": "positive",
+      "tickers": [
+       "LUV",
+       "UAL",
+       "AAL",
+       "DAL"
+      ],
+      "news_ids": [
+       26048
+      ],
+      "detail": [
+       "WTI, the U.S. benchmark, fell $3.05 to settle at $81.29.",
+       "Airlines gained on Wednesday: Southwest rose 3.8%, United 2.2%, American 2.1% and Delta 1.6%.",
+       "A stronger dollar and an unexpected rise in U.S. crude stocks added to the pressure on prices.",
+       "Both oil benchmarks were still on track for their biggest annual percentage gains since 2021."
+      ],
+      "extra_sources": [
+       {
+        "title": "House of Saud: Brent crude falls $3.25 to settle at $90.65 a barrel",
+        "url": "https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026/"
+       },
+       {
+        "title": "The Company Chronicle: Stocks close higher, Nvidia bounces 4.4%",
+        "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+       }
+      ],
+      "tier_reason": "Brent crude fell 3.5% to settle at $90.65 a barrel on Wednesday and WTI fell 3.6% to $81.29, a notable drop while energy costs are feeding inflation and rate-hike bets.",
+      "link_ids": [
+       26048
+      ]
+     },
+     {
+      "title": "Anthropic jumped 10.9%, back above $2 trillion",
+      "summary": "Anthropic closed up 10.9% at $152.91 on Wednesday, recovering most of an 11.1% two-day loss that was its worst since its November IPO.",
+      "tilt": "positive",
+      "tickers": [
+       "ANT"
+      ],
+      "news_ids": [
+       21941
+      ],
+      "detail": [
+       "AI stocks broadly rebounded after falling when Congress passed limits on advanced chip sales.",
+       "Jefferies kept a buy rating and a $165 target, naming the stock a top pick and citing its new Opus and Sonnet 5.6 models.",
+       "Citi reiterated a buy rating and a $185 target, while Dan Ives kept a $120 target and outlined a $200 bull case.",
+       "The close was still below the record of $155.07 set on December 18.",
+       "A lockup expiry on January 5 would allow up to 303 million more shares to be sold."
+      ],
+      "extra_sources": [
+       {
+        "title": "The Motley Fool: Why Anthropic Stock Surged Today",
+        "url": "https://www.fool.com/investing/2026/12/23/why-anthropic-stock-surged-today/"
+       },
+       {
+        "title": "Stock Analysis: Anthropic rebounds 10% to retake $2T market cap",
+        "url": "https://stockanalysis.com/news/anthropic-jumps-10-percent-back-above-2-trillion/"
+       }
+      ],
+      "tier_reason": "Anthropic, a mega-cap, rose 10.9% to close at $152.91 on Wednesday, lifting its market value to about $2.04 trillion.",
+      "link_ids": [
+       21941
+      ]
+     }
+    ]
+   },
+   {
+    "tier": "medium",
+    "summary": "Ares agreed to buy XPLR at double its price, Imperial Brands warmed to Altria's joint bid, new home sales hit a four-year low, and rare-earth miners swung sharply.",
+    "items": [
+     {
+      "title": "Rare-earth miners swung on China export ban report",
+      "summary": "U.S. rare-earth stocks surged on Wednesday after Reuters reported China may restrict or ban exports, then gave back gains once the trade truce was extended. MP Materials rose as much as 11% but closed nearly 2% lower.",
+      "tilt": "mixed",
+      "tickers": [
+       "MP",
+       "USAR",
+       "CRML",
+       "NB"
+      ],
+      "news_ids": [
+       21220
+      ],
+      "detail": [
+       "By early afternoon Wednesday, Critical Metals was up 35.7%, USA Rare Earth 23% and NioCorp 4.9%.",
+       "In Thursday pre-market trading at about 4:25 a.m. ET, USA Rare Earth was down 8.9% and MP Materials 5.4%.",
+       "Beijing had not decided on the curbs, which depend on the U.S. chip export bill becoming law."
+      ],
+      "extra_sources": [
+       {
+        "title": "Reuters via Yahoo Finance: US rare earth miners rally after report on China export curbs",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/us-rare-earth-miners-rally-184423567.html"
+       },
+       {
+        "title": "CNBC: Stock market live updates",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+       },
+       {
+        "title": "CNBC: U.S., China extend trade truce by six months",
+        "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+       }
+      ],
+      "link_ids": [
+       21220
+      ]
+     },
+     {
+      "title": "New home sales fell to lowest since 2022",
+      "summary": "U.S. new home sales dropped 11.1% in November to an annual rate of 562,000, the lowest since September 2022 and well below the 650,000 expected. It points to further strain on homebuilders from high borrowing costs.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       20931
+      ],
+      "detail": [
+       "October was revised down to 632,000 from 701,000, and November sales were 25.8% lower than a year earlier.",
+       "Supply rose to 10.1 months at the current sales pace, from 8.9 months in October.",
+       "The median price rose 2.3% from a year earlier to $411,800.",
+       "The 30-year mortgage rate has eased from its mid-October peak of 7.40% but is still more than 115 basis points above its late-February level."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       20931
+      ]
+     },
+     {
+      "title": "ASML to lobby against U.S. chip equipment curbs",
+      "summary": "ASML plans to seek changes to U.S. legislation that could stop it selling and servicing some chipmaking machines in China, which it expects to supply about 20% of 2026 sales.",
+      "tilt": "negative",
+      "tickers": [
+       "ASML"
+      ],
+      "news_ids": [
+       21114
+      ],
+      "detail": [
+       "ASML shares fell 3% on Tuesday and were down 21% in the fourth quarter.",
+       "If Trump signs the bill or Congress overrides a veto, a 150-day window would follow for allies to align their rules.",
+       "Analyst Jordan Klein called lost maintenance revenue the \"bigger risk\"; he estimates ASML has about 345 of its DUV immersion machines in China.",
+       "ASML wants case-by-case licensing instead of a blanket ban, and the Dutch government opposes the legislation."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       21114
+      ]
+     },
+     {
+      "title": "Ares to buy XPLR Infrastructure for $11 a unit",
+      "summary": "Ares agreed to buy XPLR Infrastructure's public units for $11.00 each in cash, about double Wednesday's $5.51 close. XPLR was up about 94% in Thursday pre-market trading.",
+      "tilt": "positive",
+      "tickers": [
+       "XIFR",
+       "ARES",
+       "NEE"
+      ],
+      "news_ids": [
+       31609
+      ],
+      "detail": [
+       "The price is about 79% above the 30-day volume-weighted average.",
+       "The deal funds the retirement of roughly $3.3 billion of convertible equity financings, using about $1.5 billion of Ares equity and $1.9 billion of new term debt.",
+       "The Ares fund would own about 70% of the operating company, and a NextEra Energy subsidiary about 30%.",
+       "NextEra will also buy about 5.3 gigawatts of surplus interconnection assets for roughly $400 million.",
+       "Closing is expected in the second quarter of 2027, subject to unitholder, antitrust, federal energy and New York approvals."
+      ],
+      "extra_sources": [
+       {
+        "title": "CNBC: Stocks making the biggest moves premarket",
+        "url": "https://cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html"
+       }
+      ],
+      "link_ids": [
+       31609
+      ]
+     },
+     {
+      "title": "Imperial Brands warmed to Altria-Japan Tobacco bid",
+      "summary": "Imperial Brands said it was \"minded to recommend\" a $38.5 billion cash proposal from Altria and Japan Tobacco if they make a firm offer. The takeover deadline moved to January 15.",
+      "tilt": "mixed",
+      "tickers": [
+       "MO"
+      ],
+      "news_ids": [
+       28929,
+       30950
+      ],
+      "detail": [
+       "The proposal is £40 a share, described as \"best and final,\" up from £38.50 in the previous approach.",
+       "It is a 32% premium to Imperial's November 25 closing price.",
+       "Altria would take most of the business, while Japan Tobacco would take Imperial's U.S. operations.",
+       "Imperial still wants agreement on regulatory commitments and employee treatment, and said a deal is not certain.",
+       "Altria shares were up about 1% during Wednesday's session after the higher bid."
+      ],
+      "extra_sources": [
+       {
+        "title": "Global Banking & Finance: Imperial backs $38.5B Altria-Japan Tobacco takeover offer",
+        "url": "https://www.globalbankingandfinance.com/imperial-brands-consider-38-billion-takeover-offer-altria/"
+       },
+       {
+        "title": "Yahoo Finance: Altria, Japan Tobacco make 'best and final' proposal",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/altria-japan-tobacco-best-final-182811891.html"
+       }
+      ],
+      "link_ids": [
+       28929,
+       30950
+      ]
+     },
+     {
+      "title": "Trump signed farm bill, delaying SNAP cuts",
+      "summary": "Trump signed the first new farm bill since 2018 on Wednesday, delaying by two years a shift of some SNAP food aid costs to states. Evercore ISI analysts saw upside for food retailers.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       21654,
+       21942
+      ],
+      "detail": [
+       "The law is projected to cost $1.4 trillion over 10 years.",
+       "It expands ethanol use in gasoline, which helps corn growers, and strengthens crop insurance.",
+       "It requires country-of-origin labels on imported beef, a win for some U.S. producers.",
+       "A separate order the same day requires states to repay food benefits issued improperly through negligence or fraud."
+      ],
+      "extra_sources": [
+       {
+        "title": "Longbridge republication of MarketWatch: As Trump signs farm bill into law, there's a boost in it for grocery stocks",
+        "url": "https://longbridge.com/en/news/309616339"
+       }
+      ],
+      "link_ids": [
+       21654,
+       21942
+      ]
+     },
+     {
+      "title": "Palo Alto Networks to buy Terra Security",
+      "summary": "Palo Alto Networks agreed to acquire Terra Security, whose AI agents continuously test customers' defenses for exploitable weaknesses. The price was not disclosed.",
+      "tilt": "neutral",
+      "tickers": [
+       "PANW"
+      ],
+      "news_ids": [
+       19758,
+       22928
+      ],
+      "detail": [
+       "Closing is expected in Palo Alto's fiscal third quarter of 2027, subject to customary conditions.",
+       "Terra, founded in 2024, will be folded into the Cortex platform and is already sold through the Unit 42 consulting arm.",
+       "It follows a deal for Clutch Security and a $4.5 billion all-stock deal for Applied Compute announced in November."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       19758,
+       22928
+      ]
+     },
+     {
+      "title": "Gerstner's Altimeter bought back into Nvidia, CoreWeave",
+      "summary": "Altimeter's Brad Gerstner said the fund bought Nvidia and CoreWeave again after steep declines made them \"too cheap to ignore.\" It had cut AI infrastructure exposure in May.",
+      "tilt": "positive",
+      "tickers": [
+       "NVDA",
+       "CRWV"
+      ],
+      "news_ids": [
+       22374
+      ],
+      "detail": [
+       "Nvidia hit its 2026 closing low of $119.22 on December 15, more than 50% below its October record.",
+       "Nvidia traded at 8.7 times forward earnings at about $136, compared with 27.3 times for AMD.",
+       "CoreWeave traded above $55, up from a November 20 closing low of $39.51.",
+       "Gerstner said he remained concerned about the economy next year."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       22374
+      ]
+     },
+     {
+      "title": "SpaceX cited unauthorized drone use in Ukraine",
+      "summary": "SpaceX said it throttled Starlink in Ukraine after finding \"extensive\" unauthorized drone use on the network. The dispute has put its federal funding under scrutiny in Congress.",
+      "tilt": "negative",
+      "tickers": [
+       "SPCX"
+      ],
+      "news_ids": [
+       21833
+      ],
+      "detail": [
+       "Service was limited to speeds of up to 80 mph; the cap remains in Russian-controlled areas and was lifted elsewhere.",
+       "Rep. Sam Liccardo introduced a bill last week to pause federal funds to SpaceX until probes are complete.",
+       "Ukraine's embassy said it received no advance notice.",
+       "SpaceX shares still rose 3.0% on Wednesday."
+      ],
+      "extra_sources": [
+       {
+        "title": "The Motley Fool: Stock Market Today, Dec. 23",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/"
+       }
+      ],
+      "link_ids": [
+       21833
+      ]
+     },
+     {
+      "title": "Bitmine chairman defended $188 million pay package",
+      "summary": "Bitmine chairman Tom Lee defended a $188 million pay package even though the ether-holding company's shares have fallen about 51% this year.",
+      "tilt": "negative",
+      "tickers": [
+       "BMNR"
+      ],
+      "news_ids": [
+       25394
+      ],
+      "detail": [
+       "The package is $33 million in cash and $155 million in stock; Lee says 75% is incentive-based and paid over five years.",
+       "Certain awards require the stock to rise above $125; it closed at $13.25 on Wednesday.",
+       "Bitmine holds about 6.1 million ether, with unrealized losses estimated at roughly $11 billion."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       25394
+      ]
+     },
+     {
+      "title": "TransDigm completed $240 million Woodward deal",
+      "summary": "TransDigm's Extant Aerospace completed its purchase of hydraulic actuation and motion control product lines from Woodward for about $240 million in cash.",
+      "tilt": "neutral",
+      "tickers": [
+       "TDG",
+       "WWD"
+      ],
+      "news_ids": [
+       19757,
+       19934
+      ],
+      "detail": [
+       "The products are used on military platforms including the C-17, Bell H-1 variants and the M1 Abrams tank, and on Bell, Cessna and Embraer aircraft.",
+       "The deal was announced on September 21 and includes spare parts and repair services."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       19757
+      ]
+     },
+     {
+      "title": "Conagra to sell Canadian tomato business",
+      "summary": "Conagra agreed to sell its Canadian tomato business, including the Aylmer brand and a plant in Dresden, Ontario, to Highbury Canco. No price was given.",
+      "tilt": "neutral",
+      "tickers": [
+       "CAG"
+      ],
+      "news_ids": [
+       31948
+      ],
+      "detail": [
+       "The unit had fiscal 2026 sales of about CAD$100 million, against more than $11 billion for the company.",
+       "Conagra expects no material effect on fiscal 2027 profit.",
+       "Closing is expected in early 2027, as part of a push to simplify the company."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       31948
+      ]
+     },
+     {
+      "title": "Hyperscale Data plans $5 million share tender",
+      "summary": "Hyperscale Data said it intends to offer $0.19 a share in cash to buy back up to $5 million of its stock, arguing that the market undervalues its balance sheet.",
+      "tilt": "positive",
+      "tickers": [
+       "GPUS"
+      ],
+      "news_ids": [
+       31099
+      ],
+      "detail": [
+       "The launch is expected around January 8, 2027, and still needs board and regulatory approval.",
+       "Management puts net book value at $0.54 a share as of September 30.",
+       "The buyback would be funded from cash on hand; cash and restricted cash totaled about $45.1 million at September 30."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       31099
+      ]
+     },
+     {
+      "title": "SPAC holders approved EigenQ merger",
+      "summary": "Silicon Valley Acquisition Corp. shareholders approved its merger with EigenQ, a quantum-safe cybersecurity company that plans to list on Nasdaq as EIGQ.",
+      "tilt": "positive",
+      "tickers": [
+       "SVAQ"
+      ],
+      "news_ids": [
+       23542
+      ],
+      "detail": [
+       "Closing is expected before the end of 2026, subject to Nasdaq listing approval and other conditions.",
+       "The release did not disclose redemptions and flagged potential dilution from two note financings."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       23542
+      ]
+     },
+     {
+      "title": "India proposed limits on children's social media, AI use",
+      "summary": "India released draft guidelines restricting social media and AI services for users under 18. The country is a major market for Meta, with about 743 million monthly Instagram users.",
+      "tilt": "negative",
+      "tickers": [
+       "META"
+      ],
+      "news_ids": [
+       25052
+      ],
+      "detail": [
+       "Children under 13 would need verified parental consent, and AI chatbots would be switched off for ages 13 to 15.",
+       "Autoplay and infinite scroll would be off by default on children's accounts.",
+       "Public comments are due by January 20; the draft has no penalty framework of its own but is expected to apply alongside India's data protection law."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       25052
+      ]
+     }
+    ]
+   },
+   {
+    "tier": "low",
+    "summary": "Small private deals, overnight Asian and commodity market notes, year-end outlook columns, holiday trading hours, and personal finance and lifestyle pieces.",
+    "items": [
+     {
+      "title": "Hometown Financial and Primary Bank mail election forms",
+      "summary": "Primary Bank shareholders have until January 19 to choose cash or stock in the merger with Hometown Financial Group.",
+      "tilt": "neutral",
+      "tickers": [
+       "PRMY"
+      ],
+      "news_ids": [
+       19580
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Deals",
+      "link_ids": [
+       19580
+      ]
+     },
+     {
+      "title": "First Principles Tech acquires PAIRIN",
+      "summary": "First Principles Tech bought workforce development technology provider PAIRIN to serve government agencies.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       19759
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Deals",
+      "link_ids": [
+       19759
+      ]
+     },
+     {
+      "title": "H.I.G. Capital sells CORE Linen Services",
+      "summary": "H.I.G. Capital sold CORE Linen Services to PureStar Linen Group, a Cornell Capital portfolio company.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       20114
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Deals",
+      "link_ids": [
+       20114
+      ]
+     },
+     {
+      "title": "Century Living buys former Denver theater site",
+      "summary": "Century Living acquired a former Regal theater site in Denver and began building 333 apartments.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       20294
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Deals",
+      "link_ids": [
+       20294
+      ]
+     },
+     {
+      "title": "Continental Aerospace buys Aircraft Specialties",
+      "summary": "Arcline-backed Continental Aerospace Technologies acquired Aircraft Specialties Services.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       21378
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Deals",
+      "link_ids": [
+       21378
+      ]
+     },
+     {
+      "title": "Warriors parent stake sale at $11 billion valuation",
+      "summary": "A 7% limited partner stake in the Golden State Warriors' parent is being sold for roughly $700 million.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       22916
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Deals",
+      "link_ids": [
+       22916
+      ]
+     },
+     {
+      "title": "Active Interest Media buys Annie's assets",
+      "summary": "Active Interest Media acquired substantially all assets of craft publisher Annie's Publishing.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       24082
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Deals",
+      "link_ids": [
+       24082
+      ]
+     },
+     {
+      "title": "XKIG acquires Right of Way Services",
+      "summary": "Infrastructure services firm XKIG bought Right of Way Services to expand in Texas, Oklahoma and nearby states.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       25131
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Deals",
+      "link_ids": [
+       25131
+      ]
+     },
+     {
+      "title": "UAE sheikh exits World Liberty Financial stake",
+      "summary": "An entity backed by Sheikh Tahnoon gave up its 49% stake in the Trump family's crypto venture less than two weeks before Democrats take over Congress.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       20209
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       20209
+      ]
+     },
+     {
+      "title": "U.S. crude inventories rose last week",
+      "summary": "Commercial crude stocks rose 828,000 barrels to 423.3 million in the week ended December 18, against forecasts for a decline.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       20901
+      ],
+      "detail": [],
+      "extra_sources": [
+       {
+        "title": "House of Saud: Brent crude falls $3.25 to settle at $90.65 a barrel",
+        "url": "https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026/"
+       }
+      ],
+      "group": "Macro and policy",
+      "link_ids": [
+       20901
+      ]
+     },
+     {
+      "title": "Sam Altman pitches federal AI agency",
+      "summary": "OpenAI's CEO called for a federal agency that would place limits on how smart AI can be relative to people.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       26517
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       26517
+      ]
+     },
+     {
+      "title": "Britain's Rosebank oil field tests energy policy",
+      "summary": "The North Sea's Rosebank field has become a test of how governments balance the economy and climate goals.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       28288
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       28288
+      ]
+     },
+     {
+      "title": "Stock futures edged higher after truce extension",
+      "summary": "U.S. stock futures rose modestly early Thursday as investors weighed the China truce and Wednesday's inflation data.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       30130
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       30130
+      ]
+     },
+     {
+      "title": "Santa Claus rally window opens",
+      "summary": "The seasonal rally period began Thursday, with the S&P 500 trying to end a historic holiday losing streak.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       31292
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       31292
+      ]
+     },
+     {
+      "title": "Natural gas futures fell before storage data",
+      "summary": "U.S. natural gas futures were lower Wednesday morning ahead of the government's inventory report.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       19820
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       19820
+      ]
+     },
+     {
+      "title": "Chewy options trade idea",
+      "summary": "CNBC contributor Mike Khouw outlined an options trade in Chewy after a sharp momentum shift.",
+      "tilt": "neutral",
+      "tickers": [
+       "CHWY"
+      ],
+      "news_ids": [
+       20574
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       20574
+      ]
+     },
+     {
+      "title": "Pimco on bond ETFs and volatility",
+      "summary": "Pimco's Jerome Schneider described high-yield fixed income ETFs as a tool for navigating market swings.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       20790
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       20790
+      ]
+     },
+     {
+      "title": "Is the AI investment boom losing steam?",
+      "summary": "MarketWatch examined whether AI spending, a main driver of the 2026 economy, is running out of momentum.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       21040
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       21040
+      ]
+     },
+     {
+      "title": "\"Prepay\" energy munis as AI funding",
+      "summary": "MarketWatch described prepay energy municipal bonds as a new way for individual investors to fund AI growth in 2027.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       21221
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       21221
+      ]
+     },
+     {
+      "title": "Historical odds of a stock gain in 2027",
+      "summary": "A MarketWatch column put the historical chance of the market rising again in 2027 at 74.1%.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       21582
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       21582
+      ]
+     },
+     {
+      "title": "Cramer's trust added Constellation Brands",
+      "summary": "CNBC's Investing Club bought more Constellation Brands at about $134 a share, ahead of earnings on January 6.",
+      "tilt": "neutral",
+      "tickers": [
+       "STZ"
+      ],
+      "news_ids": [
+       21665
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       21665
+      ]
+     },
+     {
+      "title": "Bitcoin's four-year cycle faces 2027 test",
+      "summary": "CNBC weighed rate-hike bets and quantum computing concerns against institutional demand for bitcoin in 2027.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       21830
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       21830
+      ]
+     },
+     {
+      "title": "Citi names Meta a top internet pick for 2027",
+      "summary": "Citi's 2027 favorites are led by Meta and also include Carvana, Airbnb and manufacturing marketplace Xometry.",
+      "tilt": "positive",
+      "tickers": [
+       "META",
+       "CVNA",
+       "ABNB",
+       "XMTR"
+      ],
+      "news_ids": [
+       22845
+      ],
+      "detail": [],
+      "extra_sources": [
+       {
+        "title": "Yahoo Finance: Citi bets on AI-driven growth in naming top internet stock picks for 2027",
+        "url": "https://finance.yahoo.com/technology/ai/articles/citi-bets-ai-driven-growth-140152352.html"
+       }
+      ],
+      "group": "Market commentary",
+      "link_ids": [
+       22845
+      ]
+     },
+     {
+      "title": "What could revive Goldman Sachs shares",
+      "summary": "CNBC looked at what could lift Goldman, whose shares are nearly 30% below their July closing high.",
+      "tilt": "neutral",
+      "tickers": [
+       "GS"
+      ],
+      "news_ids": [
+       23288
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       23288
+      ]
+     },
+     {
+      "title": "Nikkei rose 1.1% early Thursday",
+      "summary": "Japanese stocks opened higher, led by chip names, after U.S. technology gains and easing energy worries.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       25526
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       25526
+      ]
+     },
+     {
+      "title": "Asian currencies steady against the dollar",
+      "summary": "Asian currencies consolidated, though prospects for Fed rate hikes may weigh on them.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       25710
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       25710
+      ]
+     },
+     {
+      "title": "Asian stocks rose on chip bill veto hopes",
+      "summary": "Asian equities gained on hopes that Trump will veto the U.S. chip export bill.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       26039
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       26039
+      ]
+     },
+     {
+      "title": "Gold edged lower on elevated yields",
+      "summary": "Gold slipped in thin pre-holiday trading as high global yields favored interest-bearing assets.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       26388
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       26388
+      ]
+     },
+     {
+      "title": "How AI reshaped South Korea in 2026",
+      "summary": "CNBC reviewed how the AI boom changed chip workers' pay, education and public services in South Korea.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       27849
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       27849
+      ]
+     },
+     {
+      "title": "AI is speeding up cyberattacks",
+      "summary": "Security experts told CNBC that AI helped attackers move faster in 2026 and warned of more damage in 2027.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       28117
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       28117
+      ]
+     },
+     {
+      "title": "Basic materials market roundup",
+      "summary": "WSJ's Market Talk column collected short notes on gold, coal and other materials.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       30294
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       30294
+      ]
+     },
+     {
+      "title": "Big IPOs did not reverse shrinking public markets",
+      "summary": "WSJ argued that this year's blockbuster IPOs did not stop the decline in the number of public companies.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       30450
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       30450
+      ]
+     },
+     {
+      "title": "Luxury travel lifts hotel owners",
+      "summary": "WSJ reported that wealthy travelers have given U.S. hotel owners rare pricing power.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       30451
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       30451
+      ]
+     },
+     {
+      "title": "Column sees bullish set-up for gold and silver",
+      "summary": "A MarketWatch column argued that the Fed will turn dovish sooner than markets expect, helping precious metals.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       30439
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       30439
+      ]
+     },
+     {
+      "title": "Four charts that defined investing in 2026",
+      "summary": "WSJ's newsletter reviewed the year in markets through four charts.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       30792
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       30792
+      ]
+     },
+     {
+      "title": "Derivative-income ETFs drew a record $64 billion",
+      "summary": "Investors put a record $64 billion into derivative-income ETFs this year and are now getting a \"reality check,\" MarketWatch said.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       31119
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       31119
+      ]
+     },
+     {
+      "title": "Nvidia's fall from most valuable company, charted",
+      "summary": "MarketWatch charted two years of Nvidia's stock and its loss of the title of America's most valuable company.",
+      "tilt": "neutral",
+      "tickers": [
+       "NVDA"
+      ],
+      "news_ids": [
+       31629
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       31629
+      ]
+     },
+     {
+      "title": "Column: market has not bottomed yet",
+      "summary": "A MarketWatch columnist explained buying stocks when the VIX spikes above 30 despite signs of more downside.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       31801
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       31801
+      ]
+     },
+     {
+      "title": "Holiday market hours",
+      "summary": "U.S. stock trading ends at 1 p.m. ET on Thursday and is closed Friday for Christmas.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       23565
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Other",
+      "link_ids": [
+       23565
+      ]
+     },
+     {
+      "title": "Discussing your will over the holidays",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       19601
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       19601
+      ]
+     },
+     {
+      "title": "OpenAI's poetry-writing agents",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       20034
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       20034
+      ]
+     },
+     {
+      "title": "Gifting $19,000 tax-free sounds simple",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       20317
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       20317
+      ]
+     },
+     {
+      "title": "Should I retire to become a babysitting grandma?",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       20858
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       20858
+      ]
+     },
+     {
+      "title": "When a higher savings rate is worth switching banks",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       21123
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       21123
+      ]
+     },
+     {
+      "title": "Software engineers' identity crisis",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       21402
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       21402
+      ]
+     },
+     {
+      "title": "How AI helped plan an anniversary trip to Italy",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       21760
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       21760
+      ]
+     },
+     {
+      "title": "Book your spring-break flight now",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       23387
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       23387
+      ]
+     },
+     {
+      "title": "Getting out of holiday gift exchanges",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       23385
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       23385
+      ]
+     },
+     {
+      "title": "My brother needs $2,000 for Christmas gifts",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       23926
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       23926
+      ]
+     },
+     {
+      "title": "Kourtney Kardashian and Travis Barker's property portfolio",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       30099
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       30099
+      ]
+     },
+     {
+      "title": "Artemi Panarin sells Connecticut mansion",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       30098
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       30098
+      ]
+     },
+     {
+      "title": "2 tax moves for retirees before Dec. 31",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       30610
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       30610
+      ]
+     },
+     {
+      "title": "Most popular Moneyist column of 2026",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       30781
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       30781
+      ]
+     },
+     {
+      "title": "12 executives' sports and media predictions for 2027",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       30849
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       30849
+      ]
+     },
+     {
+      "title": "Business is booming in the year-round Christmas town",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       31694
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       31694
+      ]
+     },
+     {
+      "title": "Secret Santa for an unpopular coworker",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       31802
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       31802
+      ]
+     },
+     {
+      "title": "What Christmas movies reveal about an insurance gap",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       31867
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       31867
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": 19580,
+   "source": "PR Newswire M&A",
+   "title": "Hometown Financial Group and Primary Bank Announce Mailing of Election Materials to and Election Deadline for Primary Bank Shareholders",
+   "url": "https://www.prnewswire.com/news-releases/hometown-financial-group-and-primary-bank-announce-mailing-of-election-materials-to-and-election-deadline-for-primary-bank-shareholders-302974068.html",
+   "published_at": "2026-12-23T13:45:00Z"
+  },
+  {
+   "id": 19759,
+   "source": "PR Newswire M&A",
+   "title": "First Principles Tech Acquires PAIRIN, Strengthening Its AI-Native Workforce Development Offerings",
+   "url": "https://www.prnewswire.com/news-releases/first-principles-tech-acquires-pairin-strengthening-its-ai-native-workforce-development-offerings-302974061.html",
+   "published_at": "2026-12-23T13:47:00Z"
+  },
+  {
+   "id": 19601,
+   "source": "MarketWatch Top",
+   "title": "Here’s something to talk about around the table this holiday: Your will and final wishes",
+   "url": "https://www.marketwatch.com/story/heres-something-to-talk-about-around-the-table-this-holiday-your-will-and-final-wishes-174e2253?mod=mw_rss_topstories",
+   "published_at": "2026-12-23T14:00:00Z"
+  },
+  {
+   "id": 19758,
+   "source": "PR Newswire M&A",
+   "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
+   "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
+   "published_at": "2026-12-23T14:00:00Z"
+  },
+  {
+   "id": 19757,
+   "source": "PR Newswire M&A",
+   "title": "TransDigm's Extant Aerospace Completes Acquisition of Woodward Product Lines",
+   "url": "https://www.prnewswire.com/news-releases/transdigms-extant-aerospace-completes-acquisition-of-woodward-product-lines-302974384.html",
+   "published_at": "2026-12-23T14:02:00Z"
+  },
+  {
+   "id": 20041,
+   "source": "CNBC Top",
+   "title": "Our top 10 things to watch in the stock market Wednesday",
+   "url": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+   "published_at": "2026-12-23T14:05:59Z"
+  },
+  {
+   "id": 19820,
+   "source": "WSJ Markets",
+   "title": "U.S. Natural Gas Futures Lower Ahead of Storage Data",
+   "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-ahead-of-storage-data-bc93c82e?mod=rss_markets_main",
+   "published_at": "2026-12-23T14:20:00Z"
+  },
+  {
+   "id": 19934,
+   "source": "PR Newswire M&A",
+   "title": "TransDigm's Extant Aerospace Completes Acquisition of Woodward Product Lines",
+   "url": "https://www.prnewswire.com/news-releases/transdigms-extant-aerospace-completes-acquisition-of-woodward-product-lines-302974392.html",
+   "published_at": "2026-12-23T14:21:00Z"
+  },
+  {
+   "id": 20114,
+   "source": "PR Newswire M&A",
+   "title": "H.I.G. Capital Completes the Sale of CORE Linen Services",
+   "url": "https://www.prnewswire.com/news-releases/hig-capital-completes-the-sale-of-core-linen-services-302973262.html",
+   "published_at": "2026-12-23T14:30:00Z"
+  },
+  {
+   "id": 20034,
+   "source": "CNBC Top",
+   "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
+   "url": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html",
+   "published_at": "2026-12-23T14:34:02Z"
+  },
+  {
+   "id": 20209,
+   "source": "CNBC Top",
+   "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+   "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+   "published_at": "2026-12-23T14:53:32Z"
+  },
+  {
+   "id": 20294,
+   "source": "PR Newswire M&A",
+   "title": "Century Living Acquires Former Regal Continental Theater Site in Denver, Begins Construction on Two-Building, 333-Unit Apartment Community",
+   "url": "https://www.prnewswire.com/news-releases/century-living-acquires-former-regal-continental-theater-site-in-denver-begins-construction-on-two-building-333-unit-apartment-community-302973344.html",
+   "published_at": "2026-12-23T14:56:00Z"
+  },
+  {
+   "id": 20317,
+   "source": "MarketWatch Top",
+   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+   "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+   "published_at": "2026-12-23T15:18:00Z"
+  },
+  {
+   "id": 20574,
+   "source": "CNBC Top",
+   "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+   "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+   "published_at": "2026-12-23T15:29:17Z"
+  },
+  {
+   "id": 20790,
+   "source": "CNBC Finance",
+   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+   "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "published_at": "2026-12-23T15:56:31Z"
+  },
+  {
+   "id": 20901,
+   "source": "WSJ Markets",
+   "title": "U.S. Crude Oil Supplies Post Weekly Increase",
+   "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-supplies-post-weekly-increase-c4ad62f8?mod=rss_markets_main",
+   "published_at": "2026-12-23T16:18:00Z"
+  },
+  {
+   "id": 20858,
+   "source": "MarketWatch Top",
+   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+   "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+   "published_at": "2026-12-23T16:23:00Z"
+  },
+  {
+   "id": 21114,
+   "source": "CNBC Top",
+   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+   "published_at": "2026-12-23T16:24:32Z"
+  },
+  {
+   "id": 20931,
+   "source": "CNBC Top",
+   "title": "U.S. new home sales drop to more than four-year low in November",
+   "url": "https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html",
+   "published_at": "2026-12-23T16:26:28Z"
+  },
+  {
+   "id": 21123,
+   "source": "CNBC Top",
+   "title": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
+   "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
+   "published_at": "2026-12-23T16:30:04Z"
+  },
+  {
+   "id": 21040,
+   "source": "MarketWatch Top",
+   "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
+   "url": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
+   "published_at": "2026-12-23T16:35:00Z"
+  },
+  {
+   "id": 21221,
+   "source": "MarketWatch Top",
+   "title": "AI is hungry for energy and debt — and individual investors could help feed it in 2027",
+   "url": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
+   "published_at": "2026-12-23T16:55:00Z"
+  },
+  {
+   "id": 21220,
+   "source": "MarketWatch Top",
+   "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+   "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "published_at": "2026-12-23T16:59:00Z"
+  },
+  {
+   "id": 21378,
+   "source": "PR Newswire M&A",
+   "title": "Arcline-Backed Continental Aerospace Technologies Announces Acquisition of Aircraft Specialties Services",
+   "url": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-announces-acquisition-of-aircraft-specialties-services-302974433.html",
+   "published_at": "2026-12-23T17:00:00Z"
+  },
+  {
+   "id": 21402,
+   "source": "MarketWatch Top",
+   "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
+   "url": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
+   "published_at": "2026-12-23T17:12:00Z"
+  },
+  {
+   "id": 21582,
+   "source": "MarketWatch Top",
+   "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+   "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+   "published_at": "2026-12-23T17:36:00Z"
+  },
+  {
+   "id": 21654,
+   "source": "CNBC Top",
+   "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+   "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+   "published_at": "2026-12-23T17:36:45Z"
+  },
+  {
+   "id": 21760,
+   "source": "MarketWatch Top",
+   "title": "How AI helped us plan our 55th anniversary trip to Italy",
+   "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+   "published_at": "2026-12-23T17:44:00Z"
+  },
+  {
+   "id": 21665,
+   "source": "CNBC Top",
+   "title": "We're scooping up more of this unloved consumer staples stock",
+   "url": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html",
+   "published_at": "2026-12-23T17:45:49Z"
+  },
+  {
+   "id": 21830,
+   "source": "CNBC Top",
+   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "published_at": "2026-12-23T17:48:13Z"
+  },
+  {
+   "id": 21833,
+   "source": "CNBC Top",
+   "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+   "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+   "published_at": "2026-12-23T18:02:21Z"
+  },
+  {
+   "id": 21942,
+   "source": "MarketWatch Top",
+   "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+   "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+   "published_at": "2026-12-23T18:08:00Z"
+  },
+  {
+   "id": 21941,
+   "source": "MarketWatch Top",
+   "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+   "url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+   "published_at": "2026-12-23T18:16:00Z"
+  },
+  {
+   "id": 22374,
+   "source": "CNBC Top",
+   "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "published_at": "2026-12-23T18:50:01Z"
+  },
+  {
+   "id": 22928,
+   "source": "CNBC Top",
+   "title": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
+   "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html",
+   "published_at": "2026-12-23T19:04:58Z"
+  },
+  {
+   "id": 22845,
+   "source": "MarketWatch Top",
+   "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
+   "url": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
+   "published_at": "2026-12-23T19:51:00Z"
+  },
+  {
+   "id": 22916,
+   "source": "CNBC Top",
+   "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+   "published_at": "2026-12-23T20:04:52Z"
+  },
+  {
+   "id": 23288,
+   "source": "CNBC Top",
+   "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+   "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+   "published_at": "2026-12-23T20:23:56Z"
+  },
+  {
+   "id": 23387,
+   "source": "MarketWatch Top",
+   "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+   "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+   "published_at": "2026-12-23T20:54:00Z"
+  },
+  {
+   "id": 23542,
+   "source": "PR Newswire M&A",
+   "title": "Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ",
+   "url": "https://www.prnewswire.com/news-releases/silicon-valley-acquisition-corp-shareholders-approve-business-combination-with-eigenq-302974544.html",
+   "published_at": "2026-12-23T21:00:00Z"
+  },
+  {
+   "id": 23385,
+   "source": "MarketWatch Top",
+   "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+   "url": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+   "published_at": "2026-12-23T21:04:00Z"
+  },
+  {
+   "id": 23634,
+   "source": "CNBC Top",
+   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "published_at": "2026-12-23T21:15:48Z"
+  },
+  {
+   "id": 23592,
+   "source": "WSJ Markets",
+   "title": "U.S. Stocks Rise as AI Optimism Returns",
+   "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd?mod=rss_markets_main",
+   "published_at": "2026-12-23T21:20:00Z"
+  },
+  {
+   "id": 23565,
+   "source": "MarketWatch Top",
+   "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+   "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+   "published_at": "2026-12-23T21:22:00Z"
+  },
+  {
+   "id": 23756,
+   "source": "WSJ Markets",
+   "title": "Chip Stocks Swing On Trump Question",
+   "url": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
+   "published_at": "2026-12-23T21:26:00Z"
+  },
+  {
+   "id": 24082,
+   "source": "PR Newswire M&A",
+   "title": "Active Interest Media Acquires Annie's Attic Brands and Assets, Establishes Fiber Arts & Crafts Group",
+   "url": "https://www.prnewswire.com/news-releases/active-interest-media-acquires-annies-attic-brands-and-assets-establishes-fiber-arts--crafts-group-302974582.html",
+   "published_at": "2026-12-23T21:48:00Z"
+  },
+  {
+   "id": 23926,
+   "source": "MarketWatch Top",
+   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "published_at": "2026-12-23T22:00:00Z"
+  },
+  {
+   "id": 25052,
+   "source": "CNBC Top",
+   "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+   "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+   "published_at": "2026-12-23T23:58:09Z"
+  },
+  {
+   "id": 25131,
+   "source": "PR Newswire M&A",
+   "title": "XKIG Strengthens Its South-Central Presence with Right of Way Services, Inc. (R.O.W.)",
+   "url": "https://www.prnewswire.com/news-releases/xkig-strengthens-its-south-central-presence-with-right-of-way-services-inc-row-302974617.html",
+   "published_at": "2026-12-23T23:59:00Z"
+  },
+  {
+   "id": 25394,
+   "source": "CNBC Top",
+   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+   "published_at": "2026-12-24T00:40:47Z"
+  },
+  {
+   "id": 25526,
+   "source": "WSJ Markets",
+   "title": "Nikkei Rises 1.1%, Led by Chip-Related Stocks",
+   "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main",
+   "published_at": "2026-12-24T00:58:00Z"
+  },
+  {
+   "id": 25710,
+   "source": "WSJ Markets",
+   "title": "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh",
+   "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+   "published_at": "2026-12-24T01:07:00Z"
+  },
+  {
+   "id": 26039,
+   "source": "WSJ Markets",
+   "title": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
+   "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main",
+   "published_at": "2026-12-24T01:48:00Z"
+  },
+  {
+   "id": 26048,
+   "source": "WSJ Markets",
+   "title": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
+   "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
+   "published_at": "2026-12-24T01:58:00Z"
+  },
+  {
+   "id": 26388,
+   "source": "WSJ Markets",
+   "title": "Gold Falls; Prices May Remain Weighed by Elevated Yields",
+   "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
+   "published_at": "2026-12-24T02:29:00Z"
+  },
+  {
+   "id": 26517,
+   "source": "MarketWatch Top",
+   "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+   "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+   "published_at": "2026-12-24T02:52:00Z"
+  },
+  {
+   "id": 27849,
+   "source": "CNBC Economy",
+   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "published_at": "2026-12-24T05:17:54Z"
+  },
+  {
+   "id": 28117,
+   "source": "CNBC Top",
+   "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+   "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+   "published_at": "2026-12-24T06:00:02Z"
+  },
+  {
+   "id": 28288,
+   "source": "CNBC Top",
+   "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+   "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+   "published_at": "2026-12-24T06:07:43Z"
+  },
+  {
+   "id": 28929,
+   "source": "WSJ Markets",
+   "title": "Imperial Brands Signals Support for Altria, Japan Tobacco’s $38.5 Billion Bid Proposal",
+   "url": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main",
+   "published_at": "2026-12-24T07:32:00Z"
+  },
+  {
+   "id": 30130,
+   "source": "WSJ Markets",
+   "title": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
+   "url": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
+   "published_at": "2026-12-24T09:53:00Z"
+  },
+  {
+   "id": 30099,
+   "source": "MarketWatch Top",
+   "title": "Kourtney Kardashian and Travis Barker’s $43 million property portfolio",
+   "url": "https://www.marketwatch.com/story/kourtney-kardashian-and-travis-barkers-43-million-property-portfolio-2f63f125?mod=mw_rss_topstories",
+   "published_at": "2026-12-24T09:59:00Z"
+  },
+  {
+   "id": 30098,
+   "source": "MarketWatch Top",
+   "title": "Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut",
+   "url": "https://www.marketwatch.com/story/hockey-star-artemi-panarin-sells-6-8-million-mansion-in-connecticut-83310604?mod=mw_rss_topstories",
+   "published_at": "2026-12-24T10:01:00Z"
+  },
+  {
+   "id": 30294,
+   "source": "WSJ Markets",
+   "title": "Basic Materials Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main",
+   "published_at": "2026-12-24T10:18:00Z"
+  },
+  {
+   "id": 30450,
+   "source": "WSJ Markets",
+   "title": "Why This Year’s Blockbuster IPOs Weren’t a Win for Public Markets",
+   "url": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844?mod=rss_markets_main",
+   "published_at": "2026-12-24T10:30:00Z"
+  },
+  {
+   "id": 30451,
+   "source": "WSJ Markets",
+   "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
+   "url": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9?mod=rss_markets_main",
+   "published_at": "2026-12-24T10:30:00Z"
+  },
+  {
+   "id": 30439,
+   "source": "MarketWatch Top",
+   "title": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
+   "url": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
+   "published_at": "2026-12-24T10:37:00Z"
+  },
+  {
+   "id": 30610,
+   "source": "MarketWatch Top",
+   "title": "2 tax moves that millions of retirees still need to make before the Dec. 31 deadline",
+   "url": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
+   "published_at": "2026-12-24T11:00:00Z"
+  },
+  {
+   "id": 30781,
+   "source": "MarketWatch Top",
+   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "published_at": "2026-12-24T11:15:00Z"
+  },
+  {
+   "id": 30849,
+   "source": "CNBC Top",
+   "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+   "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+   "published_at": "2026-12-24T11:18:11Z"
+  },
+  {
+   "id": 30792,
+   "source": "WSJ Markets",
+   "title": "Four Charts That Defined Investing This Year",
+   "url": "https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3?mod=rss_markets_main",
+   "published_at": "2026-12-24T11:21:00Z"
+  },
+  {
+   "id": 31099,
+   "source": "PR Newswire M&A",
+   "title": "Hyperscale Data Announces Intent to Launch a Cash Tender Offer to Acquire Up to $5,000,000 of Outstanding Shares at $0.19 Per Share",
+   "url": "https://www.prnewswire.com/news-releases/hyperscale-data-announces-intent-to-launch-a-cash-tender-offer-to-acquire-up-to-5-000-000-of-outstanding-shares-at-0-19-per-share-302974663.html",
+   "published_at": "2026-12-24T11:30:00Z"
+  },
+  {
+   "id": 30950,
+   "source": "MarketWatch Top",
+   "title": "Davidoff maker warms to fifth offer from Marlboro owner and partner. Here’s what changed their minds.",
+   "url": "https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories",
+   "published_at": "2026-12-24T11:42:00Z"
+  },
+  {
+   "id": 31119,
+   "source": "MarketWatch Top",
+   "title": "A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.",
+   "url": "https://www.marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories",
+   "published_at": "2026-12-24T12:00:00Z"
+  },
+  {
+   "id": 31292,
+   "source": "MarketWatch Top",
+   "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
+   "url": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
+   "published_at": "2026-12-24T12:06:00Z"
+  },
+  {
+   "id": 31609,
+   "source": "PR Newswire M&A",
+   "title": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash",
+   "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+   "published_at": "2026-12-24T12:30:00Z"
+  },
+  {
+   "id": 31629,
+   "source": "MarketWatch Top",
+   "title": "How Nvidia tumbled from its perch as America’s most valuable company — in one chart",
+   "url": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
+   "published_at": "2026-12-24T12:55:00Z"
+  },
+  {
+   "id": 31694,
+   "source": "CNBC Top",
+   "title": "Business is booming in the year-round Christmas town",
+   "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+   "published_at": "2026-12-24T13:00:02Z"
+  },
+  {
+   "id": 31948,
+   "source": "PR Newswire M&A",
+   "title": "Conagra Brands Enters Into Definitive Agreement with Highbury Canco to Divest Its Canadian Tomato Business",
+   "url": "https://www.prnewswire.com/news-releases/conagra-brands-enters-into-definitive-agreement-with-highbury-canco-to-divest-its-canadian-tomato-business-302974632.html",
+   "published_at": "2026-12-24T13:05:00Z"
+  },
+  {
+   "id": 31801,
+   "source": "MarketWatch Top",
+   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+   "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+   "published_at": "2026-12-24T13:15:00Z"
+  },
+  {
+   "id": 31802,
+   "source": "MarketWatch Top",
+   "title": "I’m the Secret Santa for an unpopular coworker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People?’",
+   "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+   "published_at": "2026-12-24T13:15:00Z"
+  },
+  {
+   "id": 31867,
+   "source": "CNBC Top",
+   "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+   "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+   "published_at": "2026-12-24T13:15:01Z"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "checked_at": "2026-12-24T13:55:56Z",
+  "corrections": 2,
+  "removed": 1,
+  "after_window": 0,
+  "skipped": 0
+ },
+ "run": {
+  "cost_usd": 2.546,
+  "web_searches": 29,
+  "web_fetches": 97,
+  "seconds": {
+   "select": 0,
+   "write": 211,
+   "verify": 109
+  }
+ }
+}

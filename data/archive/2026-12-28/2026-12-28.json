@@ -1,0 +1,1185 @@
+{
+ "schema_version": 2,
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T19:55:52Z",
+ "window_start": "2026-12-27T13:45:00Z",
+ "window_end": "2026-12-28T13:45:00Z",
+ "timezone": "America/New_York",
+ "display_timezone": "America/New_York",
+ "model": "claude-opus-5-6",
+ "item_count": 47,
+ "sources": {
+  "CNBC Finance": 1,
+  "CNBC Top": 14,
+  "MarketWatch Top": 10,
+  "PR Newswire M&A": 1,
+  "WSJ Markets": 21
+ },
+ "report": {
+  "impact_level": 3,
+  "tilt": "negative",
+  "index_impact": [
+   {
+    "index": "sp500",
+    "tilt": "negative",
+    "reason": "Futures fell 0.6% pre-market as the chip-export bill hit Nvidia, Micron and AMD and most megacaps slipped, while the Cuba strike weighed on airlines and cruise lines."
+   },
+   {
+    "index": "nasdaq",
+    "tilt": "negative",
+    "reason": "Nasdaq futures led declines, down 1.0% pre-market, because the index is dominated by the chip and large technology companies most exposed to the export bill and possible Chinese retaliation."
+   },
+   {
+    "index": "dow",
+    "tilt": "negative",
+    "reason": "Dow futures fell a smaller 0.4% pre-market: its broader mix of financial, health care and industrial companies dilutes the chip selloff, though Nvidia's drop and Cuba caution still weighed."
+   },
+   {
+    "index": "russell2000",
+    "tilt": "mixed",
+    "reason": "Small companies have less direct exposure to chip exports, but a 10-year yield near 5% and expected Fed hikes matter more for these rate-sensitive borrowers and regional banks."
+   }
+  ],
+  "headline": "As of 8:30 a.m. ET Monday, U.S. stocks were set for a lower open. President Trump's decision to let a chip-export bill become law hit semiconductors, and a U.S. strike on Cuba added to the caution. At 8:10 a.m., S&P 500 futures were down 0.6% and Nasdaq futures 1.0% pre-market.",
+  "tiers": [
+   {
+    "tier": "high",
+    "summary": "Behind the chip selloff, the Cuba strike pressured travel shares, the 10-year Treasury yield held near 5%, and the dollar reached a five-month high against the yen.",
+    "items": [
+     {
+      "title": "Trump to let chip-export bill become law, hitting semiconductor stocks",
+      "summary": "President Trump said Sunday he will neither sign nor veto the Export Controls Modernization Act, so tighter limits on advanced AI chip sales to China will become law. Nvidia fell about 2.7% pre-market Monday and the selling spread across chipmakers.",
+      "tilt": "negative",
+      "tickers": [
+       "NVDA",
+       "AMD",
+       "MU",
+       "INTC",
+       "ARM",
+       "MRVL",
+       "AVGO",
+       "TSM"
+      ],
+      "news_ids": [
+       70393,
+       72040,
+       71278
+      ],
+      "detail": [
+       "The bill bans sales of Nvidia's more advanced Blackwell chips to China and requires exported chips to carry location verification or other safeguards against diversion.",
+       "It also pushes allies to keep chipmaking equipment out of certain countries, which could force Dutch supplier ASML to curb sales to China.",
+       "The House passed it 331-0 and the Senate by unanimous consent; Trump's 10-day window to act expires before the current Congress ends on January 3.",
+       "China's Commerce Ministry has threatened retaliation, and Beijing was reportedly weighing broader rare-earth export limits; USA Rare Earth rose 9.9% and MP Materials 3.2% pre-market.",
+       "Asian markets fell first: South Korea's Kospi lost about 2% and Japan's Nikkei about 0.5% on Monday, though Korean year-end tax selling also played a part."
+      ],
+      "extra_sources": [
+       {
+        "title": "Trump won't sign chip export control bill (Yahoo Finance)",
+        "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
+       },
+       {
+        "title": "Chip Stocks Broadly Weaker in US Premarket (BigGo Finance)",
+        "url": "https://finance.biggo.com/news/e90f1891-5e88-47e3-ae85-f80f5aca396e"
+       },
+       {
+        "title": "Futures Slide, Dollar Jumps As Trump Bombs Cuba And Waves Through China Chip Curbs (ZeroHedge)",
+        "url": "https://zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs"
+       },
+       {
+        "title": "SK Hynix and Samsung Stocks Slide in Asia's First Trade (24/7 Wall St.)",
+        "url": "https://247wallst.com/investing/2026/12/28/sk-hynix-and-samsung-stocks-slide-in-asias-first-trade-on-trumps-chip-bill-flip/"
+       }
+      ],
+      "tier_reason": "Chip stocks fell broadly pre-market, with Nvidia down about 2.7%, Micron 3.3%, Arm 3.9% and the iShares Semiconductor ETF 2.5%, after Trump said the bill would become law.",
+      "link_ids": [
+       70393,
+       72040,
+       71278
+      ]
+     },
+     {
+      "title": "U.S. strikes Cuba; stock futures and travel shares fall",
+      "summary": "The U.S. struck Cuba's drone and missile program early Monday, adding geopolitical risk to a market already falling on chip curbs. S&P 500 futures were down 0.6%, Nasdaq futures 1.0% and Dow futures 0.4% at 8:10 a.m. ET, pre-market.",
+      "tilt": "negative",
+      "tickers": [
+       "AAL",
+       "DAL",
+       "UAL",
+       "RCL",
+       "CCL",
+       "NCLH",
+       "LMT",
+       "NOC"
+      ],
+      "news_ids": [
+       74364,
+       75403,
+       75540,
+       76609,
+       76003
+      ],
+      "detail": [
+       "F-35 jets destroyed a military facility and naval shipyard in the port of Havana, according to Trump and the Department of War.",
+       "Trump said he was not looking for additional strikes but warned of a much more severe attack if Cuba made any offensive move.",
+       "Cuba cut diplomatic relations with the U.S., and China, Iran and Russia condemned the strike.",
+       "By 4:56 a.m. ET, Delta and American were each down 1.5% pre-market, United 1.1%, and Royal Caribbean, Carnival and Norwegian more than 2% each.",
+       "Defense contractors Lockheed Martin and Northrop Grumman rose pre-market.",
+       "The S&P 500 had closed Thursday's shortened session at 7,430.93, its highest close since November 13."
+      ],
+      "extra_sources": [
+       {
+        "title": "Futures Slide, Dollar Jumps As Trump Bombs Cuba And Waves Through China Chip Curbs (ZeroHedge)",
+        "url": "https://zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs"
+       },
+       {
+        "title": "Airline, cruise stocks fall premarket after U.S. attacks Cuba (Investing.com via Yahoo Finance)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/airline-cruise-stocks-fall-premarket-102613668.html"
+       }
+      ],
+      "tier_reason": "Travel stocks fell as a group pre-market, with Delta and American each down 1.5% and three cruise lines down more than 2% by 4:56 a.m. ET, while S&P 500 futures were down 0.6% at 8:10 a.m.",
+      "link_ids": [
+       74364,
+       75403,
+       75540,
+       76609,
+       76003
+      ]
+     },
+     {
+      "title": "10-year Treasury yield dips but holds near 5% after Cuba strike",
+      "summary": "The 10-year Treasury yield briefly fell below 5% overnight on safe-haven demand after the Cuba strike, then recovered to about 5.02%. Yields that high keep pressure on stock valuations and borrowing costs.",
+      "tilt": "mixed",
+      "tickers": [],
+      "news_ids": [
+       77252
+      ],
+      "detail": [
+       "The safe-haven move was small: reports differ on whether the 10-year yield was slightly up or down on the day, and Investing.com said buyers favored the dollar over Treasuries.",
+       "The 2-year yield, which is sensitive to Fed policy, was about 4.84%.",
+       "The Treasury was due to sell $69 billion of 2-year notes and $70 billion of 5-year notes on Monday, followed by 7-year notes on Tuesday.",
+       "CNBC noted that with little data or earnings this week, bond moves could have an outsized effect on stocks."
+      ],
+      "extra_sources": [
+       {
+        "title": "Treasury Yields Edge Lower After Cuba Attack (Finimize)",
+        "url": "https://finimize.com/content/treasury-yields-edge-lower-after-cuba-attack"
+       },
+       {
+        "title": "Treasury yields hold above 5% as dollar draws demand (Investing.com)",
+        "url": "https://in.investing.com/news/stock-market-news/euro-yields-ease-off-3week-highs-as-tech-friction-and-softer-oil-buoy-5773282"
+       },
+       {
+        "title": "Futures Slide, Dollar Jumps As Trump Bombs Cuba And Waves Through China Chip Curbs (ZeroHedge)",
+        "url": "https://zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs"
+       }
+      ],
+      "tier_reason": "The 10-year Treasury yield was about 5.02% early Monday after dipping to about 4.99% overnight, holding near the 5% threshold and close to this month's 5.08% peak.",
+      "link_ids": [
+       77252
+      ]
+     },
+     {
+      "title": "Dollar hits five-month high against the yen",
+      "summary": "The dollar climbed toward 163 yen, a five-month high, as the Cuba strike added to demand already supported by the wide U.S.-Japan rate gap. A stronger dollar reduces the value of U.S. companies' overseas sales.",
+      "tilt": "mixed",
+      "tickers": [],
+      "news_ids": [
+       71599
+      ],
+      "detail": [
+       "The yen had been steady early in Asia before weakening later in the session.",
+       "The yen was at its weakest since Japan's July intervention, and traders were watching for Tokyo to step in again.",
+       "The Fed's benchmark rate is 4%-4.25%, against 1.5% at the Bank of Japan, which rewards holding dollars.",
+       "The dollar's gain was broad: Bloomberg's dollar index rose 0.3%, and the euro fell 0.4% to $1.0671, just above its low for the year."
+      ],
+      "extra_sources": [
+       {
+        "title": "Dollar at 5-Month Highs near 163 Yen as U.S. Attacks Cuba (Jiji Press)",
+        "url": "https://jen.jiji.com/business/markets/2026122800803/"
+       },
+       {
+        "title": "Futures Slide, Dollar Jumps As Trump Bombs Cuba And Waves Through China Chip Curbs (ZeroHedge)",
+        "url": "https://zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs"
+       }
+      ],
+      "tier_reason": "The dollar rose to 162.68-69 yen at 5 p.m. Tokyo time Monday from 161.73-88 on Friday, and neared 163, a five-month high that puts it close to possible Japanese intervention.",
+      "link_ids": [
+       71599
+      ]
+     }
+    ]
+   },
+   {
+    "tier": "medium",
+    "summary": "UnitedHealth's bid for Surgery Partners advanced, a Canadian auto tariff deadline neared, oil gave back a brief spike, and Trump attacked the Fed days before its minutes.",
+    "items": [
+     {
+      "title": "Oil spikes on Cuba strike, then gives back the gain",
+      "summary": "Oil jumped about $1 a barrel after the Cuba strike, then returned to roughly unchanged. Brent was down 0.2% at $90.61 and U.S. crude was at $80.89 at 8:02 a.m. ET.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       75261,
+       70982
+      ],
+      "detail": [
+       "Analysts expected little direct effect because Cuba is not a major oil supplier and the U.S. said it was not planning further attacks.",
+       "The Middle East remains the bigger supply risk: a tanker was hit near Oman on Sunday, and Iran's military said four others caught fire near the Strait of Hormuz on Saturday.",
+       "Iran's Foreign Ministry said it will not negotiate with the U.S. unless sanctions are lifted and a naval blockade ends."
+      ],
+      "extra_sources": [
+       {
+        "title": "Oil futures stabilise after spike from US strike on Cuba (Reuters via Jamaica Gleaner)",
+        "url": "https://jamaica-gleaner.com/article/world-news/20261228/oil-futures-stabilise-after-spike-us-strike-cuba"
+       },
+       {
+        "title": "Oil futures stabilise after spike from US strike on Cuba (New Straits Times)",
+        "url": "https://www.nst.com.my/business/corporate/2026/12/1607929/oil-futures-stabilise-after-spike-us-strike-cuba"
+       }
+      ],
+      "link_ids": [
+       75261,
+       70982
+      ]
+     },
+     {
+      "title": "Trump calls the Fed the country's 'most dangerous enemy'",
+      "summary": "President Trump attacked the Federal Reserve on Sunday night and demanded lower rates, less than three weeks after it raised its benchmark to 4%-4.25%. The post renews political pressure on the central bank while markets expect more hikes.",
+      "tilt": "mixed",
+      "tickers": [],
+      "news_ids": [
+       72225
+      ],
+      "detail": [
+       "Fed Chair Kevin Warsh defended the December 9 quarter-point increase, saying inflation was still too high.",
+       "Inflation was 3.7% in November, well above the Fed's 2% target.",
+       "Trump pointed to government interest costs, which reached $1.05 trillion in the fiscal year ended September."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       72225
+      ]
+     },
+     {
+      "title": "Fed minutes headline a light, holiday-shortened week",
+      "summary": "Minutes of the Fed's December meeting, due Wednesday at 2 p.m. ET, are the week's main event. Investors will look for how soon officials might raise rates again.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       70404
+      ],
+      "detail": [
+       "December's quarter-point increase was unanimous, and the median projection implied two more in 2027; the next meeting is in late January.",
+       "Weekly jobless claims are due Thursday at 8:30 a.m. ET, and U.S. markets are closed Friday for New Year's Day.",
+       "No major earnings reports are expected this week."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       70404
+      ]
+     },
+     {
+      "title": "Gold falls 1.3% as rate-hike bets and a firm dollar weigh",
+      "summary": "Spot gold fell 1.3% to $3,590.77 an ounce early Monday, even with the Cuba strike, as traders saw about an 85% chance of a Fed rate increase in January.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       72354
+      ],
+      "detail": [
+       "Traders also put the chance of another quarter-point increase in March at about 61%, according to CME FedWatch.",
+       "Gold has fallen more than 35% from January's record of $5,594.82 and is on track for its worst year since 2013."
+      ],
+      "extra_sources": [
+       {
+        "title": "Gold slips as firm dollar, Fed rate-hike bets weigh (CNBC)",
+        "url": "https://www.cnbc.com/2026/12/28/gold-price-today-metals-federal-reserve.html"
+       },
+       {
+        "title": "Futures Slide, Dollar Jumps As Trump Bombs Cuba And Waves Through China Chip Curbs (ZeroHedge)",
+        "url": "https://zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs"
+       }
+      ],
+      "link_ids": [
+       72354
+      ]
+     },
+     {
+      "title": "Surgery Partners opens talks on UnitedHealth's higher bid",
+      "summary": "Surgery Partners said UnitedHealth's unsolicited offer of $28 a share in cash, worth up to $30 with added fees, is reasonably likely to beat its existing $25-a-share deal with HealthSpan Partners.",
+      "tilt": "positive",
+      "tickers": [
+       "SGRY",
+       "UNH"
+      ],
+      "news_ids": [
+       77251
+      ],
+      "detail": [
+       "The finding allows talks with UnitedHealth but does not let Surgery Partners end the HealthSpan agreement or sign a new one.",
+       "UnitedHealth would add $0.20 a share per month from March 1, 2027, up to $2, to compensate for a longer wait to close.",
+       "The board still recommends the HealthSpan deal, which goes to a shareholder vote on January 25 and is expected to close by the end of that month."
+      ],
+      "extra_sources": [
+       {
+        "title": "Surgery Partners' Special Committee statement (Business Wire via Yahoo Finance)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/surgery-partners-special-committee-board-123000204.html"
+       }
+      ],
+      "link_ids": [
+       77251
+      ]
+     },
+     {
+      "title": "Tariffs on Canadian vehicles and parts could double to 50% on January 1",
+      "summary": "U.S. tariffs on Canadian vehicles and auto parts could rise to 50% from 25% on Friday, raising costs for automakers that build there. Trump had not issued an order to implement the increase.",
+      "tilt": "negative",
+      "tickers": [
+       "HMC",
+       "TM"
+      ],
+      "news_ids": [
+       77293
+      ],
+      "detail": [
+       "Toyota and Honda are the most exposed: they built about 1.23 million vehicles in Canada last year, 76.5% of the country's output.",
+       "An American Honda executive called a 50% tariff 'catastrophic' for the industry in October.",
+       "U.S. Ambassador Pete Hoekstra said on December 17 that the increase could be delayed depending on trade talks."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       77293
+      ]
+     },
+     {
+      "title": "U.S. closes Cuban airspace; American cancels 24 flights",
+      "summary": "The FAA closed Cuban airspace to U.S. airlines after the strike, and American Airlines, the largest U.S. carrier to Cuba, canceled 24 flights on Monday.",
+      "tilt": "negative",
+      "tickers": [
+       "AAL",
+       "DAL"
+      ],
+      "news_ids": [
+       76672
+      ],
+      "detail": [
+       "Delta canceled its one Miami-Havana flight and rerouted others.",
+       "Airspace closures could lengthen routes and raise fuel costs; a Raymond James analyst called airspace closure the broader risk if Cuba retaliates.",
+       "Direct exposure is limited: only 941 flights were scheduled in and out of Cuba this month, down from 1,688 a year earlier."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       76672
+      ]
+     },
+     {
+      "title": "Singapore charges former Nvidia customer Megaspeed",
+      "summary": "Singapore charged Megaspeed with conspiring to transfer 576 servers containing Nvidia chips, worth $161.84 million, that prosecutors allege were proceeds of crime. The case keeps attention on how Nvidia technology is diverted.",
+      "tilt": "negative",
+      "tickers": [
+       "NVDA"
+      ],
+      "news_ids": [
+       72834
+      ],
+      "detail": [
+       "Prosecutors allege Megaspeed conspired with Aperia International in 2024 to transfer 512 Dell and 64 Asus servers.",
+       "In a separate case unsealed December 8, U.S. prosecutors alleged that an executive acting for Megaspeed conspired to divert Nvidia servers to China; Megaspeed denies the diversion allegations.",
+       "Each Singapore charge carries a fine of up to S$1 million or twice the value of the proceeds, whichever is higher."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       72834
+      ]
+     },
+     {
+      "title": "Google's Gemini models regain ground in the AI race",
+      "summary": "MarketWatch said Google's Gemini models are back in contention after missed deadlines and a selloff in Alphabet shares. The stock rose 10.5% in four sessions to $290.16 on December 21, around the launch of Gemini Helium.",
+      "tilt": "positive",
+      "tickers": [
+       "GOOGL"
+      ],
+      "news_ids": [
+       76454
+      ],
+      "detail": [
+       "Most of that gain came before Helium's December 18 launch, during a broad technology rebound.",
+       "Alphabet was still 27.9% below its May record close as of December 21.",
+       "Heavy AI spending is a concern: third-quarter free cash flow was negative $9.07 billion.",
+       "The MarketWatch article could not be opened; these figures come from other coverage."
+      ],
+      "extra_sources": [
+       {
+        "title": "Wall Street Is Piling Into Alphabet Stock: Up 10.5% in 4 Days on Gemini Helium (Yahoo Finance)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-piling-alphabet-stock-140716787.html"
+       }
+      ],
+      "link_ids": [
+       76454
+      ]
+     }
+    ]
+   },
+   {
+    "tier": "low",
+    "summary": "Year-end market outlooks and Santa rally columns dominate, alongside a small Israeli supplements deal, congressional reaction on Cuba, and personal finance and opinion pieces.",
+    "items": [
+     {
+      "title": "Turpaz to buy Herbal Remedies Laboratories",
+      "summary": "Turpaz agreed to buy the dietary supplement maker for an initial NIS 65 million.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       77053
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Deals",
+      "link_ids": [
+       77053
+      ]
+     },
+     {
+      "title": "Lawmakers opposed Cuba conflict before the strike",
+      "summary": "Members of both parties objected to possible military action against Cuba, days before Democrats take control of Congress.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       70545
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       70545
+      ]
+     },
+     {
+      "title": "Will the Santa Claus rally fail for a fourth year?",
+      "summary": "MarketWatch asked whether the seasonal year-end rally will fail to appear for a fourth straight year.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       66347
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       66347
+      ]
+     },
+     {
+      "title": "CNBC Investing Club looks beyond tech",
+      "summary": "CNBC's Investing Club said it is seeking opportunities outside technology as chip-export concerns cloud year-end rally hopes.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       66574
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       66574
+      ]
+     },
+     {
+      "title": "Megacap tech stocks are back on top",
+      "summary": "A WSJ newsletter said the largest technology stocks are leading again, though not as the familiar Magnificent Seven group.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       67735
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       67735
+      ]
+     },
+     {
+      "title": "How the super rich plan to invest in 2027",
+      "summary": "The world's wealthiest investors are becoming more selective on AI, while private credit divides opinion.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       73752
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       73752
+      ]
+     },
+     {
+      "title": "WSJ columnist reviews 2026 investing calls",
+      "summary": "The columnist's three big calls for 2026 were to recognize an AI bubble, recognize a gold bubble and buy the dollar.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       75849
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       75849
+      ]
+     },
+     {
+      "title": "Analog chip stocks as a lower-risk AI play",
+      "summary": "The WSJ said use of older-style analog chips is growing fast in cars, medical devices and smartphones.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       75850
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       75850
+      ]
+     },
+     {
+      "title": "Municipal bond yields near 20-year highs",
+      "summary": "The WSJ said muni yields are the highest in nearly 20 years, offering returns that rival stocks.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       75851
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       75851
+      ]
+     },
+     {
+      "title": "Profiting from swings in Asian markets",
+      "summary": "A WSJ roundup collected investing and wealth-management analysis, led by volatility in Asian markets.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       76323
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       76323
+      ]
+     },
+     {
+      "title": "2026 markets in six charts",
+      "summary": "CNBC reviewed a year of record stock highs, volatile AI trading, oil disruptions and a return to Fed rate hikes.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       77320
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       77320
+      ]
+     },
+     {
+      "title": "What people put in their 'death boxes'",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       73441
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       73441
+      ]
+     },
+     {
+      "title": "How to help a nervous child at every age",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       66570
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       66570
+      ]
+     },
+     {
+      "title": "Retired with $3 million and feeling guilty",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       67572
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       67572
+      ]
+     },
+     {
+      "title": "Digging out of $146,000 in debt at 69",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       67726
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       67726
+      ]
+     },
+     {
+      "title": "Opinion: Rhode Island's pension reform success",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       69443
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       69443
+      ]
+     },
+     {
+      "title": "Opinion: A proxy adviser conflict exposed",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       69442
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       69442
+      ]
+     },
+     {
+      "title": "Opinion: How founder CEOs avoid accountability",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       69903
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       69903
+      ]
+     },
+     {
+      "title": "Opinion: A judicial power grab threatens companies",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       69902
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       69902
+      ]
+     },
+     {
+      "title": "Asia's year in review: who had it best and worst",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       71009
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       71009
+      ]
+     },
+     {
+      "title": "Buying an SUV could break my insurance 'rate lock'",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       71098
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       71098
+      ]
+     },
+     {
+      "title": "James Taylor on the likely cause of his house fire",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       75531
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       75531
+      ]
+     },
+     {
+      "title": "Holiday decor at Jonathan Scott and Zooey Deschanel's home",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       75530
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       75530
+      ]
+     },
+     {
+      "title": "My brother is evicting my sisters from the family home",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       75838
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       75838
+      ]
+     },
+     {
+      "title": "Op-ed: The hidden economic cost of measles",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       76215
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       76215
+      ]
+     },
+     {
+      "title": "When it may make sense to cut 401(k) contributions",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       77139
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       77139
+      ]
+     },
+     {
+      "title": "What student loan borrowers should watch in 2027",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       77229
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       77229
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": 73441,
+   "source": "WSJ Markets",
+   "title": "‘If You’re Reading This, I Must Be Dead.’ What People Put in Their ‘Death Boxes’",
+   "url": "https://www.wsj.com/personal-finance/if-youre-reading-this-i-must-be-dead-what-people-put-in-their-death-boxes-772c95e2?mod=rss_markets_main",
+   "published_at": "2026-12-24T14:58:00Z"
+  },
+  {
+   "id": 66347,
+   "source": "MarketWatch Top",
+   "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+   "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+   "published_at": "2026-12-27T14:00:00Z"
+  },
+  {
+   "id": 66570,
+   "source": "CNBC Top",
+   "title": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
+   "url": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
+   "published_at": "2026-12-27T14:15:01Z"
+  },
+  {
+   "id": 66574,
+   "source": "CNBC Top",
+   "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+   "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+   "published_at": "2026-12-27T14:17:41Z"
+  },
+  {
+   "id": 67572,
+   "source": "MarketWatch Top",
+   "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+   "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "published_at": "2026-12-27T16:25:00Z"
+  },
+  {
+   "id": 67726,
+   "source": "MarketWatch Top",
+   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "published_at": "2026-12-27T16:45:00Z"
+  },
+  {
+   "id": 67735,
+   "source": "WSJ Markets",
+   "title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
+   "url": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main",
+   "published_at": "2026-12-27T16:49:00Z"
+  },
+  {
+   "id": 69443,
+   "source": "WSJ Markets",
+   "title": "Opinion | Rhode Island’s Pension Reform Success",
+   "url": "https://www.wsj.com/opinion/rhode-island-pension-reform-02ab2e89?mod=rss_markets_main",
+   "published_at": "2026-12-27T20:40:00Z"
+  },
+  {
+   "id": 69442,
+   "source": "WSJ Markets",
+   "title": "Opinion | A Proxy Adviser Conflict Exposed",
+   "url": "https://www.wsj.com/opinion/a-proxy-adviser-conflict-exposed-1d67ff08?mod=rss_markets_main",
+   "published_at": "2026-12-27T20:45:00Z"
+  },
+  {
+   "id": 69903,
+   "source": "WSJ Markets",
+   "title": "Opinion | How Founder CEOs Avoid Accountability",
+   "url": "https://www.wsj.com/opinion/how-founder-ceos-avoid-accountability-f875de54?mod=rss_markets_main",
+   "published_at": "2026-12-27T21:38:00Z"
+  },
+  {
+   "id": 69902,
+   "source": "WSJ Markets",
+   "title": "Opinion | A Judicial Power Grab Threatens Companies Everywhere",
+   "url": "https://www.wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_markets_main",
+   "published_at": "2026-12-27T21:42:00Z"
+  },
+  {
+   "id": 70404,
+   "source": "CNBC Top",
+   "title": "2 big things we're watching in the stock market in the week ahead",
+   "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+   "published_at": "2026-12-27T22:30:10Z"
+  },
+  {
+   "id": 70393,
+   "source": "CNBC Top",
+   "title": "Trump says he will let export-control bill become law without his signature",
+   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+   "published_at": "2026-12-27T22:40:57Z"
+  },
+  {
+   "id": 70545,
+   "source": "CNBC Top",
+   "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+   "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+   "published_at": "2026-12-27T22:45:36Z"
+  },
+  {
+   "id": 71009,
+   "source": "CNBC Top",
+   "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+   "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+   "published_at": "2026-12-27T23:54:57Z"
+  },
+  {
+   "id": 70982,
+   "source": "WSJ Markets",
+   "title": "Oil Falls Amid Holiday-Thinned Trade, But May Be Supported by Mideast Tensions",
+   "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
+   "published_at": "2026-12-27T23:55:00Z"
+  },
+  {
+   "id": 71098,
+   "source": "MarketWatch Top",
+   "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+   "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+   "published_at": "2026-12-28T00:15:00Z"
+  },
+  {
+   "id": 71278,
+   "source": "WSJ Markets",
+   "title": "Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation",
+   "url": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
+   "published_at": "2026-12-28T00:29:00Z"
+  },
+  {
+   "id": 71599,
+   "source": "WSJ Markets",
+   "title": "Yen Consolidates Vs. Dollar, But Wide U.S.-Japan Rate Differential May Weigh",
+   "url": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
+   "published_at": "2026-12-28T01:16:00Z"
+  },
+  {
+   "id": 72040,
+   "source": "WSJ Markets",
+   "title": "Asian Equities Slip Amid Renewed Concerns Over U.S. Chip-Export Curbs",
+   "url": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_markets_main",
+   "published_at": "2026-12-28T02:20:00Z"
+  },
+  {
+   "id": 72225,
+   "source": "CNBC Top",
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "published_at": "2026-12-28T02:29:02Z"
+  },
+  {
+   "id": 72354,
+   "source": "WSJ Markets",
+   "title": "Gold Falls Amid Expectations for More Rate Hikes",
+   "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main",
+   "published_at": "2026-12-28T02:52:00Z"
+  },
+  {
+   "id": 72834,
+   "source": "CNBC Top",
+   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "published_at": "2026-12-28T04:04:59Z"
+  },
+  {
+   "id": 73752,
+   "source": "CNBC Top",
+   "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+   "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+   "published_at": "2026-12-28T06:00:01Z"
+  },
+  {
+   "id": 74364,
+   "source": "CNBC Top",
+   "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+   "published_at": "2026-12-28T07:21:25Z"
+  },
+  {
+   "id": 75261,
+   "source": "WSJ Markets",
+   "title": "Oil Rises After Trump Says U.S. Struck Cuba",
+   "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main",
+   "published_at": "2026-12-28T09:16:00Z"
+  },
+  {
+   "id": 75403,
+   "source": "WSJ Markets",
+   "title": "Stock Futures Fall After Trump Says U.S. Struck Cuba",
+   "url": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
+   "published_at": "2026-12-28T09:29:00Z"
+  },
+  {
+   "id": 75540,
+   "source": "WSJ Markets",
+   "title": "Stock Market Today: Stock Futures Drop After U.S. Strikes Cuba",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026?mod=rss_markets_main",
+   "published_at": "2026-12-28T09:45:58Z"
+  },
+  {
+   "id": 75531,
+   "source": "MarketWatch Top",
+   "title": "Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home",
+   "url": "https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories",
+   "published_at": "2026-12-28T09:58:00Z"
+  },
+  {
+   "id": 75530,
+   "source": "MarketWatch Top",
+   "title": "Check out the holiday decor of Jonathan Scott’s and Zooey Deschanel’s $9.5 million L.A. home",
+   "url": "https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories",
+   "published_at": "2026-12-28T10:02:00Z"
+  },
+  {
+   "id": 75838,
+   "source": "MarketWatch Top",
+   "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+   "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "published_at": "2026-12-28T10:30:00Z"
+  },
+  {
+   "id": 75849,
+   "source": "WSJ Markets",
+   "title": "The Investing Calls I Got Right—and Wrong—and What It Means for the Year Ahead",
+   "url": "https://www.wsj.com/finance/stocks/the-investing-calls-i-got-rightand-wrongand-what-it-means-for-the-year-ahead-bbb0361f?mod=rss_markets_main",
+   "published_at": "2026-12-28T10:30:00Z"
+  },
+  {
+   "id": 75850,
+   "source": "WSJ Markets",
+   "title": "These Chip Stocks Offer AI Rewards Without All the Risk",
+   "url": "https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_markets_main",
+   "published_at": "2026-12-28T10:30:00Z"
+  },
+  {
+   "id": 75851,
+   "source": "WSJ Markets",
+   "title": "Munis Are Now Offering Stock-Like Returns—at a Fraction of the Risk",
+   "url": "https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88?mod=rss_markets_main",
+   "published_at": "2026-12-28T10:30:00Z"
+  },
+  {
+   "id": 76215,
+   "source": "CNBC Top",
+   "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
+   "url": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
+   "published_at": "2026-12-28T11:00:01Z"
+  },
+  {
+   "id": 76003,
+   "source": "WSJ Markets",
+   "title": "Trump’s Military Attack on Cuba",
+   "url": "https://www.wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336?mod=rss_markets_main",
+   "published_at": "2026-12-28T11:01:00Z"
+  },
+  {
+   "id": 76323,
+   "source": "WSJ Markets",
+   "title": "Profiting From Wild Swings in Asian Markets",
+   "url": "https://www.wsj.com/finance/stocks/profiting-from-wild-swings-in-asian-markets-c1af3109?mod=rss_markets_main",
+   "published_at": "2026-12-28T11:31:00Z"
+  },
+  {
+   "id": 76454,
+   "source": "MarketWatch Top",
+   "title": "Google just pulled off a surprising AI comeback. Here’s how.",
+   "url": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
+   "published_at": "2026-12-28T12:00:00Z"
+  },
+  {
+   "id": 76609,
+   "source": "MarketWatch Top",
+   "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
+   "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
+   "published_at": "2026-12-28T12:16:00Z"
+  },
+  {
+   "id": 76672,
+   "source": "CNBC Top",
+   "title": "U.S. closes Cuba airspace to commercial flights after attack",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "published_at": "2026-12-28T12:25:14Z"
+  },
+  {
+   "id": 77053,
+   "source": "PR Newswire M&A",
+   "title": "TURPAZ EXPANDS ITS HEALTH, WELLNESS AND LONGEVITY ACTIVITIES WITH THE ACQUISITION OF HERBAL REMEDIES LABORATORIES",
+   "url": "https://www.prnewswire.com/news-releases/turpaz-expands-its-health-wellness-and-longevity-activities-with-the-acquisition-of-herbal-remedies-laboratories-302975268.html",
+   "published_at": "2026-12-28T13:00:00Z"
+  },
+  {
+   "id": 77293,
+   "source": "CNBC Top",
+   "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+   "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+   "published_at": "2026-12-28T13:00:41Z"
+  },
+  {
+   "id": 77139,
+   "source": "CNBC Top",
+   "title": "Here's when it may make sense to reduce your 401(k) contributions",
+   "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
+   "published_at": "2026-12-28T13:15:01Z"
+  },
+  {
+   "id": 77252,
+   "source": "WSJ Markets",
+   "title": "Treasury Yields Fall After U.S. Attacks Cuba",
+   "url": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main",
+   "published_at": "2026-12-28T13:24:00Z"
+  },
+  {
+   "id": 77251,
+   "source": "WSJ Markets",
+   "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group",
+   "url": "https://www.wsj.com/health/healthcare/surgery-partners-receives-unsolicited-takeover-bid-from-unitedhealth-group-6bd77835?mod=rss_markets_main",
+   "published_at": "2026-12-28T13:29:00Z"
+  },
+  {
+   "id": 77320,
+   "source": "CNBC Finance",
+   "title": "From AI bets to oil shocks: turbulent 2026 in six charts",
+   "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "published_at": "2026-12-28T13:29:58Z"
+  },
+  {
+   "id": 77229,
+   "source": "MarketWatch Top",
+   "title": "What student loan borrowers should be watching in 2027",
+   "url": "https://www.marketwatch.com/story/what-student-loan-borrowers-should-be-watching-in-2027-9d47f35c?mod=mw_rss_topstories",
+   "published_at": "2026-12-28T13:30:00Z"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "checked_at": "2026-12-28T19:56:56Z",
+  "corrections": 1,
+  "removed": 0,
+  "after_window": 0,
+  "skipped": 0
+ },
+ "run": {
+  "cost_usd": 1.6993,
+  "web_searches": 18,
+  "web_fetches": 60,
+  "seconds": {
+   "select": 0,
+   "write": 176,
+   "verify": 64
+  }
+ }
+}

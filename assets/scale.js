@@ -17,6 +17,37 @@
     if (!s || e.target.closest('.panel')) return;
     if (s.classList.toggle('open') === false && document.activeElement) document.activeElement.blur();
   });
+  // Archive rows on the index page: the chips are a link to the daily page. A plain click opens
+  // that day's chart panel under the row instead, loaded once from its small HTML fragment. If
+  // the fragment cannot be loaded, the row offers the link to the daily page.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[data-panel]') : null;
+    if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || !window.fetch) return;
+    e.preventDefault();
+    var row = a.closest('li'), box = row.querySelector('.rowpanel');
+    if (box) {
+      box.hidden = !box.hidden;
+      a.setAttribute('aria-expanded', String(!box.hidden));
+      return;
+    }
+    box = document.createElement('div');
+    box.className = 'rowpanel';
+    box.textContent = 'Loading charts\u2026';
+    row.appendChild(box);
+    a.setAttribute('aria-expanded', 'true');
+    fetch(a.getAttribute('data-panel')).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.text();
+    }).then(function (html) {
+      box.innerHTML = html;   // our own generated fragment, same origin
+    }).catch(function () {
+      box.textContent = 'The charts could not be loaded. ';
+      var link = document.createElement('a');
+      link.href = a.getAttribute('href');
+      link.textContent = 'Open the daily page';
+      box.appendChild(link);
+    });
+  });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') closeAll(null);
   });

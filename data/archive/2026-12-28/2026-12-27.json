@@ -1,0 +1,353 @@
+{
+ "schema_version": 2,
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T13:51:33Z",
+ "window_start": "2026-12-26T13:45:00Z",
+ "window_end": "2026-12-27T13:45:00Z",
+ "timezone": "America/New_York",
+ "display_timezone": "America/New_York",
+ "model": "claude-opus-5-6",
+ "item_count": 12,
+ "sources": {
+  "CNBC Top": 5,
+  "MarketWatch Top": 2,
+  "WSJ Markets": 5
+ },
+ "report": {
+  "impact_level": 1,
+  "tilt": "neutral",
+  "headline": "As of 8:42 a.m. ET Sunday, the weekend had brought no market-moving news, and US markets had been shut since Thursday's close. Geopolitics was the main open question: Iran ruled out nuclear inspections and a US warship was seen off Cuba. Neither had been priced, with oil futures due to reopen at 6 p.m. ET Sunday.",
+  "tiers": [
+   {
+    "tier": "medium",
+    "summary": "Warren Buffett's estate was confirmed as holder of nearly 30% of Berkshire Hathaway's votes, alongside the details of the Iran and Cuba stories.",
+    "items": [
+     {
+      "title": "Iran says nuclear work is \"stronger than before\" and bars inspectors",
+      "summary": "Iran's atomic energy chief, Mohammad Eslami, said nuclear activities had accelerated despite US-led strikes and that there were no plans to admit international inspectors. That keeps Middle East supply risk in oil prices, but no market had traded on the remarks.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       66256
+      ],
+      "detail": [
+       "Brent settled at $90.80 a barrel on Thursday, up 0.17%, and WTI at $80.93, down 0.44%, in the last session before the holiday.",
+       "Oil had fallen more than 3% on Wednesday after President Trump said he had no immediate plan for new military action against Iran.",
+       "An interim US-Iran peace deal signed in June gave inspectors access to nuclear sites, but it broke down weeks later.",
+       "Separately, Iran's Revolutionary Guards said four tankers hit mines in and near the Strait of Hormuz on Friday; the claim was not independently verified.",
+       "WTI futures were due to resume trading at 6:00 p.m. ET Sunday, the first chance for oil to react."
+      ],
+      "extra_sources": [
+       {
+        "title": "Iran Says Tankers Hit Mines Near Hormuz on 25 December 2026",
+        "url": "https://admiralmarkets.com/analytics/traders-blog/hormuz-tankers-mines-christmas-oil-prices"
+       },
+       {
+        "title": "Oil Update 24 December: Brent Crude Futures Settle 0.2% Higher on Thursday",
+        "url": "https://edgeconsultancykw.com/oil-update-24-december-2026/"
+       },
+       {
+        "title": "Oil Price Today December 24 2026: Brent Near $90 After 3% Fall as Trump Rules Out Immediate Iran Action",
+        "url": "https://vufine.com/oil-price-today-december-24-2026/"
+       }
+      ],
+      "link_ids": [
+       66256
+      ]
+     },
+     {
+      "title": "US Navy ship seen off Cuba as Washington weighs options",
+      "summary": "Cruise passengers filmed the USS Hershel \"Woody\" Williams about 7.5 miles off Cuba on December 24, as US officials weighed possible military action. The report cited no effect on markets, oil or cruise operators.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       56726
+      ],
+      "detail": [
+       "The Wall Street Journal reported that Trump was weighing options to force political change, including killing or capturing senior leaders or attacking military defenses.",
+       "At least 16 US refueling tankers landed at bases in Tampa and Jacksonville, according to flight data cited by the Miami Herald; the Defense Department has not publicly explained the flights.",
+       "Asked whether he wanted Cuba's leaders ousted, Trump said, \"We'll see what happens with Cuba.\"",
+       "Rep. Gregory Meeks said Democrats would introduce legislation to block funding for a war, and Republican Sen. Bill Cassidy said Congress should approve any preemptive strike absent an imminent threat."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       56726
+      ]
+     },
+     {
+      "title": "Buffett's estate holds nearly 30% of Berkshire votes",
+      "summary": "SEC filings showed Warren Buffett's estate controlled 29.6% of Berkshire Hathaway's voting power, leaving his three children in effective control for now. That limits near-term activist pressure over the company's cash pile.",
+      "tilt": "neutral",
+      "tickers": [
+       "BRK.A",
+       "BRK.B"
+      ],
+      "news_ids": [
+       55339
+      ],
+      "detail": [
+       "The estate owns 182,140 Class A shares, worth $160.6 billion with its small Class B holding at Thursday's close, but only 12.9% of the economic interest.",
+       "A Nebraska probate court appointed Susan, Howard and Peter Buffett on December 14 to administer the estate, and they must act jointly on votes and sales unless the will says otherwise.",
+       "Buffett said in July that he wanted all his shares donated by the end of 2034, which would gradually dilute the family's control.",
+       "Berkshire held $377.4 billion in cash at September 30, which could attract activists or calls for a dividend.",
+       "Governance expert Lawrence Cunningham said any activist campaign was probably several years away."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       55339
+      ]
+     }
+    ]
+   },
+   {
+    "tier": "low",
+    "summary": "Commentary on 2027 tech favorites, crash risk in oil and gold, private credit and luxury resale, plus a Chinese carmaker design dispute and personal finance columns.",
+    "items": [
+     {
+      "title": "BYD challenges Land Rover Defender design rights in UK",
+      "summary": "BYD asked London's High Court to invalidate Jaguar Land Rover's Defender design rights, after a Dutch court provisionally barred EU sales of its hybrid Ti 7 SUV.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       62875
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       62875
+      ]
+     },
+     {
+      "title": "Private equity moves into an affordable youth sport",
+      "summary": "A Wall Street Journal roundup led with private equity's rush into an affordable youth sport; the feed summary did not name the sport or any companies.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       65602
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       65602
+      ]
+     },
+     {
+      "title": "Analysts favor AI giants over the Magnificent Seven for 2027",
+      "summary": "The Wall Street Journal reported that stock analysts' top tech picks for 2027 included Amazon, Alphabet, SpaceX and Oracle.",
+      "tilt": "positive",
+      "tickers": [
+       "AMZN",
+       "GOOGL",
+       "ORCL"
+      ],
+      "news_ids": [
+       60815
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       60815
+      ]
+     },
+     {
+      "title": "Research sees crash risk in oil and gold stocks, not the broad market",
+      "summary": "A MarketWatch column cited research that found the oil and gold industries particularly vulnerable to a crash, while playing down the risk of a broad one.",
+      "tilt": "mixed",
+      "tickers": [],
+      "news_ids": [
+       66040
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       66040
+      ]
+     },
+     {
+      "title": "Private credit pushes into niche asset-backed loans",
+      "summary": "Asset-backed lending has become private credit's recent growth engine, taking lenders into niches such as cult movies, garbage trucks and whiskey.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       64826
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       64826
+      ]
+     },
+     {
+      "title": "Demand for older luxury pieces outpaces new collections",
+      "summary": "Demand for clothing and handbags from luxury brands' old collections is stronger than for new ones, a trend the Journal says investors cannot access.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       64825
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       64825
+      ]
+     },
+     {
+      "title": "What to do when a home insurance claim is denied",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       60814
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       60814
+      ]
+     },
+     {
+      "title": "My wife wants a $450,000 home, but we have $80,000 in cash",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       57280
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       57280
+      ]
+     },
+     {
+      "title": "Should we leave NYC with two kids for the countryside?",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       55347
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       55347
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": 55339,
+   "source": "CNBC Top",
+   "title": "Buffett's children remain in control at Berkshire... for now",
+   "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+   "published_at": "2026-12-26T13:52:10Z"
+  },
+  {
+   "id": 55347,
+   "source": "CNBC Top",
+   "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
+   "url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
+   "published_at": "2026-12-26T14:06:01Z"
+  },
+  {
+   "id": 56726,
+   "source": "CNBC Top",
+   "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+   "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+   "published_at": "2026-12-26T17:02:36Z"
+  },
+  {
+   "id": 57280,
+   "source": "MarketWatch Top",
+   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "published_at": "2026-12-26T18:12:00Z"
+  },
+  {
+   "id": 60814,
+   "source": "WSJ Markets",
+   "title": "Your Home Insurance Claim Was Denied. Here’s What to Do Next.",
+   "url": "https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40?mod=rss_markets_main",
+   "published_at": "2026-12-27T02:00:00Z"
+  },
+  {
+   "id": 60815,
+   "source": "WSJ Markets",
+   "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+   "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
+   "published_at": "2026-12-27T02:00:00Z"
+  },
+  {
+   "id": 62875,
+   "source": "CNBC Top",
+   "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+   "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+   "published_at": "2026-12-27T06:00:01Z"
+  },
+  {
+   "id": 64825,
+   "source": "WSJ Markets",
+   "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
+   "url": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb?mod=rss_markets_main",
+   "published_at": "2026-12-27T10:30:00Z"
+  },
+  {
+   "id": 64826,
+   "source": "WSJ Markets",
+   "title": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
+   "url": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
+   "published_at": "2026-12-27T10:30:00Z"
+  },
+  {
+   "id": 65602,
+   "source": "WSJ Markets",
+   "title": "An Affordable Youth Sport Becomes a Gold Rush for Private Equity",
+   "url": "https://www.wsj.com/business/an-affordable-youth-sport-becomes-a-gold-rush-for-private-equity-4637a10b?mod=rss_markets_main",
+   "published_at": "2026-12-27T12:18:00Z"
+  },
+  {
+   "id": 66040,
+   "source": "MarketWatch Top",
+   "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+   "url": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+   "published_at": "2026-12-27T13:15:00Z"
+  },
+  {
+   "id": 66256,
+   "source": "CNBC Top",
+   "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+   "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+   "published_at": "2026-12-27T13:42:06Z"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "checked_at": "2026-12-27T13:52:10Z",
+  "corrections": 0,
+  "removed": 0,
+  "after_window": 0,
+  "skipped": 0
+ },
+ "run": {
+  "cost_usd": 0.6089,
+  "web_searches": 8,
+  "web_fetches": 18,
+  "seconds": {
+   "select": 0,
+   "write": 55,
+   "verify": 38
+  }
+ }
+}

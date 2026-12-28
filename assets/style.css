@@ -95,16 +95,19 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
 .more { font-weight: 600; }
 .archive h3 { font-family: inherit; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 1.6em 0 .4em; }
 .days { list-style: none; padding: 0; margin: 0; }
-.days li {
-  display: grid; grid-template-columns: 6.5em 7.5em 1fr; gap: 6px 12px; align-items: baseline;
+.days > li {
+  display: grid; grid-template-columns: 7em 7.5em 1fr; gap: 6px 12px; align-items: baseline;
   padding: 10px 0; border-bottom: 1px solid var(--line); position: relative;
 }
 .days a { color: var(--text); }
 .days a:hover { text-decoration: none; color: var(--accent); }
 .days .scale { position: static; }   /* the popover aligns to the row, so it stays on screen */
-.days .date { font-weight: 600; font-variant-numeric: tabular-nums; }
+.days .date { white-space: nowrap; font-weight: 600; font-variant-numeric: tabular-nums; }
 .days .level { font-size: .78rem; }
-.days .dchips { grid-column: 3; }
+.days .rowchips { grid-column: 3; }
+.days .rowpanel { grid-column: 1 / -1; grid-row: 3; padding: 10px 0 4px; font-size: .85rem; line-height: 1.4; }
+.days a.rowchips, .days a.rowchips:hover { color: var(--text); text-decoration: none; cursor: pointer; }
+.days a.rowchips:hover .chip, .days a.rowchips[aria-expanded="true"] .chip { outline: 1px solid var(--muted); }
 .days .hl { grid-column: 1 / -1; grid-row: 2; }   /* the headline sits under the date, level and index chips */
 
 /* Layered report: level badge, tilt, tier rows, items */
@@ -160,6 +163,44 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
 .chip .arrow { color: var(--muted); font-size: .9em; }
 .chip.positive .arrow { color: var(--pos); }
 .chip.negative .arrow { color: var(--neg); }
+.chip.none { color: var(--muted); }
+.clv {
+  display: inline-block; min-width: 1.5em; padding: .12em .3em; border-radius: 4px; text-align: center;
+  font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.1; color: #fff; background: var(--lc);
+}
+.clv.l1, .bn.l1 { --lc: var(--l1); } .clv.l2, .bn.l2 { --lc: var(--l2); } .clv.l3, .bn.l3 { --lc: var(--l3); }
+.clv.l4, .bn.l4 { --lc: var(--l4); } .clv.l5, .bn.l5 { --lc: var(--l5); }
+.chip .to, .chip .alv { color: var(--muted); }
+.pfoot { display: block; margin-top: 6px; color: var(--muted); font-size: .8rem; }
+.inlinepanel { margin: 1em 0 1.2em; font-size: .85rem; line-height: 1.4; }
+.inlinepanel p, .rowpanel p { margin: 0 0 .5em; }
+.io { margin: .3em 0 .4em; display: grid; gap: 2px; }
+.io > div { display: grid; grid-template-columns: 5.2em 1fr; gap: 8px; align-items: baseline; }
+.io dt { font-size: .7rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+.io dd { margin: 0; display: flex; flex-wrap: wrap; gap: 3px 8px; align-items: baseline; }
+.io .muted { font-size: .8rem; }
+.sz { font-weight: 700; }
+.bands { list-style: none; margin: .5em 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 3px; font-size: .68rem; line-height: 1.25; }
+.bands li { border: 1px solid var(--line); border-radius: 4px; padding: 3px 3px 4px; text-align: center; color: var(--muted); min-width: 0; }
+.bands li.exp, .bands li.act { color: var(--text); border-color: var(--text); }
+.bands li.act { background: var(--chip); }
+.bands .bn { display: block; font-weight: 700; color: var(--lc); }
+.bands .bt { display: block; font-variant-numeric: tabular-nums; }
+.bands .bm { display: block; font-weight: 700; }
+
+/* Track record */
+.record .meta { margin-bottom: .8em; }
+.tablewrap { overflow-x: auto; margin-bottom: .8em; }
+table.rec { border-collapse: collapse; font-size: .85rem; font-variant-numeric: tabular-nums; width: 100%; }
+table.rec caption { text-align: left; color: var(--muted); font-size: .8rem; padding-bottom: 4px; }
+table.rec th, table.rec td { border-bottom: 1px solid var(--line); padding: 5px 8px; text-align: right; white-space: nowrap; }
+table.rec th[scope="row"], table.rec thead th:first-child, table.rec .lean { text-align: left; }
+table.rec td.lean { white-space: normal; min-width: 9em; }
+table.rec thead th { font-size: .72rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+table.rec th[scope="colgroup"] { text-align: center; }
+table.rec tr.all th, table.rec tr.all td { font-weight: 700; border-top: 2px solid var(--text); }
+table.rec td.zero { color: var(--muted); }
+table.rec td.diag { background: var(--chip); font-weight: 700; }
 .chg { font-weight: 600; font-variant-numeric: tabular-nums; }
 .vd { font-weight: 700; color: var(--muted); }
 .vd.matched { color: var(--pos); }
@@ -181,7 +222,8 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
 .candles .grid { stroke: var(--line); stroke-width: 1; }
 .candles .tick { fill: var(--muted); font: 10px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-variant-numeric: tabular-nums; }
 .candles .tick.cur { fill: var(--text); font-weight: 700; }
-.candles .day { fill: var(--chip); }
+.candles .day { fill: var(--accent); fill-opacity: .16; }
+.candles .day.pending { fill: none; stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 3; }
 .candles .hit { fill: transparent; }
 .candles .up line, .candles .up rect:not(.hit) { stroke: var(--pos); stroke-width: 1.2; fill: var(--surface); }   /* up: hollow */
 .candles .down line, .candles .down rect:not(.hit) { stroke: var(--neg); stroke-width: 1.2; fill: var(--neg); }   /* down: filled */
@@ -246,9 +288,10 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
 @media (max-width: 560px) {
   body { font-size: 16px; }
   h1 { font-size: 1.6rem; }
-  .days li { grid-template-columns: auto auto 1fr; }
-  .days .dchips { grid-column: 1 / -1; grid-row: 2; }
+  .days > li { grid-template-columns: auto auto 1fr; }
+  .days .rowchips { grid-column: 1 / -1; grid-row: 2; }
   .days .hl { grid-row: 3; }
+  .days .rowpanel { grid-row: 4; }
   .charts { grid-template-columns: 1fr; }
   .tier > summary { padding-left: 34px; }
   .item > summary, .item.plain, .detail, .group > summary { padding-left: 34px; padding-right: 12px; }
