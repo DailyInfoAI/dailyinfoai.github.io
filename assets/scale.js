@@ -17,6 +17,25 @@
     if (!s || e.target.closest('.panel')) return;
     if (s.classList.toggle('open') === false && document.activeElement) document.activeElement.blur();
   });
+  // The latest block on the index page: its chart panel is the same popover as on a daily page,
+  // but empty until first asked for (hover, keyboard focus or tap), then loaded once from the
+  // day's HTML fragment. Until then, and if that fails, it holds a link to the daily page.
+  function fill(e) {
+    var s = e.target.closest ? e.target.closest('.scale') : null;
+    var panel = s && s.querySelector('.panel[data-src]');
+    if (!panel || !window.fetch) return;
+    var src = panel.getAttribute('data-src');
+    panel.removeAttribute('data-src');   // asked for once
+    fetch(src).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.text();
+    }).then(function (html) {
+      panel.innerHTML = html;   // our own generated fragment, same origin
+    }).catch(function () {});
+  }
+  ['mouseover', 'focusin', 'pointerdown'].forEach(function (type) {
+    document.addEventListener(type, fill);
+  });
   // Archive rows on the index page: the chips are a link to the daily page. A plain click opens
   // that day's chart panel under the row instead, loaded once from its small HTML fragment. If
   // the fragment cannot be loaded, the row offers the link to the daily page.
