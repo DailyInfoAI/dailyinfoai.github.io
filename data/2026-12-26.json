@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "date": "2026-12-26",
- "generated_at": "2026-12-26T13:51:57Z",
+ "generated_at": "2026-12-28T20:52:49Z",
  "window_start": "2026-12-25T13:45:00Z",
  "window_end": "2026-12-26T13:45:00Z",
  "timezone": "America/New_York",
@@ -13,18 +13,94 @@
   "MarketWatch Top": 1,
   "WSJ Markets": 2
  },
+ "index_bands": {
+  "multiples": [
+   0.5,
+   1.5,
+   2.5,
+   4.0
+  ],
+  "indexes": {
+   "sp500": {
+    "typical": 0.62,
+    "sessions": 60,
+    "edges": [
+     0.31,
+     0.93,
+     1.55,
+     2.48
+    ]
+   },
+   "nasdaq": {
+    "typical": 1.09,
+    "sessions": 60,
+    "edges": [
+     0.55,
+     1.64,
+     2.73,
+     4.36
+    ]
+   },
+   "dow": {
+    "typical": 0.49,
+    "sessions": 60,
+    "edges": [
+     0.24,
+     0.73,
+     1.23,
+     1.96
+    ]
+   },
+   "russell2000": {
+    "typical": 0.69,
+    "sessions": 60,
+    "edges": [
+     0.34,
+     1.03,
+     1.72,
+     2.76
+    ]
+   }
+  }
+ },
  "report": {
-  "impact_level": 1,
-  "tilt": "neutral",
-  "headline": "As of 8:01 a.m. ET Saturday, the holiday news flow had brought nothing market-moving. US markets were closed Friday for Christmas, after the S&P 500 rose 0.71% to 7,430.93 in Thursday's shortened session. The remaining coverage looked ahead, chiefly to how heavily 2027 profit growth leans on Nvidia and Micron.",
+  "impact_level": 2,
+  "tilt": "mixed",
+  "index_impact": [
+   {
+    "index": "sp500",
+    "tilt": "mixed",
+    "level": 2,
+    "reason": "Forecast 2027 profit growth of 16.4% is supportive, but 6.9 points come from Nvidia and Micron; with no fresh catalyst, Monday's session points to an ordinary move."
+   },
+   {
+    "index": "nasdaq",
+    "tilt": "mixed",
+    "level": 2,
+    "reason": "Nvidia and Micron are both Nasdaq-listed, so this index is most exposed to the debate over how long chip profits can keep growing; the story contains no new company results."
+   },
+   {
+    "index": "dow",
+    "tilt": "neutral",
+    "level": 2,
+    "reason": "American Express is a Dow member facing higher premium-card costs, but that is a gradual competitive pressure rather than a new shock, leaving a routine move most likely."
+   },
+   {
+    "index": "russell2000",
+    "tilt": "neutral",
+    "level": 2,
+    "reason": "None of the four stories concerns small companies, regional banks or US rates directly, so the news gives no direction and only normal day-to-day movement is expected."
+   }
+  ],
+  "headline": "As of 8:01 a.m. ET Saturday, a holiday weekend had brought no news likely to move the US market, which was closed. The main theme was how much 2027 S&P 500 profit growth depended on Nvidia and Micron. The S&P 500 had risen 0.71% to 7,430.93 at Thursday's early close; trading was due to resume Monday.",
   "tiers": [
    {
     "tier": "medium",
-    "summary": "American Express faces rising costs as card issuers compete for customers paying $500 or more a year, while two chipmakers carry about 42% of forecast 2027 index profit growth.",
+    "summary": "American Express faced a costlier fight for customers willing to pay $500 or more a year, alongside a closer look at the two chipmakers behind index profit forecasts.",
     "items": [
      {
-      "title": "S&P 500 profit growth leans on Nvidia and Micron",
-      "summary": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year, MarketWatch reported, leaving the index's earnings outlook exposed to two chip stocks. FactSet data cited by Motley Fool on Dec. 21 put the pair at 6.9 percentage points of the 16.4% growth expected in 2027.",
+      "title": "Nvidia and Micron carry much of the S&P 500's expected 2027 profit growth",
+      "summary": "Nvidia and Micron are expected to lift S&P 500 profit growth for one more year, MarketWatch reported, leaving the index's earnings outlook unusually dependent on two chipmakers. They account for 6.9 percentage points of the 16.4% growth analysts forecast for 2027.",
       "tilt": "mixed",
       "tickers": [
        "NVDA",
@@ -34,26 +110,31 @@
        54812
       ],
       "detail": [
-       "Without the two companies, expected 2027 S&P 500 earnings growth would fall to 9.5%, still above the 10-year average of 8.6%.",
-       "The pair accounts for roughly 42% of the expected increase, so a cut to either company's estimates would weigh on the whole index's forecast.",
-       "Growth is not limited to chips: eight of the 11 S&P 500 sectors are expected to increase earnings in 2027.",
-       "MarketWatch says tough questions follow after that year; its full article could not be opened, so the figures here come from other reports."
+       "Without the two companies, forecast 2027 S&P 500 earnings growth drops to 9.5%, still above the 10-year average of 8.6%.",
+       "Analysts expect 2027 earnings per share to grow about 72% at Nvidia and 71% at Micron, according to FactSet consensus figures.",
+       "Micron is where the outlook turns first: its earnings growth is forecast to slow to 7% in 2028, followed by a 6% decline in 2029, according to a secondary report citing MarketWatch.",
+       "Eight of the 11 S&P 500 sectors are expected to grow earnings in 2027; consumer discretionary, communication services and energy are expected to decline.",
+       "The full MarketWatch article could not be opened, so these figures come from other coverage."
       ],
       "extra_sources": [
        {
-        "title": "These 2 Companies Are Expected to Be the Biggest Contributors to Earnings Growth in 2027 (Motley Fool)",
+        "title": "These 2 Companies Are Expected to Be the Biggest Contributors to Earnings Growth in 2027",
         "url": "https://www.fool.com/investing/2026/12/21/companies-expected-biggest-contributors-earnings-growth-2027/"
        },
        {
-        "title": "Chipmakers to drive 6.9 points of 2027 S&P earnings growth (GazeWire)",
-        "url": "https://gazewire.com/economy/capital-markets/two-chipmakers-to-supply-6-9-points-of-2027-s-p-500-earnings-growth"
+        "title": "Can Nvidia and Micron Stocks Lead the Next AI Rally? Wall Street Forecasts Over 70% Earnings Growth for Each in 2027",
+        "url": "https://stocksdownunder.com/nvidia-micron-stocks-ai-earnings-growth-2027/"
        },
        {
-        "title": "S&P 500 climbs 0.71% to 7,430.93 (CEO Economy)",
-        "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+        "title": "The S&P 500's earnings growth runs through Nvidia and Micron - for now (Longbridge copy)",
+        "url": "https://longbridge.com/en/news/309787800"
        },
        {
-        "title": "Stock Market Today, December 24, 2026 (Stock Titan)",
+        "title": "Market Brief - Dec 24, 2026",
+        "url": "https://kavimarketbrief.substack.com/p/market-brief-dec-24-2026-a-three"
+       },
+       {
+        "title": "Stock Market Today, December 24, 2026: US Stocks Close Higher on Christmas Eve",
         "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
        }
       ],
@@ -62,8 +143,8 @@
       ]
      },
      {
-      "title": "American Express faces a costly premium card fight",
-      "summary": "Competition for customers willing to pay $500 or more in annual card fees is set to carry a steep price for American Express, the Wall Street Journal reported. The risk is that richer perks grow faster than the fees that pay for them.",
+      "title": "Premium card competition raises costs for American Express",
+      "summary": "The fight for customers willing to pay $500 or more in annual card fees is set to carry a steep price for American Express, the Wall Street Journal reported. The risk is that spending on perks grows faster than fee income.",
       "tilt": "negative",
       "tickers": [
        "AXP",
@@ -74,20 +155,24 @@
        44668
       ],
       "detail": [
-       "American Express variable customer engagement costs, which include card rewards, reached $8.9 billion in the third quarter, up from $7.7 billion a year earlier, according to a News Minimalist summary.",
-       "JPMorgan Chase and Citi have also revamped their premium cards, the same summary said.",
-       "Fees are still growing: American Express's net card fees rose 17% to about $3 billion in the third quarter.",
-       "The company raised its 2026 adjusted earnings guidance to $17.60-$17.90 a share, yet the stock was down 17.58% for the year in a Dec. 23 report by 24/7 Wall St.",
-       "The full Journal article could not be opened, so its own cost estimates are not included here."
+       "American Express's third-quarter card member services expenses rose 36% to $2 billion, while net card fees rose 17%, adjusted for currency, to $3 billion.",
+       "Card member rewards expenses rose 10% to $5.1 billion in the same quarter.",
+       "American Express raised its Platinum card fee to $895 from $695 and added perks, including a $600 luxury hotel credit.",
+       "Rivals have moved too: JPMorgan Chase raised its Sapphire Reserve fee to $795 from $550, and Citi launched Strata Elite at $595.",
+       "The full Journal article could not be opened, so the expense and fee figures come from earlier coverage."
       ],
       "extra_sources": [
        {
-        "title": "American Express and Rivals Escalate Premium Card Benefits War (News Minimalist)",
-        "url": "https://www.newsminimalist.com/articles/american-express-and-rivals-escalate-premium-card-benefits-war-8cc6a816"
+        "title": "Can American Express Turn Premium Card Growth Into Higher Profits?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-turn-premium-card-125300418.html"
        },
        {
-        "title": "American Express Cost Last December's Buyers Nearly $200 on Every $1,000 (24/7 Wall St.)",
-        "url": "https://247wallst.com/investing/2026/12/23/american-express-cost-last-decembers-buyers-nearly-200-on-every-1000-while-2016-buyers-have-more-than-quadrupled-their-money/"
+        "title": "American Express Platinum Card; Costs Now $895 For Perks Over $3500",
+        "url": "https://www.indmoney.com/blog/us-stocks/american-express-platinum-card-costs-895-perks-3500"
+       },
+       {
+        "title": "Citigroup enters credit card perk wars with $595 annual fee for Strata Elite",
+        "url": "https://finance.yahoo.com/news/citigroup-enters-credit-card-perk-wars-with-595-annual-fee-for-strata-elite-130039556.html"
        }
       ],
       "link_ids": [
@@ -98,11 +183,11 @@
    },
    {
     "tier": "low",
-    "summary": "Syz Group's list of unlikely 2027 scenarios includes a central bank cyberattack and a UBS move to Miami, alongside an opinion piece on credit-card interest rates.",
+    "summary": "A Swiss private bank's list of hypothetical 2027 market surprises and an opinion column defending high credit-card interest rates; neither reported a new market event.",
     "items": [
      {
-      "title": "Syz Group's 10 surprise scenarios for 2027",
-      "summary": "Syz Group's 2027 scenarios include a cyberattack on a central bank, a UBS move to Miami and weight-loss pills cutting packaged-food demand; the bank stressed they are not forecasts.",
+      "title": "Syz Group lists 10 hypothetical market surprises for 2027",
+      "summary": "The Swiss private bank's scenarios include an AI-enabled cyberattack on a central bank, rated medium probability, and a UBS headquarters move to Miami, rated low; they are thought experiments, not forecasts.",
       "tilt": "neutral",
       "tickers": [
        "UBS"
@@ -118,8 +203,8 @@
       ]
      },
      {
-      "title": "Opinion: The Benefit of High Credit-Card Interest",
-      "summary": "A Wall Street Journal opinion piece argues that the industry's effective deregulation in 1978 was a boon for middle-class consumers.",
+      "title": "Opinion: The benefit of high credit-card interest",
+      "summary": "A Wall Street Journal opinion piece argues that the industry's effective deregulation in 1978 helped middle-class consumers.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -168,20 +253,20 @@
  ],
  "verification": {
   "status": "verified",
-  "checked_at": "2026-12-26T13:52:47Z",
-  "corrections": 1,
+  "checked_at": "2026-12-28T20:53:12Z",
+  "corrections": 0,
   "removed": 0,
   "after_window": 0,
   "skipped": 0
  },
  "run": {
-  "cost_usd": 0.6525,
-  "web_searches": 9,
-  "web_fetches": 25,
+  "cost_usd": 0.4703,
+  "web_searches": 6,
+  "web_fetches": 24,
   "seconds": {
    "select": 0,
-   "write": 65,
-   "verify": 50
+   "write": 70,
+   "verify": 23
   }
  }
 }
