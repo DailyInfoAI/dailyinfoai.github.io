@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-23",
+ "generated_at": "2026-12-28T20:42:31Z",
+ "window_start": "2026-12-22T13:45:00Z",
+ "window_end": "2026-12-23T13:45:00Z",
+ "model": "claude-opus-5-6",
+ "overall_level": 2,
+ "overall_tilt": "mixed",
+ "items": {
+  "critical": 0,
+  "high": 5,
+  "medium": 18,
+  "low": 62
+ },
+ "article_count": 97,
+ "story_count": 85,
+ "flat_band_pct": 0.3,
+ "session": {
+  "date": "2026-12-23",
+  "market_closed": false
+ },
+ "flags": {
+  "scored": false,
+  "not_scored_reason": "written_after_open",
+  "in_track_record": false,
+  "not_in_record_reason": "written_after_open"
+ },
+ "indexes": [
+  {
+   "index": "sp500",
+   "name": "S&P 500",
+   "symbol": "^GSPC",
+   "forecast": {
+    "tilt": "mixed",
+    "level": 2,
+    "reason": "Hotter annual PCE inflation and chip-bill uncertainty weigh on its large technology companies, while lower early oil prices, firm consumer spending and Tuesday's gains in most sectors offset part of that."
+   },
+   "inputs": {
+    "typical_move_pct": 0.59,
+    "sessions_used": 60,
+    "default_used": false,
+    "band_edges_pct": [
+     0.29,
+     0.89,
+     1.47,
+     2.36
+    ]
+   },
+   "actual": {
+    "prev_close": 7318.07,
+    "open": 7316.93,
+    "high": 7380.31,
+    "low": 7301.82,
+    "close": 7378.44,
+    "volume": 4013590000,
+    "change_pct": 0.8249442817573449,
+    "change_pct_graded": 0.82,
+    "multiple_of_typical": 1.3898305084745763,
+    "level": 2
+   },
+   "verdicts": {
+    "direction": "none",
+    "size": "none",
+    "size_error_levels": null
+   }
+  },
+  {
+   "index": "nasdaq",
+   "name": "Nasdaq Composite",
+   "symbol": "^IXIC",
+   "forecast": {
+    "tilt": "negative",
+    "level": 2,
+    "reason": "Its heavy chip and software exposure leaves it most open to the China export bill, Nvidia's downgrade and higher rate expectations, though Trump's doubts and SpaceX's reported order cushion."
+   },
+   "inputs": {
+    "typical_move_pct": 1.09,
+    "sessions_used": 60,
+    "default_used": false,
+    "band_edges_pct": [
+     0.55,
+     1.64,
+     2.73,
+     4.36
+    ]
+   },
+   "actual": {
+    "prev_close": 24745.98,
+    "open": 24721.83,
+    "high": 25039.29,
+    "low": 24659.3,
+    "close": 25028.96,
+    "volume": 7235620000,
+    "change_pct": 1.1435392738537775,
+    "change_pct_graded": 1.14,
+    "multiple_of_typical": 1.0458715596330272,
+    "level": 2
+   },
+   "verdicts": {
+    "direction": "none",
+    "size": "none",
+    "size_error_levels": null
+   }
+  },
+  {
+   "index": "dow",
+   "name": "Dow Jones Industrial Average",
+   "symbol": "^DJI",
+   "forecast": {
+    "tilt": "mixed",
+    "level": 2,
+    "reason": "Its tilt to financials, health care and industrials limits chip damage, and its futures led before the data, but hotter inflation raises rate pressure on economically sensitive members."
+   },
+   "inputs": {
+    "typical_move_pct": 0.49,
+    "sessions_used": 60,
+    "default_used": false,
+    "band_edges_pct": [
+     0.24,
+     0.73,
+     1.23,
+     1.96
+    ]
+   },
+   "actual": {
+    "prev_close": 49781.23,
+    "open": 49840.13,
+    "high": 50118.84,
+    "low": 49794.08,
+    "close": 50106.46,
+    "volume": 436790000,
+    "change_pct": 0.6533185298956967,
+    "change_pct_graded": 0.65,
+    "multiple_of_typical": 1.326530612244898,
+    "level": 2
+   },
+   "verdicts": {
+    "direction": "none",
+    "size": "none",
+    "size_error_levels": null
+   }
+  },
+  {
+   "index": "russell2000",
+   "name": "Russell 2000",
+   "symbol": "^RUT",
+   "forecast": {
+    "tilt": "negative",
+    "level": 2,
+    "reason": "Small companies and regional banks are sensitive to borrowing costs, so 3.8% PCE inflation, a likely January hike and 10-year yields near 5% weigh more than chip news."
+   },
+   "inputs": {
+    "typical_move_pct": 0.69,
+    "sessions_used": 60,
+    "default_used": false,
+    "band_edges_pct": [
+     0.34,
+     1.03,
+     1.72,
+     2.76
+    ]
+   },
+   "actual": {
+    "prev_close": 2676.87,
+    "open": 2679.34,
+    "high": 2689.76,
+    "low": 2669.77,
+    "close": 2688.78,
+    "volume": 4013590000,
+    "change_pct": 0.444922614844967,
+    "change_pct_graded": 0.44,
+    "multiple_of_typical": 0.6376811594202899,
+    "level": 2
+   },
+   "verdicts": {
+    "direction": "none",
+    "size": "none",
+    "size_error_levels": null
+   }
+  }
+ ]
+}

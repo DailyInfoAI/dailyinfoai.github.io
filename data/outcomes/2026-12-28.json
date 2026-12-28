@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T20:57:39Z",
+ "window_start": "2026-12-27T13:45:00Z",
+ "window_end": "2026-12-28T13:45:00Z",
+ "model": "claude-opus-5-6",
+ "overall_level": 2,
+ "overall_tilt": "negative",
+ "items": {
+  "critical": 0,
+  "high": 3,
+  "medium": 8,
+  "low": 29
+ },
+ "article_count": 47,
+ "story_count": 40,
+ "flat_band_pct": 0.3,
+ "session": {
+  "date": null,
+  "market_closed": null
+ },
+ "flags": {
+  "scored": null,
+  "not_scored_reason": null,
+  "in_track_record": null,
+  "not_in_record_reason": null
+ },
+ "indexes": [
+  {
+   "index": "sp500",
+   "name": "S&P 500",
+   "symbol": "^GSPC",
+   "forecast": {
+    "tilt": "negative",
+    "level": 2,
+    "reason": "Futures were down about 0.6% pre-market as Nvidia, Micron and AMD fell on the chip bill and the Cuba strike hit airlines and cruise lines, all sectors this broad index holds."
+   },
+   "inputs": {
+    "typical_move_pct": 0.62,
+    "sessions_used": 60,
+    "default_used": false,
+    "band_edges_pct": [
+     0.31,
+     0.93,
+     1.55,
+     2.48
+    ]
+   },
+   "actual": {
+    "prev_close": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "close": null,
+    "volume": null,
+    "change_pct": null,
+    "change_pct_graded": null,
+    "multiple_of_typical": null,
+    "level": null
+   },
+   "verdicts": {
+    "direction": null,
+    "size": null,
+    "size_error_levels": null
+   }
+  },
+  {
+   "index": "nasdaq",
+   "name": "Nasdaq Composite",
+   "symbol": "^IXIC",
+   "forecast": {
+    "tilt": "negative",
+    "level": 2,
+    "reason": "The chip-export bill hits this technology-heavy index most directly: Nvidia and AMD fell about 2.4% and Micron 3.3% pre-market, with Nasdaq 100 futures down about 1.0%."
+   },
+   "inputs": {
+    "typical_move_pct": 1.09,
+    "sessions_used": 60,
+    "default_used": false,
+    "band_edges_pct": [
+     0.55,
+     1.64,
+     2.73,
+     4.36
+    ]
+   },
+   "actual": {
+    "prev_close": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "close": null,
+    "volume": null,
+    "change_pct": null,
+    "change_pct_graded": null,
+    "multiple_of_typical": null,
+    "level": null
+   },
+   "verdicts": {
+    "direction": null,
+    "size": null,
+    "size_error_levels": null
+   }
+  },
+  {
+   "index": "dow",
+   "name": "Dow Jones Industrial Average",
+   "symbol": "^DJI",
+   "forecast": {
+    "tilt": "negative",
+    "level": 2,
+    "reason": "Dow futures fell a smaller 0.4% pre-market because the index leans on financials, health care and industrials, though Nvidia's drop and Cuba-related caution still weighed."
+   },
+   "inputs": {
+    "typical_move_pct": 0.49,
+    "sessions_used": 60,
+    "default_used": false,
+    "band_edges_pct": [
+     0.24,
+     0.73,
+     1.23,
+     1.96
+    ]
+   },
+   "actual": {
+    "prev_close": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "close": null,
+    "volume": null,
+    "change_pct": null,
+    "change_pct_graded": null,
+    "multiple_of_typical": null,
+    "level": null
+   },
+   "verdicts": {
+    "direction": null,
+    "size": null,
+    "size_error_levels": null
+   }
+  },
+  {
+   "index": "russell2000",
+   "name": "Russell 2000",
+   "symbol": "^RUT",
+   "forecast": {
+    "tilt": "mixed",
+    "level": 2,
+    "reason": "Small companies have less exposure to the chip bill and benefit from slightly lower yields, but a 10-year yield near 5% and caution after the Cuba strike work against them."
+   },
+   "inputs": {
+    "typical_move_pct": 0.69,
+    "sessions_used": 60,
+    "default_used": false,
+    "band_edges_pct": [
+     0.34,
+     1.03,
+     1.72,
+     2.76
+    ]
+   },
+   "actual": {
+    "prev_close": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "close": null,
+    "volume": null,
+    "change_pct": null,
+    "change_pct_graded": null,
+    "multiple_of_typical": null,
+    "level": null
+   },
+   "verdicts": {
+    "direction": null,
+    "size": null,
+    "size_error_levels": null
+   }
+  }
+ ]
+}
