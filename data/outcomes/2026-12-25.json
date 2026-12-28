@@ -1,11 +1,11 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "date": "2026-12-25",
  "generated_at": "2026-12-28T20:50:54Z",
  "window_start": "2026-12-24T13:45:00Z",
  "window_end": "2026-12-25T13:45:00Z",
  "model": "claude-opus-5-6",
- "overall_level": 2,
+ "news_impact_level": 3,
  "overall_tilt": "mixed",
  "items": {
   "critical": 0,
@@ -33,7 +33,7 @@
    "symbol": "^GSPC",
    "forecast": {
     "tilt": "mixed",
-    "level": 1,
+    "expected_move_level": 1,
     "reason": "For Monday's session, truce relief was already priced in Thursday, while the pending chip-export bill weighs on semiconductors and offsets support for banks and other sectors in this broad index."
    },
    "inputs": {
@@ -57,7 +57,7 @@
     "change_pct": null,
     "change_pct_graded": null,
     "multiple_of_typical": null,
-    "level": null
+    "actual_move_level": null
    },
    "verdicts": {
     "direction": null,
@@ -71,7 +71,7 @@
    "symbol": "^IXIC",
    "forecast": {
     "tilt": "mixed",
-    "level": 2,
+    "expected_move_level": 2,
     "reason": "Chipmakers such as Marvell, AMD and Micron fell Thursday, and Trump said he would sign AI chip export curbs; gains in Microsoft, Alphabet and cybersecurity names pull the other way."
    },
    "inputs": {
@@ -95,7 +95,7 @@
     "change_pct": null,
     "change_pct_graded": null,
     "multiple_of_typical": null,
-    "level": null
+    "actual_move_level": null
    },
    "verdicts": {
     "direction": null,
@@ -109,7 +109,7 @@
    "symbol": "^DJI",
    "forecast": {
     "tilt": "positive",
-    "level": 1,
+    "expected_move_level": 1,
     "reason": "The truce extension and cheaper diesel help its industrial and financial members, and it has less chip exposure, but Thursday's 0.86% gain already reflected much of that."
    },
    "inputs": {
@@ -133,7 +133,7 @@
     "change_pct": null,
     "change_pct_graded": null,
     "multiple_of_typical": null,
-    "level": null
+    "actual_move_level": null
    },
    "verdicts": {
     "direction": null,
@@ -147,7 +147,7 @@
    "symbol": "^RUT",
    "forecast": {
     "tilt": "mixed",
-    "level": 2,
+    "expected_move_level": 2,
     "reason": "Small companies are sensitive to borrowing costs, so a 10-year yield above 5% and 7.21% mortgages weigh against the lift from cheaper fuel and the trade truce."
    },
    "inputs": {
@@ -171,7 +171,7 @@
     "change_pct": null,
     "change_pct_graded": null,
     "multiple_of_typical": null,
-    "level": null
+    "actual_move_level": null
    },
    "verdicts": {
     "direction": null,

@@ -1,11 +1,11 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "date": "2026-12-22",
  "generated_at": "2026-12-28T20:36:37Z",
  "window_start": "2026-12-21T16:00:00Z",
  "window_end": "2026-12-22T16:00:00Z",
  "model": "claude-opus-5-6",
- "overall_level": 2,
+ "news_impact_level": 3,
  "overall_tilt": "negative",
  "items": {
   "critical": 0,
@@ -33,7 +33,7 @@
    "symbol": "^GSPC",
    "forecast": {
     "tilt": "negative",
-    "level": 2,
+    "expected_move_level": 2,
     "reason": "Nvidia, AMD and Broadcom fell on the chip-export bill and the index opened about 0.5% lower, but energy strength and steadier non-chip megacaps limited the damage."
    },
    "inputs": {
@@ -57,7 +57,7 @@
     "change_pct": -0.42304154488403967,
     "change_pct_graded": -0.42,
     "multiple_of_typical": 0.7,
-    "level": 2
+    "actual_move_level": 2
    },
    "verdicts": {
     "direction": "none",
@@ -71,7 +71,7 @@
    "symbol": "^IXIC",
    "forecast": {
     "tilt": "negative",
-    "level": 2,
+    "expected_move_level": 2,
     "reason": "Chip designers and toolmakers such as Nvidia, Lam Research and Applied Materials are heavily represented here, and the index opened about 1.1% lower on the export curbs."
    },
    "inputs": {
@@ -95,7 +95,7 @@
     "change_pct": -1.0844504278642586,
     "change_pct_graded": -1.08,
     "multiple_of_typical": 1.0,
-    "level": 2
+    "actual_move_level": 2
    },
    "verdicts": {
     "direction": "none",
@@ -109,7 +109,7 @@
    "symbol": "^DJI",
    "forecast": {
     "tilt": "mixed",
-    "level": 1,
+    "expected_move_level": 1,
     "reason": "Nvidia weighed, but the price-weighted index leans on financials, health care and industrials with little exposure to the chip bill, and it opened about 0.2% higher."
    },
    "inputs": {
@@ -133,7 +133,7 @@
     "change_pct": -0.03734952508873679,
     "change_pct_graded": -0.04,
     "multiple_of_typical": 0.0816326530612245,
-    "level": 1
+    "actual_move_level": 1
    },
    "verdicts": {
     "direction": "none",
@@ -147,7 +147,7 @@
    "symbol": "^RUT",
    "forecast": {
     "tilt": "negative",
-    "level": 2,
+    "expected_move_level": 2,
     "reason": "Small, domestic and rate-sensitive companies faced a 10-year yield above 5%, higher oil and a sharp drop in consumer confidence; Russell futures were down 0.4% pre-market."
    },
    "inputs": {
@@ -171,7 +171,7 @@
     "change_pct": -0.697046363413778,
     "change_pct_graded": -0.7,
     "multiple_of_typical": 1.0144927536231885,
-    "level": 2
+    "actual_move_level": 2
    },
    "verdicts": {
     "direction": "none",

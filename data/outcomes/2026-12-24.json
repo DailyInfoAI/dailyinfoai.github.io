@@ -1,11 +1,11 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "date": "2026-12-24",
  "generated_at": "2026-12-28T20:47:34Z",
  "window_start": "2026-12-23T13:45:00Z",
  "window_end": "2026-12-24T13:45:00Z",
  "model": "claude-opus-5-6",
- "overall_level": 2,
+ "news_impact_level": 3,
  "overall_tilt": "positive",
  "items": {
   "critical": 0,
@@ -33,7 +33,7 @@
    "symbol": "^GSPC",
    "forecast": {
     "tilt": "positive",
-    "level": 1,
+    "expected_move_level": 1,
     "reason": "The truce extension and Wednesday's chip rebound support its large technology members, but futures were up only about 0.3% pre-market, with no data due and a 1 p.m. close."
    },
    "inputs": {
@@ -57,7 +57,7 @@
     "change_pct": 0.7113969890654381,
     "change_pct_graded": 0.71,
     "multiple_of_typical": 1.1833333333333333,
-    "level": 2
+    "actual_move_level": 2
    },
    "verdicts": {
     "direction": "none",
@@ -71,7 +71,7 @@
    "symbol": "^IXIC",
    "forecast": {
     "tilt": "positive",
-    "level": 1,
+    "expected_move_level": 1,
     "reason": "Microsoft, Tesla and Alphabet rose pre-market after the truce, but Nvidia slipped 0.2% and the chip export bill is unresolved, pointing to a small move for this technology-heavy index."
    },
    "inputs": {
@@ -95,7 +95,7 @@
     "change_pct": 0.6320278589282191,
     "change_pct_graded": 0.63,
     "multiple_of_typical": 0.5779816513761468,
-    "level": 2
+    "actual_move_level": 2
    },
    "verdicts": {
     "direction": "none",
@@ -109,7 +109,7 @@
    "symbol": "^DJI",
    "forecast": {
     "tilt": "positive",
-    "level": 2,
+    "expected_move_level": 2,
     "reason": "Dow futures were up about 0.3% pre-market, already above its low quiet threshold, as the truce eased tariff risk for its multinational industrial and technology companies."
    },
    "inputs": {
@@ -133,7 +133,7 @@
     "change_pct": 0.8635413477623421,
     "change_pct_graded": 0.86,
     "multiple_of_typical": 1.7551020408163265,
-    "level": 3
+    "actual_move_level": 3
    },
    "verdicts": {
     "direction": "none",
@@ -147,7 +147,7 @@
    "symbol": "^RUT",
    "forecast": {
     "tilt": "mixed",
-    "level": 1,
+    "expected_move_level": 1,
     "reason": "Small companies gain less from the China truce and are more exposed to borrowing costs, with the 10-year yield near 5.03%, a likely January hike and weak housing."
    },
    "inputs": {
@@ -171,7 +171,7 @@
     "change_pct": 0.46935785002863994,
     "change_pct_graded": 0.47,
     "multiple_of_typical": 0.6811594202898551,
-    "level": 2
+    "actual_move_level": 2
    },
    "verdicts": {
     "direction": "none",

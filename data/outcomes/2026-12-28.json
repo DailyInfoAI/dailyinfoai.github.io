@@ -1,20 +1,20 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "date": "2026-12-28",
- "generated_at": "2026-12-28T20:57:39Z",
+ "generated_at": "2026-12-28T21:16:41Z",
  "window_start": "2026-12-27T13:45:00Z",
  "window_end": "2026-12-28T13:45:00Z",
  "model": "claude-opus-5-6",
- "overall_level": 2,
+ "news_impact_level": 3,
  "overall_tilt": "negative",
  "items": {
   "critical": 0,
   "high": 3,
   "medium": 8,
-  "low": 29
+  "low": 30
  },
  "article_count": 47,
- "story_count": 40,
+ "story_count": 41,
  "flat_band_pct": 0.3,
  "session": {
   "date": null,
@@ -33,8 +33,8 @@
    "symbol": "^GSPC",
    "forecast": {
     "tilt": "negative",
-    "level": 2,
-    "reason": "Futures were down about 0.6% pre-market as Nvidia, Micron and AMD fell on the chip bill and the Cuba strike hit airlines and cruise lines, all sectors this broad index holds."
+    "expected_move_level": 2,
+    "reason": "Pre-market losses in Nvidia, Micron and Broadcom, plus the Cuba strike, weighed on an index led by large technology companies; futures were down about 0.45% early Monday."
    },
    "inputs": {
     "typical_move_pct": 0.62,
@@ -57,7 +57,7 @@
     "change_pct": null,
     "change_pct_graded": null,
     "multiple_of_typical": null,
-    "level": null
+    "actual_move_level": null
    },
    "verdicts": {
     "direction": null,
@@ -71,8 +71,8 @@
    "symbol": "^IXIC",
    "forecast": {
     "tilt": "negative",
-    "level": 2,
-    "reason": "The chip-export bill hits this technology-heavy index most directly: Nvidia and AMD fell about 2.4% and Micron 3.3% pre-market, with Nasdaq 100 futures down about 1.0%."
+    "expected_move_level": 2,
+    "reason": "The chip-export bill hits this semiconductor-heavy index most directly; Nasdaq-100 futures were down about 0.9% early Monday, with Arm, Marvell, Micron and Nvidia falling pre-market."
    },
    "inputs": {
     "typical_move_pct": 1.09,
@@ -95,7 +95,7 @@
     "change_pct": null,
     "change_pct_graded": null,
     "multiple_of_typical": null,
-    "level": null
+    "actual_move_level": null
    },
    "verdicts": {
     "direction": null,
@@ -109,8 +109,8 @@
    "symbol": "^DJI",
    "forecast": {
     "tilt": "negative",
-    "level": 2,
-    "reason": "Dow futures fell a smaller 0.4% pre-market because the index leans on financials, health care and industrials, though Nvidia's drop and Cuba-related caution still weighed."
+    "expected_move_level": 2,
+    "reason": "More weight in financials, health care and industrials softens the chip selloff, but Nvidia is a member and Dow futures were still down about 0.28% early Monday."
    },
    "inputs": {
     "typical_move_pct": 0.49,
@@ -133,7 +133,7 @@
     "change_pct": null,
     "change_pct_graded": null,
     "multiple_of_typical": null,
-    "level": null
+    "actual_move_level": null
    },
    "verdicts": {
     "direction": null,
@@ -147,8 +147,8 @@
    "symbol": "^RUT",
    "forecast": {
     "tilt": "mixed",
-    "level": 2,
-    "reason": "Small companies have less exposure to the chip bill and benefit from slightly lower yields, but a 10-year yield near 5% and caution after the Cuba strike work against them."
+    "expected_move_level": 2,
+    "reason": "Small companies have little direct exposure to chip-export limits and benefit if yields ease, but risk aversion after the Cuba strike and expected Fed hikes weigh on them."
    },
    "inputs": {
     "typical_move_pct": 0.69,
@@ -171,7 +171,7 @@
     "change_pct": null,
     "change_pct_graded": null,
     "multiple_of_typical": null,
-    "level": null
+    "actual_move_level": null
    },
    "verdicts": {
     "direction": null,

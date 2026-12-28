@@ -164,12 +164,14 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
 .chip.positive .arrow { color: var(--pos); }
 .chip.negative .arrow { color: var(--neg); }
 .chip.none { color: var(--muted); }
+/* Expected-move levels are deliberately plain: the level colours belong to the news impact badge. */
 .clv {
-  display: inline-block; min-width: 1.5em; padding: .12em .3em; border-radius: 4px; text-align: center;
-  font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.1; color: #fff; background: var(--lc);
+  display: inline-block; min-width: 1.5em; padding: .08em .3em; border-radius: 4px; text-align: center;
+  font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.1;
+  color: var(--text); background: var(--surface); border: 1px solid var(--muted);
 }
-.clv.l1, .bn.l1 { --lc: var(--l1); } .clv.l2, .bn.l2 { --lc: var(--l2); } .clv.l3, .bn.l3 { --lc: var(--l3); }
-.clv.l4, .bn.l4 { --lc: var(--l4); } .clv.l5, .bn.l5 { --lc: var(--l5); }
+.vgroup { display: inline-flex; align-items: center; gap: 8px; }
+.vlabel { font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
 .chip .to, .chip .alv { color: var(--muted); }
 .pfoot { display: block; margin-top: 6px; color: var(--muted); font-size: .8rem; }
 .inlinepanel { margin: 1em 0 1.2em; font-size: .85rem; line-height: 1.4; }
@@ -184,7 +186,7 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
 .bands li { border: 1px solid var(--line); border-radius: 4px; padding: 3px 3px 4px; text-align: center; color: var(--muted); min-width: 0; }
 .bands li.exp, .bands li.act { color: var(--text); border-color: var(--text); }
 .bands li.act { background: var(--chip); }
-.bands .bn { display: block; font-weight: 700; color: var(--lc); }
+.bands .bn { display: block; font-weight: 700; }
 .bands .bt { display: block; font-variant-numeric: tabular-nums; }
 .bands .bm { display: block; font-weight: 700; }
 

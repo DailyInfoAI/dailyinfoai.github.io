@@ -1,11 +1,11 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "date": "2026-12-26",
  "generated_at": "2026-12-28T20:52:49Z",
  "window_start": "2026-12-25T13:45:00Z",
  "window_end": "2026-12-26T13:45:00Z",
  "model": "claude-opus-5-6",
- "overall_level": 2,
+ "news_impact_level": 1,
  "overall_tilt": "mixed",
  "items": {
   "critical": 0,
@@ -18,13 +18,13 @@
  "flat_band_pct": 0.3,
  "session": {
   "date": null,
-  "market_closed": null
+  "market_closed": true
  },
  "flags": {
-  "scored": null,
-  "not_scored_reason": null,
-  "in_track_record": null,
-  "not_in_record_reason": null
+  "scored": false,
+  "not_scored_reason": "market_closed_on_report_day",
+  "in_track_record": false,
+  "not_in_record_reason": "market_closed_on_report_day"
  },
  "indexes": [
   {
@@ -33,7 +33,7 @@
    "symbol": "^GSPC",
    "forecast": {
     "tilt": "mixed",
-    "level": 2,
+    "expected_move_level": 2,
     "reason": "Forecast 2027 profit growth of 16.4% is supportive, but 6.9 points come from Nvidia and Micron; with no fresh catalyst, Monday's session points to an ordinary move."
    },
    "inputs": {
@@ -57,11 +57,11 @@
     "change_pct": null,
     "change_pct_graded": null,
     "multiple_of_typical": null,
-    "level": null
+    "actual_move_level": null
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
+    "direction": "none",
+    "size": "none",
     "size_error_levels": null
    }
   },
@@ -71,7 +71,7 @@
    "symbol": "^IXIC",
    "forecast": {
     "tilt": "mixed",
-    "level": 2,
+    "expected_move_level": 2,
     "reason": "Nvidia and Micron are both Nasdaq-listed, so this index is most exposed to the debate over how long chip profits can keep growing; the story contains no new company results."
    },
    "inputs": {
@@ -95,11 +95,11 @@
     "change_pct": null,
     "change_pct_graded": null,
     "multiple_of_typical": null,
-    "level": null
+    "actual_move_level": null
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
+    "direction": "none",
+    "size": "none",
     "size_error_levels": null
    }
   },
@@ -109,7 +109,7 @@
    "symbol": "^DJI",
    "forecast": {
     "tilt": "neutral",
-    "level": 2,
+    "expected_move_level": 2,
     "reason": "American Express is a Dow member facing higher premium-card costs, but that is a gradual competitive pressure rather than a new shock, leaving a routine move most likely."
    },
    "inputs": {
@@ -133,11 +133,11 @@
     "change_pct": null,
     "change_pct_graded": null,
     "multiple_of_typical": null,
-    "level": null
+    "actual_move_level": null
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
+    "direction": "none",
+    "size": "none",
     "size_error_levels": null
    }
   },
@@ -147,7 +147,7 @@
    "symbol": "^RUT",
    "forecast": {
     "tilt": "neutral",
-    "level": 2,
+    "expected_move_level": 2,
     "reason": "None of the four stories concerns small companies, regional banks or US rates directly, so the news gives no direction and only normal day-to-day movement is expected."
    },
    "inputs": {
@@ -171,11 +171,11 @@
     "change_pct": null,
     "change_pct_graded": null,
     "multiple_of_typical": null,
-    "level": null
+    "actual_move_level": null
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
+    "direction": "none",
+    "size": "none",
     "size_error_levels": null
    }
   }
