@@ -15,7 +15,7 @@ the index did, and how the forecast was graded.
 source of truth. Do not edit them; a re-render overwrites them, and the same inputs always give
 the same files.
 
-`schema_version` is 2. Field names are stable: a rename, a removal or a change of meaning
+`schema_version` is 3. Field names are stable: a rename, a removal or a change of meaning
 raises the version; new fields may be added without raising it.
 
 ## Conventions
@@ -34,10 +34,14 @@ raises the version; new fields may be added without raising it.
 
 ## How each value is computed
 
-- **Session.** The report date itself, once prices for all four indexes are stored for it. A
-  report for a day the market was closed (a weekend, or a weekday with no bar once a later
-  session is stored) has no outcome and is never graded on a later session: `market_closed` is
-  true, `session_date` and every actual value are null, and both verdicts are `none`.
+- **Session.** The report date itself, once prices for all four indexes are stored for it.
+- **Closed days.** Trading days are known in advance from a checked-in NYSE calendar (weekends
+  and holidays; an early-close day is an ordinary trading day). The report for a closed day makes
+  no index forecast and is never graded on a later session: `market_closed` is true, `holiday`
+  names the holiday if there is one, every forecast, input and actual value is null, and both
+  verdicts are `none`. This also applies to reports saved before this rule that did contain a
+  forecast for a closed day: it is not exported. The first trading day after closed days is
+  forecast from the last close, with the closed days' reports given to the writer as context.
 - **Change.** `change_pct = (close / prev_close - 1) * 100`, where `prev_close` is the close of
   the session before.
 - **Typical move.** The median absolute daily percent change over the 60 sessions before
@@ -85,7 +89,7 @@ grouped.
 | `window_end` | UTC time | End of the news window. | `window_end` |
 | `model` | text | The model that wrote the report; empty when there were no articles. | `model` |
 | `news_impact_level` | level 1-5 | News impact, the badge: how broad the day's news is, judged by the agent (1 Quiet, 2 Routine, 3 Notable, 4 Major, 5 Extreme). Not derived from the index levels. Empty when there were no articles. | `news_impact_level` |
-| `overall_tilt` | tilt | The day's tilt: the S&P 500 forecast tilt. | `overall_tilt` |
+| `overall_tilt` | tilt | The day's tilt: the S&P 500 forecast tilt. Empty when the market was closed that day. | `overall_tilt` |
 | `items_critical` | count | Report items in the Critical tier. | `items.critical` |
 | `items_high` | count | Report items in the High tier. | `items.high` |
 | `items_medium` | count | Report items in the Medium tier. | `items.medium` |
@@ -104,7 +108,8 @@ grouped.
 | `band_edge_3_pct` | percent | Lower edge of level 4. | `indexes[].inputs.band_edges_pct[2]` |
 | `band_edge_4_pct` | percent | Lower edge of level 5: moves at or above it are level 5. | `indexes[].inputs.band_edges_pct[3]` |
 | `session_date` | date | The trading session the outcome uses: the report date itself. Empty while pending and when the market was closed that day. | `session.date` |
-| `market_closed` | true/false | True when the market was closed on the report date (a weekend or a holiday): there is no outcome, and every actual value stays empty. Empty while that is not known yet. | `session.market_closed` |
+| `market_closed` | true/false | True when the market was closed on the report date (a weekend or a holiday): there is no forecast and no outcome, so every forecast, input and actual value is empty. Known in advance from the trading calendar, so never empty. | `session.market_closed` |
+| `holiday` | text | The holiday's name when the market was closed for one; empty on a weekend and on a trading day. | `session.holiday` |
 | `prev_close` | index points | Close of the session before session_date. | `indexes[].actual.prev_close` |
 | `open` | index points | Open on session_date. | `indexes[].actual.open` |
 | `high` | index points | High on session_date. | `indexes[].actual.high` |

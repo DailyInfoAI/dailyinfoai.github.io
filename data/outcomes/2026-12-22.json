@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "date": "2026-12-22",
  "generated_at": "2026-12-28T20:36:37Z",
  "window_start": "2026-12-21T16:00:00Z",
@@ -18,7 +18,8 @@
  "flat_band_pct": 0.3,
  "session": {
   "date": "2026-12-22",
-  "market_closed": false
+  "market_closed": false,
+  "holiday": null
  },
  "flags": {
   "scored": false,

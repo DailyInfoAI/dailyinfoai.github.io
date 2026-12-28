@@ -1,12 +1,12 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "date": "2026-12-27",
  "generated_at": "2026-12-28T20:54:38Z",
  "window_start": "2026-12-26T13:45:00Z",
  "window_end": "2026-12-27T13:45:00Z",
  "model": "claude-opus-5-6",
  "news_impact_level": 1,
- "overall_tilt": "mixed",
+ "overall_tilt": null,
  "items": {
   "critical": 0,
   "high": 0,
@@ -18,7 +18,8 @@
  "flat_band_pct": 0.3,
  "session": {
   "date": null,
-  "market_closed": true
+  "market_closed": true,
+  "holiday": null
  },
  "flags": {
   "scored": false,
@@ -32,19 +33,19 @@
    "name": "S&P 500",
    "symbol": "^GSPC",
    "forecast": {
-    "tilt": "mixed",
-    "expected_move_level": 2,
-    "reason": "Iran and Cuba tensions weigh on sentiment while analyst support for Amazon and Alphabet helps; the index holds both energy and large technology companies, so the effects partly offset."
+    "tilt": null,
+    "expected_move_level": null,
+    "reason": null
    },
    "inputs": {
-    "typical_move_pct": 0.62,
-    "sessions_used": 60,
-    "default_used": false,
+    "typical_move_pct": null,
+    "sessions_used": null,
+    "default_used": null,
     "band_edges_pct": [
-     0.31,
-     0.93,
-     1.55,
-     2.48
+     null,
+     null,
+     null,
+     null
     ]
    },
    "actual": {
@@ -70,19 +71,19 @@
    "name": "Nasdaq Composite",
    "symbol": "^IXIC",
    "forecast": {
-    "tilt": "neutral",
-    "expected_move_level": 1,
-    "reason": "The only technology story is commentary favoring Amazon and Alphabet, with no new company results or policy, and the index has few energy companies exposed to Iran headlines."
+    "tilt": null,
+    "expected_move_level": null,
+    "reason": null
    },
    "inputs": {
-    "typical_move_pct": 1.09,
-    "sessions_used": 60,
-    "default_used": false,
+    "typical_move_pct": null,
+    "sessions_used": null,
+    "default_used": null,
     "band_edges_pct": [
-     0.55,
-     1.64,
-     2.73,
-     4.36
+     null,
+     null,
+     null,
+     null
     ]
    },
    "actual": {
@@ -108,19 +109,19 @@
    "name": "Dow Jones Industrial Average",
    "symbol": "^DJI",
    "forecast": {
-    "tilt": "neutral",
-    "expected_move_level": 2,
-    "reason": "No weekend story directly involves a price-heavy financial, health care or industrial member, leaving Iran and Cuba headlines as a background risk for its large multinational companies."
+    "tilt": null,
+    "expected_move_level": null,
+    "reason": null
    },
    "inputs": {
-    "typical_move_pct": 0.49,
-    "sessions_used": 60,
-    "default_used": false,
+    "typical_move_pct": null,
+    "sessions_used": null,
+    "default_used": null,
     "band_edges_pct": [
-     0.24,
-     0.73,
-     1.23,
-     1.96
+     null,
+     null,
+     null,
+     null
     ]
    },
    "actual": {
@@ -146,19 +147,19 @@
    "name": "Russell 2000",
    "symbol": "^RUT",
    "forecast": {
-    "tilt": "neutral",
-    "expected_move_level": 2,
-    "reason": "Small companies are mostly domestic and rate-sensitive; no new rate or economic data arrived, though any oil rise tied to Iran would add to inflation and borrowing-cost worries."
+    "tilt": null,
+    "expected_move_level": null,
+    "reason": null
    },
    "inputs": {
-    "typical_move_pct": 0.69,
-    "sessions_used": 60,
-    "default_used": false,
+    "typical_move_pct": null,
+    "sessions_used": null,
+    "default_used": null,
     "band_edges_pct": [
-     0.34,
-     1.03,
-     1.72,
-     2.76
+     null,
+     null,
+     null,
+     null
     ]
    },
    "actual": {

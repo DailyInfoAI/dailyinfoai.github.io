@@ -170,6 +170,9 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
   font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.1;
   color: var(--text); background: var(--surface); border: 1px solid var(--muted);
 }
+.closedline { font-size: .9rem; color: var(--muted); }
+.closedline.compact { font-size: .72rem; }
+.days .closedline { grid-column: 3; }
 .vgroup { display: inline-flex; align-items: center; gap: 8px; }
 .vlabel { font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
 .chip .to, .chip .alv { color: var(--muted); }
@@ -291,7 +294,7 @@ table.rec td.diag { background: var(--chip); font-weight: 700; }
   body { font-size: 16px; }
   h1 { font-size: 1.6rem; }
   .days > li { grid-template-columns: auto auto 1fr; }
-  .days .rowchips { grid-column: 1 / -1; grid-row: 2; }
+  .days .rowchips, .days .closedline { grid-column: 1 / -1; grid-row: 2; }
   .days .hl { grid-row: 3; }
   .days .rowpanel { grid-row: 4; }
   .charts { grid-template-columns: 1fr; }

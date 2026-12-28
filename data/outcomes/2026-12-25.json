@@ -1,12 +1,12 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "date": "2026-12-25",
  "generated_at": "2026-12-28T20:50:54Z",
  "window_start": "2026-12-24T13:45:00Z",
  "window_end": "2026-12-25T13:45:00Z",
  "model": "claude-opus-5-6",
  "news_impact_level": 3,
- "overall_tilt": "mixed",
+ "overall_tilt": null,
  "items": {
   "critical": 0,
   "high": 3,
@@ -18,7 +18,8 @@
  "flat_band_pct": 0.3,
  "session": {
   "date": null,
-  "market_closed": true
+  "market_closed": true,
+  "holiday": "Christmas Day"
  },
  "flags": {
   "scored": false,
@@ -32,19 +33,19 @@
    "name": "S&P 500",
    "symbol": "^GSPC",
    "forecast": {
-    "tilt": "mixed",
-    "expected_move_level": 1,
-    "reason": "For Monday's session, truce relief was already priced in Thursday, while the pending chip-export bill weighs on semiconductors and offsets support for banks and other sectors in this broad index."
+    "tilt": null,
+    "expected_move_level": null,
+    "reason": null
    },
    "inputs": {
-    "typical_move_pct": 0.62,
-    "sessions_used": 60,
-    "default_used": false,
+    "typical_move_pct": null,
+    "sessions_used": null,
+    "default_used": null,
     "band_edges_pct": [
-     0.31,
-     0.93,
-     1.55,
-     2.48
+     null,
+     null,
+     null,
+     null
     ]
    },
    "actual": {
@@ -70,19 +71,19 @@
    "name": "Nasdaq Composite",
    "symbol": "^IXIC",
    "forecast": {
-    "tilt": "mixed",
-    "expected_move_level": 2,
-    "reason": "Chipmakers such as Marvell, AMD and Micron fell Thursday, and Trump said he would sign AI chip export curbs; gains in Microsoft, Alphabet and cybersecurity names pull the other way."
+    "tilt": null,
+    "expected_move_level": null,
+    "reason": null
    },
    "inputs": {
-    "typical_move_pct": 1.09,
-    "sessions_used": 60,
-    "default_used": false,
+    "typical_move_pct": null,
+    "sessions_used": null,
+    "default_used": null,
     "band_edges_pct": [
-     0.55,
-     1.64,
-     2.73,
-     4.36
+     null,
+     null,
+     null,
+     null
     ]
    },
    "actual": {
@@ -108,19 +109,19 @@
    "name": "Dow Jones Industrial Average",
    "symbol": "^DJI",
    "forecast": {
-    "tilt": "positive",
-    "expected_move_level": 1,
-    "reason": "The truce extension and cheaper diesel help its industrial and financial members, and it has less chip exposure, but Thursday's 0.86% gain already reflected much of that."
+    "tilt": null,
+    "expected_move_level": null,
+    "reason": null
    },
    "inputs": {
-    "typical_move_pct": 0.49,
-    "sessions_used": 60,
-    "default_used": false,
+    "typical_move_pct": null,
+    "sessions_used": null,
+    "default_used": null,
     "band_edges_pct": [
-     0.24,
-     0.73,
-     1.23,
-     1.96
+     null,
+     null,
+     null,
+     null
     ]
    },
    "actual": {
@@ -146,19 +147,19 @@
    "name": "Russell 2000",
    "symbol": "^RUT",
    "forecast": {
-    "tilt": "mixed",
-    "expected_move_level": 2,
-    "reason": "Small companies are sensitive to borrowing costs, so a 10-year yield above 5% and 7.21% mortgages weigh against the lift from cheaper fuel and the trade truce."
+    "tilt": null,
+    "expected_move_level": null,
+    "reason": null
    },
    "inputs": {
-    "typical_move_pct": 0.69,
-    "sessions_used": 60,
-    "default_used": false,
+    "typical_move_pct": null,
+    "sessions_used": null,
+    "default_used": null,
     "band_edges_pct": [
-     0.34,
-     1.03,
-     1.72,
-     2.76
+     null,
+     null,
+     null,
+     null
     ]
    },
    "actual": {
