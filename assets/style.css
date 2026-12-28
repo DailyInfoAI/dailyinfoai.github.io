@@ -206,6 +206,7 @@ table.rec td.diag { background: var(--chip); font-weight: 700; }
 .vd.matched { color: var(--pos); }
 .vd.missed { color: var(--neg); }
 .inote { font-size: .78rem; color: var(--muted); }
+.chiphelp { font-size: .78rem; color: var(--muted); margin: -.3em 0 .7em; }
 .idx.compact .chip { font-size: .72rem; padding: .4em .5em; }
 .idx.compact .inote { font-size: .72rem; }
 .panel.wide { left: 0; right: 0; top: 100%; width: auto; max-width: none; margin-top: 6px; padding: 12px 14px; }

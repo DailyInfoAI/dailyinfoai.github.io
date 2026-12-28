@@ -57,6 +57,8 @@ raises the version; new fields may be added without raising it.
   open of its session. One generated at or after the open could have seen the day's moves, so it
   gets actual values but no verdicts (`not_scored_reason` is `written_after_open`). A day with no
   articles has no forecast (`no_forecast`).
+- **Volume.** Stored as the source reports it, with one exception: `^RUT` (Russell 2000) is always null: Yahoo returns the S&P 500's volume for the Russell 2000, so none is stored. A warning is
+  logged at fetch time if any two other indexes ever report identical volume on a day.
 - **Track record.** A row counts (`in_track_record`) when the report is scored and the market
   was open on the report date. Weekend and holiday reports are left out because several of them
   are graded on the same later session.
@@ -103,7 +105,7 @@ grouped.
 | `high` | index points | High on session_date. | `indexes[].actual.high` |
 | `low` | index points | Low on session_date. | `indexes[].actual.low` |
 | `close` | index points | Close on session_date. | `indexes[].actual.close` |
-| `volume` | shares | Volume on session_date as the source reports it; empty when the source has none. | `indexes[].actual.volume` |
+| `volume` | shares | Volume on session_date as the source reports it; empty when the source has none or it is known to be wrong (see Volume). | `indexes[].actual.volume` |
 | `change_pct` | percent | (close / prev_close - 1) * 100, unrounded. | `indexes[].actual.change_pct` |
 | `change_pct_graded` | percent | change_pct rounded to two decimals: the value shown on the page and the one every band and verdict uses. | `indexes[].actual.change_pct_graded` |
 | `multiple_of_typical` | ratio | abs(change_pct_graded) / typical_move_pct, unrounded. | `indexes[].actual.multiple_of_typical` |
