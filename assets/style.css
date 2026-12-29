@@ -46,10 +46,22 @@ h2 {
 h3 { font-size: 1.15rem; line-height: 1.3; margin: 0 0 .3em; }
 p { margin: 0 0 .9em; }
 
+/* SHARED HEADER: .masthead, .wrap, .brand, .sitenav and .sitenav-tab are also used by the AI agent's
+   pages under ai/, which link this file read-only and copy the header markup from templates/base.html.j2.
+   Do not rename or restyle them without updating both agents. */
 .masthead { border-bottom: 1px solid var(--line); background: var(--surface); }
-.masthead .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; padding-top: 14px; padding-bottom: 14px; }
-.brand { font-size: 1.35rem; font-weight: 700; color: var(--text); }
-.tagline { color: var(--muted); font-size: .9rem; }
+.masthead .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; padding-top: 14px; }
+.brand { font-size: 1.35rem; font-weight: 700; color: var(--text); padding-bottom: 12px; }
+.sitenav { display: flex; gap: 4px; align-self: flex-end; }
+.sitenav-tab {
+  padding: 6px 12px 10px; font-size: .95rem; font-weight: 600; color: var(--muted);
+  border-bottom: 3px solid transparent;
+}
+.sitenav-tab:hover { color: var(--text); text-decoration: none; }
+.sitenav-tab[aria-current="page"] { color: var(--text); border-bottom-color: var(--accent); }
+/* END SHARED HEADER */
+
+.tagline { color: var(--muted); font-size: .9rem; margin-bottom: 1.2em; }
 
 main { padding-top: 24px; padding-bottom: 24px; }
 .kicker, .label {
