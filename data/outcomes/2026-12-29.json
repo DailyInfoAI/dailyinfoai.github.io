@@ -17,14 +17,14 @@
  "story_count": 49,
  "flat_band_pct": 0.3,
  "session": {
-  "date": null,
+  "date": "2026-12-29",
   "market_closed": false,
   "holiday": null
  },
  "flags": {
-  "scored": null,
+  "scored": true,
   "not_scored_reason": null,
-  "in_track_record": null,
+  "in_track_record": true,
   "not_in_record_reason": null
  },
  "indexes": [
@@ -49,21 +49,21 @@
     ]
    },
    "actual": {
-    "prev_close": null,
-    "open": null,
-    "high": null,
-    "low": null,
-    "close": null,
-    "volume": null,
-    "change_pct": null,
-    "change_pct_graded": null,
-    "multiple_of_typical": null,
-    "actual_move_level": null
+    "prev_close": 7418.97,
+    "open": 7406.85,
+    "high": 7418.03,
+    "low": 7376.74,
+    "close": 7393.4,
+    "volume": 1819619000,
+    "change_pct": -0.3446570076439226,
+    "change_pct_graded": -0.34,
+    "multiple_of_typical": 0.5483870967741936,
+    "actual_move_level": 2
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
-    "size_error_levels": null
+    "direction": "matched",
+    "size": "close",
+    "size_error_levels": -1
    }
   },
   {
@@ -87,21 +87,21 @@
     ]
    },
    "actual": {
-    "prev_close": null,
-    "open": null,
-    "high": null,
-    "low": null,
-    "close": null,
-    "volume": null,
-    "change_pct": null,
-    "change_pct_graded": null,
-    "multiple_of_typical": null,
-    "actual_move_level": null
+    "prev_close": 25090.63,
+    "open": 25056.54,
+    "high": 25114.65,
+    "low": 24882.17,
+    "close": 24936.33,
+    "volume": 6506530000,
+    "change_pct": -0.6149706085498807,
+    "change_pct_graded": -0.61,
+    "multiple_of_typical": 0.5596330275229358,
+    "actual_move_level": 2
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
-    "size_error_levels": null
+    "direction": "matched",
+    "size": "close",
+    "size_error_levels": -1
    }
   },
   {
@@ -125,21 +125,21 @@
     ]
    },
    "actual": {
-    "prev_close": null,
-    "open": null,
-    "high": null,
-    "low": null,
-    "close": null,
-    "volume": null,
-    "change_pct": null,
-    "change_pct_graded": null,
-    "multiple_of_typical": null,
-    "actual_move_level": null
+    "prev_close": 50481.92,
+    "open": 50456.11,
+    "high": 50584.99,
+    "low": 50344.04,
+    "close": 50455.94,
+    "volume": 320213082,
+    "change_pct": -0.05146396967468103,
+    "change_pct_graded": -0.05,
+    "multiple_of_typical": 0.10204081632653061,
+    "actual_move_level": 1
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
-    "size_error_levels": null
+    "direction": "none",
+    "size": "exact",
+    "size_error_levels": 0
    }
   },
   {
@@ -163,21 +163,21 @@
     ]
    },
    "actual": {
-    "prev_close": null,
-    "open": null,
-    "high": null,
-    "low": null,
-    "close": null,
+    "prev_close": 2692.19,
+    "open": 2690.02,
+    "high": 2697.44,
+    "low": 2678.43,
+    "close": 2686.33,
     "volume": null,
-    "change_pct": null,
-    "change_pct_graded": null,
-    "multiple_of_typical": null,
-    "actual_move_level": null
+    "change_pct": -0.2176666579996267,
+    "change_pct_graded": -0.22,
+    "multiple_of_typical": 0.31884057971014496,
+    "actual_move_level": 1
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
-    "size_error_levels": null
+    "direction": "flat",
+    "size": "close",
+    "size_error_levels": 1
    }
   }
  ]
