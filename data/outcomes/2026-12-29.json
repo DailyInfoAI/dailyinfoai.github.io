@@ -1,0 +1,184 @@
+{
+ "schema_version": 3,
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T13:53:56Z",
+ "window_start": "2026-12-28T13:45:00Z",
+ "window_end": "2026-12-29T13:45:00Z",
+ "model": "claude-opus-5-6",
+ "news_impact_level": 3,
+ "overall_tilt": "negative",
+ "items": {
+  "critical": 0,
+  "high": 4,
+  "medium": 9,
+  "low": 36
+ },
+ "article_count": 63,
+ "story_count": 49,
+ "flat_band_pct": 0.3,
+ "session": {
+  "date": null,
+  "market_closed": false,
+  "holiday": null
+ },
+ "flags": {
+  "scored": null,
+  "not_scored_reason": null,
+  "in_track_record": null,
+  "not_in_record_reason": null
+ },
+ "indexes": [
+  {
+   "index": "sp500",
+   "name": "S&P 500",
+   "symbol": "^GSPC",
+   "forecast": {
+    "tilt": "negative",
+    "expected_move_level": 1,
+    "reason": "Treasury yields above 5% and chip export curbs weigh on its large technology members, but futures were down only 0.06% at 8:00 a.m. ET in a thin holiday week."
+   },
+   "inputs": {
+    "typical_move_pct": 0.62,
+    "sessions_used": 60,
+    "default_used": false,
+    "band_edges_pct": [
+     0.31,
+     0.93,
+     1.55,
+     2.48
+    ]
+   },
+   "actual": {
+    "prev_close": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "close": null,
+    "volume": null,
+    "change_pct": null,
+    "change_pct_graded": null,
+    "multiple_of_typical": null,
+    "actual_move_level": null
+   },
+   "verdicts": {
+    "direction": null,
+    "size": null,
+    "size_error_levels": null
+   }
+  },
+  {
+   "index": "nasdaq",
+   "name": "Nasdaq Composite",
+   "symbol": "^IXIC",
+   "forecast": {
+    "tilt": "negative",
+    "expected_move_level": 1,
+    "reason": "Chipmakers such as AMD, Intel and Broadcom slipped pre-market on China curbs and higher yields, though Nasdaq 100 futures were down only 0.22% and chip stocks recovered on Monday."
+   },
+   "inputs": {
+    "typical_move_pct": 1.09,
+    "sessions_used": 60,
+    "default_used": false,
+    "band_edges_pct": [
+     0.55,
+     1.64,
+     2.73,
+     4.36
+    ]
+   },
+   "actual": {
+    "prev_close": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "close": null,
+    "volume": null,
+    "change_pct": null,
+    "change_pct_graded": null,
+    "multiple_of_typical": null,
+    "actual_move_level": null
+   },
+   "verdicts": {
+    "direction": null,
+    "size": null,
+    "size_error_levels": null
+   }
+  },
+  {
+   "index": "dow",
+   "name": "Dow Jones Industrial Average",
+   "symbol": "^DJI",
+   "forecast": {
+    "tilt": "mixed",
+    "expected_move_level": 1,
+    "reason": "Its financial, health care and industrial members have less exposure to chip curbs, and futures were nearly flat, though higher borrowing costs and oil near $90 are mild drags."
+   },
+   "inputs": {
+    "typical_move_pct": 0.49,
+    "sessions_used": 60,
+    "default_used": false,
+    "band_edges_pct": [
+     0.24,
+     0.73,
+     1.23,
+     1.96
+    ]
+   },
+   "actual": {
+    "prev_close": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "close": null,
+    "volume": null,
+    "change_pct": null,
+    "change_pct_graded": null,
+    "multiple_of_typical": null,
+    "actual_move_level": null
+   },
+   "verdicts": {
+    "direction": null,
+    "size": null,
+    "size_error_levels": null
+   }
+  },
+  {
+   "index": "russell2000",
+   "name": "Russell 2000",
+   "symbol": "^RUT",
+   "forecast": {
+    "tilt": "negative",
+    "expected_move_level": 2,
+    "reason": "Small companies and regional banks are the most sensitive to borrowing costs, so a 10-year yield above 5% and expected January Fed hike weigh more here."
+   },
+   "inputs": {
+    "typical_move_pct": 0.69,
+    "sessions_used": 60,
+    "default_used": false,
+    "band_edges_pct": [
+     0.34,
+     1.03,
+     1.72,
+     2.76
+    ]
+   },
+   "actual": {
+    "prev_close": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "close": null,
+    "volume": null,
+    "change_pct": null,
+    "change_pct_graded": null,
+    "multiple_of_typical": null,
+    "actual_move_level": null
+   },
+   "verdicts": {
+    "direction": null,
+    "size": null,
+    "size_error_levels": null
+   }
+  }
+ ]
+}
