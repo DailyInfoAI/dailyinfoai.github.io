@@ -5,3 +5,12 @@
 .sources .extra { white-space: normal; }
 /* A category heading inside an open tier sits a little lighter than in the collapsed Low tier. */
 .tier:not(.low) .group > summary { padding-top: 7px; padding-bottom: 7px; font-size: .9rem; }
+
+/* Verified source links (pages the fact check opened) sit on their own line under the sources. */
+.sources.verified { margin-top: 2px; }
+/* Top papers: its own block below the tiers; upvotes and "Also in" as small labels by the title. */
+.tiers.papers { margin-top: 18px; }
+.paper .pmeta { display: block; font-size: .8rem; opacity: .75; margin: 2px 0; }
+.paper .alsoin { margin-left: 8px; font-weight: 600; }
+.toppapers { font-size: .9rem; }
+.toppapers .label { font-weight: 600; margin-right: 6px; }
