@@ -1,0 +1,7 @@
+/* Styles used only by the AI pages (ai/). The shared look comes from ../assets/style.css, which
+   belongs to the Markets agent and is linked read-only. Keep this file to what that one lacks. */
+
+/* Source links: the site rule clips a long .extra link to one line; here they are short labels. */
+.sources .extra { white-space: normal; }
+/* A category heading inside an open tier sits a little lighter than in the collapsed Low tier. */
+.tier:not(.low) .group > summary { padding-top: 7px; padding-bottom: 7px; font-size: .9rem; }
