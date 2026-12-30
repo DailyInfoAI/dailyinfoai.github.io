@@ -1,5 +1,5 @@
 {
- "schema_version": 5,
+ "schema_version": 6,
  "date": "2026-12-27",
  "generated_at": "2026-12-30T20:53:43Z",
  "window_start": "2026-12-26T13:45:00Z",
@@ -78,7 +78,10 @@
     },
     "flat_band_pct": null,
     "futures_change_pct": null,
-    "futures_quote_time": null
+    "futures_quote_time": null,
+    "futures_symbol": null,
+    "futures_age_minutes": null,
+    "events_ahead": null
    },
    "scores": {
     "rps_size": null,
@@ -151,7 +154,10 @@
     },
     "flat_band_pct": null,
     "futures_change_pct": null,
-    "futures_quote_time": null
+    "futures_quote_time": null,
+    "futures_symbol": null,
+    "futures_age_minutes": null,
+    "events_ahead": null
    },
    "scores": {
     "rps_size": null,
@@ -224,7 +230,10 @@
     },
     "flat_band_pct": null,
     "futures_change_pct": null,
-    "futures_quote_time": null
+    "futures_quote_time": null,
+    "futures_symbol": null,
+    "futures_age_minutes": null,
+    "events_ahead": null
    },
    "scores": {
     "rps_size": null,
@@ -297,7 +306,10 @@
     },
     "flat_band_pct": null,
     "futures_change_pct": null,
-    "futures_quote_time": null
+    "futures_quote_time": null,
+    "futures_symbol": null,
+    "futures_age_minutes": null,
+    "events_ahead": null
    },
    "scores": {
     "rps_size": null,

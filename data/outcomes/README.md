@@ -15,7 +15,7 @@ the index did, and how the forecast was graded.
 source of truth. Do not edit them; a re-render overwrites them, and the same inputs always give
 the same files.
 
-`schema_version` is 5. Field names are stable: a rename, a removal or a change of meaning
+`schema_version` is 6. Field names are stable: a rename, a removal or a change of meaning
 raises the version; new fields may be added without raising it.
 
 ## Conventions
@@ -51,13 +51,14 @@ raises the version; new fields may be added without raising it.
   a level and a tilt but no probabilities.
 - **Base rates and futures.** The forecaster starts from the base rates of the index's sessions
   before the report day (`base_rate_band_*`, `base_rate_up`, `base_rate_down`, `base_rate_flat`,
-  counted with `forecast_flat_band_pct`) and is given the futures change from the prior
-  settlement with its quote time (`futures_change_pct`, `futures_quote_time`).
+  counted with `forecast_flat_band_pct`) and is given the freshest pre-market
+  reading, a future or an ETF, with its time and age (`futures_*`), and the day's scheduled events
+  (`events_ahead` counts those still to come).
 - **Scores.** For a scored day, `rps_size` is the ranked probability score of the band
   probabilities and `brier_direction` the Brier score of the direction probabilities, where the
   outcome is flat when `change_pct_graded` is inside `forecast_flat_band_pct`. Lower is better.
   Three baselines are scored the same way on the same day: the base rates as probabilities
-  (`baseline_base_rate_*`), and all probability on what the futures quote shows, its sign for
+  (`baseline_base_rate_*`), and all probability on what the pre-market reading shows, its sign for
   direction and its band for size (`baseline_futures_*`, empty without a quote). The base rates
   are whole percentages, so the baseline uses them divided by their sum.
 - **Change.** `change_pct = (close / prev_close - 1) * 100`, where `prev_close` is the close of
@@ -138,8 +139,11 @@ grouped.
 | `base_rate_down` | percent | The same for sessions that closed down. | `indexes[].inputs.base_rate_direction_pct.down` |
 | `base_rate_flat` | percent | The same for sessions inside the flat band. | `indexes[].inputs.base_rate_direction_pct.flat` |
 | `forecast_flat_band_pct` | percent | The flat band the direction base rates were counted with and the direction probabilities are scored against: the config value on the morning of the report. | `indexes[].inputs.flat_band_pct` |
-| `futures_change_pct` | percent | Change of the index future from its prior settlement, as given to the forecaster (S&P 500, Nasdaq-100, Dow and Russell 2000 futures). Empty when there was no quote. | `indexes[].inputs.futures_change_pct` |
-| `futures_quote_time` | UTC time | Time of that futures quote. | `indexes[].inputs.futures_quote_time` |
+| `futures_change_pct` | percent | The pre-market reading given to the forecaster: the change of the index future from its prior settlement or, since schema 6, of an ETF on the index from its last 4:00 p.m. close, whichever was fresher. Empty when there was none. | `indexes[].inputs.futures_change_pct` |
+| `futures_quote_time` | UTC time | Time of that reading. | `indexes[].inputs.futures_quote_time` |
+| `futures_symbol` | text | What the reading is of: ES=F, NQ=F, YM=F or RTY=F (futures), or SPY, QQQ, DIA or IWM (ETFs). | `indexes[].inputs.futures_symbol` |
+| `futures_age_minutes` | minutes | Age of the reading at the forecast cutoff. | `indexes[].inputs.futures_age_minutes` |
+| `events_ahead` | count | Scheduled events given to the forecaster that were still to come at the forecast cutoff. Empty when no list was collected. | `indexes[].inputs.events_ahead` |
 | `typical_move_pct` | percent | The index's typical move given to the agent: the median absolute daily change over the sessions before the report day, rounded to two decimals as the agent saw it. | `indexes[].inputs.typical_move_pct` |
 | `sessions_used` | count | Daily changes the typical move was computed from (60 normally). | `indexes[].inputs.sessions_used` |
 | `default_used` | true/false | True when too few sessions were stored and the default from config was used instead. | `indexes[].inputs.default_used` |

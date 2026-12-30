@@ -1,5 +1,5 @@
 {
- "schema_version": 5,
+ "schema_version": 6,
  "date": "2026-12-24",
  "generated_at": "2026-12-30T20:48:01Z",
  "window_start": "2026-12-23T13:45:00Z",
@@ -78,7 +78,10 @@
     },
     "flat_band_pct": 0.3,
     "futures_change_pct": 0.1781,
-    "futures_quote_time": "2026-12-24T05:00:00Z"
+    "futures_quote_time": "2026-12-24T05:00:00Z",
+    "futures_symbol": "ES=F",
+    "futures_age_minutes": 525,
+    "events_ahead": null
    },
    "scores": {
     "rps_size": null,
@@ -151,7 +154,10 @@
     },
     "flat_band_pct": 0.3,
     "futures_change_pct": 0.0338,
-    "futures_quote_time": "2026-12-24T05:00:00Z"
+    "futures_quote_time": "2026-12-24T05:00:00Z",
+    "futures_symbol": "NQ=F",
+    "futures_age_minutes": 525,
+    "events_ahead": null
    },
    "scores": {
     "rps_size": null,
@@ -224,7 +230,10 @@
     },
     "flat_band_pct": 0.3,
     "futures_change_pct": 0.3189,
-    "futures_quote_time": "2026-12-24T05:00:00Z"
+    "futures_quote_time": "2026-12-24T05:00:00Z",
+    "futures_symbol": "YM=F",
+    "futures_age_minutes": 525,
+    "events_ahead": null
    },
    "scores": {
     "rps_size": null,
@@ -297,7 +306,10 @@
     },
     "flat_band_pct": 0.3,
     "futures_change_pct": 0.1846,
-    "futures_quote_time": "2026-12-24T05:00:00Z"
+    "futures_quote_time": "2026-12-24T05:00:00Z",
+    "futures_symbol": "RTY=F",
+    "futures_age_minutes": 525,
+    "events_ahead": null
    },
    "scores": {
     "rps_size": null,

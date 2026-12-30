@@ -1,25 +1,25 @@
 {
- "schema_version": 5,
+ "schema_version": 6,
  "date": "2026-12-30",
- "generated_at": "2026-12-30T20:23:41Z",
+ "generated_at": "2026-12-30T21:58:40Z",
  "window_start": "2026-12-29T13:45:00Z",
  "window_end": "2026-12-30T13:45:00Z",
  "model": "claude-opus-5-6",
  "prompts": {
   "writer": "2026-12-30.c5c34a7a",
-  "forecaster": "2026-12-30.c56785aa",
+  "forecaster": "2026-12-30.48ffe8a6",
   "verifier": "2026-12-30.317d81ba"
  },
- "news_impact_level": 2,
+ "news_impact_level": 3,
  "overall_tilt": "neutral",
  "items": {
   "critical": 0,
-  "high": 0,
-  "medium": 16,
+  "high": 1,
+  "medium": 14,
   "low": 47
  },
  "article_count": 70,
- "story_count": 63,
+ "story_count": 62,
  "flat_band_pct": 0.3,
  "session": {
   "date": "2026-12-30",
@@ -40,18 +40,18 @@
    "forecast": {
     "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "Light year-end trading and mostly company-specific news favor a smaller move than the base rates; futures up 0.20% lean slightly positive, while the afternoon Fed minutes, with a January rate hike in question and the 10-year yield near 5.06%, keep a decline possible.",
+    "reason": "SPY up only 0.13% after 8:30, Tuesday's 0.3% move in light trading and a largely priced January hike trim the extreme bands; Fed minutes at 2 p.m. and Chicago PMI are unresolved, so a typical-size move stays most likely.",
     "band_probs": [
-     0.34,
+     0.27,
      0.46,
-     0.13,
-     0.05,
-     0.02
+     0.16,
+     0.07,
+     0.04
     ],
     "direction_probs": {
-     "up": 0.38,
-     "down": 0.29,
-     "flat": 0.33
+     "up": 0.41,
+     "down": 0.33,
+     "flat": 0.26
     }
    },
    "inputs": {
@@ -77,8 +77,11 @@
      "flat": 20
     },
     "flat_band_pct": 0.3,
-    "futures_change_pct": 0.1979,
-    "futures_quote_time": "2026-12-30T13:00:00Z"
+    "futures_change_pct": 0.1263,
+    "futures_quote_time": "2026-12-30T13:45:00Z",
+    "futures_symbol": "SPY",
+    "futures_age_minutes": 0,
+    "events_ahead": 7
    },
    "scores": {
     "rps_size": null,
@@ -113,18 +116,18 @@
    "forecast": {
     "tilt": "positive",
     "expected_move_level": 2,
-    "reason": "Nasdaq-100 futures up 0.56% point to a partial rebound in chip and large technology shares after Tuesday's slide, helped by SK Hynix's ASML order; thin holiday trading limits the size, and Fed minutes could lift yields that weigh on growth stocks.",
+    "reason": "QQQ up 0.47% pre-market points to a partial technology rebound after Micron and Alphabet fell, tilting direction up; Tuesday's light trading and small broad-market move trim the largest bands, though the 2 p.m. Fed minutes could still move rate-sensitive growth stocks.",
     "band_probs": [
-     0.4,
-     0.47,
-     0.09,
-     0.03,
-     0.01
+     0.32,
+     0.5,
+     0.11,
+     0.05,
+     0.02
     ],
     "direction_probs": {
-     "up": 0.49,
-     "down": 0.31,
-     "flat": 0.2
+     "up": 0.51,
+     "down": 0.34,
+     "flat": 0.15
     }
    },
    "inputs": {
@@ -150,8 +153,11 @@
      "flat": 12
     },
     "flat_band_pct": 0.3,
-    "futures_change_pct": 0.5639,
-    "futures_quote_time": "2026-12-30T13:00:00Z"
+    "futures_change_pct": 0.4743,
+    "futures_quote_time": "2026-12-30T13:44:00Z",
+    "futures_symbol": "QQQ",
+    "futures_age_minutes": 1,
+    "events_ahead": 7
    },
    "scores": {
     "rps_size": null,
@@ -186,18 +192,18 @@
    "forecast": {
     "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "Dow futures up only 0.14%, light holiday trading and little news on its financial, health care and industrial members raise the chance of a flat close; the Fed minutes are the main scheduled risk, through interest rates and bank shares.",
+    "reason": "DIA is flat at +0.01% and the day's main stories are about chips and technology, not the Dow's financials, health care and industrials, which favors smaller moves; Chicago PMI and the 2 p.m. Fed minutes keep some weight on larger ones.",
     "band_probs": [
-     0.35,
-     0.42,
-     0.14,
-     0.06,
-     0.03
+     0.3,
+     0.41,
+     0.16,
+     0.07,
+     0.06
     ],
     "direction_probs": {
-     "up": 0.33,
-     "down": 0.27,
-     "flat": 0.4
+     "up": 0.34,
+     "down": 0.34,
+     "flat": 0.32
     }
    },
    "inputs": {
@@ -223,8 +229,11 @@
      "flat": 28
     },
     "flat_band_pct": 0.3,
-    "futures_change_pct": 0.1378,
-    "futures_quote_time": "2026-12-30T13:00:00Z"
+    "futures_change_pct": 0.0139,
+    "futures_quote_time": "2026-12-30T13:39:00Z",
+    "futures_symbol": "DIA",
+    "futures_age_minutes": 6,
+    "events_ahead": 7
    },
    "scores": {
     "rps_size": null,
@@ -259,18 +268,18 @@
    "forecast": {
     "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "Futures up 0.25% give a slight upward lean and thin year-end trading trims the large bands, but small companies are sensitive to borrowing costs, so rising long-term yields and Fed minutes discussing a possible January hike keep downside risk higher here.",
+    "reason": "IWM up just 0.10% and light trading trim the extreme bands slightly, but small companies and regional banks are sensitive to rates, so the 2 p.m. Fed minutes, with the 10-year yield at 5.06%, keep the distribution close to base rates.",
     "band_probs": [
-     0.31,
-     0.45,
-     0.15,
-     0.06,
-     0.03
+     0.27,
+     0.43,
+     0.17,
+     0.08,
+     0.05
     ],
     "direction_probs": {
-     "up": 0.4,
-     "down": 0.34,
-     "flat": 0.26
+     "up": 0.41,
+     "down": 0.38,
+     "flat": 0.21
     }
    },
    "inputs": {
@@ -296,8 +305,11 @@
      "flat": 20
     },
     "flat_band_pct": 0.3,
-    "futures_change_pct": 0.2514,
-    "futures_quote_time": "2026-12-30T13:00:00Z"
+    "futures_change_pct": 0.105,
+    "futures_quote_time": "2026-12-30T13:44:00Z",
+    "futures_symbol": "IWM",
+    "futures_age_minutes": 1,
+    "events_ahead": 7
    },
    "scores": {
     "rps_size": null,
