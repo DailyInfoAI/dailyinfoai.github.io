@@ -1,17 +1,17 @@
 {
  "schema_version": 7,
  "date": "2026-12-30",
- "generated_at": "2026-12-30T22:23:19Z",
+ "generated_at": "2026-12-30T22:29:57Z",
  "window_start": "2026-12-29T13:45:00Z",
  "window_end": "2026-12-30T13:45:00Z",
  "model": "claude-opus-5-6",
  "prompts": {
   "writer": "2026-12-30.c5c34a7a",
-  "forecaster": "2026-12-30.a16366ce",
+  "forecaster": "2026-12-30.72dcc25c",
   "verifier": "2026-12-30.317d81ba"
  },
  "news_impact_level": 2,
- "overall_tilt": "positive",
+ "overall_tilt": "neutral",
  "items": {
   "critical": 0,
   "high": 0,
@@ -38,20 +38,20 @@
    "name": "S&P 500",
    "symbol": "^GSPC",
    "forecast": {
-    "tilt": "positive",
+    "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "SPY's +0.13% reading at 8:45 AM, Tuesday's 0.3% move in light trading and only stock-specific news trim the largest bands; Fed minutes at 2:00 PM are still pending, and Alphabet and Micron weakness keeps real downside in this technology-heavy index.",
+    "reason": "SPY up 0.13% at 8:45 a.m., after the 8:30 data slot, tilts slightly up and trims the extreme bands; the 2 p.m. Fed minutes, with a January hike in question, could still move this broad index, so the size shift stays small.",
     "band_probs": [
-     0.29,
+     0.24,
      0.45,
-     0.16,
-     0.07,
-     0.03
+     0.18,
+     0.08,
+     0.05
     ],
     "direction_probs": {
-     "up": 0.41,
-     "down": 0.31,
-     "flat": 0.28
+     "up": 0.42,
+     "down": 0.35,
+     "flat": 0.23
     }
    },
    "inputs": {
@@ -120,18 +120,18 @@
    "forecast": {
     "tilt": "positive",
     "expected_move_level": 2,
-    "reason": "QQQ's +0.47% reading at 8:44 AM tilts direction up, with SK Hynix's ASML order and Broadcom's Oracle financing touching its chip-heavy membership; that modest gap and the lack of market-wide news trim the largest bands, though Fed minutes are pending.",
+    "reason": "QQQ up 0.47% at 8:44 a.m. raises the odds of a gain in this technology-heavy index and, being well under a typical move, trims the extreme bands; the 2 p.m. Fed minutes on a possible January hike keep a reversal possible.",
     "band_probs": [
-     0.33,
-     0.48,
-     0.12,
-     0.05,
-     0.02
+     0.27,
+     0.51,
+     0.13,
+     0.06,
+     0.03
     ],
     "direction_probs": {
-     "up": 0.5,
-     "down": 0.32,
-     "flat": 0.18
+     "up": 0.52,
+     "down": 0.34,
+     "flat": 0.14
     }
    },
    "inputs": {
@@ -200,18 +200,18 @@
    "forecast": {
     "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "DIA's +0.01% reading gives no direction, and the report has no large story centered on financials, health care or industrials, which trims the largest bands; pending Fed minutes and rising yields still matter for its financial members.",
+    "reason": "DIA nearly unchanged at 8:39 a.m. gives no direction and slightly lowers the odds of an extreme day; the pending 2 p.m. Fed minutes matter for its financial and industrial members, so probabilities stay close to the base rates.",
     "band_probs": [
-     0.31,
+     0.28,
      0.4,
-     0.16,
+     0.17,
      0.08,
-     0.05
+     0.07
     ],
     "direction_probs": {
-     "up": 0.34,
-     "down": 0.32,
-     "flat": 0.34
+     "up": 0.35,
+     "down": 0.34,
+     "flat": 0.31
     }
    },
    "inputs": {
@@ -280,18 +280,18 @@
    "forecast": {
     "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "IWM's +0.10% reading and the absence of market-wide news trim the largest bands slightly; Fed minutes at 2:00 PM and rising Treasury yields matter for its regional banks and domestic small companies, so direction stays near base rates.",
+    "reason": "IWM up only 0.10% at 8:44 a.m. trims the extreme band slightly and gives little direction; the 2 p.m. Fed minutes on a possible January hike are still to come and matter for regional banks and domestic small companies.",
     "band_probs": [
-     0.28,
+     0.26,
      0.42,
-     0.17,
+     0.18,
      0.09,
-     0.04
+     0.05
     ],
     "direction_probs": {
-     "up": 0.41,
-     "down": 0.36,
-     "flat": 0.23
+     "up": 0.42,
+     "down": 0.37,
+     "flat": 0.21
     }
    },
    "inputs": {
