@@ -15,7 +15,7 @@ the index did, and how the forecast was graded.
 source of truth. Do not edit them; a re-render overwrites them, and the same inputs always give
 the same files.
 
-`schema_version` is 6. Field names are stable: a rename, a removal or a change of meaning
+`schema_version` is 7. Field names are stable: a rename, a removal or a change of meaning
 raises the version; new fields may be added without raising it.
 
 ## Conventions
@@ -144,6 +144,8 @@ grouped.
 | `futures_symbol` | text | What the reading is of: ES=F, NQ=F, YM=F or RTY=F (futures), or SPY, QQQ, DIA or IWM (ETFs). | `indexes[].inputs.futures_symbol` |
 | `futures_age_minutes` | minutes | Age of the reading at the forecast cutoff. | `indexes[].inputs.futures_age_minutes` |
 | `events_ahead` | count | Scheduled events given to the forecaster that were still to come at the forecast cutoff. Empty when no list was collected. | `indexes[].inputs.events_ahead` |
+| `major_events_ahead` | count | Those of them that are major: a Fed decision, Fed minutes, CPI, PCE, the jobs report or GDP. Empty when no list was collected. | `indexes[].inputs.major_events_ahead` |
+| `small_band_flag` | true/false | Review flag, set only when a major event was still pending: true when the forecast put more than the base rate on the smallest band (prob_band_1 above base_rate_band_1), false when it did not. Empty when no major event was pending, or without a forecast or base rate. | `indexes[].review.small_band_flag` |
 | `typical_move_pct` | percent | The index's typical move given to the agent: the median absolute daily change over the sessions before the report day, rounded to two decimals as the agent saw it. | `indexes[].inputs.typical_move_pct` |
 | `sessions_used` | count | Daily changes the typical move was computed from (60 normally). | `indexes[].inputs.sessions_used` |
 | `default_used` | true/false | True when too few sessions were stored and the default from config was used instead. | `indexes[].inputs.default_used` |

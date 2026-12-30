@@ -1,5 +1,5 @@
 {
- "schema_version": 6,
+ "schema_version": 7,
  "date": "2026-12-29",
  "generated_at": "2026-12-30T20:59:41Z",
  "window_start": "2026-12-28T13:45:00Z",
@@ -7,7 +7,7 @@
  "model": "claude-opus-5-6",
  "prompts": {
   "writer": "2026-12-30.c5c34a7a",
-  "forecaster": "2026-12-30.c56785aa",
+  "forecaster": "2026-12-30.bc7b3f06",
   "verifier": "2026-12-30.317d81ba"
  },
  "news_impact_level": 2,
@@ -40,18 +40,18 @@
    "forecast": {
     "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "Futures near unchanged at -0.05%, a quiet year-end week and a muted reaction to the Cuba strike and chip export curbs favor a smaller move than usual; 10-year yields above 5% and higher oil offset Monday's chip recovery, leaving direction balanced.",
+    "reason": "Futures at -0.05%, only minor data and a 7-year note auction pending, and Monday's 0.16% dip despite the Cuba strike and chip curbs favor smaller bands; oil, Iran and a 10-year yield above 5% keep some larger-move risk in this broad index.",
     "band_probs": [
-     0.37,
-     0.43,
-     0.13,
-     0.05,
-     0.02
+     0.32,
+     0.45,
+     0.14,
+     0.06,
+     0.03
     ],
     "direction_probs": {
-     "up": 0.32,
-     "down": 0.33,
-     "flat": 0.35
+     "up": 0.36,
+     "down": 0.36,
+     "flat": 0.28
     }
    },
    "inputs": {
@@ -81,7 +81,11 @@
     "futures_quote_time": "2026-12-29T13:00:00Z",
     "futures_symbol": "ES=F",
     "futures_age_minutes": 45,
-    "events_ahead": null
+    "events_ahead": 6,
+    "major_events_ahead": 0
+   },
+   "review": {
+    "small_band_flag": null
    },
    "scores": {
     "rps_size": null,
@@ -116,18 +120,18 @@
    "forecast": {
     "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "Nasdaq-100 futures at -0.21% and yields above 5% lean slightly lower for this technology-heavy index, but chip stocks already absorbed the Nvidia export curbs and closed higher Monday, and thin holiday-week trading points to a smaller move than the base rates.",
+    "reason": "Nasdaq-100 futures at -0.21% tilt this technology-heavy index slightly down; no major release is scheduled and chip stocks already recovered from the export-curb news Monday, which favors smaller bands, though chip policy and rising yields remain risks.",
     "band_probs": [
-     0.42,
-     0.43,
-     0.1,
-     0.035,
-     0.015
+     0.35,
+     0.48,
+     0.11,
+     0.04,
+     0.02
     ],
     "direction_probs": {
-     "up": 0.36,
-     "down": 0.41,
-     "flat": 0.23
+     "up": 0.38,
+     "down": 0.44,
+     "flat": 0.18
     }
    },
    "inputs": {
@@ -157,7 +161,11 @@
     "futures_quote_time": "2026-12-29T13:00:00Z",
     "futures_symbol": "NQ=F",
     "futures_age_minutes": 45,
-    "events_ahead": null
+    "events_ahead": 6,
+    "major_events_ahead": 0
+   },
+   "review": {
+    "small_band_flag": null
    },
    "scores": {
     "rps_size": null,
@@ -192,18 +200,18 @@
    "forecast": {
     "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "Dow futures at -0.06% give no direction, and the export curbs matter less to an index heavier in financials, health care and industrials; the quiet year-end week and lack of a broad market story shift weight toward small moves.",
+    "reason": "Dow futures at -0.06% give no direction, and a schedule of only minor housing and regional data plus a 7-year auction favors smaller bands; its financials and industrials remain exposed to higher yields and oil.",
     "band_probs": [
-     0.34,
-     0.42,
+     0.31,
+     0.43,
      0.15,
-     0.06,
-     0.03
+     0.07,
+     0.04
     ],
     "direction_probs": {
-     "up": 0.3,
-     "down": 0.31,
-     "flat": 0.39
+     "up": 0.33,
+     "down": 0.33,
+     "flat": 0.34
     }
    },
    "inputs": {
@@ -233,7 +241,11 @@
     "futures_quote_time": "2026-12-29T13:00:00Z",
     "futures_symbol": "YM=F",
     "futures_age_minutes": 45,
-    "events_ahead": null
+    "events_ahead": 6,
+    "major_events_ahead": 0
+   },
+   "review": {
+    "small_band_flag": null
    },
    "scores": {
     "rps_size": null,
@@ -268,18 +280,18 @@
    "forecast": {
     "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "Russell futures at -0.22%, 10-year yields above 5% and soft note auctions weigh on rate-sensitive small companies and regional banks, tilting direction slightly down, while quiet year-end trading trims the odds of a large move.",
+    "reason": "Russell futures at -0.22%, soft 2- and 5-year auctions and a 10-year yield above 5% tilt rate-sensitive small companies down before the 7-year auction; the absence of major data modestly favors smaller bands.",
     "band_probs": [
-     0.31,
+     0.29,
      0.45,
-     0.16,
-     0.055,
-     0.025
+     0.17,
+     0.05,
+     0.04
     ],
     "direction_probs": {
-     "up": 0.34,
-     "down": 0.41,
-     "flat": 0.25
+     "up": 0.36,
+     "down": 0.43,
+     "flat": 0.21
     }
    },
    "inputs": {
@@ -309,7 +321,11 @@
     "futures_quote_time": "2026-12-29T13:00:00Z",
     "futures_symbol": "RTY=F",
     "futures_age_minutes": 45,
-    "events_ahead": null
+    "events_ahead": 6,
+    "major_events_ahead": 0
+   },
+   "review": {
+    "small_band_flag": null
    },
    "scores": {
     "rps_size": null,

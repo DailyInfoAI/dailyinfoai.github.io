@@ -169,7 +169,7 @@
  },
  "prompts": {
   "writer": "2026-12-30.c5c34a7a",
-  "forecaster": "2026-12-30.c56785aa",
+  "forecaster": "2026-12-30.bc7b3f06",
   "verifier": "2026-12-30.317d81ba"
  },
  "report": {
@@ -180,67 +180,67 @@
     "index": "sp500",
     "tilt": "negative",
     "level": 2,
-    "reason": "Futures down 0.54% on the AI chip export bill and the Cuba strike tilt the odds toward a decline through the index's large technology weight; the quiet holiday week and a possible intraday recovery hold down the chance of an extreme move.",
+    "reason": "Futures down 0.54% on the chip export bill and the Cuba strike tilt direction down and size toward the typical band; large technology companies carry the most weight, and only minor events, the Dallas Fed survey and Treasury auctions, remain, which trims the extreme band.",
     "band_probs": [
-     0.25,
-     0.47,
-     0.19,
-     0.07,
-     0.02
+     0.22,
+     0.46,
+     0.2,
+     0.08,
+     0.04
     ],
     "direction_probs": {
-     "up": 0.21,
+     "up": 0.2,
      "down": 0.61,
-     "flat": 0.18
+     "flat": 0.19
     }
    },
    {
     "index": "nasdaq",
     "tilt": "negative",
     "level": 2,
-    "reason": "Nasdaq-100 futures were down 0.91% as Nvidia, AMD, Micron and Intel fell about 3% to 4% on the chip export bill; this index is dominated by such companies, so a decline is likeliest, though thin holiday trading limits extreme moves.",
+    "reason": "Nasdaq-100 futures down 0.91% and a 2.5% pre-market drop in the semiconductor ETF, after Trump let the AI chip export bill become law, hit this chip-heavy index most directly; no major event is pending, so the extreme band is trimmed.",
     "band_probs": [
-     0.27,
-     0.52,
-     0.15,
-     0.05,
-     0.01
+     0.22,
+     0.51,
+     0.18,
+     0.06,
+     0.03
     ],
     "direction_probs": {
-     "up": 0.21,
+     "up": 0.22,
      "down": 0.67,
-     "flat": 0.12
+     "flat": 0.11
     }
    },
    {
     "index": "dow",
     "tilt": "negative",
     "level": 2,
-    "reason": "Dow futures were down a milder 0.35%, because the index leans on financials, health care and industrials more than chips; the Cuba strike adds caution, but a small or flat close is more likely here than elsewhere in a holiday week.",
+    "reason": "Dow futures down 0.35% point lower, but the index leans toward financials, health care and industrials, so the chip export bill weighs less; the small pre-market move and only minor scheduled releases shift some probability from the extreme band to smaller ones.",
     "band_probs": [
-     0.29,
-     0.44,
+     0.26,
+     0.42,
      0.18,
-     0.07,
-     0.02
+     0.08,
+     0.06
     ],
     "direction_probs": {
-     "up": 0.23,
-     "down": 0.49,
-     "flat": 0.28
+     "up": 0.22,
+     "down": 0.51,
+     "flat": 0.27
     }
    },
    {
     "index": "russell2000",
     "tilt": "negative",
     "level": 2,
-    "reason": "Russell 2000 futures were down 0.43% on general caution after the Cuba strike; small, mostly domestic companies have less direct exposure to the chip export bill, so the downward tilt is smaller than for the Nasdaq, and holiday trading trims extreme moves.",
+    "reason": "Russell futures down 0.43% on caution over the Cuba strike and chip rules tilt it lower, though its small domestic companies are less exposed to AI chip exports; the 2-year and 5-year note auctions matter for its rate-sensitive banks but are minor.",
     "band_probs": [
-     0.27,
-     0.46,
-     0.19,
-     0.06,
-     0.02
+     0.25,
+     0.44,
+     0.2,
+     0.07,
+     0.04
     ],
     "direction_probs": {
      "up": 0.28,
@@ -1286,8 +1286,12 @@
  "forecast": {
   "status": "ok",
   "error": null,
-  "generated_at": "2026-12-30T20:56:22Z",
+  "generated_at": "2026-12-30T22:09:20Z",
   "missing": [],
+  "small_band_review": null,
+  "mode": "frozen",
+  "web_searches": 0,
+  "web_fetches": 0,
   "inputs": {
    "date_label": "Monday, December 28, 2026",
    "session": {
@@ -1353,8 +1357,74 @@
       "items": []
      }
     ]
+   },
+   "schedule": {
+    "status": "ok",
+    "error": null,
+    "collected_at": "2026-12-30T21:50:31Z",
+    "collected_after": true,
+    "prompt_version": "2026-12-30.96f37846",
+    "events": [
+     {
+      "time_et": "08:30",
+      "kind": "economic_release",
+      "name": "Advance Economic Indicators (goods trade, retail and wholesale inventories), November 2026",
+      "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "major": false,
+      "resolved": true
+     },
+     {
+      "time_et": "10:30",
+      "kind": "economic_release",
+      "name": "Dallas Fed Texas Manufacturing Outlook Survey, December 2026",
+      "url": "https://www.dallasfed.org/research/surveys/tmos",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "11:30",
+      "kind": "treasury_auction",
+      "name": "2-year note auction",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=7",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "11:30",
+      "kind": "treasury_auction",
+      "name": "26-week bill auction",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=7",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "13:00",
+      "kind": "treasury_auction",
+      "name": "13-week bill auction",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=7",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "13:00",
+      "kind": "treasury_auction",
+      "name": "5-year note auction",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=7",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "13:00",
+      "kind": "fed",
+      "name": "Federal Reserve Commercial Paper release",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "major": false,
+      "resolved": false
+     }
+    ]
    }
-  }
+  },
+  "rerun_cost_usd": 0.0485
  },
  "verification": {
   "status": "verified",

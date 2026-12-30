@@ -1,5 +1,5 @@
 {
- "schema_version": 6,
+ "schema_version": 7,
  "date": "2026-12-26",
  "generated_at": "2026-12-30T20:52:49Z",
  "window_start": "2026-12-25T13:45:00Z",
@@ -81,7 +81,11 @@
     "futures_quote_time": null,
     "futures_symbol": null,
     "futures_age_minutes": null,
-    "events_ahead": null
+    "events_ahead": null,
+    "major_events_ahead": null
+   },
+   "review": {
+    "small_band_flag": null
    },
    "scores": {
     "rps_size": null,
@@ -157,7 +161,11 @@
     "futures_quote_time": null,
     "futures_symbol": null,
     "futures_age_minutes": null,
-    "events_ahead": null
+    "events_ahead": null,
+    "major_events_ahead": null
+   },
+   "review": {
+    "small_band_flag": null
    },
    "scores": {
     "rps_size": null,
@@ -233,7 +241,11 @@
     "futures_quote_time": null,
     "futures_symbol": null,
     "futures_age_minutes": null,
-    "events_ahead": null
+    "events_ahead": null,
+    "major_events_ahead": null
+   },
+   "review": {
+    "small_band_flag": null
    },
    "scores": {
     "rps_size": null,
@@ -309,7 +321,11 @@
     "futures_quote_time": null,
     "futures_symbol": null,
     "futures_age_minutes": null,
-    "events_ahead": null
+    "events_ahead": null,
+    "major_events_ahead": null
+   },
+   "review": {
+    "small_band_flag": null
    },
    "scores": {
     "rps_size": null,

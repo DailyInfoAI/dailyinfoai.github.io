@@ -170,7 +170,7 @@
  },
  "prompts": {
   "writer": "2026-12-30.c5c34a7a",
-  "forecaster": "2026-12-30.c56785aa",
+  "forecaster": "2026-12-30.bc7b3f06",
   "verifier": "2026-12-30.317d81ba"
  },
  "report": {
@@ -181,72 +181,72 @@
     "index": "sp500",
     "tilt": "neutral",
     "level": 2,
-    "reason": "The 1:00 PM close on Christmas Eve points to a smaller move than usual; futures up 0.18% in an old midnight quote and the extended U.S.-China truce tilt slightly up, while 3.4% core PCE inflation limits that for this broad, technology-heavy index.",
+    "reason": "Only minor events remain, PCE is already out, and futures were up just 0.18% after the US-China truce extension, which favors smaller moves with a slight upward lean; the midnight reading is old, and chip-bill and Iran headlines keep larger moves possible.",
     "band_probs": [
-     0.41,
-     0.42,
-     0.11,
-     0.04,
-     0.02
+     0.33,
+     0.45,
+     0.13,
+     0.06,
+     0.03
     ],
     "direction_probs": {
-     "up": 0.38,
-     "down": 0.21,
-     "flat": 0.41
+     "up": 0.41,
+     "down": 0.26,
+     "flat": 0.33
     }
    },
    {
     "index": "nasdaq",
-    "tilt": "positive",
-    "level": 1,
-    "reason": "The shortened session favors a smaller move, and Nasdaq-100 futures were nearly unchanged at midnight; the truce helps chip stocks, but Wednesday's Nvidia rebound is already priced and the unsigned chip export bill keeps two-way risk in this semiconductor-heavy index.",
+    "tilt": "neutral",
+    "level": 2,
+    "reason": "Nasdaq-100 futures were nearly unchanged at +0.03% in an old reading and no major event is pending, which favors smaller moves; Trump's undecided AI chip export bill leaves this technology- and chip-heavy index exposed in both directions after Nvidia's rebound.",
     "band_probs": [
-     0.47,
-     0.41,
-     0.08,
-     0.03,
-     0.01
+     0.37,
+     0.45,
+     0.11,
+     0.05,
+     0.02
     ],
     "direction_probs": {
-     "up": 0.41,
-     "down": 0.31,
-     "flat": 0.28
+     "up": 0.42,
+     "down": 0.36,
+     "flat": 0.22
     }
    },
    {
     "index": "dow",
     "tilt": "neutral",
     "level": 2,
-    "reason": "The early close shrinks the likely move, but Dow futures led at up 0.32% in an old midnight quote; the trade truce extension favors its industrial members, and it depends less on chip stocks than the Nasdaq.",
+    "reason": "Dow futures had the firmest reading, +0.32%, after the trade truce extension, which matters to its large industrials, so I lean up; only minor releases remain, which trims the large bands, though the reading is more than eight hours old.",
     "band_probs": [
-     0.35,
+     0.31,
      0.44,
-     0.13,
-     0.05,
-     0.03
+     0.14,
+     0.07,
+     0.04
     ],
     "direction_probs": {
-     "up": 0.41,
-     "down": 0.19,
-     "flat": 0.4
+     "up": 0.42,
+     "down": 0.21,
+     "flat": 0.37
     }
    },
    {
     "index": "russell2000",
-    "tilt": "neutral",
+    "tilt": "positive",
     "level": 2,
-    "reason": "The half-day session points to a smaller move, with futures up 0.18% at midnight; a 10-year yield at 5.03%, a possible January Fed hike and weak new home sales restrain rate-sensitive small companies, which gain less directly from the China truce.",
+    "reason": "Futures were up only 0.18% in an old reading and just minor releases remain, which favors smaller moves; a 10-year yield of 5.03% and a possible January Fed hike weigh on rate-sensitive small companies and limit the upward lean.",
     "band_probs": [
-     0.37,
-     0.44,
-     0.13,
-     0.04,
-     0.02
+     0.31,
+     0.45,
+     0.15,
+     0.05,
+     0.04
     ],
     "direction_probs": {
-     "up": 0.4,
-     "down": 0.27,
-     "flat": 0.33
+     "up": 0.42,
+     "down": 0.31,
+     "flat": 0.27
     }
    }
   ],
@@ -2220,8 +2220,12 @@
  "forecast": {
   "status": "ok",
   "error": null,
-  "generated_at": "2026-12-30T20:48:08Z",
+  "generated_at": "2026-12-30T22:09:13Z",
   "missing": [],
+  "small_band_review": null,
+  "mode": "frozen",
+  "web_searches": 0,
+  "web_fetches": 0,
   "inputs": {
    "date_label": "Thursday, December 24, 2026",
    "session": {
@@ -2327,8 +2331,66 @@
      }
     ]
    },
-   "earlier": null
-  }
+   "earlier": null,
+   "schedule": {
+    "status": "ok",
+    "error": null,
+    "collected_at": "2026-12-30T21:50:57Z",
+    "collected_after": true,
+    "prompt_version": "2026-12-30.96f37846",
+    "events": [
+     {
+      "time_et": "10:00",
+      "kind": "treasury_auction",
+      "name": "4-week Treasury bill auction",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=10",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "10:00",
+      "kind": "treasury_auction",
+      "name": "8-week Treasury bill auction",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=10",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "10:00",
+      "kind": "economic_release",
+      "name": "New York Fed Multivariate Core Trend Inflation, November",
+      "url": "https://www.newyorkfed.org/research/calendars/nationalecon_cal",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "11:30",
+      "kind": "economic_release",
+      "name": "Dallas Fed Weekly Economic Index",
+      "url": "https://www.newyorkfed.org/research/calendars/nationalecon_cal",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "12:00",
+      "kind": "economic_release",
+      "name": "Freddie Mac Primary Mortgage Market Survey, weekly",
+      "url": "https://www.freddiemac.com/pmms",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "12:45",
+      "kind": "economic_release",
+      "name": "New York Fed Staff Nowcast, weekly GDP estimate",
+      "url": "https://www.newyorkfed.org/research/calendars/nationalecon_cal",
+      "major": false,
+      "resolved": false
+     }
+    ]
+   }
+  },
+  "rerun_cost_usd": 0.06
  },
  "verification": {
   "status": "verified",
