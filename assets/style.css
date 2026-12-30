@@ -206,6 +206,9 @@ details.all li { padding: 6px 0; border-bottom: 1px solid var(--line); }
 
 /* Track record */
 .record .meta { margin-bottom: .8em; }
+.record .versions { font-size: .82rem; color: var(--muted); margin: -.3em 0 .9em; }
+.record .versions summary { cursor: pointer; }
+.record .versions ul { margin: .3em 0 0; padding-left: 1.2em; }
 .tablewrap { overflow-x: auto; margin-bottom: .8em; }
 table.rec { border-collapse: collapse; font-size: .85rem; font-variant-numeric: tabular-nums; width: 100%; }
 table.rec caption { text-align: left; color: var(--muted); font-size: .8rem; padding-bottom: 4px; }

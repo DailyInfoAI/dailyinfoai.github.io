@@ -1,22 +1,22 @@
 {
  "schema_version": 7,
  "date": "2026-12-30",
- "generated_at": "2026-12-30T22:13:00Z",
+ "generated_at": "2026-12-30T22:23:19Z",
  "window_start": "2026-12-29T13:45:00Z",
  "window_end": "2026-12-30T13:45:00Z",
  "model": "claude-opus-5-6",
  "prompts": {
   "writer": "2026-12-30.c5c34a7a",
-  "forecaster": "2026-12-30.bc7b3f06",
+  "forecaster": "2026-12-30.a16366ce",
   "verifier": "2026-12-30.317d81ba"
  },
  "news_impact_level": 2,
- "overall_tilt": "neutral",
+ "overall_tilt": "positive",
  "items": {
   "critical": 0,
   "high": 0,
-  "medium": 15,
-  "low": 47
+  "medium": 13,
+  "low": 49
  },
  "article_count": 70,
  "story_count": 62,
@@ -38,20 +38,20 @@
    "name": "S&P 500",
    "symbol": "^GSPC",
    "forecast": {
-    "tilt": "neutral",
+    "tilt": "positive",
     "expected_move_level": 2,
-    "reason": "SPY up 0.13% after 8:30 AM, steady yields and Tuesday's light-trading 0.3% loss shift weight to smaller moves; the 2:00 PM Fed minutes, with an 85% January hike priced and yields near 5.10%, keep a large move possible for its big technology stocks.",
+    "reason": "SPY's +0.13% reading at 8:45 AM, Tuesday's 0.3% move in light trading and only stock-specific news trim the largest bands; Fed minutes at 2:00 PM are still pending, and Alphabet and Micron weakness keeps real downside in this technology-heavy index.",
     "band_probs": [
      0.29,
-     0.47,
-     0.15,
-     0.06,
+     0.45,
+     0.16,
+     0.07,
      0.03
     ],
     "direction_probs": {
-     "up": 0.39,
-     "down": 0.32,
-     "flat": 0.29
+     "up": 0.41,
+     "down": 0.31,
+     "flat": 0.28
     }
    },
    "inputs": {
@@ -120,18 +120,18 @@
    "forecast": {
     "tilt": "positive",
     "expected_move_level": 2,
-    "reason": "QQQ up 0.47%, with Broadcom up 1.32% on the reported Oracle chip loan, tilts this technology-heavy index upward; no story of broad-market scale trims the extreme bands, while the pending 2:00 PM Fed minutes could still reverse the gain through yields.",
+    "reason": "QQQ's +0.47% reading at 8:44 AM tilts direction up, with SK Hynix's ASML order and Broadcom's Oracle financing touching its chip-heavy membership; that modest gap and the lack of market-wide news trim the largest bands, though Fed minutes are pending.",
     "band_probs": [
-     0.34,
-     0.47,
+     0.33,
+     0.48,
      0.12,
      0.05,
      0.02
     ],
     "direction_probs": {
-     "up": 0.49,
-     "down": 0.34,
-     "flat": 0.17
+     "up": 0.5,
+     "down": 0.32,
+     "flat": 0.18
     }
    },
    "inputs": {
@@ -200,18 +200,18 @@
    "forecast": {
     "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "DIA is flat at +0.01% and the report's stories centre on chips and software rather than the Dow's financials, health care and industrials, favouring smaller moves; the 2:00 PM Fed minutes remain the main risk through rate-sensitive financials.",
+    "reason": "DIA's +0.01% reading gives no direction, and the report has no large story centered on financials, health care or industrials, which trims the largest bands; pending Fed minutes and rising yields still matter for its financial members.",
     "band_probs": [
-     0.32,
-     0.42,
-     0.15,
-     0.07,
-     0.04
+     0.31,
+     0.4,
+     0.16,
+     0.08,
+     0.05
     ],
     "direction_probs": {
-     "up": 0.32,
-     "down": 0.31,
-     "flat": 0.37
+     "up": 0.34,
+     "down": 0.32,
+     "flat": 0.34
     }
    },
    "inputs": {
@@ -280,18 +280,18 @@
    "forecast": {
     "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "IWM up only 0.10% and steady yields trim the extreme bands slightly, but small companies and regional banks are the most rate-sensitive group, so the 2:00 PM Fed minutes, with an 85% January hike priced, keep the size probabilities near base rates.",
+    "reason": "IWM's +0.10% reading and the absence of market-wide news trim the largest bands slightly; Fed minutes at 2:00 PM and rising Treasury yields matter for its regional banks and domestic small companies, so direction stays near base rates.",
     "band_probs": [
      0.28,
-     0.43,
+     0.42,
      0.17,
-     0.08,
+     0.09,
      0.04
     ],
     "direction_probs": {
-     "up": 0.39,
-     "down": 0.37,
-     "flat": 0.24
+     "up": 0.41,
+     "down": 0.36,
+     "flat": 0.23
     }
    },
    "inputs": {
