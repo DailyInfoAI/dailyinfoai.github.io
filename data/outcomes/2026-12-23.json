@@ -1,25 +1,25 @@
 {
  "schema_version": 5,
  "date": "2026-12-23",
- "generated_at": "2026-12-30T18:45:14Z",
+ "generated_at": "2026-12-30T20:43:10Z",
  "window_start": "2026-12-22T13:45:00Z",
  "window_end": "2026-12-23T13:45:00Z",
  "model": "claude-opus-5-6",
  "prompts": {
-  "writer": "unknown",
-  "forecaster": "unknown",
-  "verifier": "unknown"
+  "writer": "2026-12-30.c5c34a7a",
+  "forecaster": "2026-12-30.c56785aa",
+  "verifier": "2026-12-30.317d81ba"
  },
  "news_impact_level": 3,
- "overall_tilt": "mixed",
+ "overall_tilt": "neutral",
  "items": {
   "critical": 0,
-  "high": 4,
-  "medium": 18,
-  "low": 64
+  "high": 2,
+  "medium": 17,
+  "low": 65
  },
  "article_count": 97,
- "story_count": 86,
+ "story_count": 84,
  "flat_band_pct": 0.3,
  "session": {
   "date": "2026-12-23",
@@ -38,20 +38,20 @@
    "name": "S&P 500",
    "symbol": "^GSPC",
    "forecast": {
-    "tilt": "mixed",
-    "expected_move_level": 1,
-    "reason": "Hot PCE inflation and the unresolved chip bill weigh on its large technology members, while easing oil and Nvidia's small pre-market rebound offset them in thin pre-holiday trading.",
+    "tilt": "neutral",
+    "expected_move_level": 2,
+    "reason": "Futures up 0.18% and easing oil give a slight upward lean, but the 8:00 AM quote may predate the hotter 3.8% PCE reading; pre-holiday trading usually narrows moves, and Tuesday's chip drop hit large technology members while nine of 11 sectors rose.",
     "band_probs": [
-     null,
-     null,
-     null,
-     null,
-     null
+     0.29,
+     0.43,
+     0.17,
+     0.07,
+     0.04
     ],
     "direction_probs": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 0.38,
+     "down": 0.33,
+     "flat": 0.29
     }
    },
    "inputs": {
@@ -65,20 +65,20 @@
      2.36
     ],
     "base_rate_bands_pct": [
-     null,
-     null,
-     null,
-     null,
-     null
+     23,
+     40,
+     17,
+     12,
+     8
     ],
     "base_rate_direction_pct": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 38,
+     "down": 38,
+     "flat": 23
     },
-    "flat_band_pct": null,
-    "futures_change_pct": null,
-    "futures_quote_time": null
+    "flat_band_pct": 0.3,
+    "futures_change_pct": 0.1795,
+    "futures_quote_time": "2026-12-23T13:00:00Z"
    },
    "scores": {
     "rps_size": null,
@@ -111,20 +111,20 @@
    "name": "Nasdaq Composite",
    "symbol": "^IXIC",
    "forecast": {
-    "tilt": "mixed",
-    "expected_move_level": 1,
-    "reason": "Chip export risk and higher-rate pressure hit its heavy semiconductor and software weighting, but Trump's doubts about the bill and SpaceX's reported Nvidia purchases pull the other way.",
+    "tilt": "neutral",
+    "expected_move_level": 2,
+    "reason": "Nasdaq-100 futures are nearly unchanged at +0.06%: the China chip bill and Nvidia's downgrade weigh on its semiconductor members, while SpaceX's reported $250 billion chip order offsets some of that; hot PCE is a risk, and pre-holiday trading favors a smaller move.",
     "band_probs": [
-     null,
-     null,
-     null,
-     null,
-     null
+     0.34,
+     0.46,
+     0.13,
+     0.05,
+     0.02
     ],
     "direction_probs": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 0.41,
+     "down": 0.4,
+     "flat": 0.19
     }
    },
    "inputs": {
@@ -138,20 +138,20 @@
      4.36
     ],
     "base_rate_bands_pct": [
-     null,
-     null,
-     null,
-     null,
-     null
+     28,
+     47,
+     13,
+     7,
+     5
     ],
     "base_rate_direction_pct": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 42,
+     "down": 42,
+     "flat": 17
     },
-    "flat_band_pct": null,
-    "futures_change_pct": null,
-    "futures_quote_time": null
+    "flat_band_pct": 0.3,
+    "futures_change_pct": 0.0638,
+    "futures_quote_time": "2026-12-23T13:00:00Z"
    },
    "scores": {
     "rps_size": null,
@@ -184,20 +184,20 @@
    "name": "Dow Jones Industrial Average",
    "symbol": "^DJI",
    "forecast": {
-    "tilt": "mixed",
+    "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "Less exposed to chips, its financial, health care and industrial members had futures up 0.32% pre-market, though sticky inflation and weak consumer confidence limit the benefit.",
+    "reason": "Dow futures lead at +0.36%, fitting an index heavier in financials, health care and industrials and less exposed to the chip bill; PCE at 3.8% may not be in that 8:00 AM quote, which limits the upward lean, and pre-holiday trading trims large moves.",
     "band_probs": [
-     null,
-     null,
-     null,
-     null,
-     null
+     0.26,
+     0.43,
+     0.18,
+     0.08,
+     0.05
     ],
     "direction_probs": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 0.39,
+     "down": 0.29,
+     "flat": 0.32
     }
    },
    "inputs": {
@@ -211,20 +211,20 @@
      1.96
     ],
     "base_rate_bands_pct": [
-     null,
-     null,
-     null,
-     null,
-     null
+     23,
+     38,
+     17,
+     10,
+     12
     ],
     "base_rate_direction_pct": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 35,
+     "down": 37,
+     "flat": 28
     },
-    "flat_band_pct": null,
-    "futures_change_pct": null,
-    "futures_quote_time": null
+    "flat_band_pct": 0.3,
+    "futures_change_pct": 0.3607,
+    "futures_quote_time": "2026-12-23T13:00:00Z"
    },
    "scores": {
     "rps_size": null,
@@ -257,20 +257,20 @@
    "name": "Russell 2000",
    "symbol": "^RUT",
    "forecast": {
-    "tilt": "negative",
+    "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "Small companies and regional banks are sensitive to borrowing costs, so above-forecast inflation, a 10-year yield near 5% and falling consumer confidence weigh on them most.",
+    "reason": "Futures up 0.23% and easing oil help, but PCE above forecast at 3.8% strengthens the case for more Fed rate increases, which hurts rate-sensitive small companies and regional banks and may postdate the quote; pre-holiday trading trims the largest bands.",
     "band_probs": [
-     null,
-     null,
-     null,
-     null,
-     null
+     0.27,
+     0.44,
+     0.19,
+     0.06,
+     0.04
     ],
     "direction_probs": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 0.4,
+     "down": 0.38,
+     "flat": 0.22
     }
    },
    "inputs": {
@@ -284,20 +284,20 @@
      2.76
     ],
     "base_rate_bands_pct": [
-     null,
-     null,
-     null,
-     null,
-     null
+     23,
+     42,
+     20,
+     7,
+     8
     ],
     "base_rate_direction_pct": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 43,
+     "down": 38,
+     "flat": 18
     },
-    "flat_band_pct": null,
-    "futures_change_pct": null,
-    "futures_quote_time": null
+    "flat_band_pct": 0.3,
+    "futures_change_pct": 0.2262,
+    "futures_quote_time": "2026-12-23T13:00:00Z"
    },
    "scores": {
     "rps_size": null,
