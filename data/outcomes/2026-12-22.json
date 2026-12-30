@@ -1,25 +1,25 @@
 {
  "schema_version": 5,
  "date": "2026-12-22",
- "generated_at": "2026-12-30T18:38:40Z",
+ "generated_at": "2026-12-30T20:37:10Z",
  "window_start": "2026-12-21T16:00:00Z",
  "window_end": "2026-12-22T16:00:00Z",
  "model": "claude-opus-5-6",
  "prompts": {
-  "writer": "unknown",
-  "forecaster": "unknown",
-  "verifier": "unknown"
+  "writer": "2026-12-30.c5c34a7a",
+  "forecaster": "2026-12-30.c56785aa",
+  "verifier": "2026-12-30.317d81ba"
  },
  "news_impact_level": 3,
  "overall_tilt": "negative",
  "items": {
   "critical": 0,
-  "high": 3,
-  "medium": 36,
-  "low": 124
+  "high": 2,
+  "medium": 29,
+  "low": 135
  },
  "article_count": 199,
- "story_count": 163,
+ "story_count": 166,
  "flat_band_pct": 0.3,
  "session": {
   "date": "2026-12-22",
@@ -40,18 +40,18 @@
    "forecast": {
     "tilt": "negative",
     "expected_move_level": 2,
-    "reason": "Nvidia, AMD and Broadcom fell on the chip export bill and consumer confidence missed, but the index opened only 0.5% lower because its many non-technology sectors were less exposed.",
+    "reason": "Futures down 0.49% at 9:00 AM after Congress passed chip export curbs tilt this toward a decline, because large technology companies carry the most weight; steadier non-technology sectors, and possible waiting for Wednesday's inflation data, make extreme moves less likely than the base rates.",
     "band_probs": [
-     null,
-     null,
-     null,
-     null,
-     null
+     0.27,
+     0.45,
+     0.18,
+     0.07,
+     0.03
     ],
     "direction_probs": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 0.22,
+     "down": 0.51,
+     "flat": 0.27
     }
    },
    "inputs": {
@@ -65,20 +65,20 @@
      2.4
     ],
     "base_rate_bands_pct": [
-     null,
-     null,
-     null,
-     null,
-     null
+     23,
+     40,
+     18,
+     10,
+     8
     ],
     "base_rate_direction_pct": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 38,
+     "down": 38,
+     "flat": 23
     },
-    "flat_band_pct": null,
-    "futures_change_pct": null,
-    "futures_quote_time": null
+    "flat_band_pct": 0.3,
+    "futures_change_pct": -0.4889,
+    "futures_quote_time": "2026-12-22T14:00:00Z"
    },
    "scores": {
     "rps_size": null,
@@ -113,18 +113,18 @@
    "forecast": {
     "tilt": "negative",
     "expected_move_level": 2,
-    "reason": "The index is dominated by technology and semiconductor companies, so losses in Nvidia, AMD, Lam Research and other chip names hit it hardest; it opened 1.2% lower.",
+    "reason": "Nasdaq-100 futures down 1.36% and pre-market falls of about 5.3% in Nvidia, 5.5% in AMD and 4% in Broadcom after the export bill hit this chip-heavy index hardest, though early losses often narrow and other large technology shares may cushion it.",
     "band_probs": [
-     null,
-     null,
-     null,
-     null,
-     null
+     0.23,
+     0.5,
+     0.19,
+     0.06,
+     0.02
     ],
     "direction_probs": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 0.18,
+     "down": 0.69,
+     "flat": 0.13
     }
    },
    "inputs": {
@@ -138,20 +138,20 @@
      4.32
     ],
     "base_rate_bands_pct": [
-     null,
-     null,
-     null,
-     null,
-     null
+     28,
+     47,
+     13,
+     7,
+     5
     ],
     "base_rate_direction_pct": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 42,
+     "down": 42,
+     "flat": 17
     },
-    "flat_band_pct": null,
-    "futures_change_pct": null,
-    "futures_quote_time": null
+    "flat_band_pct": 0.3,
+    "futures_change_pct": -1.3628,
+    "futures_quote_time": "2026-12-22T14:00:00Z"
    },
    "scores": {
     "rps_size": null,
@@ -184,20 +184,20 @@
    "name": "Dow Jones Industrial Average",
    "symbol": "^DJI",
    "forecast": {
-    "tilt": "mixed",
-    "expected_move_level": 1,
-    "reason": "Nvidia weighed, but the index leans toward financials, health care and industrials with little chip exposure, and it opened about 45 points, or 0.1%, higher.",
+    "tilt": "neutral",
+    "expected_move_level": 2,
+    "reason": "Dow futures were flat at up 0.01%, as heavier weights in financials, health care and industrials offset the chip export news; no clear direction before Wednesday's inflation data raises the chance of a small or flat close.",
     "band_probs": [
-     null,
-     null,
-     null,
-     null,
-     null
+     0.31,
+     0.44,
+     0.15,
+     0.06,
+     0.04
     ],
     "direction_probs": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 0.34,
+     "down": 0.32,
+     "flat": 0.34
     }
    },
    "inputs": {
@@ -211,20 +211,20 @@
      1.96
     ],
     "base_rate_bands_pct": [
-     null,
-     null,
-     null,
-     null,
-     null
+     22,
+     40,
+     17,
+     10,
+     12
     ],
     "base_rate_direction_pct": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 35,
+     "down": 38,
+     "flat": 27
     },
-    "flat_band_pct": null,
-    "futures_change_pct": null,
-    "futures_quote_time": null
+    "flat_band_pct": 0.3,
+    "futures_change_pct": 0.0139,
+    "futures_quote_time": "2026-12-22T14:00:00Z"
    },
    "scores": {
     "rps_size": null,
@@ -259,18 +259,18 @@
    "forecast": {
     "tilt": "negative",
     "expected_move_level": 2,
-    "reason": "Small companies depend on domestic demand and borrowing costs, so the drop in consumer confidence and a 10-year yield above 5% mattered more here than the chip bill.",
+    "reason": "Futures down 0.41% and a 10-year Treasury yield just above 5% lean this rate-sensitive index lower, but small domestic companies have less direct exposure to the China chip curbs, so the tilt is moderate and extreme moves look less likely.",
     "band_probs": [
-     null,
-     null,
-     null,
-     null,
-     null
+     0.26,
+     0.45,
+     0.19,
+     0.06,
+     0.04
     ],
     "direction_probs": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 0.31,
+     "down": 0.47,
+     "flat": 0.22
     }
    },
    "inputs": {
@@ -284,20 +284,20 @@
      2.76
     ],
     "base_rate_bands_pct": [
-     null,
-     null,
-     null,
-     null,
-     null
+     23,
+     42,
+     20,
+     7,
+     8
     ],
     "base_rate_direction_pct": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 43,
+     "down": 38,
+     "flat": 18
     },
-    "flat_band_pct": null,
-    "futures_change_pct": null,
-    "futures_quote_time": null
+    "flat_band_pct": 0.3,
+    "futures_change_pct": -0.4085,
+    "futures_quote_time": "2026-12-22T14:00:00Z"
    },
    "scores": {
     "rps_size": null,
