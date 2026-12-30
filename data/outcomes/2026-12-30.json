@@ -1,21 +1,22 @@
 {
- "schema_version": 4,
+ "schema_version": 5,
  "date": "2026-12-30",
- "generated_at": "2026-12-30T19:42:06Z",
+ "generated_at": "2026-12-30T20:23:41Z",
  "window_start": "2026-12-29T13:45:00Z",
  "window_end": "2026-12-30T13:45:00Z",
  "model": "claude-opus-5-6",
  "prompts": {
-  "writer": "2026-12-30.3aef6c2d",
+  "writer": "2026-12-30.c5c34a7a",
+  "forecaster": "2026-12-30.c56785aa",
   "verifier": "2026-12-30.317d81ba"
  },
  "news_impact_level": 2,
- "overall_tilt": "mixed",
+ "overall_tilt": "neutral",
  "items": {
   "critical": 0,
   "high": 0,
-  "medium": 12,
-  "low": 51
+  "medium": 16,
+  "low": 47
  },
  "article_count": 70,
  "story_count": 63,
@@ -37,9 +38,21 @@
    "name": "S&P 500",
    "symbol": "^GSPC",
    "forecast": {
-    "tilt": "mixed",
+    "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "Futures were up 0.10% at 10:13 p.m. ET Tuesday and little moved at 4:36 a.m. Wednesday; Fed minutes at 2 p.m. ET are the main event. Chip-order news offsets Alphabet's breach and a 10-year yield above 5%, which weigh on its large technology members."
+    "reason": "Light year-end trading and mostly company-specific news favor a smaller move than the base rates; futures up 0.20% lean slightly positive, while the afternoon Fed minutes, with a January rate hike in question and the 10-year yield near 5.06%, keep a decline possible.",
+    "band_probs": [
+     0.34,
+     0.46,
+     0.13,
+     0.05,
+     0.02
+    ],
+    "direction_probs": {
+     "up": 0.38,
+     "down": 0.29,
+     "flat": 0.33
+    }
    },
    "inputs": {
     "typical_move_pct": 0.6,
@@ -50,7 +63,30 @@
      0.9,
      1.5,
      2.4
-    ]
+    ],
+    "base_rate_bands_pct": [
+     20,
+     43,
+     18,
+     10,
+     8
+    ],
+    "base_rate_direction_pct": {
+     "up": 40,
+     "down": 40,
+     "flat": 20
+    },
+    "flat_band_pct": 0.3,
+    "futures_change_pct": 0.1979,
+    "futures_quote_time": "2026-12-30T13:00:00Z"
+   },
+   "scores": {
+    "rps_size": null,
+    "brier_direction": null,
+    "baseline_base_rate_rps_size": null,
+    "baseline_base_rate_brier_direction": null,
+    "baseline_futures_brier_direction": null,
+    "baseline_futures_rps_size": null
    },
    "actual": {
     "prev_close": null,
@@ -77,7 +113,19 @@
    "forecast": {
     "tilt": "positive",
     "expected_move_level": 2,
-    "reason": "Nasdaq-100 futures led, up 0.26% at 10:13 p.m. ET Tuesday and still edging up at 5:08 a.m. Wednesday. SK Hynix's ASML order and Broadcom's chip financing support its heavy chip weighting, while Alphabet's breach and the 2 p.m. Fed minutes limit the tilt."
+    "reason": "Nasdaq-100 futures up 0.56% point to a partial rebound in chip and large technology shares after Tuesday's slide, helped by SK Hynix's ASML order; thin holiday trading limits the size, and Fed minutes could lift yields that weigh on growth stocks.",
+    "band_probs": [
+     0.4,
+     0.47,
+     0.09,
+     0.03,
+     0.01
+    ],
+    "direction_probs": {
+     "up": 0.49,
+     "down": 0.31,
+     "flat": 0.2
+    }
    },
    "inputs": {
     "typical_move_pct": 1.09,
@@ -88,7 +136,30 @@
      1.64,
      2.73,
      4.36
-    ]
+    ],
+    "base_rate_bands_pct": [
+     25,
+     50,
+     13,
+     7,
+     5
+    ],
+    "base_rate_direction_pct": {
+     "up": 43,
+     "down": 45,
+     "flat": 12
+    },
+    "flat_band_pct": 0.3,
+    "futures_change_pct": 0.5639,
+    "futures_quote_time": "2026-12-30T13:00:00Z"
+   },
+   "scores": {
+    "rps_size": null,
+    "brier_direction": null,
+    "baseline_base_rate_rps_size": null,
+    "baseline_base_rate_brier_direction": null,
+    "baseline_futures_brier_direction": null,
+    "baseline_futures_rps_size": null
    },
    "actual": {
     "prev_close": null,
@@ -115,7 +186,19 @@
    "forecast": {
     "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "Dow futures were up 0.05% at 10:13 p.m. ET Tuesday. Micron and Alphabet are not members, so the day's company news barely touches it; its financial and industrial members are exposed mainly to the 2 p.m. ET Fed minutes and yields."
+    "reason": "Dow futures up only 0.14%, light holiday trading and little news on its financial, health care and industrial members raise the chance of a flat close; the Fed minutes are the main scheduled risk, through interest rates and bank shares.",
+    "band_probs": [
+     0.35,
+     0.42,
+     0.14,
+     0.06,
+     0.03
+    ],
+    "direction_probs": {
+     "up": 0.33,
+     "down": 0.27,
+     "flat": 0.4
+    }
    },
    "inputs": {
     "typical_move_pct": 0.49,
@@ -126,7 +209,30 @@
      0.73,
      1.23,
      1.96
-    ]
+    ],
+    "base_rate_bands_pct": [
+     25,
+     37,
+     17,
+     10,
+     12
+    ],
+    "base_rate_direction_pct": {
+     "up": 37,
+     "down": 35,
+     "flat": 28
+    },
+    "flat_band_pct": 0.3,
+    "futures_change_pct": 0.1378,
+    "futures_quote_time": "2026-12-30T13:00:00Z"
+   },
+   "scores": {
+    "rps_size": null,
+    "brier_direction": null,
+    "baseline_base_rate_rps_size": null,
+    "baseline_base_rate_brier_direction": null,
+    "baseline_futures_brier_direction": null,
+    "baseline_futures_rps_size": null
    },
    "actual": {
     "prev_close": null,
@@ -151,9 +257,21 @@
    "name": "Russell 2000",
    "symbol": "^RUT",
    "forecast": {
-    "tilt": "negative",
+    "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "No Russell 2000 futures quote with a confirmed time before 8:45 a.m. ET was found. Small companies and regional banks are sensitive to borrowing costs, so a 10-year yield above 5% and Fed minutes at 2 p.m. ET, with a January hike expected, lean negative."
+    "reason": "Futures up 0.25% give a slight upward lean and thin year-end trading trims the large bands, but small companies are sensitive to borrowing costs, so rising long-term yields and Fed minutes discussing a possible January hike keep downside risk higher here.",
+    "band_probs": [
+     0.31,
+     0.45,
+     0.15,
+     0.06,
+     0.03
+    ],
+    "direction_probs": {
+     "up": 0.4,
+     "down": 0.34,
+     "flat": 0.26
+    }
    },
    "inputs": {
     "typical_move_pct": 0.68,
@@ -164,7 +282,30 @@
      1.02,
      1.7,
      2.72
-    ]
+    ],
+    "base_rate_bands_pct": [
+     25,
+     40,
+     17,
+     10,
+     8
+    ],
+    "base_rate_direction_pct": {
+     "up": 43,
+     "down": 37,
+     "flat": 20
+    },
+    "flat_band_pct": 0.3,
+    "futures_change_pct": 0.2514,
+    "futures_quote_time": "2026-12-30T13:00:00Z"
+   },
+   "scores": {
+    "rps_size": null,
+    "brier_direction": null,
+    "baseline_base_rate_rps_size": null,
+    "baseline_base_rate_brier_direction": null,
+    "baseline_futures_brier_direction": null,
+    "baseline_futures_rps_size": null
    },
    "actual": {
     "prev_close": null,

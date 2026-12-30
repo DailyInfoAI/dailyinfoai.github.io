@@ -15,7 +15,7 @@ the index did, and how the forecast was graded.
 source of truth. Do not edit them; a re-render overwrites them, and the same inputs always give
 the same files.
 
-`schema_version` is 4. Field names are stable: a rename, a removal or a change of meaning
+`schema_version` is 5. Field names are stable: a rename, a removal or a change of meaning
 raises the version; new fields may be added without raising it.
 
 ## Conventions
@@ -41,7 +41,25 @@ raises the version; new fields may be added without raising it.
   names the holiday if there is one, every forecast, input and actual value is null, and both
   verdicts are `none`. This also applies to reports saved before this rule that did contain a
   forecast for a closed day: it is not exported. The first trading day after closed days is
-  forecast from the last close, with the closed days' reports given to the writer as context.
+  forecast from the last close, with the closed days' reports given to the forecaster as context.
+- **Probabilistic forecast.** A separate forecaster gives, per index, five probabilities for the
+  band the size of the move falls in (`prob_band_1` to `prob_band_5`) and three for its direction
+  (`prob_up`, `prob_down`, `prob_flat`). `expected_move_level` is the most probable band (a tie
+  goes to the band with the larger base rate, then the lower level) and `forecast_tilt` is the
+  most probable direction when it leads the next by the tilt margin in config, otherwise neutral;
+  the verdicts below are computed from those two derived values. Reports from before this have
+  a level and a tilt but no probabilities.
+- **Base rates and futures.** The forecaster starts from the base rates of the index's sessions
+  before the report day (`base_rate_band_*`, `base_rate_up`, `base_rate_down`, `base_rate_flat`,
+  counted with `forecast_flat_band_pct`) and is given the futures change from the prior
+  settlement with its quote time (`futures_change_pct`, `futures_quote_time`).
+- **Scores.** For a scored day, `rps_size` is the ranked probability score of the band
+  probabilities and `brier_direction` the Brier score of the direction probabilities, where the
+  outcome is flat when `change_pct_graded` is inside `forecast_flat_band_pct`. Lower is better.
+  Three baselines are scored the same way on the same day: the base rates as probabilities
+  (`baseline_base_rate_*`), and all probability on what the futures quote shows, its sign for
+  direction and its band for size (`baseline_futures_*`, empty without a quote). The base rates
+  are whole percentages, so the baseline uses them divided by their sum.
 - **Change.** `change_pct = (close / prev_close - 1) * 100`, where `prev_close` is the close of
   the session before.
 - **Typical move.** The median absolute daily percent change over the 60 sessions before
@@ -90,6 +108,7 @@ grouped.
 | `model` | text | The model that wrote the report; empty when there were no articles. | `model` |
 | `writer_prompt_version` | text | Version of the writer's prompt: the date its text last changed and a hash of the text, as 2026-12-30.1a2b3c4d. "unknown" for a report saved before versions were recorded; empty when there were no articles. | `prompts.writer` |
 | `verifier_prompt_version` | text | Version of the fact checker's prompt, in the same form. "unknown" for a report saved before versions were recorded; empty when the report was not verified. | `prompts.verifier` |
+| `forecaster_prompt_version` | text | Version of the index forecaster's prompt, in the same form. "unknown" for a report saved before versions were recorded; empty when the day has no forecast from the separate forecaster. | `prompts.forecaster` |
 | `news_impact_level` | level 1-5 | News impact, the badge: how broad the day's news is, judged by the agent (1 Quiet, 2 Routine, 3 Notable, 4 Major, 5 Extreme). Not derived from the index levels. Empty when there were no articles. | `news_impact_level` |
 | `overall_tilt` | tilt | The day's tilt: the S&P 500 forecast tilt. Empty when the market was closed that day. | `overall_tilt` |
 | `items_critical` | count | Report items in the Critical tier. | `items.critical` |
@@ -102,6 +121,25 @@ grouped.
 | `forecast_tilt` | tilt | positive, negative, mixed or neutral. Empty when there is no forecast for this index. | `indexes[].forecast.tilt` |
 | `expected_move_level` | level 1-5 | Expected move: the forecast size of the index's move (1 Very small, 2 Typical, 3 Large, 4 Very large, 5 Extreme). Empty when the report has no such forecast. | `indexes[].forecast.expected_move_level` |
 | `forecast_reason` | text | The agent's one-sentence reason. | `indexes[].forecast.reason` |
+| `prob_band_1` | probability | The forecaster's probability that the size of the move falls in band 1 (Very small). The five sum to 1. Empty for reports from before the probabilistic forecast. expected_move_level is the most probable band. | `indexes[].forecast.band_probs[0]` |
+| `prob_band_2` | probability | The forecaster's probability that the size of the move falls in band 2 (Typical). The five sum to 1. Empty for reports from before the probabilistic forecast. expected_move_level is the most probable band. | `indexes[].forecast.band_probs[1]` |
+| `prob_band_3` | probability | The forecaster's probability that the size of the move falls in band 3 (Large). The five sum to 1. Empty for reports from before the probabilistic forecast. expected_move_level is the most probable band. | `indexes[].forecast.band_probs[2]` |
+| `prob_band_4` | probability | The forecaster's probability that the size of the move falls in band 4 (Very large). The five sum to 1. Empty for reports from before the probabilistic forecast. expected_move_level is the most probable band. | `indexes[].forecast.band_probs[3]` |
+| `prob_band_5` | probability | The forecaster's probability that the size of the move falls in band 5 (Extreme). The five sum to 1. Empty for reports from before the probabilistic forecast. expected_move_level is the most probable band. | `indexes[].forecast.band_probs[4]` |
+| `prob_up` | probability | The forecaster's probability that the index closes up by at least the flat band. | `indexes[].forecast.direction_probs.up` |
+| `prob_down` | probability | The forecaster's probability that the index closes down by at least the flat band. | `indexes[].forecast.direction_probs.down` |
+| `prob_flat` | probability | The forecaster's probability that the change is inside the flat band. The three sum to 1. forecast_tilt is the most probable of the three when it leads the next by the tilt margin, otherwise neutral. | `indexes[].forecast.direction_probs.flat` |
+| `base_rate_band_1` | percent | Base rate given to the forecaster: the share of the index's sessions before the report day whose move fell in band 1, by that day's band edges. Whole percent. | `indexes[].inputs.base_rate_bands_pct[0]` |
+| `base_rate_band_2` | percent | Base rate given to the forecaster: the share of the index's sessions before the report day whose move fell in band 2, by that day's band edges. Whole percent. | `indexes[].inputs.base_rate_bands_pct[1]` |
+| `base_rate_band_3` | percent | Base rate given to the forecaster: the share of the index's sessions before the report day whose move fell in band 3, by that day's band edges. Whole percent. | `indexes[].inputs.base_rate_bands_pct[2]` |
+| `base_rate_band_4` | percent | Base rate given to the forecaster: the share of the index's sessions before the report day whose move fell in band 4, by that day's band edges. Whole percent. | `indexes[].inputs.base_rate_bands_pct[3]` |
+| `base_rate_band_5` | percent | Base rate given to the forecaster: the share of the index's sessions before the report day whose move fell in band 5, by that day's band edges. Whole percent. | `indexes[].inputs.base_rate_bands_pct[4]` |
+| `base_rate_up` | percent | Base rate given to the forecaster: the share of those sessions that closed up by at least the flat band. Whole percent. | `indexes[].inputs.base_rate_direction_pct.up` |
+| `base_rate_down` | percent | The same for sessions that closed down. | `indexes[].inputs.base_rate_direction_pct.down` |
+| `base_rate_flat` | percent | The same for sessions inside the flat band. | `indexes[].inputs.base_rate_direction_pct.flat` |
+| `forecast_flat_band_pct` | percent | The flat band the direction base rates were counted with and the direction probabilities are scored against: the config value on the morning of the report. | `indexes[].inputs.flat_band_pct` |
+| `futures_change_pct` | percent | Change of the index future from its prior settlement, as given to the forecaster (S&P 500, Nasdaq-100, Dow and Russell 2000 futures). Empty when there was no quote. | `indexes[].inputs.futures_change_pct` |
+| `futures_quote_time` | UTC time | Time of that futures quote. | `indexes[].inputs.futures_quote_time` |
 | `typical_move_pct` | percent | The index's typical move given to the agent: the median absolute daily change over the sessions before the report day, rounded to two decimals as the agent saw it. | `indexes[].inputs.typical_move_pct` |
 | `sessions_used` | count | Daily changes the typical move was computed from (60 normally). | `indexes[].inputs.sessions_used` |
 | `default_used` | true/false | True when too few sessions were stored and the default from config was used instead. | `indexes[].inputs.default_used` |
@@ -124,6 +162,12 @@ grouped.
 | `actual_move_level` | level 1-5 | The level of the actual move on the expected-move scale: 1 plus the number of band edges that abs(change_pct_graded) reaches. | `indexes[].actual.actual_move_level` |
 | `direction_verdict` | verdict | matched, missed, flat or none. | `indexes[].verdicts.direction` |
 | `size_verdict` | verdict | exact, close, off or none. | `indexes[].verdicts.size` |
+| `rps_size` | score | Ranked probability score of the five band probabilities against the band the move fell in: the squared differences of the cumulative probabilities over the first four bands, divided by four. 0 is perfect, 1 is worst; lower is better. Empty unless the day is scored. | `indexes[].scores.rps_size` |
+| `brier_direction` | score | Brier score of the up, down, flat probabilities: the sum of the three squared differences from what happened. 0 is perfect, 2 is worst; lower is better. Empty unless the day is scored. | `indexes[].scores.brier_direction` |
+| `baseline_base_rate_rps_size` | score | The same ranked probability score for a forecast equal to the size base rates of that morning. | `indexes[].scores.baseline_base_rate_rps_size` |
+| `baseline_base_rate_brier_direction` | score | The same Brier score for a forecast equal to the direction base rates of that morning. | `indexes[].scores.baseline_base_rate_brier_direction` |
+| `baseline_futures_brier_direction` | score | The same Brier score for a forecast with all probability on the sign of the futures change, or on flat when that change is inside the flat band. Empty when there was no quote. | `indexes[].scores.baseline_futures_brier_direction` |
+| `baseline_futures_rps_size` | score | The same ranked probability score for a forecast with all probability on the band the size of the futures change falls in. Empty when there was no quote. | `indexes[].scores.baseline_futures_rps_size` |
 | `size_error_levels` | levels | expected_move_level - actual_move_level when there is a size verdict: positive means the forecast was too high. | `indexes[].verdicts.size_error_levels` |
 | `scored` | true/false | True when the report has a forecast and was generated before the 9:30 ET open of session_date. | `flags.scored` |
 | `not_scored_reason` | text | written_after_open, no_forecast or market_closed_on_report_day; empty when scored. | `flags.not_scored_reason` |
