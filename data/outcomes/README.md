@@ -15,7 +15,7 @@ the index did, and how the forecast was graded.
 source of truth. Do not edit them; a re-render overwrites them, and the same inputs always give
 the same files.
 
-`schema_version` is 3. Field names are stable: a rename, a removal or a change of meaning
+`schema_version` is 4. Field names are stable: a rename, a removal or a change of meaning
 raises the version; new fields may be added without raising it.
 
 ## Conventions
@@ -88,6 +88,8 @@ grouped.
 | `window_start` | UTC time | Start of the news window the report covers. | `window_start` |
 | `window_end` | UTC time | End of the news window. | `window_end` |
 | `model` | text | The model that wrote the report; empty when there were no articles. | `model` |
+| `writer_prompt_version` | text | Version of the writer's prompt: the date its text last changed and a hash of the text, as 2026-12-30.1a2b3c4d. "unknown" for a report saved before versions were recorded; empty when there were no articles. | `prompts.writer` |
+| `verifier_prompt_version` | text | Version of the fact checker's prompt, in the same form. "unknown" for a report saved before versions were recorded; empty when the report was not verified. | `prompts.verifier` |
 | `news_impact_level` | level 1-5 | News impact, the badge: how broad the day's news is, judged by the agent (1 Quiet, 2 Routine, 3 Notable, 4 Major, 5 Extreme). Not derived from the index levels. Empty when there were no articles. | `news_impact_level` |
 | `overall_tilt` | tilt | The day's tilt: the S&P 500 forecast tilt. Empty when the market was closed that day. | `overall_tilt` |
 | `items_critical` | count | Report items in the Critical tier. | `items.critical` |
