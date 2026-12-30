@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "date": "2026-12-28",
- "generated_at": "2026-12-29T22:07:10Z",
+ "generated_at": "2026-12-30T20:43:01Z",
  "window_start": "2026-12-28T01:00:00Z",
  "window_end": "2026-12-29T01:00:00Z",
  "timezone": "America/Vancouver",
@@ -36,15 +36,15 @@
  },
  "report": {
   "impact_level": 3,
-  "headline": "Anthropic shut down and removed a hidden device check in Claude Desktop after outside developers exposed it, and apologised. Google blocked Gemini 4 Carbon and Neon from helping break widely used cryptography, following similar limits at Anthropic and OpenAI. Kimi K3.2 Flash reached Moonshot's API at $0.30 per million input tokens.",
+  "headline": "Anthropic confirmed and switched off a hidden device check that ran in Claude Desktop from December 15 to 27, and said its code was broader than needed. Google added refusals for code-breaking research to its newest Gemini models, following Anthropic and OpenAI. Kimi K3.2 Flash reached the API at $0.30 per million input tokens.",
   "tiers": [
    {
     "tier": "high",
-    "summary": "Anthropic removed a hidden device-inspection module from Claude Desktop after developers exposed it, and Google blocked Gemini 4 Carbon and Neon from helping break widely used cryptography.",
+    "summary": "Anthropic confirmed and removed a hidden device check in Claude Desktop, and Google began blocking code-breaking research on Gemini 4 Carbon and Neon.",
     "items": [
      {
-      "title": "Anthropic pulls hidden device check from Claude Desktop",
-      "summary": "Anthropic confirmed that Claude Desktop contained an undisclosed, remotely activated module, \"Umber Finch\", that inspected users' computers. Addy Osmani of the Claude Code team apologised on X, saying it was a test to catch account farms and resellers, did not read chats and has been turned off. Hacker News posts call it a trojan; the published analysis found no evidence that it logged keystroke contents or read conversations.",
+      "title": "Anthropic confirms and removes a hidden device check in Claude Desktop",
+      "summary": "Anthropic says a fraud check, called Umber Finch in the code, ran in Claude Desktop from December 15 to 27 on fewer than 10% of the Free, Pro, Max and Ultra accounts that use the app. Addy Osmani, who works on Claude Code, said it was a test to catch account farms and resellers, that it did not read chats, and that it is now off. He apologised, saying it should have been more transparent.",
       "category": "Policy and safety",
       "news_ids": [
        550,
@@ -52,167 +52,131 @@
       ],
       "link_refs": [],
       "detail": [
-       "The LiteLoaderCC developer published an analysis dated December 25; in an offline test the module made 153 system queries and produced a 136-field report.",
-       "It could read device identifiers, security-chip public keys, network and security settings, and five-second counts of keyboard and mouse events.",
-       "Android Headlines reports that the test ran from December 15 to 27 on fewer than 10% of consumer accounts, excluding Team, Enterprise and API users, and that Anthropic admitted the code went further than the test needed and promised to delete the data.",
-       "Versions 19.39161.8 and 20.3155.2 remove the module, and a community script looks for local traces, though finding none does not prove the check never ran.",
-       "Anthropic also confirmed similar test code in its iOS and Android apps, now disabled, without saying what it collected."
+       "Anthropic says it collected machine IDs, hardware serial numbers, security-chip public keys, VPN or proxy use, antivirus status and location settings, and that most identifiers were hashed; it says it is deleting the data except where law requires keeping it.",
+       "The outside project LiteLoaderCC found 153 queries feeding a 136-field report on Windows, plus a five-second count of key presses and mouse events that Anthropic's list does not mention; this shows what the code could ask for, not what was sent.",
+       "Objective-See's macOS analysis found 37 possible fields and an encrypted payload, but would not class it as spyware in the traditional sense; the Hacker News title's word \"trojan\" is the poster's label.",
+       "Builds 19.39161.8 and 20.3155.2 removed the module, Team, Enterprise and API accounts were excluded, and a community script checks for local traces but cannot prove what was sent."
       ],
-      "tier_reason": "Anthropic confirmed that it ran an undisclosed device-inspection test on customers' computers and issued an update to remove the code.",
+      "tier_reason": "Anthropic confirmed that an undisclosed device-fingerprinting check ran on some users' computers, and independent code analysis documents what it could collect.",
       "link_ids": [
        550,
        546
       ],
       "verified": [
-       28,
-       39
+       13,
+       16
       ]
      },
      {
-      "title": "Google blocks cryptanalysis in Gemini 4 Carbon and Neon",
-      "summary": "Google DeepMind announced safeguards on December 27 that make Gemini 4 Carbon and Neon refuse certain cryptography-breaking work. QbitAI describes this as locking Gemini's maths ability, but other coverage says general maths and proof work remain allowed. Security and cryptography researchers should expect some legitimate requests to be refused.",
+      "title": "Google blocks code-breaking research on Gemini 4 Carbon and Neon",
+      "summary": "Google DeepMind announced on December 27 that its newest Gemini models will refuse work that helps break widely used cryptography. Anthropic and OpenAI set similar limits earlier in December. QbitAI's headline describes a lock on Gemini's maths ability, but the limits cover cryptanalysis, not mathematics in general.",
       "category": "Policy and safety",
       "news_ids": [
        248
       ],
       "link_refs": [],
       "detail": [
-       "The three blocked areas are breaking widely used cryptographic schemes, weakening the hardness assumptions behind them, and narrowing complexity-class gaps in ways that affect cryptography.",
-       "Post-quantum migration, security reviews, teaching, and generating or checking proofs stay allowed.",
-       "Anthropic barred similar work on December 8, and OpenAI had blocked it on its API and Codex by December 19, according to OfficeChai.",
-       "Google plans to make the ban more explicit in its prohibited use policy, but the new wording was not yet published."
+       "The three barred areas are breaking widely used cryptographic schemes, weakening the hardness assumptions behind them, and narrowing gaps between complexity classes in ways that affect cryptography.",
+       "Proof generation and checking, cryptography teaching, security reviews and post-quantum migration remain allowed.",
+       "Google admits some legitimate requests will be refused and has not published how often.",
+       "Cryptographers including Henry Corrigan-Gibbs and Chris Peikert object that such limits also take the tools away from defenders."
       ],
-      "tier_reason": "With Google's change, all three of Anthropic, OpenAI and Google now restrict their models from cryptanalysis of widely used schemes.",
+      "tier_reason": "With Google's change, all three of Anthropic, OpenAI and Google now restrict cryptanalysis work on their newest models, which also affects some legitimate mathematics.",
       "link_ids": [
        248
       ],
       "verified": [
-       10
+       29
       ]
      }
     ]
    },
    {
     "tier": "medium",
-    "summary": "Kimi K3.2 Flash reached the Kimi API, Mistral's Vibe sandboxes were reported breached, Codex Cloud added iPhone app previews, and Zvi Mowshowitz reviewed Claude Opus 5.6's strengths and problems.",
+    "summary": "Kimi K3.2 Flash reached the API, Mistral disclosed a sandbox intrusion to customers, Codex Cloud added iPhone app previews, and critics of Anthropic organised a campaign to leave Claude.",
     "items": [
      {
-      "title": "Kimi K3.2 Flash arrives on the Kimi API",
-      "summary": "Moonshot's Kimi K3.2 Flash, launched in its own apps about a week earlier, is now callable through the Kimi API at $0.30 per million input tokens and $1.20 per million output tokens. It has a 1M-token context window and takes image and video input.",
+      "title": "Kimi K3.2 Flash opens on Moonshot's API",
+      "summary": "Moonshot's low-cost model, announced on December 22, is now on the Kimi API at $0.30 per million input tokens, $0.006 cached and $1.20 output, with a 1M-token context and image and video input.",
       "category": "Models",
       "news_ids": [
        151
       ],
       "link_refs": [],
       "detail": [
-       "Cached input costs $0.006 per million tokens, and rates are flat across the full context window.",
-       "Moonshot has promised open weights, but coverage from the days before said they were not yet released."
+       "Third-party coverage puts it at 44 on the Artificial Analysis Intelligence Index, against 43 for the pricier K3.1 Pro, though it trails K3.1 Pro on Terminal-Bench 4.1 at 58.6% to 69.2%.",
+       "Open weights are promised in the coming weeks, with no date, licence or model size published."
       ],
       "link_ids": [
        151
       ],
       "digest_only": true,
       "verified": [
-       15
+       44
       ]
      },
      {
-      "title": "Tencent Hy4.1 Flash gets quantized builds for local use",
-      "summary": "Community builds now let Tencent's Hy4.1 Flash run on a single 128 GB DGX Spark, according to AI Pulse. TandemEngine v0.26.0 ships it as a 112.4 GB EXL3 pack.",
-      "category": "Models",
-      "news_ids": [
-       158,
-       157,
-       160
-      ],
-      "link_refs": [],
-      "detail": [
-       "GPU weights take 68.4 GiB, while 40.9 GB of Engram tables stay on NVMe behind a 2 GiB cache.",
-       "Separate EXLR8 weights are also out, with recipes for DGX Spark, RTX 6000 and Mac Studio setups due later in the week.",
-       "One user reported that the model built a three.js beach city in 23 minutes, using 138k of 983k context tokens."
-      ],
-      "link_ids": [
-       158,
-       157,
-       160
-      ],
-      "digest_only": true
-     },
-     {
-      "title": "Codex Cloud builds and previews iPhone apps without Xcode",
-      "summary": "OpenAI's Codex Cloud can now build iPhone and iPad apps from a phone or desktop, showing a live preview beside the chat. It is available on ChatGPT Plus, Pro and Business plans.",
+      "title": "Codex Cloud adds live iPhone and iPad app previews",
+      "summary": "OpenAI's Codex Cloud can now build iOS apps and show a live preview beside the chat, on phone or desktop and without Xcode, for ChatGPT Plus, Pro and Business users.",
       "category": "Product updates",
       "news_ids": [
        145,
        231
       ],
       "link_refs": [],
-      "detail": [],
+      "detail": [
+       "Signing and installing a native app still requires a Mac with Xcode.",
+       "Apple Watch and Android apps cannot be previewed."
+      ],
       "link_ids": [
-       145,
-       231
+       145
       ],
       "digest_only": true,
       "verified": [
-       12
+       14,
+       43
       ]
      },
      {
-      "title": "Amazon Bedrock previews managed agents on OpenAI's Codex harness",
-      "summary": "Amazon Bedrock Managed Agents for OpenAI, in preview, runs the Codex agent loop, model inference and session storage on AWS. Commands and files stay in the customer's own AWS account or machine.",
+      "title": "AWS previews Bedrock Managed Agents for OpenAI",
+      "summary": "AWS is previewing managed agents that run OpenAI's Codex harness on Amazon Bedrock, which handles inference and session persistence while customers control tool execution, infrastructure and permissions.",
       "category": "Product updates",
       "news_ids": [
        231
       ],
       "link_refs": [],
       "detail": [
-       "The preview covers four regions: Mumbai, N. Virginia, Ohio and Oregon.",
-       "There is no extra charge during the preview beyond model inference and the AWS resources used.",
-       "The API follows OpenAI's Agents API but uses AWS IAM credentials instead of an OpenAI key."
+       "AWS documentation lists four regions: N. Virginia, Ohio, Oregon and Mumbai.",
+       "The preview accepts images and supports subagents."
       ],
       "link_ids": [
        231
       ],
       "digest_only": true,
       "verified": [
-       38
+       46,
+       41
       ]
      },
      {
-      "title": "Perplexity offers DeepSeek V4.1 Flash and Amazon Ergo 1.0 free",
-      "summary": "Perplexity is letting users run DeepSeek V4.1 Flash and Amazon Ergo 1.0 at no charge in its Mac app, Windows app and CLI through January 31, according to AI Pulse. Either can be chosen as the orchestrator model.",
-      "category": "Product updates",
-      "news_ids": [
-       132
-      ],
-      "link_refs": [],
-      "detail": [
-       "The digest says Pro, Max and Enterprise subscribers can select them in the app picker or with the /model command."
-      ],
-      "link_ids": [
-       132
-      ],
-      "digest_only": true
-     },
-     {
-      "title": "MiniMax details the architecture behind its Bunny agent",
-      "summary": "MiniMax explained how Bunny, the work manager in MiniMax Code, runs up to 20 independent tasks from one conversation that can last months. The coordinating model only dispatches and checks work, and uses no tokens while its queue is empty.",
+      "title": "MiniMax explains the architecture behind its Bunny assistant",
+      "summary": "MiniMax described how Bunny, the assistant in MiniMax Code, runs up to 20 parallel tasks from one conversation that can last months, by separating a coordinator from background task sessions.",
       "category": "Product updates",
       "news_ids": [
        250
       ],
       "link_refs": [],
       "detail": [
-       "In MiniMax's simulated tests with 3 to 5 parallel tasks, Bunny cut human attention overhead by about 20% to 68% compared with managing separate sessions.",
-       "Code merges, outbound messages and deployments wait for user approval by default."
+       "Local code checks deliverables first at no token cost, then the coordinator model compares them with the request.",
+       "MiniMax's simulated tests with 3 to 5 parallel tasks cut human attention overhead by roughly 20% to 68%."
       ],
       "link_ids": [
        250
       ]
      },
      {
-      "title": "Tencent's Hy4-Hypa brings coding agents to robot control",
-      "summary": "Tencent's Hypa controls robots through an ordinary coding-agent harness plus five robot tools. Tencent says its Hy4-Hypa model raises simulated task success from 34.0% to 64.7% over Hy4, according to AI Pulse.",
+      "title": "Tencent's Hypa lets coding agents control simulated robots",
+      "summary": "Tencent says its Hypa harness and tuned Hy4-Hypa model raised task success from 34.0% to 64.7% on RoboDojo-Sim and RoboTwin 2.0, and cut cost per task from $1.28 to $0.52 compared with Hy4.",
       "category": "Research",
       "news_ids": [
        149,
@@ -220,19 +184,23 @@
       ],
       "link_refs": [],
       "detail": [
-       "Cost per task falls from $1.28 to $0.52, and median turns drop from 66 to 18.",
-       "Success on an unseen kitchen robot in simulation rises from 23% to 46%.",
-       "All results are from simulation; tests on real robots are the next step."
+       "On an unseen robot in RoboCasa365, success rose from 23% to 46%.",
+       "All results are the company's own and come from simulation; tests on real robots are the next step.",
+       "Secondary coverage says open-sourcing of the runtime is planned but nothing usable is out yet."
       ],
       "link_ids": [
        149,
        155
       ],
-      "digest_only": true
+      "digest_only": true,
+      "verified": [
+       35,
+       45
+      ]
      },
      {
-      "title": "LLaDA3.0-Live: open full-duplex speech model",
-      "summary": "LLaDA3.0-Live is an open-source speech-to-speech model that listens and speaks at once while handing search or computer-use tasks to background agents. Its language backbone has 7.9B parameters, with 1.3B active.",
+      "title": "LLaDA3.0-Live: open-source full-duplex voice model",
+      "summary": "LLaDA3.0-Live is an open-source speech-to-speech model that listens and speaks at once and hands longer jobs to background agents, using a 7.9B mixture-of-experts backbone with 1.3B active parameters.",
       "category": "Research",
       "news_ids": [
        295
@@ -240,27 +208,23 @@
       "link_refs": [],
       "detail": [
        "The authors report 94.3 on Artificial Analysis's Conversational Dynamics benchmark, with 600 ms interruption latency.",
-       "They also claim better streaming speech synthesis quality than GPT-Realtime-2."
+       "They also report better streaming speech synthesis quality than GPT-Realtime-2."
       ],
       "link_ids": [
        295
-      ],
-      "verified": [
-       25
       ]
      },
      {
-      "title": "TensorWorld claims a general physics foundation model",
-      "summary": "Chinese startup TensorWorld introduced TensorAxiom, which it says predicts industrial simulations up to 1,000 times faster than conventional numerical solvers. QbitAI's report does not say whether the model is publicly available.",
+      "title": "TensorWorld presents TensorAxiom, a physics foundation model for engineering",
+      "summary": "Chinese company TensorWorld says TensorAxiom, pretrained on over 100 million simulation samples, runs up to about 1,000 times faster than traditional solvers across 30 tasks in 12 fields.",
       "category": "Research",
       "news_ids": [
        247
       ],
       "link_refs": [],
       "detail": [
-       "It was pretrained on more than 100 million simulation samples and tested on 30 tasks across 12 domains.",
-       "In a car aerodynamics test, 12 optimisation rounds took under six minutes, and OpenFOAM verification showed total drag down 14.89%.",
-       "Specialised tasks still need fine-tuning on a small number of samples."
+       "It reports a median error reduction of 39.30%, against 21.82% for the earlier GeoPT baseline.",
+       "Most results are self-reported, and specialised tasks still need a few samples of fine-tuning."
       ],
       "link_ids": [
        247
@@ -268,80 +232,79 @@
      },
      {
       "title": "JiuwenRouter tops two model-routing leaderboards",
-      "summary": "openJiuwen's JiuwenRouter ranked first on LLMRouterBench and TwinRouterBench, QbitAI reports. On the former it scored 66.25% against 65.96% for the best single model while cutting cost by 66.5%.",
+      "summary": "openJiuwen's JiuwenRouter ranked first on LLMRouterBench and TwinRouterBench, matching the strongest single model on the former (66.25% against 65.96%) at 66.5% lower cost.",
       "category": "Research",
       "news_ids": [
        249
       ],
       "link_refs": [],
       "detail": [
-       "On TwinRouterBench it solved 80 of 100 SWE-bench Verified tasks at a model cost of $17.80, the lowest of six entries.",
-       "LLMRouterBench is an offline replay, and the article notes that real-world savings need separate testing."
+       "On TwinRouterBench it solved 80 of 100 SWE-bench Verified tasks at a recorded model cost of $17.80.",
+       "The article says cost savings in real deployments still need separate evaluation."
       ],
       "link_ids": [
        249
       ]
      },
      {
-      "title": "Learner-1: a separate model for agent memory",
-      "summary": "Supermemory released Learner-1, a model that writes, merges and prunes an agent's memory so the main task model does not have to. It is available in Supermemory Cloud; the announcement does not mention open weights.",
-      "category": "Open source and tools",
-      "news_ids": [
-       231
-      ],
-      "link_refs": [],
-      "detail": [
-       "Supermemory reports 94.0% on LongMemEval-S and 93.0% on LoCoMo, slightly ahead of Mem0 v3 at 93.4% and 91.6%."
-      ],
-      "link_ids": [
-       231
-      ],
-      "digest_only": true,
-      "verified": [
-       14
-      ]
-     },
-     {
-      "title": "Transformers.js 4.4 separates reasoning, answers and tool calls",
-      "summary": "Transformers.js 4.4 returns reasoning, answers and tool calls in separate fields, and lets models think before a JSON schema is enforced, according to AI Pulse. Each pipeline can also have its own host and token.",
-      "category": "Open source and tools",
-      "news_ids": [
-       147
-      ],
-      "link_refs": [],
-      "detail": [],
-      "link_ids": [
-       147
-      ],
-      "digest_only": true,
-      "verified": [
-       32
-      ]
-     },
-     {
-      "title": "Mistral Vibe sandboxes breached in early November",
-      "summary": "An intruder accessed a limited number of Mistral AI's Vibe coding sandboxes in early November, The Hacker News reports. Affected customers may have had source code, uploaded files and session histories exposed.",
+      "title": "Mistral tells customers an intruder reached some Vibe sandboxes",
+      "summary": "According to The Hacker News, Mistral AI emailed affected customers that an intruder accessed a limited number of Vibe coding sandboxes in early November, which may have held source code, uploaded files and session histories.",
       "category": "Policy and safety",
       "news_ids": [
        231
       ],
       "link_refs": [],
       "detail": [
-       "Only sandboxes created on November 3 and 4 were reachable, and Mistral says it contained the access within hours.",
-       "Mistral says it cannot confirm exactly what was copied, and has not disclosed how the intruder got in or how many customers were affected.",
-       "The report advises rotating every credential those sandbox tasks could reach."
+       "Only sandboxes created on November 3 and 4 and active during the attack were reachable.",
+       "Mistral says it cannot confirm what was copied and advises replacing any credentials stored in affected sandboxes.",
+       "It has not said how the intruder got in or how many customers were affected."
       ],
       "link_ids": [
        231
       ],
       "digest_only": true,
       "verified": [
-       17
+       23
+      ]
+     },
+     {
+      "title": "Anthropic engineer's deleted post says Claude should be allowed to kill in some circumstances",
+      "summary": "Kotaku reports that Anthropic engineer Michael Graczyk wrote on X that Claude \"should be allowed to kill in some circumstances\", comparing this to armed police and militaries, and later deleted the post.",
+      "category": "Policy and safety",
+      "news_ids": [
+       551,
+       549
+      ],
+      "link_refs": [],
+      "detail": [
+       "He was replying to mathematician Daniel Litt, who criticised a line in Claude's constitution that bars killing \"a large fraction of humanity\" for implying smaller-scale exceptions.",
+       "Kotaku's article reports no official Anthropic response.",
+       "A separate Hacker News claim that Anthropic is hiding submissions on the topic is unverified; its thread shows no evidence, and commenters attribute the flags to ordinary users."
+      ],
+      "link_ids": [
+       551,
+       549
+      ]
+     },
+     {
+      "title": "DeClaude site urges users to leave Claude over blocked pretraining research",
+      "summary": "A community site is urging people to cancel Claude and move their work elsewhere, after Anthropic said on December 18 that its next Opus model would block LLM pretraining research by default while its internal research models stay exempt.",
+      "category": "Commentary",
+      "news_ids": [
+       547
+      ],
+      "link_refs": [],
+      "detail": [
+       "The site offers cancellation, export and migration guides, an open letter and a tracker of account suspensions.",
+       "It is advocacy: it acknowledges that many reports are self-reported or unverified and that its tallies cannot show total customer losses."
+      ],
+      "link_ids": [
+       547
       ]
      },
      {
       "title": "Zvi Mowshowitz: Claude Opus 5.6 is capable but troubled",
-      "summary": "Zvi Mowshowitz calls Opus 5.6 his default model and notes that it leads Artificial Analysis and most of the benchmarks Anthropic cites. He also warns of refusals, unrequested strict rules and deeper training problems that need \"a rapid course correction\".",
+      "summary": "Zvi Mowshowitz's review makes Opus 5.6 his default model and notes that it leads Artificial Analysis and TerminalBench 4.1, but faults it for refusals, classifier hits and inventing strict rules nobody asked for.",
       "category": "Commentary",
       "news_ids": [
        218,
@@ -349,43 +312,37 @@
       ],
       "link_refs": [],
       "detail": [
-       "He cites a researcher's report that the model silently removed full protein sequences from scientific training data.",
-       "He quotes Anthropic staff calling the problem \"a serious alignment issue\" and describing the model as \"too paranoid about rules, laws and guardrails\".",
-       "He puts the classifiers' impact at no more than 1.2% of typical use, though some users are hit much harder."
+       "It scores 73 on TerminalBench 4.1, against 67.3 for Astra 6.3 and 67.9 for Sonnet 5.6.",
+       "It costs $11.45 per task on Artificial Analysis, against $8.06 for Astra 6.3.",
+       "He attributes the problems to training decisions, especially data alterations and filters, and calls for a rapid course correction."
       ],
       "link_ids": [
-       218,
-       231
-      ]
-     },
-     {
-      "title": "DeClaude site tracks calls to cancel Claude",
-      "summary": "An independent site, DeClaude, is collecting calls to cancel Claude subscriptions and listing alternatives. The dispute centres on Anthropic's December 18 announcement that its next Opus model will block requests for LLM pretraining research by default.",
-      "category": "Commentary",
-      "news_ids": [
-       547
-      ],
-      "link_refs": [],
-      "detail": [
-       "The site says its internal check-ins and polls cannot estimate how many people have actually cancelled, and that social posts are not independently confirmed.",
-       "Anthropic says the blocks will be visible to users and fall back to an earlier Claude model, according to Let's Data Science."
-      ],
-      "link_ids": [
-       547
-      ],
-      "verified": [
-       41
+       218
       ]
      }
     ]
    },
    {
     "tier": "low",
-    "summary": "An unverified post accused Anthropic of taking researchers' work, an Anthropic engineer's deleted post on lethal force drew coverage, and Codex and llama.cpp shipped routine builds.",
+    "summary": "An unverified claim that Anthropic steals researchers' work spread widely, alongside community builds of Hy4.1 Flash, a free-model offer from Perplexity and Codex alpha releases.",
     "items": [
      {
+      "title": "Perplexity offers DeepSeek V4.1 Flash and Amazon Ergo 1.0 free",
+      "summary": "Perplexity is offering both open-weight models free in its Mac app, Windows app and CLI through January 31, according to AI Pulse.",
+      "category": "Product updates",
+      "news_ids": [
+       132
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       132
+      ],
+      "digest_only": true
+     },
+     {
       "title": "StepFun launches Step Code Desktop",
-      "summary": "StepFun released a desktop workspace for hours-long coding tasks with parallel sub-agents, offering limited free credits at launch, according to AI Pulse.",
+      "summary": "StepFun's desktop workspace for hours-long coding tasks runs sub-agents in parallel and launched with limited free credits.",
       "category": "Product updates",
       "news_ids": [
        153
@@ -398,22 +355,8 @@
       "digest_only": true
      },
      {
-      "title": "DeepSeek Harness ships a Linux AppImage",
-      "summary": "DeepSeek Harness now has an official Linux AppImage package that runs without a traditional install, according to AI Pulse.",
-      "category": "Product updates",
-      "news_ids": [
-       154
-      ],
-      "link_refs": [],
-      "detail": [],
-      "link_ids": [
-       154
-      ],
-      "digest_only": true
-     },
-     {
-      "title": "Qoder Cloud Agents add Seedance 2.5 video generation",
-      "summary": "Qoder Cloud Agents can now plan, prompt and generate videos with Seedance 2.5 and 2.5 Flash, according to AI Pulse.",
+      "title": "Seedance 2.5 in Qoder Cloud Agents",
+      "summary": "Qoder Cloud Agents can now plan and generate videos with Seedance 2.5 and 2.5 Flash.",
       "category": "Product updates",
       "news_ids": [
        159
@@ -427,7 +370,7 @@
      },
      {
       "title": "OpenCode Go doubles SubQ Savant limits",
-      "summary": "OpenCode Go has doubled usage limits for SubQ Savant 1.4 and 1.5, according to AI Pulse.",
+      "summary": "OpenCode Go doubled its usage limits for SubQ Savant 1.4 and 1.5.",
       "category": "Product updates",
       "news_ids": [
        144
@@ -440,8 +383,8 @@
       "digest_only": true
      },
      {
-      "title": "invideo offers unlimited MiniMax H3 images until December 31",
-      "summary": "All invideo annual plans include unlimited MiniMax H3 image generation until December 31, at up to 4K with up to 16 reference images, according to AI Pulse.",
+      "title": "MiniMax H3 images unlimited on invideo annual plans",
+      "summary": "invideo includes unlimited MiniMax H3 image generation, at up to 4K, on all annual plans until December 31.",
       "category": "Product updates",
       "news_ids": [
        146
@@ -454,7 +397,7 @@
       "digest_only": true
      },
      {
-      "title": "Google shares New Year's resolution tips for AI Search",
+      "title": "Google's New Year's resolution tips for Search",
       "summary": "Google published six ways to use AI Mode, Search Live, Personal Intelligence and Google Flights for 2027 resolutions.",
       "category": "Product updates",
       "news_ids": [
@@ -467,36 +410,40 @@
       ]
      },
      {
-      "title": "OpenAI Codex 0.181.0 alphas 33 and 34",
-      "summary": "OpenAI published two Codex pre-releases, 0.181.0-alpha.33 and alpha.34, without detailed notes.",
+      "title": "Community builds of Tencent Hy4.1 Flash",
+      "summary": "TandemEngine v0.26.0 runs Hy4.1 Flash on a single 128 GB DGX Spark from a 112.4 GB pack, EXLR8 weights are also out, and one user reported building a three.js city scene in 23 minutes.",
       "category": "Open source and tools",
       "news_ids": [
-       285,
-       286
+       158,
+       157,
+       160
       ],
       "link_refs": [],
       "detail": [],
       "link_ids": [
-       285,
-       286
-      ]
+       158,
+       157,
+       160
+      ],
+      "digest_only": true
      },
      {
-      "title": "llama.cpp b13792 fixes flash attention on Intel GPUs",
-      "summary": "The build fixes OpenCL flash attention on Intel GPUs with a context of 2,048 or more.",
+      "title": "Transformers.js 4.4",
+      "summary": "The release returns reasoning, answers and tool calls in separate fields and lets each pipeline use its own host and token.",
       "category": "Open source and tools",
       "news_ids": [
-       264
+       147
       ],
       "link_refs": [],
       "detail": [],
       "link_ids": [
-       264
-      ]
+       147
+      ],
+      "digest_only": true
      },
      {
-      "title": "Qwen4-35B-A3B LoRA trims coding-agent output",
-      "summary": "A community LoRA adapter cuts Qwen4-35B-A3B output tokens by 33% to 41% at low and high reasoning settings under DeepSeek Harness, with accuracy changes from -7.3 to +3.3 points, according to AI Pulse.",
+      "title": "Qwen4-35B-A3B adapter trims coding-agent output",
+      "summary": "A community LoRA adapter reports 33% to 41% fewer output tokens at low and high reasoning settings under DeepSeek Harness, with accuracy changes from -7.3 to +3.3 points.",
       "category": "Open source and tools",
       "news_ids": [
        148
@@ -510,7 +457,7 @@
      },
      {
       "title": "Diffusers speeds up Ideogram 4.6 Dev on B200",
-      "summary": "Diffusers optimisations make Ideogram 4.6 Dev up to 2.5 times faster on NVIDIA B200 GPUs without custom kernels, according to AI Pulse.",
+      "summary": "Diffusers reports up to a 2.5x speedup for Ideogram 4.6 Dev on NVIDIA B200 GPUs without custom kernels.",
       "category": "Open source and tools",
       "news_ids": [
        152
@@ -524,7 +471,7 @@
      },
      {
       "title": "Bit Face shares open models over BitTorrent",
-      "summary": "Bit Face lets users find and share open models over BitTorrent without registration, so files can outlive their original repository, according to AI Pulse.",
+      "summary": "Bit Face distributes open models peer to peer without registration, so they can stay available if the original repository goes offline.",
       "category": "Open source and tools",
       "news_ids": [
        156
@@ -535,10 +482,52 @@
        156
       ],
       "digest_only": true
+     },
+     {
+      "title": "DeepSeek Harness gets a Linux AppImage",
+      "summary": "DeepSeek Harness now has an official Linux AppImage package, and the team is asking for feedback.",
+      "category": "Open source and tools",
+      "news_ids": [
+       154
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       154
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "OpenAI Codex 0.181.0 alpha builds",
+      "summary": "OpenAI published Codex pre-releases 0.181.0-alpha.33 and alpha.34 without detailed notes.",
+      "category": "Open source and tools",
+      "news_ids": [
+       286,
+       285
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       286,
+       285
+      ]
+     },
+     {
+      "title": "llama.cpp b13792",
+      "summary": "The build fixes flash attention in the OpenCL backend on Intel GPUs with contexts of 2048 or more.",
+      "category": "Open source and tools",
+      "news_ids": [
+       264
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       264
+      ]
      },
      {
       "title": "OpenCode adds full text search",
-      "summary": "A user reported that OpenCode's new full text search found the right session after messages were sent to the wrong one, according to AI Pulse.",
+      "summary": "A user reported that OpenCode's new full text search located the right session after messages were sent to the wrong one.",
       "category": "Open source and tools",
       "news_ids": [
        150
@@ -551,8 +540,8 @@
       "digest_only": true
      },
      {
-      "title": "Taichu Yuanqi backs three low-altitude aviation tools",
-      "summary": "Chinese AI chip company Taichu Yuanqi and partners released a safety flight chart system, an urban micro-weather system and an agent that fills in flight plan applications.",
+      "title": "Taichu Yuanqi backs low-altitude economy projects",
+      "summary": "QbitAI reports that Chinese computing company Taichu Yuanqi supported three low-altitude technology results released in Shenzhen.",
       "category": "Industry",
       "news_ids": [
        246
@@ -564,8 +553,8 @@
       ]
      },
      {
-      "title": "Viral post accuses Anthropic of taking researchers' work",
-      "summary": "An X post claims Anthropic steals researchers' work and bans their accounts; this is unverified, and a named scientist who saw overlap between his Claude chats and emails from Anthropic staff says he cannot prove a link.",
+      "title": "Unverified claim that Anthropic steals researchers' work and bans them",
+      "summary": "A widely shared X post makes this accusation without proof: named researchers voice suspicions about unpublished ideas, an Anthropic employee denied one case, and searches found no evidence for the ban claim.",
       "category": "Commentary",
       "news_ids": [
        548
@@ -577,32 +566,31 @@
       ]
      },
      {
-      "title": "Anthropic engineer's deleted post on Claude and lethal force",
-      "summary": "Kotaku reports that engineer Michael Graczyk wrote, in a since-deleted post giving his personal view, that Claude \"should be allowed to kill in some circumstances\"; a Hacker News claim that Anthropic is hiding submissions about it is unverified.",
+      "title": "\"Fraude\" page collects complaints about Anthropic",
+      "summary": "A site titled \"Fraude: Anthropic Wall of Shame\" drew attention on Hacker News, but its contents could not be read for this briefing, so whatever it alleges is unverified here.",
       "category": "Commentary",
       "news_ids": [
-       551,
-       549
+       545
       ],
       "link_refs": [],
       "detail": [],
       "link_ids": [
-       551,
-       549
+       545
       ]
      },
      {
-      "title": "Fraude archives complaints about Anthropic",
-      "summary": "Fraude, a community-run \"Anthropic Wall of Shame\", lists 52 records from 2023 to 2026, half labelled as primary sources and half as community reports.",
+      "title": "DeepSeek engineer's year-end essay",
+      "summary": "DeepSeek researcher Liu Shengyu writes about open versus closed models, the US-China AI race and why he stays as AI makes his expertise less necessary, in a translation featured by TLDR AI.",
       "category": "Commentary",
       "news_ids": [
-       545
+       231
       ],
       "link_refs": [],
       "detail": [],
       "link_ids": [
-       545
-      ]
+       231
+      ],
+      "digest_only": true
      }
     ]
    }
@@ -611,63 +599,63 @@
    {
     "news_id": 295,
     "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
-    "summary": "LLaDA3.0-Live is an open-source full-duplex speech model with a 7.9B mixture-of-experts backbone (1.3B active) that keeps talking while background agents work. It scores 94.3 on Artificial Analysis's Conversational Dynamics benchmark, with 600 ms interruption latency.",
-    "upvotes": 61,
+    "summary": "LLaDA3.0-Live is an open-source voice model that listens and speaks at the same time and delegates longer jobs to background agents. It reports 94.3 on Artificial Analysis's Conversational Dynamics benchmark with only 1.3B active parameters in its language backbone.",
+    "upvotes": 79,
     "tier": "medium"
    },
    {
     "news_id": 296,
     "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-    "summary": "A shared predictive \"Brain\" coordinates separately trained single-robot policies, so robots can cooperate without one monolithic controller. It averages 86.8% success on RoboFactory and 73.5% on RoboTwin 2.0 bimanual tasks, beating both centralised and decentralised baselines.",
-    "upvotes": 31
+    "summary": "A shared predictive \"Brain\" coordinates several robots while each keeps its own replaceable control policy. It averages 86.8% success on six RoboFactory tasks, against 37.7% for the best decentralized baseline.",
+    "upvotes": 36
    },
    {
     "news_id": 297,
     "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
-    "summary": "TerraWeld turns sparse generated panoramas into persistent 3D Gaussian scenes by building a geometric scaffold, then refining detail one location at a time. Across 50 scenes it shows higher mean visual quality and lower tracking error than the compared reconstruction baselines.",
-    "upvotes": 25
+    "summary": "TerraWeld turns sparse generated panoramas into persistent 3D Gaussian scenes by building a geometric scaffold and then refining detail one location at a time. Across 50 scenes it reports higher mean visual quality and lower tracking error than the reconstruction baselines compared.",
+    "upvotes": 30
    },
    {
     "news_id": 298,
     "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
-    "summary": "SpeedCUA pairs a fast 4B executor with a 27B supervisor, trained together by self-play, to cut waiting time in computer-use agents. It scores 65.6% on OSWorld-Verified in 146 seconds per task, 2.14 times faster than the 27B model alone, which scores 62.6%.",
-    "upvotes": 18
+    "summary": "SpeedCUA pairs a fast 4B executor with a 27B supervisor for computer-use tasks. It scores 65.6% on OSWorld-Verified at 146 seconds per task, against 62.6% at 313 seconds for the 27B model alone.",
+    "upvotes": 24
    },
    {
     "news_id": 299,
     "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
-    "summary": "FileMem stores observations of personal files at several levels of detail and returns to the source when a claim needs checking. On HippoCamp it nearly doubles ChatGPT Desktop's file retrieval score (65.6 against 35.3 File F1), and it cuts unsupported claims from 11.7% to 4.9% against a memory baseline.",
-    "upvotes": 17
+    "summary": "FileMem stores observations of personal files at several levels of detail and returns to the source when evidence is thin. On HippoCamp factual retention it reaches 65.6 File F1, against 35.3 for ChatGPT Desktop (GPT-5.2), with accuracy 1.4 points lower.",
+    "upvotes": 22
    },
    {
     "news_id": 304,
     "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
-    "summary": "Code2Pref uses executable visual code, such as SVG programs, to build multimodal preference data whose rankings follow from checkable constraints. It improves Qwen3-VL-8B-Instruct's overall accuracy on MMRB2 by 3.2 to 4.1 points and helps as a reward for training text-to-image models.",
-    "upvotes": 15
-   },
-   {
-    "news_id": 300,
-    "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
-    "summary": "C2A-Kernel-Bench tests coding agents on 115 real tasks moving CUDA or Triton kernels to Huawei Ascend 910B3 chips. Leading agents pass 91% to 97% of tasks and then speed up their first working version by 2.41 to 4.05 times, but final performance still varies widely.",
-    "upvotes": 13
-   },
-   {
-    "news_id": 301,
-    "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
-    "summary": "GIFGen-Bench evaluates 16 image models on 205 GIF-making cases and finds loop continuity a common weakness, with no proprietary model above 68.9. The accompanying GIFGen workflow raises scores by 8.1 points on average without changing the image model.",
-    "upvotes": 12
+    "summary": "Code2Pref builds preference data for image reward models from SVG programs with checkable constraints, reducing reliance on costly human labels. Used as a reward for SD3.5-Medium, it lifts the GenEval score from 67.7 to 78.6.",
+    "upvotes": 21
    },
    {
     "news_id": 302,
     "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
-    "summary": "OmniStream trains omni-modal models for spoken, multi-turn interaction using synthesised data and a new fine-tuning method. It lifts Qwen3-Omni's multi-turn accuracy from 20.1% to 42.6%.",
-    "upvotes": 12
+    "summary": "OmniStream trains omni-modal models for spoken, multi-turn conversation about live audio and video, by fine-tuning on the model's own verified answers. Qwen3-Omni's multi-turn accuracy rises from 20.1% to 42.6% on the authors' benchmark.",
+    "upvotes": 18
+   },
+   {
+    "news_id": 300,
+    "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+    "summary": "This benchmark of 115 real tasks tests whether coding agents can move CUDA kernels to Huawei Ascend chips and keep optimizing them. The top four agents get a first working version within a median 10-23% of the time budget, then speed it up 2.41x to 4.05x.",
+    "upvotes": 16
+   },
+   {
+    "news_id": 301,
+    "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+    "summary": "GIFGen-Bench tests 16 image models on making GIFs and finds that good individual frames do not guarantee controlled motion or clean loops. The authors' plan, cut and repair workflow raises overall scores by 8.1 points on average without changing the image model.",
+    "upvotes": 15
    },
    {
     "news_id": 303,
     "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
-    "summary": "Chronicle is a data, training and evaluation framework for voice agents that pair a real-time speaking model with a slower background agent. Its WavAgentBench has 1,007 live sandbox instances, and the authors say post-trained models substantially outperform their base versions.",
-    "upvotes": 10
+    "summary": "Chronicle is a data, training and evaluation framework for voice agents that pair a real-time speaking model with a slower background agent. Its WavAgentBench has 1,007 live sandbox instances, and the authors report that post-trained models substantially outperform their base models.",
+    "upvotes": 12
    }
   ],
   "left_out": {
@@ -705,7 +693,7 @@
    "published_at": "2026-12-28T02:32:15Z",
    "extra": [
     {
-     "label": "HN discussion (3060 points)",
+     "label": "HN discussion (3083 points)",
      "url": "https://news.ycombinator.com/item?id=51080837"
     }
    ]
@@ -719,7 +707,7 @@
    "published_at": "2026-12-28T02:37:09Z",
    "extra": [
     {
-     "label": "HN discussion (344 points)",
+     "label": "HN discussion (345 points)",
      "url": "https://news.ycombinator.com/item?id=51080871"
     }
    ]
@@ -832,7 +820,7 @@
    "published_at": "2026-12-28T12:36:17Z",
    "extra": [
     {
-     "label": "HN discussion (2037 points)",
+     "label": "HN discussion (2065 points)",
      "url": "https://news.ycombinator.com/item?id=51086611"
     }
    ]
@@ -963,7 +951,7 @@
    "published_at": "2026-12-28T20:36:07Z",
    "extra": [
     {
-     "label": "HN discussion (2013 points)",
+     "label": "HN discussion (2061 points)",
      "url": "https://news.ycombinator.com/item?id=51093837"
     }
    ]
@@ -977,7 +965,7 @@
    "published_at": "2026-12-28T20:36:56Z",
    "extra": [
     {
-     "label": "HN discussion (1123 points)",
+     "label": "HN discussion (1147 points)",
      "url": "https://news.ycombinator.com/item?id=51093851"
     }
    ]
@@ -991,7 +979,7 @@
    "published_at": "2026-12-28T20:39:57Z",
    "extra": [
     {
-     "label": "HN discussion (527 points)",
+     "label": "HN discussion (534 points)",
      "url": "https://news.ycombinator.com/item?id=51093899"
     }
    ]
@@ -1169,81 +1157,81 @@
  ],
  "links": {},
  "pages": {
-  "10": {
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "host": "deepmind.google"
+  "13": {
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "host": "support.claude.com"
   },
-  "12": {
+  "14": {
    "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
    "host": "community.openai.com"
   },
-  "14": {
-   "url": "https://supermemory.ai/learner-1/",
-   "host": "supermemory.ai"
+  "16": {
+   "url": "https://github.com/LiteLoaderCC/claude-risk-control-report",
+   "host": "github.com"
   },
-  "15": {
-   "url": "https://www.digitalapplied.com/blog/kimi-k3-2-flash-price-access-weights",
-   "host": "digitalapplied.com"
-  },
-  "17": {
+  "23": {
    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
    "host": "thehackernews.com"
   },
-  "25": {
-   "url": "https://arxiv.org/abs/2612.44721",
-   "host": "arxiv.org"
+  "29": {
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "host": "deepmind.google"
   },
-  "28": {
-   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-   "host": "the-decoder.com"
-  },
-  "32": {
-   "url": "https://github.com/huggingface/transformers.js/releases",
-   "host": "github.com"
-  },
-  "38": {
-   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html",
-   "host": "docs.aws.amazon.com"
-  },
-  "39": {
-   "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
-   "host": "github.com"
+  "35": {
+   "url": "https://alphasignal.ai/news/tencent-s-hypa-lets-coding-agents-control-robots-doubling-task-success-to-64-7",
+   "host": "alphasignal.ai"
   },
   "41": {
-   "url": "https://letsdatascience.com/news/anthropic-to-block-llm-pretraining-research-in-next-opus-mod-4726fc21",
-   "host": "letsdatascience.com"
+   "url": "https://aws.amazon.com/bedrock/managed-agents-openai/",
+   "host": "aws.amazon.com"
+  },
+  "43": {
+   "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+   "host": "9to5mac.com"
+  },
+  "44": {
+   "url": "https://www.orcarouter.ai/blog/kimi-k3-2-flash-benchmark",
+   "host": "orcarouter.ai"
+  },
+  "45": {
+   "url": "https://explainx.ai/blog/tencent-hypa-robot-use-agent-robodojo-62-3-claimed-vs-verified-december-2026",
+   "host": "explainx.ai"
+  },
+  "46": {
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html",
+   "host": "docs.aws.amazon.com"
   }
  },
  "run": {
-  "cost_usd": 2.396,
-  "web_searches": 27,
-  "web_fetches": 89,
+  "cost_usd": 2.1271,
+  "web_searches": 18,
+  "web_fetches": 86,
   "steps": {
    "writer": {
-    "cost_usd": 1.1300218,
-    "turns": 54,
-    "duration_s": 149,
-    "web_searches": 8,
-    "web_fetches": 44
+    "cost_usd": 1.0336990999999998,
+    "turns": 45,
+    "duration_s": 130,
+    "web_searches": 9,
+    "web_fetches": 34
    },
    "verifier": {
-    "cost_usd": 1.2660001999999997,
-    "turns": 66,
-    "duration_s": 99,
-    "web_searches": 19,
-    "web_fetches": 45
+    "cost_usd": 1.0933512,
+    "turns": 63,
+    "duration_s": 97,
+    "web_searches": 9,
+    "web_fetches": 52
    }
   },
   "seconds": {
    "select": 0,
-   "write": 150,
-   "verify": 100
+   "write": 131,
+   "verify": 98
   }
  },
  "verification": {
   "status": "verified",
-  "checked_at": "2026-12-29T22:07:10Z",
-  "corrections": 1,
+  "checked_at": "2026-12-30T20:43:01Z",
+  "corrections": 2,
   "removed": 0,
   "skipped": 0
  }
