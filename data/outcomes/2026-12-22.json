@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
  "date": "2026-12-22",
- "generated_at": "2026-12-28T20:36:37Z",
+ "generated_at": "2026-12-30T18:38:40Z",
  "window_start": "2026-12-21T16:00:00Z",
  "window_end": "2026-12-22T16:00:00Z",
  "model": "claude-opus-5-6",
@@ -9,12 +9,12 @@
  "overall_tilt": "negative",
  "items": {
   "critical": 0,
-  "high": 5,
-  "medium": 37,
-  "low": 126
+  "high": 3,
+  "medium": 36,
+  "low": 124
  },
  "article_count": 199,
- "story_count": 168,
+ "story_count": 163,
  "flat_band_pct": 0.3,
  "session": {
   "date": "2026-12-22",
@@ -35,7 +35,7 @@
    "forecast": {
     "tilt": "negative",
     "expected_move_level": 2,
-    "reason": "Nvidia, AMD and Broadcom fell on the chip-export bill and the index opened about 0.5% lower, but energy strength and steadier non-chip megacaps limited the damage."
+    "reason": "Nvidia, AMD and Broadcom fell on the chip export bill and consumer confidence missed, but the index opened only 0.5% lower because its many non-technology sectors were less exposed."
    },
    "inputs": {
     "typical_move_pct": 0.6,
@@ -73,7 +73,7 @@
    "forecast": {
     "tilt": "negative",
     "expected_move_level": 2,
-    "reason": "Chip designers and toolmakers such as Nvidia, Lam Research and Applied Materials are heavily represented here, and the index opened about 1.1% lower on the export curbs."
+    "reason": "The index is dominated by technology and semiconductor companies, so losses in Nvidia, AMD, Lam Research and other chip names hit it hardest; it opened 1.2% lower."
    },
    "inputs": {
     "typical_move_pct": 1.08,
@@ -111,7 +111,7 @@
    "forecast": {
     "tilt": "mixed",
     "expected_move_level": 1,
-    "reason": "Nvidia weighed, but the price-weighted index leans on financials, health care and industrials with little exposure to the chip bill, and it opened about 0.2% higher."
+    "reason": "Nvidia weighed, but the index leans toward financials, health care and industrials with little chip exposure, and it opened about 45 points, or 0.1%, higher."
    },
    "inputs": {
     "typical_move_pct": 0.49,
@@ -149,7 +149,7 @@
    "forecast": {
     "tilt": "negative",
     "expected_move_level": 2,
-    "reason": "Small, domestic and rate-sensitive companies faced a 10-year yield above 5%, higher oil and a sharp drop in consumer confidence; Russell futures were down 0.4% pre-market."
+    "reason": "Small companies depend on domestic demand and borrowing costs, so the drop in consumer confidence and a 10-year yield above 5% mattered more here than the chip bill."
    },
    "inputs": {
     "typical_move_pct": 0.69,

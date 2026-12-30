@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "date": "2026-12-29",
- "generated_at": "2026-12-29T13:53:56Z",
+ "generated_at": "2026-12-30T19:00:49Z",
  "window_start": "2026-12-28T13:45:00Z",
  "window_end": "2026-12-29T13:45:00Z",
  "timezone": "America/New_York",
@@ -65,235 +65,231 @@
   }
  },
  "report": {
-  "impact_level": 3,
+  "impact_level": 2,
   "tilt": "negative",
   "index_impact": [
    {
     "index": "sp500",
     "tilt": "negative",
     "level": 1,
-    "reason": "Treasury yields above 5% and chip export curbs weigh on its large technology members, but futures were down only 0.06% at 8:00 a.m. ET in a thin holiday week."
+    "reason": "Higher Treasury yields and unease over China's response to chip curbs weighed on large technology members, but futures were down only about 0.2% pre-market and no major data was due."
    },
    {
     "index": "nasdaq",
     "tilt": "negative",
     "level": 1,
-    "reason": "Chipmakers such as AMD, Intel and Broadcom slipped pre-market on China curbs and higher yields, though Nasdaq 100 futures were down only 0.22% and chip stocks recovered on Monday."
+    "reason": "Chip and AI-related companies dominate this index and face the China export curbs and 5% yields; futures were down about 0.4% pre-market, a small move for it."
    },
    {
     "index": "dow",
     "tilt": "mixed",
     "level": 1,
-    "reason": "Its financial, health care and industrial members have less exposure to chip curbs, and futures were nearly flat, though higher borrowing costs and oil near $90 are mild drags."
+    "reason": "Its financial, health care and industrial members are less exposed to chip curbs, while higher yields and Middle East risk were mild drags; it slipped only 0.1% on Monday."
    },
    {
     "index": "russell2000",
     "tilt": "negative",
     "level": 2,
-    "reason": "Small companies and regional banks are the most sensitive to borrowing costs, so a 10-year yield above 5% and expected January Fed hike weigh more here."
+    "reason": "Small companies and regional banks are sensitive to borrowing costs, so a 10-year yield near 5.08%, soft note auctions and expected Fed hikes weigh more here."
    }
   ],
-  "headline": "As of 8:00 a.m. ET Tuesday, stock futures were slightly lower pre-market, with Nasdaq 100 contracts down 0.22%, as the 10-year Treasury yield held above 5%. On Monday, the S&P 500 had closed down just 0.16% despite a U.S. strike on Cuba and new curbs on AI chip exports to China.",
+  "headline": "As of 8:07 a.m. ET Tuesday, US stocks had largely absorbed the strike on Cuba and new limits on AI chip sales to China. The S&P 500 slipped 0.2% on Monday, and its futures were down about 0.2% at 6:55 a.m. pre-market. The 10-year Treasury yield rose to about 5.08% early Tuesday, keeping borrowing costs in focus before Wednesday's Fed minutes.",
   "tiers": [
    {
-    "tier": "high",
-    "summary": "The 10-year Treasury yield rose further above 5%, chip export curbs on China neared their January 1 start, tanker attacks kept Brent near $90, and a U.S. strike on Cuba hit cruise stocks.",
+    "tier": "medium",
+    "summary": "The US struck Cuba, AI chip curbs on China headed into law, the 10-year yield rose to about 5.08%, natural gas plunged 13.3%, and Coinbase disclosed a hack.",
     "items": [
      {
-      "title": "10-year Treasury yield climbs further above 5% after weak auctions",
-      "summary": "The 10-year Treasury yield rose to about 5.08% pre-market Tuesday after soft government debt sales and renewed geopolitical worries. Yields at this level raise borrowing costs and weigh on stock valuations.",
+      "title": "US strike on Cuba leaves stocks only slightly lower",
+      "summary": "The US bombed Cuban drone-weapons targets early Monday, but investors bet it would not widen: the S&P 500 closed down 0.2% at 7,418.97.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
-       86374,
-       88141,
-       87817
+       78069,
+       80991,
+       78163,
+       87086
       ],
       "detail": [
-       "The 30-year yield was about 5.49% and the 2-year about 4.89% in the same pre-market update.",
-       "Monday's $69 billion 2-year and $70 billion 5-year auctions both sold at higher yields than expected, a sign of soft demand.",
-       "The 2-year auction yield of 4.864% was reported as the highest since May 2024.",
-       "November PCE inflation came in at 3.8%, above the 3.7% forecast, and the core rate rose to 3.4%.",
-       "Next up are a $44 billion 7-year auction on Tuesday and the Fed's December minutes at 2 p.m. ET Wednesday; futures imply an 83% chance of a January rate increase."
+       "The Nasdaq Composite fell 0.4%, the Dow 0.1% and the Russell 2000 0.3% on Monday.",
+       "Four F-35A jets hit sites tied to Cuba's unmanned weapons program at 1:57 a.m. ET, according to the chairman of the Joint Chiefs.",
+       "President Trump called Cuba a direct threat but acknowledged there was no evidence of an imminent attack.",
+       "WTI crude spiked above $82 overnight on the news, then reversed and ended Monday lower.",
+       "Trump said talks were possible for a short period and that further military action could follow; Cuba cut diplomatic relations.",
+       "The UN Security Council was set to hold an emergency meeting Tuesday morning."
       ],
       "extra_sources": [
        {
-        "title": "Kickstarting the NA session: Yields move higher as the markets face a growing wall of worry",
-        "url": "https://investinglive.com/news/kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wall-of-worry/"
+        "title": "How major US stock indexes fared Monday 12/28/2026",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
        },
        {
-        "title": "Latest Treasury Auction Results",
-        "url": "https://thevaultreport.com/treasury-auctions"
-       },
-       {
-        "title": "Stock Market Today: December 28, 2026",
-        "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+        "title": "Markets News, Dec. 28, 2026",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html"
        }
       ],
-      "tier_reason": "The 10-year Treasury yield rose about 5 basis points to 5.08% pre-market Tuesday, staying above the 5% mark that raises borrowing costs and pressures stock valuations.",
       "link_ids": [
-       86374,
-       88141,
-       87817
+       78069,
+       80991,
+       78163,
+       87086
       ]
      },
      {
-      "title": "AI chip export curbs on China set to become law January 1",
-      "summary": "President Trump said he would let a bill banning sales of Nvidia's Blackwell chips to China become law without his signature. Chip stocks fell early Monday and then recovered, while rare earth stocks surged on the risk of Chinese retaliation.",
+      "title": "AI chip export curbs on China to become law without Trump's signature",
+      "summary": "Trump declined to sign or block a bill banning sales of Nvidia's Blackwell chips to China. Chip stocks fell early Monday, but the Philadelphia Semiconductor index recovered to close up 0.84%.",
       "tilt": "mixed",
       "tickers": [
        "NVDA",
        "AMD",
        "MU",
+       "COHR",
+       "LITE",
        "USAR",
-       "CRML",
        "MP"
       ],
       "news_ids": [
        83949,
-       79409,
-       78163
+       79409
       ],
       "detail": [
-       "Nvidia fell 2.2% in Monday morning trading but ended the day little changed; Micron closed down 1.8%.",
-       "The Export Controls Modernization Act also requires location checks on chip shipments and pushes allies to restrict chipmaking equipment.",
-       "Optical stocks fell Monday as investors weighed wider damage to the AI trade, according to MarketWatch.",
-       "China has vowed unspecified \"measures\" and is reportedly weighing new limits on rare earth exports.",
-       "The law tests a U.S.-China trade truce that was just extended to July 10, 2027.",
-       "Within 90 days of passage, the Commerce and State departments must list chipmaking tools and China-linked plants that warrant controls.",
-       "Before the open Tuesday, Intel was down 1.4%, Qualcomm 1.1% and AMD 1%."
+       "The Export Controls Modernization Act passed Congress on Dec. 21 and takes effect Jan. 1.",
+       "The chip index had fallen as much as 1.8% on Monday morning; Nvidia ended slightly higher after a steep early drop, while Micron closed down 1.8%.",
+       "Optical suppliers fell on worries about Chinese retaliation, with Coherent down about 3.8% and Lumentum about 3.5% in Monday morning trading.",
+       "USA Rare Earth closed up 13% on bets that Beijing could restrict rare-earth exports.",
+       "China has vowed countermeasures, and how strictly the administration will enforce the law is uncertain.",
+       "Within 90 days of passage, the Commerce and State departments must identify the chipmaking tools and China-linked facilities that warrant controls."
       ],
       "extra_sources": [
        {
-        "title": "Stock Market Today: December 28, 2026",
-        "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+        "title": "US Close 28 Dec 2026",
+        "url": "https://swingfolio.com/daily/us/2026-12-28/afternoon"
        },
        {
-        "title": "Why is NVIDIA stock sliding today?",
-        "url": "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-sliding-today-93CH-5104769"
+        "title": "Why Did Coherent Fall 3.8% With Lumentum and AXT as China Chip Curbs Near",
+        "url": "https://kalkine.com/news/technology/why-did-coherent-fall-38-with-lumentum-and-axt-as-china-chip-curbs-near-and-what-does-it-mean-for-coherent-nysecohr"
        },
        {
-        "title": "US rare earth stocks rise as China chip bill nears law",
-        "url": "https://stockanalysis.com/news/rare-earth-stocks-rise-chip-bill-china-retaliation/"
-       },
-       {
-        "title": "US stock futures slip as AI trade and Cuba jitters persist; yields jump",
-        "url": "https://za.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-4645307"
-       },
-       {
-        "title": "Congress Passes China Chip Export Bill",
-        "url": "https://chipdispatch.com/articles/congress-passes-china-chip-export-bill-philadelphia-index-drops-4-4"
+        "title": "Markets News, Dec. 28, 2026",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html"
        }
       ],
-      "tier_reason": "The Philadelphia Semiconductor Index opened down about 1.7% Monday before closing up 0.8%, while USA Rare Earth jumped 13% and Critical Metals 19% on fears of Chinese retaliation.",
       "link_ids": [
        83949,
-       79409,
-       78163
+       79409
       ]
      },
      {
-      "title": "Oil holds near $90 as Hormuz attacks continue and Iran talks stall",
-      "summary": "Brent crude held near $90 a barrel after new tanker attacks around the Strait of Hormuz and Iran's refusal to negotiate on U.S. terms. High oil adds to inflation pressure and fuel costs.",
+      "title": "Treasury yields climb further above 5%",
+      "summary": "The 10-year Treasury yield rose to about 5.08% early Tuesday from 5.04% at Monday's close, as Middle East attacks and the Cuba strike revived geopolitical worries.",
       "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       88141,
+       86374
+      ],
+      "detail": [
+       "European bond yields rose as well.",
+       "The Fed raised its benchmark rate to 4.00%-4.25% in December and signaled at least two more hikes in 2027.",
+       "Futures put the odds of another quarter-point hike in January above 80% on Monday.",
+       "Minutes of the Fed's December meeting are due Wednesday."
+      ],
+      "extra_sources": [
+       {
+        "title": "Premarket, December 29, 2026: Nasdaq futures rise 0.2% as yields hit 5.08%",
+        "url": "https://premarketdaily.com/2026/12/29/treasuries-fall-while-nasdaq-futures-edge-higher-after-u-s-strike-on-cuba/"
+       },
+       {
+        "title": "Treasury sells 2-year notes at 4.864% yield",
+        "url": "https://stockanalysis.com/news/two-year-treasury-auction-december-2026/"
+       }
+      ],
+      "link_ids": [
+       88141,
+       86374
+      ]
+     },
+     {
+      "title": "Soft demand at US Treasury note auctions",
+      "summary": "Monday's $69 billion 2-year note sale drew a 4.864% yield, the highest at a 2-year auction since May 2024. MarketWatch said weak US auctions were pulling global bond markets lower.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       87817
+      ],
+      "detail": [
+       "Bids covered the 2-year sale 2.47 times, down from 2.65 in November and the lowest since March.",
+       "A $70 billion 5-year sale cleared at 4.888%, up from 4.719% in November, with bid coverage of 2.26, the lowest since September.",
+       "MarketWatch cited heavy borrowing by large AI data-center operators, record government deficits and inflation pressure.",
+       "The 2-year yield was little changed on Monday at about 4.86%."
+      ],
+      "extra_sources": [
+       {
+        "title": "Treasury sells 2-year notes at 4.864% yield, highest since May 2024, as demand slips",
+        "url": "https://stockanalysis.com/news/two-year-treasury-auction-december-2026/"
+       }
+      ],
+      "link_ids": [
+       87817
+      ]
+     },
+     {
+      "title": "Oil edges up as Iran talks stall and tankers are hit near Hormuz",
+      "summary": "Oil rose in Asian trading Tuesday after Iran dismissed a US offer of direct talks, reviving supply worries. WTI crude was about $81 early Tuesday, against a Monday settlement of $79.89.",
+      "tilt": "mixed",
       "tickers": [],
       "news_ids": [
        83010,
        83948
       ],
       "detail": [
-       "Brent gained more than 1% earlier Tuesday but was down 0.1% at $90.07 by 6:38 a.m. ET; U.S. crude was flat at $79.90.",
-       "On Monday, Brent settled down 0.7% at $90.15 as a brief jump after the Cuba strike faded.",
-       "Two tankers were struck near Oman on Monday, and U.S. forces destroyed an Iranian sea drone suspected of laying mines.",
-       "At least 13 vessels were attacked in and around the strait from December 14 to 20, the highest weekly total since the war began in February.",
-       "Iran says it will not negotiate unless the U.S. addresses sanctions and its naval blockade; Trump said the U.S. has \"total control\" of the strait.",
-       "U.S. strategic oil reserves fell to 255.7 million barrels, the lowest in records going back to 1982."
+       "Oil had dropped about 1% on Monday as traders weighed a possible US-Iran diplomatic breakthrough.",
+       "Iran's Revolutionary Guard Navy said Tuesday that three oil tankers hit mines in the Strait of Hormuz, according to Iranian state media.",
+       "The BBC counted at least 13 vessels attacked in and around the strait from Dec. 14 to 20, the highest weekly total since the war began in February.",
+       "Trump claimed the US has total control of the strait.",
+       "Iran says it will not negotiate unless Washington addresses sanctions and its naval blockade."
       ],
       "extra_sources": [
        {
-        "title": "Oil Prices Edge Higher as Hormuz Attacks Raise Supply Fears",
-        "url": "https://www.globalbankingandfinance.com/oil-edges-up-hormuz-attacks-stoke-supply-concern/"
+        "title": "Premarket, December 29, 2026",
+        "url": "https://premarketdaily.com/2026/12/29/treasuries-fall-while-nasdaq-futures-edge-higher-after-u-s-strike-on-cuba/"
        },
        {
-        "title": "Stocks Slip, Oil Eases After U.S. Strike on Cuba",
-        "url": "https://thebostonreport.com/2026/12/28/stocks-oil-bonds-december-28-2026-cuba-strike"
+        "title": "Oil prices dip despite Gulf tanker attacks",
+        "url": "https://cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html"
        }
       ],
-      "tier_reason": "Brent crude traded at $90.07 a barrel early Tuesday, up nearly 50% this year, a level that feeds the inflation keeping the Fed in rate-raising mode.",
       "link_ids": [
        83010,
        83948
       ]
      },
      {
-      "title": "U.S. strike on Cuba hits travel stocks, but broad market stays calm",
-      "summary": "U.S. jets bombed a Havana naval shipyard early Monday that Trump tied to a \"direct threat to our homeland.\" Cruise and airline shares fell, while the broad market barely moved on hopes the conflict will not grow.",
+      "title": "Stock futures little changed to lower before Tuesday's open",
+      "summary": "US stock futures were slightly lower pre-market, with S&P 500 futures down 0.16% and Nasdaq futures down 0.36% at 6:55 a.m. ET, as high borrowing costs and doubts about the AI trade persisted.",
       "tilt": "negative",
       "tickers": [
-       "NCLH",
-       "RCL",
-       "CCL",
-       "AAL",
-       "DAL",
-       "UAL",
-       "JBLU"
+       "INTC",
+       "MU",
+       "AMD"
       ],
-      "news_ids": [
-       78069,
-       87086
-      ],
-      "detail": [
-       "Four F-35A jets hit targets linked to Cuba's unmanned weapons program at 1:57 a.m. ET Monday.",
-       "Trump said there was no evidence of an imminent Cuban attack, and that \"all options are always on the table.\"",
-       "Cuba cut diplomatic relations with the U.S.",
-       "Airlines slipped after the FAA barred U.S. carriers from Cuban airspace.",
-       "The VIX, a gauge of expected stock swings, rose only to about 15.4 to 15.6 on Monday from 14.8."
-      ],
-      "extra_sources": [
-       {
-        "title": "Stocks Slip, Oil Eases After U.S. Strike on Cuba",
-        "url": "https://thebostonreport.com/2026/12/28/stocks-oil-bonds-december-28-2026-cuba-strike"
-       },
-       {
-        "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
-       }
-      ],
-      "tier_reason": "Cruise stocks fell Monday, with Norwegian down 3.1%, Royal Caribbean 2.3% and Carnival 1.9%, and four U.S. airlines were down more than 2% pre-market that day.",
-      "link_ids": [
-       78069,
-       87086
-      ]
-     }
-    ]
-   },
-   {
-    "tier": "medium",
-    "summary": "Natural gas plunged 13.3%, Coinbase fell after an estimated $86 million hack, Axiom is replacing Aptiv in the S&P 500, and U.S. stock futures edged lower before Tuesday's open.",
-    "items": [
-     {
-      "title": "Stock futures edge lower before Tuesday's open",
-      "summary": "S&P 500 futures were down 0.06% and Nasdaq 100 futures 0.22% at 8:00 a.m. ET Tuesday, erasing earlier gains as Treasury yields rose. Investors looked past Cuba but stayed wary of borrowing costs and the AI trade.",
-      "tilt": "negative",
-      "tickers": [],
       "news_ids": [
        86331,
        86619
       ],
       "detail": [
-       "Nasdaq futures had been higher around 4:17 a.m. ET, following gains in Asia and Europe.",
-       "Dow futures were down 37 points, or 0.06%, at 8:00 a.m. ET.",
-       "A fund tracking the Russell 2000 was down 0.2% pre-market.",
-       "U.S. markets are closed Friday for New Year's Day."
+       "Nasdaq futures had been higher around 4:17 a.m. ET, following gains in Asia and Europe, before turning lower.",
+       "Dow futures were down 0.20% at 6:55 a.m. ET.",
+       "No major US data or earnings were expected Tuesday, and markets close Friday for New Year's Day."
       ],
       "extra_sources": [
        {
-        "title": "US stock futures slip as AI trade and Cuba jitters persist; yields jump",
-        "url": "https://za.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-4645307"
+        "title": "Morning Market Briefing",
+        "url": "https://www.moomoo.com/community/feed/morning-market-briefing-117869724042025"
        },
        {
-        "title": "Stocks slip before the bell as Cuba strikes weigh and the 10-year yield tops 5%",
-        "url": "https://unusualwhales.com/news/premarket-brief-stock-futures-cuba-yields-chips-2026-12-29"
+        "title": "Premarket, December 29, 2026",
+        "url": "https://premarketdaily.com/2026/12/29/treasuries-fall-while-nasdaq-futures-edge-higher-after-u-s-strike-on-cuba/"
        }
       ],
       "link_ids": [
@@ -302,68 +298,30 @@
       ]
      },
      {
-      "title": "U.S. stocks closed slightly lower Monday",
-      "summary": "The S&P 500 fell 0.16% to 7,418.97 on Monday, recovering most of an early drop caused by the Cuba strike and chip export curbs.",
-      "tilt": "negative",
-      "tickers": [
-       "TSLA",
-       "ORCL",
-       "META",
-       "GOOGL"
-      ],
-      "news_ids": [
-       80991,
-       80423
-      ],
-      "detail": [
-       "The Nasdaq Composite lost 0.38% to 25,090.63 and the Dow slipped 0.11% to 50,481.92.",
-       "The Russell 2000 fell 0.3%.",
-       "Tesla and Oracle each fell about 2%, while Meta and Alphabet each lost about 1%.",
-       "Few economic reports or earnings are due this week, leaving geopolitics as the main focus."
-      ],
-      "extra_sources": [
-       {
-        "title": "Stock market news for Dec. 28, 2026",
-        "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
-       },
-       {
-        "title": "Stock Market Today: December 28, 2026",
-        "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-       }
-      ],
-      "link_ids": [
-       80991,
-       80423
-      ]
-     },
-     {
-      "title": "Natural gas plunges 13.3% on warmer weather forecasts",
-      "summary": "January natural gas futures settled down 13.3% at $2.987 per million Btu on Monday after forecasts turned warmer. Lower prices hurt gas producers and help heavy gas users.",
+      "title": "Natural gas futures plunge on warmer forecasts",
+      "summary": "January US natural gas futures fell 13.3% on Monday to settle below $3 per million British thermal units, as warmer forecasts cut expected heating demand. That hurts gas producers.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
-       77734,
-       79878
+       77734
       ],
       "detail": [
-       "It was the largest one-day drop for the nearest contract in 10 months.",
-       "The price is about 23% below its December 10 peak, when it briefly topped $4.",
-       "MarketWatch noted a separate supply risk: oil and liquefied gas shipped from the Gulf must pass Cuba."
+       "It was the largest one-day drop in 10 months, according to Energy Intelligence.",
+       "Both short-term and longer-range forecasts turned warmer over the holiday weekend."
       ],
       "extra_sources": [
        {
-        "title": "Market Watch: Nymex Plunges 13%, Settles Below $3/MMBtu",
-        "url": "https://energyintel.com/000001a2-bd26-d558-a7f2-fd6629630000"
+        "title": "Gas Prices, Power Prices and Spark Spreads for Major Hubs, December 28, 2026",
+        "url": "https://www.energyintel.com/000001a2-bd23-d6b6-a3eb-fd7ff6f70000"
        }
       ],
       "link_ids": [
-       77734,
-       79878
+       77734
       ]
      },
      {
-      "title": "Coinbase falls after Christmas Day hack",
-      "summary": "Coinbase shares fell roughly 4% Monday after hackers used a software bug to take corporate cash, with losses estimated at $86 million.",
+      "title": "Coinbase loses an estimated $86 million in Christmas Day hack",
+      "summary": "Hackers used a software bug to take an estimated $86 million of Coinbase's corporate cash, more than its $61.7 million operating income last quarter.",
       "tilt": "negative",
       "tickers": [
        "COIN"
@@ -372,23 +330,19 @@
        79142
       ],
       "detail": [
-       "Coinbase says only that a \"small amount\" was taken; the $86 million estimate comes from outside blockchain trackers.",
-       "The estimated loss exceeds the company's $61.7 million operating income last quarter.",
-       "Coinbase says the bug is fixed and customer funds were not affected.",
-       "The stock closed Monday down 3.58% at $98.08."
+       "Coinbase shares fell more than 3% on Monday, a day when bitcoin also dropped.",
+       "The company said customer funds were unaffected and the bug has been fixed.",
+       "The $86 million figure comes from outside analysis of blockchain data; Coinbase called the amount small and declined to confirm it.",
+       "Coinbase is working to recover the funds."
       ],
       "extra_sources": [
        {
         "title": "Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack",
-        "url": "https://theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+        "url": "https://theblock.co/post/457852/coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data"
        },
        {
-        "title": "Coinbase Stock Forecast: Can COIN Hold $97.01 Into 2027 After Hack?",
-        "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262363813-coinbase-stock-forecast-coin-97-01-pivot-christmas-day-hack-subscription-services-49-percent-revenue-bitcoin-2026-loss-121-resistance-december-29-2026-tradingkey"
-       },
-       {
-        "title": "Coinbase (COIN) Loses $86M in Christmas Day Exploit",
-        "url": "https://pomegra.io/news/coinbase-coin-loses-86m-in-christmas-day-exploit"
+        "title": "Markets News, Dec. 28, 2026",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html"
        }
       ],
       "link_ids": [
@@ -396,14 +350,37 @@
       ]
      },
      {
-      "title": "Axiom to replace Aptiv in S&P 500; IonQ joins MidCap 400",
-      "summary": "Axiom Solutions, a spin-off from Flex, will join the S&P 500 on January 4 and replace Aptiv. Funds that track the indexes will have to buy and sell the affected stocks.",
+      "title": "Trump calls the Fed America's most dangerous enemy",
+      "summary": "Trump escalated his attacks on the Federal Reserve over its rate hikes, but MarketWatch reported that Wall Street has tuned him out and Democrats vow to block moves to influence the bank.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       80657
+      ],
+      "detail": [
+       "In a social media post he ranked the Fed as a greater threat than China or Russia and urged lower rates.",
+       "The Fed has raised rates twice in the past three months, after three years without an increase.",
+       "ABC News reported that Trump had emailed Fed governors directly weeks earlier, telling them to cut rates."
+      ],
+      "extra_sources": [
+       {
+        "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+        "url": "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id=139219725"
+       }
+      ],
+      "link_ids": [
+       80657
+      ]
+     },
+     {
+      "title": "Flex spin-off Axiom to join S&P 500; IonQ to join MidCap 400",
+      "summary": "Axiom Solutions, being spun off from Flex, will join the S&P 500 on Jan. 4 in place of Aptiv, while IonQ enters the S&P MidCap 400. Index funds will have to adjust holdings.",
       "tilt": "mixed",
       "tickers": [
+       "FLEX",
        "AXM",
        "APTV",
        "IONQ",
-       "FLEX",
        "EQH",
        "AVAH",
        "WRLD",
@@ -413,19 +390,19 @@
        81720
       ],
       "detail": [
-       "The release's original headline wrongly named Flex, which is already in the S&P 500; the company joining is Axiom.",
-       "Aptiv moves down to the S&P SmallCap 600, replacing World Acceptance.",
-       "IonQ replaces Equitable Holdings in the S&P MidCap 400 on January 4 and was up 5.8% pre-market Tuesday.",
-       "Aveanna Healthcare replaces Centerspace in the SmallCap 600 on January 5."
+       "IonQ shares rose roughly 2% to 3% after-hours Monday, with sources differing on the exact size.",
+       "IonQ replaces Equitable Holdings, which is being acquired by Corebridge Financial.",
+       "Aptiv moves down to the S&P SmallCap 600 on Jan. 5, replacing World Acceptance.",
+       "Aveanna Healthcare joins the SmallCap 600 on Jan. 5, replacing Centerspace, which Independence Realty Trust is acquiring."
       ],
       "extra_sources": [
        {
-        "title": "US stock futures slip as AI trade and Cuba jitters persist; yields jump",
-        "url": "https://za.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-4645307"
+        "title": "Why Is IONQ Stock Up After Hours?",
+        "url": "https://stocktwits.com/news-articles/markets/equity/why-is-ionq-stock-up-after-hours/cNduRHERaa1"
        },
        {
-        "title": "S&P 500 Set to Add Flex Spin-Off Axiom, Replacing Aptiv",
-        "url": "https://www.heygotrade.com/en/news/sp-500-adds-axiom-flex-spin-off-replacing-aptiv/"
+        "title": "Axiom Solutions to join S&P 500 as IonQ moves into the MidCap 400",
+        "url": "https://primexbt.com/news/axiom-solutions-to-join-sp-500-as-ionq-moves-into-the-midcap-400/"
        }
       ],
       "link_ids": [
@@ -433,85 +410,24 @@
       ]
      },
      {
-      "title": "Trump calls the Fed America's biggest enemy",
-      "summary": "Trump called the Federal Reserve the country's most dangerous enemy and pushed for lower rates. MarketWatch reports that Wall Street has tuned out the attacks and that he cannot stop further increases.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       80657
-      ],
-      "detail": [
-       "The Fed raised rates in September and December, to a range of 4% to 4.25%.",
-       "It has signaled at least two more increases in 2027.",
-       "Democrats are vowing to block any Trump move to influence the Fed."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       80657
-      ]
-     },
-     {
-      "title": "Housing sales slump while prices hold up",
-      "summary": "November new-home sales fell nearly 26% from a year earlier to a four-year low, yet the median price rose just over 2%. Weak sales are a drag on homebuilders and mortgage lenders.",
-      "tilt": "negative",
-      "tickers": [],
-      "news_ids": [
-       79630
-      ],
-      "detail": [
-       "The 30-year mortgage rate has stayed above 7% since early September.",
-       "Existing-home sales in November were the slowest since July 2010.",
-       "Homebuilder sentiment hit a 15-year low in December.",
-       "A shortage of homes is keeping prices from falling much, according to Realtor.com's economist."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       79630
-      ]
-     },
-     {
-      "title": "OpenAI could lead the 2027 IPO wave",
-      "summary": "OpenAI may head the next group of large stock listings after a historic 2026, with Databricks, Lambda AI and Nscale also seen as candidates. More big offerings would compete for investors' money.",
-      "tilt": "mixed",
-      "tickers": [],
-      "news_ids": [
-       87818
-      ],
-      "detail": [
-       "OpenAI reportedly filed confidentially in June 2026; estimates of its listing date range from spring to late 2027.",
-       "Nscale has pushed its planned New York listing into 2027.",
-       "Anthropic's 2026 listing reportedly raised $81.3 billion, the largest on record."
-      ],
-      "extra_sources": [
-       {
-        "title": "AI IPO Pipeline Tracker",
-        "url": "https://aifundingtracker.com/ai-ipo-pipeline-tracker/"
-       }
-      ],
-      "link_ids": [
-       87818
-      ]
-     },
-     {
-      "title": "EigenQ completes SPAC merger, set to trade as EIGQ",
-      "summary": "Quantum security company EigenQ completed its merger with Silicon Valley Acquisition Corp. and expects to begin trading on Nasdaq on Tuesday under the ticker EIGQ.",
+      "title": "EigenQ completes SPAC merger, set to trade on Nasdaq",
+      "summary": "Quantum security company EigenQ completed its merger with Silicon Valley Acquisition Corp. and expected to begin trading on Nasdaq as EIGQ on Tuesday.",
       "tilt": "neutral",
       "tickers": [
-       "EIGQ",
-       "SVAQ"
+       "EIGQ"
       ],
       "news_ids": [
        80792
       ],
       "detail": [
-       "The deal valued EigenQ at about $3 billion when it was announced in June.",
-       "The closing release did not say how much cash the company received.",
-       "Its first focus is hardware-based security designed to withstand quantum computers; broader quantum research is not expected to bring near-term revenue."
+       "The deal announced in June valued EigenQ at an enterprise value of about $3 billion.",
+       "The blank-check company held about $215 million in trust before redemptions; the closing release did not state final proceeds.",
+       "EigenQ's first commercial focus is hardware-based cybersecurity designed to withstand quantum computers."
       ],
       "extra_sources": [
        {
-        "title": "EigenQ to Go Public via $3 Billion SPAC Merger with Silicon Valley Acquisition Corp.",
-        "url": "https://quantumcomputingreport.com/eigenq-to-go-public-via-3-billion-spac-merger-with-silicon-valley-acquisition-corp/"
+        "title": "EigenQ and Silicon Valley Acquisition Corp. announce definitive business combination agreement",
+        "url": "https://www.barchart.com/story/news/2510952/eigenq-and-silicon-valley-acquisition-corp-announce-definitive-business-combination-agreement-to-create-a-publicly-traded-quantum-technology-company"
        }
       ],
       "link_ids": [
@@ -522,11 +438,26 @@
    },
    {
     "tier": "low",
-    "summary": "Smaller stories included Goldman Sachs's 2027 Fed forecast, Jim Cramer's purchases of Anthropic and SpaceX, a buyout involving LineBridge, gold's weak year and assorted personal finance columns.",
+    "summary": "Goldman Sachs forecast two Fed hikes and then a cut in 2027, November new home sales fell nearly 26%, Asian stocks rose, and several small deals closed.",
     "items": [
      {
+      "title": "OpenAI may lead 2027's IPO wave",
+      "summary": "MarketWatch named OpenAI, Databricks, Lambda AI and Nscale as potential 2027 listings after a historic 2026 for IPOs.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       87818
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Deals",
+      "link_ids": [
+       87818
+      ]
+     },
+     {
       "title": "Trivest sells LineBridge stake to Gryphon",
-      "summary": "Private-equity firm Trivest is selling its LineBridge stake to Gryphon Investors as part of an $835 million deal, after about four years.",
+      "summary": "Private-equity firm Trivest is selling its LineBridge stake to Gryphon Investors as part of an $835 million deal.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -540,8 +471,8 @@
       ]
      },
      {
-      "title": "Athletica acquires hockey arena supplier Daco",
-      "summary": "Athletica Sport Systems completed its purchase of Swedish ice hockey arena supplier Daco AB on December 21.",
+      "title": "Athletica acquires ice hockey arena supplier Daco",
+      "summary": "Athletica Sport Systems completed its purchase of Sweden's Daco AB on Dec. 21.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -559,23 +490,8 @@
       ]
      },
      {
-      "title": "Wealth Enhancement adds two planning partnerships",
-      "summary": "Wealth Enhancement is expanding its retirement and tax planning services through two partnerships.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       88097
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Deals",
-      "link_ids": [
-       88097
-      ]
-     },
-     {
-      "title": "New types of buyers compete with private equity",
-      "summary": "Unexpected players have led a string of buyouts, promising \"permanent capital\" to speed AI adoption at older companies.",
+      "title": "New kinds of buyers challenge private equity",
+      "summary": "The Wall Street Journal reported that firms pledging permanent capital have led a string of buyouts to speed AI adoption at older companies.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -589,40 +505,8 @@
       ]
      },
      {
-      "title": "QoEAgent launches AI earnings-review service",
-      "summary": "Denver-based QoEAgent launched an AI-built, accountant-reviewed earnings-quality report for deal advisers and lenders.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       88398
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Corporate",
-      "link_ids": [
-       88398
-      ]
-     },
-     {
-      "title": "Blackstone real estate co-head on what he is buying",
-      "summary": "Blackstone's David Levine discussed data centers, entertainment real estate and the firm's current purchases with CNBC.",
-      "tilt": "neutral",
-      "tickers": [
-       "BX"
-      ],
-      "news_ids": [
-       88031
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Corporate",
-      "link_ids": [
-       88031
-      ]
-     },
-     {
-      "title": "U.S. investors turn to domestic prediction markets",
-      "summary": "U.S. investors hurt by India's crackdown on online gaming are now backing prediction markets at home.",
+      "title": "US investors turn to domestic prediction markets",
+      "summary": "US investors hurt by India's online gaming crackdown are now backing prediction markets at home, CNBC reported.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -636,10 +520,72 @@
       ]
      },
      {
-      "title": "Goldman sees two Fed hikes, then a cut in 2027",
-      "summary": "Goldman Sachs expects two Fed rate increases and then a cut by the end of 2027, and is less upbeat on jobs and housing.",
+      "title": "Wealth Enhancement adds two partnerships",
+      "summary": "Wealth manager Wealth Enhancement is expanding its retirement and tax planning services through two partnerships.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       88097
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       88097
+      ]
+     },
+     {
+      "title": "QoEAgent launches AI earnings-quality reports",
+      "summary": "Denver-based QoEAgent introduced AI-generated quality-of-earnings reports, reviewed by accountants, for deal advisers and lenders.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       88398
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       88398
+      ]
+     },
+     {
+      "title": "Ben Goertzel's bid to build self-improving AI",
+      "summary": "AI researcher Ben Goertzel told MarketWatch the next major AI breakthrough could come from outside Big Tech.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       87515
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       87515
+      ]
+     },
+     {
+      "title": "Cuba strike puts Gulf LNG shipping route in focus",
+      "summary": "MarketWatch noted that oil and liquefied natural gas shipped from the Gulf must pass Cuba, making the strike a concern for gas exporters.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       79878
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       79878
+      ]
+     },
+     {
+      "title": "Goldman's 2027 outlook: two Fed hikes, then a cut",
+      "summary": "Goldman Sachs expects two Fed rate hikes and then a cut by the end of 2027, with a weaker view of the labor and housing markets.",
       "tilt": "mixed",
-      "tickers": [],
+      "tickers": [
+       "GS"
+      ],
       "news_ids": [
        77851
       ],
@@ -648,11 +594,26 @@
       "group": "Macro and policy",
       "link_ids": [
        77851
+      ]
+     },
+     {
+      "title": "Home prices hold up as sales slump",
+      "summary": "November new home sales fell nearly 26% from a year earlier to a four-year low, yet the median new-home price rose just over 2%.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       79630
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       79630
       ]
      },
      {
       "title": "Trump to name Puerto Rico oversight board members",
-      "summary": "Trump is expected to appoint members to Puerto Rico's financial oversight board before Democrats take control of Congress, with its utility bankruptcy unresolved.",
+      "summary": "Trump is expected to fill seats on Puerto Rico's financial oversight board before Democrats take control of Congress, with the utility bankruptcy unresolved.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -666,57 +627,90 @@
       ]
      },
      {
-      "title": "Gold gains in Asian trading before Fed minutes",
-      "summary": "Gold rose in Asian trading as attention turned to the Fed minutes due Wednesday.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       82857
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Macro and policy",
-      "link_ids": [
-       82857
-      ]
-     },
-     {
-      "title": "Asian currencies steady after Cuba strike",
-      "summary": "Asian currencies held steady against the dollar as traders assessed the U.S. strike on Cuba.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       82862
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Macro and policy",
-      "link_ids": [
-       82862
-      ]
-     },
-     {
-      "title": "Asian stocks rise on hopes Cuba conflict stays contained",
-      "summary": "Asian stocks rose Tuesday morning, with Japan's Nikkei up 0.7% in early trading, on hopes the Cuba strike will not escalate.",
+      "title": "Asian stocks rise on hopes Cuba strike will not escalate",
+      "summary": "Asian equities rose Tuesday morning, with Japan's Nikkei up 0.7% in early trade, on hopes the Cuba strike would stay contained.",
       "tilt": "positive",
       "tickers": [],
       "news_ids": [
-       82693,
-       83152
+       83152,
+       82693
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       82693,
-       83152
+       83152,
+       82693
       ]
      },
      {
-      "title": "CNBC's 10 things to watch Monday",
-      "summary": "CNBC's Monday preview pointed to a lower open after the U.S. airstrike on Cuba.",
-      "tilt": "negative",
+      "title": "Asian currencies steady against the dollar",
+      "summary": "Asian currencies consolidated against the dollar as traders assessed the US strike on Cuba.",
+      "tilt": "neutral",
       "tickers": [],
+      "news_ids": [
+       82862
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       82862
+      ]
+     },
+     {
+      "title": "Gold gains before Fed minutes",
+      "summary": "Gold rose in Asian trading Tuesday after recent weakness, with attention turning to the Fed minutes.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       82857
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       82857
+      ]
+     },
+     {
+      "title": "Gold traded more like a stock in 2026",
+      "summary": "The Wall Street Journal found that gold has usually fallen alongside the S&P 500 since September, weakening its safe-haven role.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       78952
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       78952
+      ]
+     },
+     {
+      "title": "Basic materials Market Talk roundup",
+      "summary": "A Wall Street Journal roundup collected short notes on precious metals, palm oil and other basic materials.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       79137
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       79137
+      ]
+     },
+     {
+      "title": "CNBC's top 10 things to watch Monday",
+      "summary": "CNBC's Monday list included an unsolicited UnitedHealth proposal to acquire Surgery Partners, alongside the Cuba strike and weaker chip stocks.",
+      "tilt": "mixed",
+      "tickers": [
+       "UNH",
+       "SGRY"
+      ],
       "news_ids": [
        77773
       ],
@@ -728,9 +722,9 @@
       ]
      },
      {
-      "title": "Cramer's trust buys Anthropic and SpaceX",
-      "summary": "Jim Cramer's charitable trust bought 245 shares each of Anthropic and SpaceX at around $154 on Monday.",
-      "tilt": "neutral",
+      "title": "Cramer's trust starts positions in Anthropic and SpaceX",
+      "summary": "Jim Cramer's Charitable Trust said it was buying 245 shares each of Anthropic and SpaceX, both priced around $154.",
+      "tilt": "positive",
       "tickers": [
        "ANT",
        "SPCX"
@@ -746,9 +740,9 @@
       ]
      },
      {
-      "title": "CNBC Investing Club's Monday meeting",
-      "summary": "The club's Monday meeting covered the Cuba strike, chip stocks and its new positions.",
-      "tilt": "neutral",
+      "title": "CNBC Morning Meeting: Cuba strike and chip stocks",
+      "summary": "CNBC's Investing Club said stocks opened the week lower after a strong two-week run, with the Nasdaq falling the most.",
+      "tilt": "negative",
       "tickers": [],
       "news_ids": [
        79643
@@ -761,9 +755,26 @@
       ]
      },
      {
-      "title": "Options trader calls Nvidia a contrarian pick for 2027",
-      "summary": "CNBC contributor Mike Khouw outlined a bullish Nvidia options trade, with the stock about 40% below its October high.",
-      "tilt": "neutral",
+      "title": "CNBC Homestretch: a double-whammy for stocks",
+      "summary": "CNBC's afternoon note blamed Monday's modest declines on the Cuba strike and chip export curbs, and set out its case for Anthropic.",
+      "tilt": "negative",
+      "tickers": [
+       "ANT"
+      ],
+      "news_ids": [
+       80423
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       80423
+      ]
+     },
+     {
+      "title": "Options trader's contrarian case for Nvidia",
+      "summary": "A CNBC contributor laid out a bullish Nvidia options trade, noting the stock was near $141, about 40% below its October high.",
+      "tilt": "positive",
       "tickers": [
        "NVDA"
       ],
@@ -778,83 +789,23 @@
       ]
      },
      {
-      "title": "Gold often traded like a stock in 2026",
-      "summary": "Gold has usually fallen on the same days as the S&P 500 since September, weakening its role as a safe haven.",
+      "title": "What market shock could cause a US recession?",
+      "summary": "MarketWatch featured economist Mark Zandi's estimate of how much more strain the economy can take with the 10-year yield above 5%.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       78952
+       87820
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       78952
+       87820
       ]
      },
      {
-      "title": "Basic materials roundup",
-      "summary": "The Wall Street Journal's roundup covered precious metals, palm oil and other basic materials.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       79137
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       79137
-      ]
-     },
-     {
-      "title": "Dividend strategy that beat the Dogs of the Dow",
-      "summary": "MarketWatch says the high-yield \"Dogs of the Dow\" approach has trailed the S&P 500 for years and describes an alternative.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       80033
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       80033
-      ]
-     },
-     {
-      "title": "How the Iran war affected Dubai crypto and bitcoin",
-      "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       82266
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       82266
-      ]
-     },
-     {
-      "title": "Eight charts on global markets in 2026",
-      "summary": "CNBC's year in review covers how the Iran war and the AI boom reshaped oil, bonds, gold and stocks.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       85012
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       85012
-      ]
-     },
-     {
-      "title": "New wave of stock and bond sales to test markets",
-      "summary": "Markets absorbed trillions in new stocks, corporate bonds and Treasurys in 2026, and another surge of issuance will test their limits.",
+      "title": "Another wave of stock and bond issuance ahead",
+      "summary": "The Wall Street Journal said a new flood of stock, corporate bond and Treasury sales will test markets that absorbed trillions in 2026.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
@@ -868,8 +819,8 @@
       ]
      },
      {
-      "title": "Disclosure rules leave AI investors guessing on customers",
-      "summary": "A Wall Street Journal column argues that disclosure rules hide the customer names investors need to judge circular AI deals.",
+      "title": "Disclosure rule leaves AI customer names hidden",
+      "summary": "A Wall Street Journal column argued that disclosure rules leave investors guessing who AI companies' customers are.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -884,7 +835,7 @@
      },
      {
       "title": "Wall Street favors megacap tech again",
-      "summary": "A Wall Street Journal roundup says Wall Street has put the largest technology stocks back on top.",
+      "summary": "A Wall Street Journal roundup of investing analysis said Wall Street has put megacap technology stocks back on top.",
       "tilt": "positive",
       "tickers": [],
       "news_ids": [
@@ -898,37 +849,84 @@
       ]
      },
      {
-      "title": "What market shock could cause a U.S. recession",
-      "summary": "With the 10-year yield above 5%, economist Mark Zandi estimates how much more strain the economy can take.",
+      "title": "Beating the 'Dogs of the Dow' dividend strategy",
+      "summary": "MarketWatch said the Dogs of the Dow strategy has lagged the S&P 500 for years and suggested looking beyond dividend yield.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       87820
+       80033
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       87820
+       80033
       ]
      },
      {
-      "title": "AI pioneer sees next breakthrough outside Big Tech",
-      "summary": "Ben Goertzel, who helped popularize artificial general intelligence, believes the next major AI advance could come from outside Big Tech.",
+      "title": "Eight charts that defined global markets in 2026",
+      "summary": "CNBC reviewed how the Iran war and the AI boom reshaped oil, jet fuel, Nvidia, gold and government bonds in 2026.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       87515
+       85012
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       87515
+       85012
       ]
      },
      {
-      "title": "How much to save in 2027 to become wealthy",
+      "title": "How the Iran war tested Dubai's crypto industry",
+      "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks, CNBC reported.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       82266
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       82266
+      ]
+     },
+     {
+      "title": "Blackstone real estate co-head on what he is buying",
+      "summary": "Blackstone's David Levine discussed data centers, entertainment real estate and current purchases in a CNBC interview.",
+      "tilt": "neutral",
+      "tickers": [
+       "BX"
+      ],
+      "news_ids": [
+       88031
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       88031
+      ]
+     },
+     {
+      "title": "What travel insurance may cover after Cuba flight disruptions",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       80257
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       80257
+      ]
+     },
+     {
+      "title": "The painful amounts to save in 2027 to be wealthy",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -943,7 +941,7 @@
       ]
      },
      {
-      "title": "Affordable places drawing young families",
+      "title": "Affordable places young families are moving to",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -985,21 +983,6 @@
       "group": "Not market-related",
       "link_ids": [
        78786
-      ]
-     },
-     {
-      "title": "What travel insurance covers after Cuba flight disruptions",
-      "summary": "",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       80257
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Not market-related",
-      "link_ids": [
-       80257
       ]
      },
      {
@@ -1526,20 +1509,20 @@
  ],
  "verification": {
   "status": "verified",
-  "checked_at": "2026-12-29T13:55:12Z",
-  "corrections": 1,
+  "checked_at": "2026-12-30T19:01:46Z",
+  "corrections": 0,
   "removed": 0,
   "after_window": 0,
   "skipped": 0
  },
  "run": {
-  "cost_usd": 2.0269,
-  "web_searches": 24,
-  "web_fetches": 62,
+  "cost_usd": 1.7533,
+  "web_searches": 23,
+  "web_fetches": 61,
   "seconds": {
    "select": 0,
-   "write": 174,
-   "verify": 76
+   "write": 176,
+   "verify": 58
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
  "date": "2026-12-28",
- "generated_at": "2026-12-28T21:16:41Z",
+ "generated_at": "2026-12-30T18:57:07Z",
  "window_start": "2026-12-27T13:45:00Z",
  "window_end": "2026-12-28T13:45:00Z",
  "model": "claude-opus-5-6",
@@ -9,12 +9,12 @@
  "overall_tilt": "negative",
  "items": {
   "critical": 0,
-  "high": 3,
-  "medium": 8,
+  "high": 1,
+  "medium": 9,
   "low": 30
  },
  "article_count": 47,
- "story_count": 41,
+ "story_count": 40,
  "flat_band_pct": 0.3,
  "session": {
   "date": "2026-12-28",
@@ -35,7 +35,7 @@
    "forecast": {
     "tilt": "negative",
     "expected_move_level": 2,
-    "reason": "Pre-market losses in Nvidia, Micron and Broadcom, plus the Cuba strike, weighed on an index led by large technology companies; futures were down about 0.45% early Monday."
+    "reason": "Chip export curbs hit Nvidia and Micron while Alphabet and Meta also fell pre-market; the Cuba strike added caution, and futures were down 0.6%, within a typical day's range."
    },
    "inputs": {
     "typical_move_pct": 0.62,
@@ -73,7 +73,7 @@
    "forecast": {
     "tilt": "negative",
     "expected_move_level": 2,
-    "reason": "The chip-export bill hits this semiconductor-heavy index most directly; Nasdaq-100 futures were down about 0.9% early Monday, with Arm, Marvell, Micron and Nvidia falling pre-market."
+    "reason": "Chipmakers and large tech companies dominate this index, so the China chip bill hits it hardest; Nasdaq 100 futures were down about 1%, near its typical daily move."
    },
    "inputs": {
     "typical_move_pct": 1.09,
@@ -111,7 +111,7 @@
    "forecast": {
     "tilt": "negative",
     "expected_move_level": 2,
-    "reason": "More weight in financials, health care and industrials softens the chip selloff, but Nvidia is a member and Dow futures were still down about 0.28% early Monday."
+    "reason": "Its heavier mix of financial, health care and industrial companies softens the chip hit, but Nvidia, Microsoft and caution over Cuba weighed; futures were down 0.41%."
    },
    "inputs": {
     "typical_move_pct": 0.49,
@@ -149,7 +149,7 @@
    "forecast": {
     "tilt": "mixed",
     "expected_move_level": 2,
-    "reason": "Small companies have little direct exposure to chip-export limits and benefit if yields ease, but risk aversion after the Cuba strike and expected Fed hikes weigh on them."
+    "reason": "Small companies have less exposure to China chip sales and gain from slightly lower Treasury yields, but caution after the Cuba strike and thin holiday trading work against them."
    },
    "inputs": {
     "typical_move_pct": 0.69,

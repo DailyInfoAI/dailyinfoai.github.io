@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "date": "2026-12-27",
- "generated_at": "2026-12-28T20:54:38Z",
+ "generated_at": "2026-12-30T19:13:04Z",
  "window_start": "2026-12-26T13:45:00Z",
  "window_end": "2026-12-27T13:45:00Z",
  "timezone": "America/New_York",
@@ -13,141 +13,20 @@
   "MarketWatch Top": 2,
   "WSJ Markets": 5
  },
- "index_bands": {
-  "multiples": [
-   0.5,
-   1.5,
-   2.5,
-   4.0
-  ],
-  "indexes": {
-   "sp500": {
-    "typical": 0.62,
-    "sessions": 60,
-    "edges": [
-     0.31,
-     0.93,
-     1.55,
-     2.48
-    ]
-   },
-   "nasdaq": {
-    "typical": 1.09,
-    "sessions": 60,
-    "edges": [
-     0.55,
-     1.64,
-     2.73,
-     4.36
-    ]
-   },
-   "dow": {
-    "typical": 0.49,
-    "sessions": 60,
-    "edges": [
-     0.24,
-     0.73,
-     1.23,
-     1.96
-    ]
-   },
-   "russell2000": {
-    "typical": 0.69,
-    "sessions": 60,
-    "edges": [
-     0.34,
-     1.03,
-     1.72,
-     2.76
-    ]
-   }
-  }
- },
+ "index_bands": null,
  "report": {
-  "impact_level": 1,
-  "tilt": "mixed",
-  "index_impact": [
-   {
-    "index": "sp500",
-    "tilt": "mixed",
-    "level": 2,
-    "reason": "Iran and Cuba tensions weigh on sentiment while analyst support for Amazon and Alphabet helps; the index holds both energy and large technology companies, so the effects partly offset."
-   },
-   {
-    "index": "nasdaq",
-    "tilt": "neutral",
-    "level": 1,
-    "reason": "The only technology story is commentary favoring Amazon and Alphabet, with no new company results or policy, and the index has few energy companies exposed to Iran headlines."
-   },
-   {
-    "index": "dow",
-    "tilt": "neutral",
-    "level": 2,
-    "reason": "No weekend story directly involves a price-heavy financial, health care or industrial member, leaving Iran and Cuba headlines as a background risk for its large multinational companies."
-   },
-   {
-    "index": "russell2000",
-    "tilt": "neutral",
-    "level": 2,
-    "reason": "Small companies are mostly domestic and rate-sensitive; no new rate or economic data arrived, though any oil rise tied to Iran would add to inflation and borrowing-cost worries."
-   }
-  ],
-  "headline": "As of 8:45 a.m. ET Sunday, with US markets closed, weekend news brought no clear market driver. Iran ruled out nuclear inspections and the US weighed military options on Cuba, keeping geopolitical risk in view, but no market had yet traded on either. The S&P 500 had closed Thursday's shortened session up 0.71% at 7,430.93.",
+  "impact_level": 2,
+  "tilt": null,
+  "index_impact": [],
+  "headline": "As of 8:42 a.m. ET Sunday, the holiday weekend had brought no news that moved the US market. Filings showed Warren Buffett's estate holding 29.6% of Berkshire Hathaway's votes, with his three children in joint control. Tensions with Cuba and Iran were the main geopolitical risks, with no market reaction in the reports while trading was closed.",
   "tiers": [
    {
     "tier": "medium",
-    "summary": "Warren Buffett's estate was confirmed as holder of nearly 30% of Berkshire's votes, alongside the Iran and Cuba developments, where no market reaction was reported.",
+    "summary": "Buffett's estate held 29.6% of Berkshire Hathaway's votes, a US Navy ship was seen off Cuba as Washington weighed strikes, and Iran ruled out nuclear inspections.",
     "items": [
      {
-      "title": "Iran says nuclear work is 'stronger than before' and rules out inspectors",
-      "summary": "Iran's atomic energy chief Mohammad Eslami said nuclear activities have not slowed despite US-led strikes and that there are no plans to admit international inspectors. That keeps Middle East oil supply risk alive, though the report cited no market reaction.",
-      "tilt": "negative",
-      "tickers": [],
-      "news_ids": [
-       66256
-      ],
-      "detail": [
-       "An interim US-Iran peace deal in June had given inspectors access to Iranian nuclear sites, according to the head of the UN nuclear agency, but it broke down weeks later.",
-       "Brent crude settled at $90.80 a barrel on Thursday, up 0.17%, after falling more than 3% on Wednesday after President Trump said on Tuesday there was no 'immediate plan' for new action on Iran.",
-       "Brent was on track for a 48% gain in 2026, and shipping attacks around the Strait of Hormuz were continuing.",
-       "Middle East Gulf exports had nearly recovered to pre-war levels, which was weighing on prices."
-      ],
-      "extra_sources": [
-       {
-        "title": "Oil steady as Iran fears ease; crude set for 40% annual gain (Reuters via Investing.com)",
-        "url": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601"
-       },
-       {
-        "title": "Oil slips as Trump eases Iran fears, but set for big annual gain (CNBC)",
-        "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html"
-       }
-      ],
-      "link_ids": [
-       66256
-      ]
-     },
-     {
-      "title": "US warship seen off Cuba as military options are weighed",
-      "summary": "Cruise passengers filmed the USS Hershel 'Woody' Williams about 7.5 miles off Cuba on Christmas Eve as US officials weighed possible military action. A strike would add a new geopolitical risk for markets, but no market reaction was reported.",
-      "tilt": "negative",
-      "tickers": [],
-      "news_ids": [
-       56726
-      ],
-      "detail": [
-       "The Wall Street Journal reported Wednesday that President Trump was weighing options including killing or capturing senior Cuban leaders or attacking some military defenses.",
-       "More than a dozen aerial-refueling tankers landed in Florida on Friday and Saturday, the Miami Herald reported, and the Defense Department has not publicly explained the flights.",
-       "Trump said on December 24 that Secretary of State Marco Rubio had been speaking to the Cuban government, adding, 'We'll see what happens with Cuba.'",
-       "Rep. Gregory Meeks said Democrats would introduce legislation to block funding for a war against Cuba."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       56726
-      ]
-     },
-     {
-      "title": "Buffett's estate holds nearly 30% of Berkshire's votes",
-      "summary": "Filings show the Estate of Warren E. Buffett now officially owns Berkshire Hathaway shares carrying 29.6% of the voting power, with his three children jointly in charge. That keeps control stable for now, while planned donations will reduce the block over time.",
+      "title": "Buffett's estate holds 29.6% of Berkshire votes",
+      "summary": "Warren Buffett's estate is now the official owner of Berkshire Hathaway shares carrying 29.6% of the voting power, SEC filings show. His three children jointly control that vote, which keeps a large block in family hands for now.",
       "tilt": "neutral",
       "tickers": [
        "BRK.A",
@@ -157,41 +36,65 @@
        55339
       ],
       "detail": [
-       "The estate holds 182,140 Class A shares, or 38.4% of that class, and its total stake was worth $160.6 billion at Thursday's close.",
-       "Its economic interest is only 12.9%, well below its voting power.",
-       "A Nebraska court appointed Susan, Howard and Peter Buffett on December 14, and they must act jointly on voting and selling shares unless the will says otherwise.",
-       "Buffett said in July that all his Berkshire shares should be donated by the end of 2034.",
-       "The shrinking block has raised concern that Berkshire, with nearly $400 billion in cash, could face activists or pressure to pay a dividend; governance expert Lawrence Cunningham sees any attack as probably several years away."
+       "The estate holds 182,140 Class A shares, or 38.4% of that class, worth $160.6 billion with its Class B shares at Thursday's close.",
+       "A Nebraska probate court appointed Susan, Howard and Peter Buffett on December 14 to administer the estate, and they must act jointly on voting and selling shares unless the will says otherwise.",
+       "Buffett said in July that he wanted all his Berkshire shares donated by the end of 2034, so the voting block is set to shrink.",
+       "That has raised board-level concern about activist investors, who could target a cash pile of $377.4 billion as of September 30, and some shareholders may push for a dividend.",
+       "Governance expert Lawrence Cunningham said any activist attack is probably several years away."
       ],
       "extra_sources": [],
       "link_ids": [
        55339
+      ]
+     },
+     {
+      "title": "US Navy ship seen off Cuba as strike fears grow",
+      "summary": "Cruise passengers saw the USS Hershel \"Woody\" Williams off Cuba on Christmas Eve while US officials weighed military options. A strike would add a new geopolitical risk for markets, though CNBC's report cited no market reaction.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       56726
+      ],
+      "detail": [
+       "A passenger video showed the ship about 7.5 miles from a Cuban beach, and US Southern Command has not explained its purpose.",
+       "More than a dozen aerial-refueling tankers landed in Florida on Friday and Saturday, the Miami Herald reported, citing flight-tracking data.",
+       "The Wall Street Journal reported Wednesday that President Trump was weighing options including killing or capturing senior Cuban leaders or attacking some military defenses.",
+       "Asked on December 24 whether he wanted Cuba's leaders ousted, Trump said: \"We'll see what happens with Cuba.\"",
+       "Republican Senator Bill Cassidy said Congress should approve any preemptive strike absent an imminent threat, and House Democrats plan legislation to block funding."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       56726
+      ]
+     },
+     {
+      "title": "Iran says nuclear work has sped up, rules out inspectors",
+      "summary": "Iran's atomic energy chief Mohammad Eslami said nuclear activities are \"stronger than before\" despite US-led strikes, and that there are no plans to admit international inspectors. The stance keeps alive a conflict that has been a risk for oil supply, though CNBC's report gave no oil price move.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       66256
+      ],
+      "detail": [
+       "Eslami said the volume of nuclear activity has not decreased, in remarks reported by state news agency IRNA.",
+       "An interim US-Iran peace deal signed in June gave UN inspectors access to nuclear sites, but it broke down weeks later.",
+       "The current war began on February 28 with US and Israeli airstrikes.",
+       "Iran says its program is peaceful, while Western countries and Israel accuse it of seeking nuclear weapons."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       66256
       ]
      }
     ]
    },
    {
     "tier": "low",
-    "summary": "Commentary on 2027 tech favorites and on crash risk in oil and gold stocks, features on private credit, luxury resale and Chinese lookalike cars, plus personal finance columns.",
+    "summary": "Commentary covered analysts' AI stock picks for 2027, crash risk in oil and gold stocks, private credit's niche lending and Chinese lookalike cars, alongside several personal finance columns.",
     "items": [
      {
-      "title": "Private credit expands into niche asset-backed loans",
-      "summary": "Asset-backed lending has become private credit's recent growth engine, taking lenders into niches such as cult movies, garbage trucks and whiskey.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       64826
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Corporate",
-      "link_ids": [
-       64826
-      ]
-     },
-     {
-      "title": "Chinese lookalike cars pressure Western automakers",
-      "summary": "BYD is challenging UK design rights for the Land Rover Defender after a Dutch court provisionally barred EU sales of its hybrid Ti 7; a 100% US tariff effectively keeps Chinese EVs out of the American market.",
+      "title": "BYD challenges Land Rover Defender design rights in UK",
+      "summary": "BYD asked London's High Court in early December to invalidate Jaguar Land Rover's Defender design rights, after a Dutch court provisionally barred its Ti 7 SUV from sale in the EU.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -202,26 +105,11 @@
       "group": "Corporate",
       "link_ids": [
        62875
-      ]
-     },
-     {
-      "title": "Luxury resale outpaces demand for new collections",
-      "summary": "Demand for clothing and handbags from luxury brands' old collections is stronger than for new ones, a trend the Wall Street Journal says is off-limits to investors.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       64825
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Corporate",
-      "link_ids": [
-       64825
       ]
      },
      {
       "title": "Private equity moves into an affordable youth sport",
-      "summary": "Private equity firms are rushing into an affordable youth sport, according to a Wall Street Journal news roundup whose summary did not name the sport.",
+      "summary": "Private equity firms are rushing into a youth sport known for being affordable, according to a Wall Street Journal news roundup.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -236,32 +124,26 @@
      },
      {
       "title": "Analysts favor AI giants over the Magnificent Seven for 2027",
-      "summary": "Wall Street analysts are backing Amazon and Alphabet, along with SpaceX and Oracle, as technology leaders for 2027, the Wall Street Journal reported.",
+      "summary": "Stock analysts are backing Amazon and Alphabet for 2027, along with SpaceX and Oracle, The Wall Street Journal reported.",
       "tilt": "positive",
       "tickers": [
        "AMZN",
        "GOOGL",
-       "ORCL",
-       "SPCX"
+       "ORCL"
       ],
       "news_ids": [
        60815
       ],
       "detail": [],
-      "extra_sources": [
-       {
-        "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech's 2027 Champs (repost)",
-        "url": "https://www.spritzlerreport.com/post/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-tech-s-2027-champs"
-       }
-      ],
+      "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
        60815
       ]
      },
      {
-      "title": "Column sees crash risk in oil and gold stocks, not the broad market",
-      "summary": "A MarketWatch column citing research said the oil and gold industries look particularly vulnerable to a crash, while a broad market crash is less of a worry.",
+      "title": "Column flags crash risk in oil and gold stocks",
+      "summary": "A MarketWatch column citing research said the oil and gold industries look particularly vulnerable to a crash, while a broad market crash is less of a concern.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
@@ -275,7 +157,37 @@
       ]
      },
      {
-      "title": "What to do when a home insurance claim is denied",
+      "title": "Private credit pushes into niche asset-backed loans",
+      "summary": "Asset-backed lending has become private credit's recent growth engine, taking lenders into niches such as cult movies, garbage trucks and whiskey.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       64826
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       64826
+      ]
+     },
+     {
+      "title": "Vintage luxury outsells new, but investors can't buy in",
+      "summary": "Demand for clothing and handbags from luxury brands' old collections is stronger than for their new ones, a trend the Journal called off-limits to investors.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       64825
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       64825
+      ]
+     },
+     {
+      "title": "What to do if your home insurance claim is denied",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -290,7 +202,7 @@
       ]
      },
      {
-      "title": "Couple disagrees over buying a $450,000 home",
+      "title": "Advice column: a $450,000 home with $80,000 in cash",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -305,7 +217,7 @@
       ]
      },
      {
-      "title": "Should we leave NYC with two kids for the countryside?",
+      "title": "Advice column: leaving NYC for the countryside",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -411,20 +323,20 @@
  ],
  "verification": {
   "status": "verified",
-  "checked_at": "2026-12-28T20:55:14Z",
-  "corrections": 1,
+  "checked_at": "2026-12-30T19:13:30Z",
+  "corrections": 0,
   "removed": 0,
   "after_window": 0,
   "skipped": 0
  },
  "run": {
-  "cost_usd": 0.7247,
-  "web_searches": 11,
-  "web_fetches": 25,
+  "cost_usd": 0.4049,
+  "web_searches": 5,
+  "web_fetches": 12,
   "seconds": {
    "select": 0,
-   "write": 81,
-   "verify": 36
+   "write": 50,
+   "verify": 27
   }
  }
 }

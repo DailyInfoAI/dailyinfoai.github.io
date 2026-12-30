@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "date": "2026-12-22",
- "generated_at": "2026-12-28T20:36:37Z",
+ "generated_at": "2026-12-30T18:38:40Z",
  "window_start": "2026-12-21T16:00:00Z",
  "window_end": "2026-12-22T16:00:00Z",
  "timezone": "America/New_York",
@@ -77,360 +77,326 @@
     "index": "sp500",
     "tilt": "negative",
     "level": 2,
-    "reason": "Nvidia, AMD and Broadcom fell on the chip-export bill and the index opened about 0.5% lower, but energy strength and steadier non-chip megacaps limited the damage."
+    "reason": "Nvidia, AMD and Broadcom fell on the chip export bill and consumer confidence missed, but the index opened only 0.5% lower because its many non-technology sectors were less exposed."
    },
    {
     "index": "nasdaq",
     "tilt": "negative",
     "level": 2,
-    "reason": "Chip designers and toolmakers such as Nvidia, Lam Research and Applied Materials are heavily represented here, and the index opened about 1.1% lower on the export curbs."
+    "reason": "The index is dominated by technology and semiconductor companies, so losses in Nvidia, AMD, Lam Research and other chip names hit it hardest; it opened 1.2% lower."
    },
    {
     "index": "dow",
     "tilt": "mixed",
     "level": 1,
-    "reason": "Nvidia weighed, but the price-weighted index leans on financials, health care and industrials with little exposure to the chip bill, and it opened about 0.2% higher."
+    "reason": "Nvidia weighed, but the index leans toward financials, health care and industrials with little chip exposure, and it opened about 45 points, or 0.1%, higher."
    },
    {
     "index": "russell2000",
     "tilt": "negative",
     "level": 2,
-    "reason": "Small, domestic and rate-sensitive companies faced a 10-year yield above 5%, higher oil and a sharp drop in consumer confidence; Russell futures were down 0.4% pre-market."
+    "reason": "Small companies depend on domestic demand and borrowing costs, so the drop in consumer confidence and a 10-year yield above 5% mattered more here than the chip bill."
    }
   ],
-  "headline": "As of 10 a.m. ET Tuesday, a chip-led selloff had interrupted a four-day rally after Congress sent tighter China chip-export curbs to President Trump. The Nasdaq lost about 1.1% and the S&P 500 0.5% at the open, while the Dow rose 0.2%. Consumer confidence then missed forecasts, with the 10-year yield above 5% pre-market.",
+  "headline": "As of 10:05 a.m. ET Tuesday, a chip selloff had put the four-day stock rally at risk after Congress passed tighter AI-chip export curbs. The S&P 500 opened 0.5% lower and the Nasdaq 1.2% lower, and a semiconductor fund was down 5.5% by 10:02 a.m. December consumer confidence then fell to 92.2, well below forecasts.",
   "tiers": [
    {
     "tier": "high",
-    "summary": "Oil hit its highest pre-market level since Dec. 2 on Hormuz attacks, Anthropic slipped below $2 trillion, and Alphabet extended a four-day run of about 10%.",
+    "summary": "Chip stocks slid after Congress sent AI-chip export curbs to President Trump, December consumer confidence dropped 10.2 points to 92.2, and Anthropic fell 4.2% on its Nasdaq-100 debut.",
     "items": [
      {
-      "title": "Congress passes chip export curbs, sending semiconductor stocks lower",
-      "summary": "The House voted 331-0 on Monday to send Trump a package tightening limits on AI chip and chipmaking-tool sales to China. Chip stocks slid, threatening a four-day market rally.",
+      "title": "Chip stocks slide as Congress sends AI export curbs to Trump",
+      "summary": "The House voted 331-0 on Monday to tighten limits on AI chip and chipmaking-tool sales to China, sending the package to President Trump. A semiconductor fund was down 5.5% by 10:02 a.m. ET Tuesday, threatening the market's four-day rally.",
       "tilt": "negative",
       "tickers": [
        "NVDA",
        "AMD",
+       "ASML",
+       "LRCX",
        "AVGO",
        "MU",
-       "INTC",
-       "LRCX",
-       "AMAT",
-       "KLAC"
+       "MRVL",
+       "AMAT"
       ],
       "news_ids": [
-       7365,
-       6658,
-       7356,
        79,
        10,
        554,
+       7365,
+       7356,
+       6658,
+       5786,
        8307
       ],
       "detail": [
-       "The MATCH Act portion would block chipmaking-equipment sales to companies in adversary countries and press allies to do the same.",
-       "The AI Overwatch Act would write existing bans on the most powerful AI chips into law and let Congress review and block export licenses.",
-       "The Chip Security Act would require mechanisms that can detect illegal chip diversion.",
-       "Toolmakers are exposed: China made up 35% of Lam Research's revenue last quarter, while Nvidia's guidance already assumed no China data center compute sales.",
-       "At the open, the Nasdaq Composite lost about 1.1% and the S&P 500 0.5%, while the Dow rose 0.2%.",
-       "The Senate had approved the package unanimously on Sunday; Trump's signature is the next step, and analysts cited by MarketWatch said Beijing may wait before retaliating."
+       "In pre-market trading at about 8:36 a.m. ET, Lam Research fell 6.3%, Marvell 6%, AMD 5.5%, Nvidia 5.3% and Broadcom 4%.",
+       "The S&P 500 opened 0.5% lower and the Nasdaq Composite 1.2% lower, while the Dow rose about 45 points.",
+       "The package would bar licenses for selling the most powerful data center AI chips to China, require anti-diversion security features, and require licenses, normally denied, for key chipmaking tools.",
+       "Customers in China and Hong Kong brought Nvidia $11.05 billion in the quarter ended in October, or 9.5% of its revenue.",
+       "ASML warned the law could limit its servicing of tools in China, worsen chip shortages and speed up Chinese alternatives.",
+       "China's Commerce Ministry said it would take countermeasures if the US proceeds; the bill now awaits Trump's decision."
       ],
       "extra_sources": [
        {
-        "title": "Stock Market Today: December 22, 2026 (TheStreet Pro)",
-        "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+        "title": "Nvidia falls 4.7% premarket and AMD drops 4.8% as House sends chip export curbs to Trump",
+        "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/"
        },
        {
-        "title": "S&P 500, Nasdaq futures dip as chip export-control bill rekindles AI jitters (Reuters via Kitco)",
-        "url": "https://www.kitco.com/news/off-the-wire/2026-12-22/sp-500-nasdaq-futures-dip-chip-export-control-bill-rekindles-ai"
+        "title": "CNBC stock market live updates, December 21-22",
+        "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
        },
        {
-        "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell (24/7 Wall St.)",
-        "url": "https://247wallst.com/investing/2026/12/22/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-12/"
-       },
-       {
-        "title": "U.S. markets opened today, December 22, 2026 (Oninvest)",
-        "url": "https://en.oninvest.com/article/u-s-stocks-fell-for-the-first-time-after-four-days-of-gains-congress-dealt-a-blow-to-chipmakers"
+        "title": "Stock Market Today, December 22, 2026",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
        }
       ],
-      "tier_reason": "Nvidia fell 5.2%, AMD 5.7%, Lam Research 7.3% and Applied Materials 6.7% pre-market by about 9 a.m. ET, and Nasdaq-100 futures lost 1.4%, after the House vote.",
+      "tier_reason": "The VanEck Semiconductor ETF was down 5.51% at 10:02 a.m. ET Tuesday, after Nvidia fell 5.3% and AMD 5.5% pre-market.",
       "link_ids": [
-       7365,
-       6658,
-       7356,
        79,
        10,
        554,
+       7365,
+       7356,
+       6658,
+       5786,
        8307
       ]
      },
      {
-      "title": "10-year Treasury yield holds above 5% ahead of PCE inflation data",
-      "summary": "The 10-year yield closed at 5.02% on Monday and stayed above 5% early Tuesday, keeping pressure on stock valuations and borrowing costs before Wednesday's inflation report.",
+      "title": "Consumer confidence drops 10.2 points in December, missing forecasts",
+      "summary": "The Conference Board's consumer confidence index fell to 92.2 in December from 102.4 in November, a far weaker reading than economists expected. It points to more cautious households while the Fed is still raising rates.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
-       83,
-       6153,
-       40
+       9262
       ],
       "detail": [
-       "The 2-year yield rose 4 basis points to 4.86% and the 30-year 3 basis points to 5.40% on Monday, both the highest since Dec. 3.",
-       "Traders priced an 85% chance of a quarter-point Fed hike in January, after two increases since Labor Day.",
-       "November PCE, the Fed's preferred inflation gauge, is due Wednesday; economists expect a flat month and a 3.7% annual gain.",
-       "BMO's rates team said the 10-year yield could retest its September peak in the near term.",
-       "Consumer confidence, released at 10 a.m. ET Tuesday, fell to 92.2 in December from 102.4, against a forecast of about 103."
+       "The expectations index fell 9.2 points to 73.8, and the present situation index fell 11.4 points to 119.9.",
+       "The share of consumers calling jobs plentiful fell to 26.3% from 30.1%, while those calling jobs hard to get rose to 20.4% from 17.9%.",
+       "The Conference Board blamed stock market losses, higher interest rates signaled by the Fed, persistent inflation and a sense of weakening job growth.",
+       "Expected inflation over the next 12 months eased for a third month, to 5.4%.",
+       "CNBC cited a higher forecast of 103.3; no separate market reaction to the 10 a.m. ET release was found."
       ],
       "extra_sources": [
        {
-        "title": "A fourth straight gain erases the S&P 500's December loss (TheStreet Pro)",
-        "url": "https://pro.thestreet.com/market-commentary/a-fourth-straight-gain-erases-the-sp-500s-december-loss-as-megacaps-take-the-lead"
+        "title": "US Consumer Confidence Retreated in December",
+        "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
        },
        {
-        "title": "Stock Market Today: December 22, 2026 (TheStreet Pro)",
-        "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+        "title": "Conference Board consumer confidence index falls from 102.4 to 92.2 in December",
+        "url": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/"
        },
        {
-        "title": "Consumer Confidence, December 2026 (The Conference Board)",
-        "url": "https://www.conference-board.org/topics/consumer-confidence/press/cci-dec-2026"
+        "title": "CNBC stock market live updates, December 21-22",
+        "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
        }
       ],
-      "tier_reason": "The 10-year Treasury yield rose 3 basis points to 5.02% on Monday, its first close above 5% since Dec. 8, and was near 5.03% pre-market Tuesday.",
+      "tier_reason": "The Conference Board index fell 10.2 points to 92.2, against 102.0 expected in a Reuters poll, and its expectations gauge dropped back below 80, a level the group links to recession risk.",
       "link_ids": [
-       83,
-       6153,
-       40
+       9262
       ]
      },
      {
-      "title": "Oil climbs as attacks on shipping in the Strait of Hormuz continue",
-      "summary": "WTI crude jumped 4% to $84.90 a barrel pre-market Tuesday as ship attacks near Hormuz continued. That helps energy producers but adds to inflation pressure.",
-      "tilt": "mixed",
-      "tickers": [
-       "XOM"
-      ],
-      "news_ids": [
-       54,
-       2486,
-       97
-      ],
-      "detail": [
-       "WTI had settled 1.2% higher at $81.67 on Monday, when attack risk outweighed concern about surplus supply.",
-       "The UK's maritime agency reported attacks on a bulk carrier and a tanker on Monday.",
-       "Iran's Revolutionary Guard said two tankers hit naval mines on Sunday.",
-       "Secretary of State Marco Rubio said the U.S. was no closer to resolving the war, though he said Hormuz shipping was largely restored.",
-       "Exxon rose 1.9% pre-market Tuesday, and energy stocks gained 1.4% on Monday."
-      ],
-      "extra_sources": [
-       {
-        "title": "Stock Market Today: December 22, 2026 (TheStreet Pro)",
-        "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
-       },
-       {
-        "title": "A fourth straight gain erases the S&P 500's December loss (TheStreet Pro)",
-        "url": "https://pro.thestreet.com/market-commentary/a-fourth-straight-gain-erases-the-sp-500s-december-loss-as-megacaps-take-the-lead"
-       }
-      ],
-      "tier_reason": "WTI crude rose 4% to $84.90 pre-market Tuesday, its highest since Dec. 2, adding to inflation worries with yields already above 5%.",
-      "link_ids": [
-       54,
-       2486,
-       97
-      ]
-     },
-     {
-      "title": "Anthropic falls below $2 trillion on its first day in the Nasdaq-100",
-      "summary": "Anthropic shares closed down 4.2% at $148.50 on Monday, cutting its market value to about $1.985 trillion one session after it first closed above $2 trillion.",
+      "title": "Anthropic falls 4.2% on its first day in the Nasdaq-100",
+      "summary": "Anthropic closed down 4.2% on Monday and slipped back below a $2 trillion market value, one session after first topping it. Joining the Nasdaq-100 brought selling, not a lift, after a six-day rally.",
       "tilt": "negative",
       "tickers": [
-       "ANT"
+       "ANT",
+       "CRWV"
       ],
       "news_ids": [
        11,
        95
       ],
       "detail": [
-       "The stock had gained more than 33% over the six sessions before it joined the index.",
-       "Funds tracking the Nasdaq-100 now hold the stock by default; estimates of its weight range from about 1.5% to 2.5%.",
-       "TradingKey said investors worried that new limits on using Claude for AI pretraining research could push customers to rivals.",
-       "S&P 500 entry is at least a year away because that index requires 12 months of public trading and profitability.",
-       "Shares were down 3.1% at $143.97 pre-market Tuesday."
+       "The stock fell as much as 11.9% to $136.66 during Monday's session before recovering much of the loss.",
+       "Bloomberg and Reuters attributed the drop to profit-taking after a rally built on the index addition.",
+       "CNBC also pointed to criticism of Anthropic's plan to stop its next Opus model from helping with AI pretraining research.",
+       "Anthropic replaced CoreWeave in the index; estimates of its weight range from about 1.5% to 2.5%, so many index-fund investors now own it.",
+       "Up to 303 million more shares could become sellable on January 5, with further releases on January 19 and February 2."
       ],
       "extra_sources": [
        {
-        "title": "Anthropic Falls 4% on First Day in Nasdaq 100 (TradingKey)",
-        "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262357397-anthropic-slides-nasdaq-100-debut-ant-tradingkey"
+        "title": "Anthropic Shares Fall 4.2% in First Nasdaq-100 Session After Steeper Midday Drop",
+        "url": "https://immigration-analytics.com/business-news/anthropic-shares-fall-first-day-nasdaq-100/"
        },
        {
-        "title": "Stock Market Today: December 22, 2026 (TheStreet Pro)",
-        "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+        "title": "Anthropic shares fall on Nasdaq-100 debut as $19 billion buying boost fades",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-nasdaq-100-133700599.html"
        }
       ],
-      "tier_reason": "Anthropic, a roughly $2 trillion company, closed down 4.2% on Monday after falling more than 11% intraday, then lost another 3.1% pre-market Tuesday.",
+      "tier_reason": "Anthropic, a mega-cap worth about $2.07 trillion at Friday's close, ended Monday down 4.2% after falling as much as 11.9% during the session.",
       "link_ids": [
        11,
        95
-      ]
-     },
-     {
-      "title": "Alphabet jumps as rapid AI launches improve sentiment",
-      "summary": "Alphabet gained 2.7% on Monday, bringing its four-day rise to about 10%, as Gemini Agent and new AI models eased doubts about its position in AI.",
-      "tilt": "positive",
-      "tickers": [
-       "GOOGL",
-       "GOOG"
-      ],
-      "news_ids": [
-       13
-      ],
-      "detail": [
-       "Recent launches include Gemini Agent, the lower-cost Gemini Helium model and the Gemini Titanium cybersecurity model.",
-       "J.P. Morgan named Alphabet a top pick for 2027 and noted that Gemini Agent sits in an app with more than 1 billion monthly users.",
-       "The stock was still down about 7% for 2026 as of Monday afternoon.",
-       "Monness, Crespi, Hardt called the spending unsustainable and projected more than $305 billion of infrastructure outlays in 2027.",
-       "Shares slipped 0.6% pre-market Tuesday."
-      ],
-      "extra_sources": [
-       {
-        "title": "Alphabet's stock gets a much-needed jolt from rapid-fire AI launches (Longbridge)",
-        "url": "https://longbridge.com/news/309405661"
-       },
-       {
-        "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb (Reuters via Zawya)",
-        "url": "https://www.zawya.com/en/capital-markets/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-3086509"
-       }
-      ],
-      "tier_reason": "Alphabet rose 2.7% on Monday, taking its four-session gain to roughly 10% and helping lift the communication services sector 1.9%.",
-      "link_ids": [
-       13
       ]
      }
     ]
    },
    {
     "tier": "medium",
-    "summary": "Deals led, with Capital One buying Cars.com, DuPont buying Nelipak, Chubb buying ASSA Seguros and SAP pursuing Pigment; big-bank capital relief and new AI models also featured.",
+    "summary": "The 10-year Treasury yield moved back above 5%, Alphabet rose 2.7%, AST SpaceMobile jumped on a carrier partnership, and Capital One, DuPont and Chubb announced acquisitions.",
     "items": [
      {
-      "title": "U.S. stocks rise for a fourth straight day on Monday",
-      "summary": "The S&P 500 rose 0.66% to 7,349.16 on Monday, its longest winning streak since early October, before Tuesday's chip selloff.",
+      "title": "10-year Treasury yield moves back above 5%",
+      "summary": "The 10-year Treasury yield rose more than 3 basis points to 5.018% on Monday and stayed just above 5% early Tuesday. Higher yields raise borrowing costs and weigh on stock valuations.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       83,
+       6153,
+       40
+      ],
+      "detail": [
+       "The 2-year yield rose more than 4 basis points to 4.86% on Monday, and the 30-year rose 3 basis points to 5.403%.",
+       "Traders priced an 85% chance of a quarter-point Fed rate increase in January, after a second increase since September this month.",
+       "November PCE inflation, the Fed's preferred gauge, is due Wednesday; economists expect a 3.7% annual rise.",
+       "BMO said the 10-year yield could retest its September peak in the near term."
+      ],
+      "extra_sources": [
+       {
+        "title": "CNBC stock market live updates, December 21-22",
+        "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+       }
+      ],
+      "link_ids": [
+       83,
+       6153,
+       40
+      ]
+     },
+     {
+      "title": "US stocks rise for a fourth straight day on Monday",
+      "summary": "The S&P 500 gained 0.66% to 7,349.16 on Monday, its fourth straight rise, led by large technology companies.",
       "tilt": "positive",
       "tickers": [],
       "news_ids": [
        20,
        42,
        39,
-       21
+       21,
+       93
       ],
       "detail": [
-       "The Dow gained 0.45% to 49,799.83, the Nasdaq Composite 0.52% to 25,017.28 and the Russell 2000 about 0.3%.",
-       "The S&P 500 gained 6.6% over the four sessions, its biggest such rise since April 2025, but remained 6% below its record.",
-       "Chips lagged: the Philadelphia Semiconductor index fell 0.7%.",
-       "Consumer staples was the only one of 11 sectors to fall, down 0.8%."
+       "The Nasdaq Composite rose 0.52% to 25,017.28 and the Dow rose 0.45% to 49,799.83.",
+       "The Russell 2000 gained about 0.3% to 2,695.66.",
+       "Alphabet and Broadcom each rose more than 2%, while KLA, Applied Materials and Lam Research each fell more than 3%.",
+       "The S&P 500 was back within 6% of its record after falling nearly 12% below it the week before."
       ],
       "extra_sources": [
        {
-        "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb (Reuters via Zawya)",
-        "url": "https://www.zawya.com/en/capital-markets/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-3086509"
+        "title": "S&P 500 rises for a fourth session as tech stocks extend rally",
+        "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
        },
        {
-        "title": "A fourth straight gain erases the S&P 500's December loss (TheStreet Pro)",
-        "url": "https://pro.thestreet.com/market-commentary/a-fourth-straight-gain-erases-the-sp-500s-december-loss-as-megacaps-take-the-lead"
+        "title": "How major US stock indexes fared Monday 12/21/2026",
+        "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-monday-12-21-2026/"
+       },
+       {
+        "title": "Chip stocks fall as House passes export bill",
+        "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/"
        }
       ],
       "link_ids": [
        20,
        42,
        39,
-       21
+       21,
+       93
       ]
      },
      {
-      "title": "ASML warns U.S. export curbs could worsen chip shortages",
-      "summary": "ASML said the MATCH Act could limit its ability to service chipmaking tools in China, worsen chip shortages and speed up Chinese alternatives.",
-      "tilt": "negative",
+      "title": "Alphabet gains 2.7% on low-cost Gemini Helium model",
+      "summary": "Alphabet closed up 2.72% at $290.16 on Monday as investors welcomed its run of AI launches, including the cheaper Gemini Helium model and Gemini Agent.",
+      "tilt": "positive",
       "tickers": [
-       "ASML"
+       "GOOGL",
+       "GOOG"
       ],
       "news_ids": [
-       5786
+       13,
+       562
       ],
       "detail": [
-       "ASML's U.S.-listed shares were down 4.9% pre-market Tuesday.",
-       "The act could push U.S. allies to tighten controls on their own companies, including on less advanced equipment."
+       "The stock had gained roughly 10% over four sessions but was still down for the year.",
+       "Google says Helium cuts the cost of some coding tasks by 20% to 30%, based on its own tests.",
+       "Google prices Helium 25% below comparable OpenAI and Anthropic models."
       ],
       "extra_sources": [
        {
-        "title": "Stock Market Today: December 22, 2026 (TheStreet Pro)",
-        "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+        "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
+        "url": "https://www.nasdaq.com/articles/stock-market-today-dec-21-google-parent-alphabet-rises-praise-gemini-helium-ai-model"
+       },
+       {
+        "title": "Alphabet Stock Gains 10% in Four Days on Gemini AI Launches",
+        "url": "https://primexbt.com/news/alphabet-stock-gains-10-in-four-days-on-gemini-ai-launches/"
        }
       ],
       "link_ids": [
-       5786
+       13,
+       562
       ]
      },
      {
-      "title": "Nvidia CEO Huang apologizes to staff and vows to rebuild trust",
-      "summary": "Jensen Huang told employees \"I let you down\" in a holiday letter, as Nvidia deals with the fallout from his conduct and scrutiny of chip diversion to China.",
-      "tilt": "neutral",
-      "tickers": [
-       "NVDA"
-      ],
+      "title": "Oil edges higher as Hormuz shipping attacks continue",
+      "summary": "Oil rose modestly on Monday, with Brent near $90.60 and US crude near $81.86, as attacks on shipping offset worries about a surplus.",
+      "tilt": "mixed",
+      "tickers": [],
       "news_ids": [
-       541
+       54,
+       97,
+       2486
       ],
       "detail": [
-       "Nvidia shares have fallen more than 40% from their October record.",
-       "Huang cited new board oversight and new compliance, security and intelligence leadership.",
-       "He was reinstated as CEO nearly a month before the letter."
+       "Secretary of State Marco Rubio said the US was no closer to resolving the Iran war.",
+       "Iran's Revolutionary Guard said two tankers hit naval mines on Sunday and caught fire.",
+       "The US helped more than 100 ships through the Strait of Hormuz over 72 hours, against a normal average of about 138 a day.",
+       "Prices were nearly flat by 2:31 a.m. ET Tuesday, with Brent at $90.60 and US crude at $81.66."
       ],
-      "extra_sources": [],
+      "extra_sources": [
+       {
+        "title": "Brent Crude Oil Price Today (December 22)",
+        "url": "https://sundayguardianlive.com/business/brent-crude-oil-price-today-december-22-brent-crude-trades-below-91-wti-hovers-near-82-as-us-iran-conflict-escalates-check-latest-brent-crude-wti-oil-rates-today-339492/"
+       }
+      ],
       "link_ids": [
-       541
+       54,
+       97,
+       2486
       ]
      },
      {
-      "title": "Nvidia customer Megaspeed could face further action in Singapore",
-      "summary": "Singapore's prosecutors found a legal basis for further action against Megaspeed, keeping attention on how Nvidia chips may have reached China.",
-      "tilt": "negative",
+      "title": "AST SpaceMobile jumps 17% on tie-up with big US carriers",
+      "summary": "AST SpaceMobile closed up 16.75% at $32.83 on Monday after the AT&T, Verizon and T-Mobile joint venture picked it as its first satellite partner.",
+      "tilt": "positive",
       "tickers": [
-       "NVDA"
+       "ASTS",
+       "T",
+       "VZ",
+       "TMUS",
+       "SPCX"
       ],
       "news_ids": [
-       550
+       12
       ],
       "detail": [
-       "Singapore appointed an inspector on Sunday to examine Megaspeed and three related companies.",
-       "A U.S. indictment unsealed Dec. 8 alleges three men conspired to send servers with advanced Nvidia chips to China for customers including Megaspeed.",
-       "Megaspeed has denied the diversion allegations."
+       "The deal is only an agreement in principle, with no financial terms disclosed.",
+       "It is not exclusive, and T-Mobile's work with rival SpaceX continues.",
+       "Commercial service is expected in 2027, subject to more satellite launches and regulatory approval."
       ],
-      "extra_sources": [],
+      "extra_sources": [
+       {
+        "title": "AST SpaceMobile Shares Jump 17% After AT&T, Verizon and T-Mobile Choose It as Their First Satellite Partner",
+        "url": "https://www.vcpost.com/articles/131391/20261222/ast-spacemobile-shares-jump-17-after-t-verizon-t-mobile-choose-it-their-first-satellite-partner.htm"
+       }
+      ],
       "link_ids": [
-       550
-      ]
-     },
-     {
-      "title": "Commerce blacklists Megaspeed Indonesia and dozens of other entities",
-      "summary": "The Commerce Department added 47 companies to its Entity List on Friday, including Megaspeed's Indonesian unit, over the risk of advanced chips being diverted.",
-      "tilt": "negative",
-      "tickers": [
-       "NVDA"
-      ],
-      "news_ids": [
-       561
-      ],
-      "detail": [
-       "The move came a day after senators questioned Commerce Secretary Howard Lutnick about enforcement.",
-       "Sen. Chris Van Hollen said only seven companies had been added earlier in 2026, against 494 in 2024."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       561
+       12
       ]
      },
      {
       "title": "Capital One to buy Cars.com for about $993 million",
-      "summary": "Capital One agreed to pay $17 a share in cash for Cars.com, expanding its auto-finance business into online car shopping.",
+      "summary": "Capital One agreed to buy Cars.com for $17 a share in cash, or about $993 million, to expand its auto business.",
       "tilt": "positive",
       "tickers": [
        "COF",
@@ -440,9 +406,9 @@
        101
       ],
       "detail": [
-       "Cars.com shares closed up nearly 32% on Monday, close to the offer price.",
-       "The deal is expected to close in the first quarter of 2027.",
-       "It adds to Capital One's Auto Navigator and Dealer Navigator products."
+       "Cars.com shares rose nearly 32% on Monday to roughly the offer price.",
+       "The deal adds to Capital One's existing Auto Navigator and Dealer Navigator products.",
+       "Closing is expected in the first quarter of 2027."
       ],
       "extra_sources": [],
       "link_ids": [
@@ -450,8 +416,8 @@
       ]
      },
      {
-      "title": "DuPont to buy healthcare packaging firm Nelipak for about $1.63 billion",
-      "summary": "DuPont agreed to buy Nelipak from Kohlberg for about $1.63 billion in cash, moving further into medical packaging.",
+      "title": "DuPont to buy healthcare packaging firm Nelipak for $1.63 billion",
+      "summary": "DuPont agreed to buy Nelipak from Kohlberg for about $1.63 billion in cash, moving further into faster-growing healthcare markets.",
       "tilt": "mixed",
       "tickers": [
        "DD"
@@ -461,36 +427,14 @@
        41
       ],
       "detail": [
-       "The price is about 15 times forecast 2026 adjusted EBITDA, or 12 times including expected cost savings.",
-       "Nelipak expects 2026 revenue of about $550 million, with mid-single-digit growth in 2027.",
-       "Closing is expected in the second half of 2027, subject to regulatory approval."
+       "The price is about 15 times Nelipak's forecast 2026 adjusted EBITDA, or about 12 times including cost savings.",
+       "Nelipak has about $550 million in annual sales.",
+       "Closing is expected in the second half of 2027, pending regulatory approval."
       ],
       "extra_sources": [],
       "link_ids": [
        152,
        41
-      ]
-     },
-     {
-      "title": "SAP in exclusive talks to buy AI planning startup Pigment",
-      "summary": "SAP entered exclusive talks to buy Paris-based Pigment to strengthen its AI offering; a person briefed on the matter told CNBC the price is $3 billion.",
-      "tilt": "mixed",
-      "tickers": [
-       "SAP"
-      ],
-      "news_ids": [
-       5696,
-       5837
-      ],
-      "detail": [
-       "SAP did not disclose terms; at $3 billion it would be its largest deal since buying Qualtrics for $8 billion.",
-       "Pigment was valued at $2.3 billion in an October funding round and reported more than $100 million of annualized revenue.",
-       "The deal needs consultation with Pigment's works council and is expected to close in the first half of 2027."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       5696,
-       5837
       ]
      },
      {
@@ -504,7 +448,7 @@
        9158
       ],
       "detail": [
-       "ASSA Seguros writes about $1 billion of gross premiums and has an 11.8% regional market share.",
+       "ASSA Seguros has about $1 billion in gross premiums and an 11.8% regional market share.",
        "Chubb expects the deal to add to earnings per share immediately after closing.",
        "Closing is expected in 2027, subject to regulatory approval."
       ],
@@ -514,52 +458,8 @@
       ]
      },
      {
-      "title": "Wendy's wins bid for 163 Meritage-operated restaurants",
-      "summary": "Wendy's was the successful bidder for 163 restaurants run by franchisee Meritage Hospitality, taking them under company ownership.",
-      "tilt": "mixed",
-      "tickers": [
-       "WEN"
-      ],
-      "news_ids": [
-       9340
-      ],
-      "detail": [
-       "The release did not disclose a price or the effect on earnings.",
-       "The remaining Meritage restaurants are going to two other franchise groups.",
-       "The deal needs court approval and is expected to close in January 2027."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       9340
-      ]
-     },
-     {
-      "title": "Access Industries to buy Brian Roberts's Versant stake",
-      "summary": "An affiliate of Len Blavatnik's Access Industries agreed to buy all of Versant's Class B shares from Brian Roberts, giving it one-third of the voting power.",
-      "tilt": "positive",
-      "tickers": [
-       "VSNT",
-       "CMCSA"
-      ],
-      "news_ids": [
-       8972,
-       9392,
-       9807
-      ],
-      "detail": [
-       "The price was not disclosed.",
-       "The transaction is expected to close in the first quarter of 2027."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       8972,
-       9392,
-       9807
-      ]
-     },
-     {
-      "title": "Shell to sell Silicon Ranch solar stake to Apollo funds for $1.46 billion",
-      "summary": "Shell agreed to sell its full holding in solar developer Silicon Ranch to Apollo-managed funds for $1.46 billion, shifting money toward higher-return areas.",
+      "title": "Shell to sell Silicon Ranch solar stake to Apollo for $1.46 billion",
+      "summary": "Shell agreed to sell its entire minority stake in US solar developer Silicon Ranch to Apollo-managed funds for $1.46 billion.",
       "tilt": "positive",
       "tickers": [
        "SHEL",
@@ -570,9 +470,9 @@
        8837
       ],
       "detail": [
-       "Shell expects net value of about $1.28 billion after adjustments.",
-       "It has held a minority stake since 2018 and tied the sale to its focus on U.S. fuel and convenience stores.",
-       "Closing is expected in the first half of 2027."
+       "Shell expects a net value of about $1.28 billion after adjustments.",
+       "Silicon Ranch has 4.5 gigawatts operating and another 4 gigawatts contracted or under construction.",
+       "Shell plans to redeploy the money where it sees stronger returns; closing is expected in the first half of 2027."
       ],
       "extra_sources": [],
       "link_ids": [
@@ -581,84 +481,8 @@
       ]
      },
      {
-      "title": "Amazon opens its store to an outside AI shopping agent",
-      "summary": "Amazon struck a deal with startup Instinct, its first shopping partnership with an external AI platform after blocking such agents.",
-      "tilt": "positive",
-      "tickers": [
-       "AMZN"
-      ],
-      "news_ids": [
-       91
-      ],
-      "detail": [
-       "Instinct will show Alexa shopping recommendations, but customers must still check out on Amazon.",
-       "Results may include Amazon ads.",
-       "Amazon has blocked dozens of external agents since last year and sued Perplexity in November 2025."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       91
-      ]
-     },
-     {
-      "title": "AST SpaceMobile surges on deal with AT&T, Verizon and T-Mobile venture",
-      "summary": "AST SpaceMobile rose about 20% in Monday morning trading after the three carriers' joint venture chose it as its first strategic satellite-to-phone partner.",
-      "tilt": "positive",
-      "tickers": [
-       "ASTS",
-       "T",
-       "VZ",
-       "TMUS"
-      ],
-      "news_ids": [
-       12
-      ],
-      "detail": [
-       "The agreement is in principle and still depends on definitive contracts.",
-       "The service would extend phone coverage to rural highways, national parks and disaster areas, competing with SpaceX.",
-       "The stock traded at $33.85 on Monday morning, about 74% below its May high."
-      ],
-      "extra_sources": [
-       {
-        "title": "AST SpaceMobile Stock Soars 20% (IBTimes Australia)",
-        "url": "https://www.ibtimes.com.au/ast-spacemobile-shares-carrier-satellite-partner-1881355"
-       }
-      ],
-      "link_ids": [
-       12
-      ]
-     },
-     {
-      "title": "Fed freezes extra capital requirements for the largest banks through 2027",
-      "summary": "The Fed will keep its capital surcharge for the biggest banks at 2026 levels through Dec. 31, 2027, sparing Bank of America and JPMorgan scheduled increases.",
-      "tilt": "positive",
-      "tickers": [
-       "BAC",
-       "JPM"
-      ],
-      "news_ids": [
-       1,
-       470
-      ],
-      "detail": [
-       "The freeze bridges the gap until a revised surcharge rule takes effect on Jan. 1, 2028.",
-       "Bank of America's surcharge stays at 3.0% instead of rising to 3.5%.",
-       "The Fed said the move is meant to avoid unnecessary volatility in capital requirements."
-      ],
-      "extra_sources": [
-       {
-        "title": "Federal Reserve letter, Dec. 21, 2026",
-        "url": "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20261221a1.pdf"
-       }
-      ],
-      "link_ids": [
-       1,
-       470
-      ]
-     },
-     {
-      "title": "AAR completes purchase of controlling stake in MRO Holdings",
-      "summary": "AAR closed its purchase of 65% of aircraft-maintenance provider MRO Holdings, in a deal that values the business at $4.0 billion.",
+      "title": "AAR completes purchase of 65% of MRO Holdings",
+      "summary": "AAR closed its roughly $1.7 billion purchase of a 65% stake in aircraft maintenance provider MRO Holdings, at an implied enterprise value of $4.0 billion.",
       "tilt": "mixed",
       "tickers": [
        "AIR"
@@ -667,9 +491,9 @@
        8785
       ],
       "detail": [
-       "AAR paid about $1.7 billion for the stake, including roughly $780 million in its own equity.",
-       "Funding included about $1.9 billion of senior notes at 7.125% and 7.375%.",
-       "AAR expects about $75 million of annual cost savings by the end of fiscal 2030 and leverage of about 3.0 times within two years."
+       "AAR paid about $945 million in cash and about $780 million in stock valued at $135 a share.",
+       "Funding included about $1.9 billion of senior notes carrying rates of 7.125% and 7.375%.",
+       "AAR expects net leverage to reach about 3.0 times within two years, and about $75 million in annual cost savings by May 2030."
       ],
       "extra_sources": [],
       "link_ids": [
@@ -677,8 +501,127 @@
       ]
      },
      {
+      "title": "Wendy's wins bid for 163 restaurants from Meritage",
+      "summary": "Wendy's was the successful bidder for 163 of its restaurants run by franchisee Meritage Hospitality, which is in bankruptcy, and will operate them itself.",
+      "tilt": "mixed",
+      "tickers": [
+       "WEN"
+      ],
+      "news_ids": [
+       9340
+      ],
+      "detail": [
+       "The company's release did not disclose the price; a court had earlier approved an opening bid of about $46 million.",
+       "Two other franchise groups will buy the remaining Meritage restaurants.",
+       "Closing is scheduled for January 2027, subject to court approval."
+      ],
+      "extra_sources": [
+       {
+        "title": "Court approves Wendy's opening bid for 163 restaurants",
+        "url": "https://nrn.com/quick-service/court-approves-wendy-s-opening-bid-for-163-restaurants"
+       }
+      ],
+      "link_ids": [
+       9340
+      ]
+     },
+     {
+      "title": "Len Blavatnik's Access Industries to buy Brian Roberts's Versant stake",
+      "summary": "An Access Industries affiliate agreed to buy all of Comcast co-CEO Brian Roberts's Class B shares in Versant Media, gaining one-third of its voting power.",
+      "tilt": "mixed",
+      "tickers": [
+       "VSNT",
+       "CMCSA"
+      ],
+      "news_ids": [
+       8972,
+       9392,
+       9807
+      ],
+      "detail": [
+       "Terms were not disclosed.",
+       "Roberts said the sale lets him focus on Comcast and NBCUniversal, which is due to be spun off in mid-2027.",
+       "Closing is expected in the first quarter of 2027."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       8972,
+       9392,
+       9807
+      ]
+     },
+     {
+      "title": "SAP in exclusive talks to buy AI planning firm Pigment",
+      "summary": "SAP entered exclusive talks to acquire Pigment, an AI-based business planning platform, for about $3 billion, according to a CNBC source.",
+      "tilt": "mixed",
+      "tickers": [
+       "SAP"
+      ],
+      "news_ids": [
+       5696,
+       5837
+      ],
+      "detail": [
+       "SAP has not disclosed terms, and the plan is subject to consultation with Pigment's works council.",
+       "SAP shares were down about 9% this year on worries that AI could displace older business software.",
+       "Closing is expected in the first half of 2027."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       5696,
+       5837
+      ]
+     },
+     {
+      "title": "Fed holds extra capital requirement for biggest banks at 2026 levels",
+      "summary": "The Fed froze the added capital requirement for the largest banks at 2026 levels through 2027, sparing Bank of America and JPMorgan an increase due by the new year.",
+      "tilt": "positive",
+      "tickers": [
+       "JPM",
+       "BAC"
+      ],
+      "news_ids": [
+       1,
+       470
+      ],
+      "detail": [
+       "A final rule revising the requirement was completed earlier in December and takes effect on January 1, 2028.",
+       "The Fed said the freeze avoids unnecessary volatility in capital requirements."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       1,
+       470
+      ]
+     },
+     {
+      "title": "Amazon opens its store to an outside AI shopping agent",
+      "summary": "Amazon struck its first shopping partnership with an outside AI platform, the startup Instinct, reversing a policy of blocking all external agents.",
+      "tilt": "positive",
+      "tickers": [
+       "AMZN"
+      ],
+      "news_ids": [
+       91
+      ],
+      "detail": [
+       "Instinct will show Alexa shopping recommendations, which may include Amazon ads, but purchases still happen on Amazon.",
+       "Amazon had blocked dozens of agents, including those from Meta and OpenAI, and sued Perplexity in 2025.",
+       "Amazon shares rose more than 1% on Monday, a day when Bank of America also repeated its buy rating."
+      ],
+      "extra_sources": [
+       {
+        "title": "S&P 500 rises for a fourth session as tech stocks extend rally",
+        "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+       }
+      ],
+      "link_ids": [
+       91
+      ]
+     },
+     {
       "title": "Nike ends lifetime deal with Kevin Durant",
-      "summary": "Nike terminated its lifetime endorsement contract with Kevin Durant, ending a partnership of nearly two decades as it tries to turn its business around.",
+      "summary": "Nike ended its lifetime endorsement deal with NBA star Kevin Durant effective immediately, closing a partnership of nearly two decades.",
       "tilt": "negative",
       "tickers": [
        "NKE"
@@ -687,9 +630,9 @@
        80
       ],
       "detail": [
-       "Durant said Nike acted over his investment in the Futures Basketball League, a youth league.",
-       "A source said Nike owns the KD logo, and existing shoes will be sold until stock runs out.",
-       "Nike recently reported an 11% fall in quarterly revenue and plans a hiring freeze."
+       "Durant said Nike cited his investment in the Futures Basketball League, a youth league.",
+       "Nike last week reported an 11% drop in quarterly revenue and announced a hiring freeze.",
+       "ESPN reported that talks about LeBron James, also a league investor and Nike athlete, were ongoing."
       ],
       "extra_sources": [],
       "link_ids": [
@@ -697,87 +640,67 @@
       ]
      },
      {
-      "title": "Berkshire lifts Delta stake above 10%",
-      "summary": "Berkshire Hathaway raised its Delta Air Lines holding to 10.6%, about 69.6 million shares worth almost $5.7 billion.",
-      "tilt": "positive",
+      "title": "Nvidia CEO Huang apologizes to staff in holiday letter",
+      "summary": "Nvidia CEO Jensen Huang told employees \"I let you down\" and promised to rebuild trust after the scandal that led to his brief resignation.",
+      "tilt": "neutral",
       "tickers": [
-       "DAL",
-       "BRK.B"
+       "NVDA"
       ],
       "news_ids": [
-       106
+       541
       ],
       "detail": [
-       "It bought 3.8 million shares last Wednesday through Friday at an average of $80.83.",
-       "Above 10%, Berkshire must report changes in its position within two business days."
+       "Nvidia shares were down more than 40% from their October record, even after an 11% gain last week.",
+       "The company is adding board oversight and new compliance, security and intelligence leaders.",
+       "Huang said the Vera Rubin platform is in full production."
       ],
       "extra_sources": [],
       "link_ids": [
-       106
+       541
       ]
      },
      {
-      "title": "Dollar heads for its best year since 2015",
-      "summary": "The DXY dollar index is up about 8% this year, on course for its best annual gain in over a decade, a drag on U.S. companies with large overseas sales.",
-      "tilt": "mixed",
-      "tickers": [],
-      "news_ids": [
-       9412
-      ],
-      "detail": [
-       "The index was little changed at 106.15 pre-market Tuesday after slipping 0.3% on Monday."
-      ],
-      "extra_sources": [
-       {
-        "title": "Stock Market Today: December 22, 2026 (TheStreet Pro)",
-        "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
-       }
-      ],
-      "link_ids": [
-       9412
-      ]
-     },
-     {
-      "title": "Fed's Williams says AI demand likely means higher rates",
-      "summary": "New York Fed President John Williams said Friday that AI-driven demand is pushing up prices and will likely require somewhat higher interest rates.",
+      "title": "US blacklists Megaspeed Indonesia and dozens of other firms",
+      "summary": "The Commerce Department added 47 companies, including Megaspeed's Indonesian unit, to its trade blacklist on Friday over national security concerns such as diversion of Nvidia chips to China.",
       "tilt": "negative",
-      "tickers": [],
-      "news_ids": [
-       114
-      ],
-      "detail": [
-       "He did not say how much more tightening is needed.",
-       "The White House disagrees, arguing that shocks from the Iran war and tariffs are fading.",
-       "Williams expects inflation to cool in coming years while policy stays restrictive."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       114
-      ]
-     },
-     {
-      "title": "Micron forecasts near-tripling of revenue, but doubts remain",
-      "summary": "Micron projected that revenue will almost triple from a year earlier this quarter, yet its shares fell about 6% on Friday.",
-      "tilt": "mixed",
       "tickers": [
-       "MU"
+       "NVDA"
       ],
       "news_ids": [
-       565
+       561
       ],
       "detail": [
-       "High-bandwidth memory is sold out through 2027 with pricing already set.",
-       "One analyst said investors are focused on 2028 and what follows the memory peak.",
-       "Micron also announced a $25 billion advanced packaging plant in Marcy, New York."
+       "The move followed Commerce Secretary Howard Lutnick's Senate testimony on export enforcement.",
+       "Listed companies face added license requirements for US exports."
       ],
       "extra_sources": [],
       "link_ids": [
-       565
+       561
       ]
      },
      {
-      "title": "Anthropic closes above $2 trillion for the first time on Friday",
-      "summary": "Anthropic rose 12% on Friday to finish above a $2 trillion market value for the first time, a month after its record IPO.",
+      "title": "Singapore weighs further action against Nvidia customer Megaspeed",
+      "summary": "Singapore said it has a legal basis for further action against Megaspeed, a cloud company under investigation over Nvidia chips allegedly diverted to China.",
+      "tilt": "negative",
+      "tickers": [
+       "NVDA"
+      ],
+      "news_ids": [
+       550
+      ],
+      "detail": [
+       "An announcement could come within days, according to Senior Minister K. Shanmugam.",
+       "Singapore appointed an inspector to examine Megaspeed and three related companies.",
+       "Megaspeed denies the diversion allegations."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       550
+      ]
+     },
+     {
+      "title": "Anthropic first closed above $2 trillion on Friday",
+      "summary": "Anthropic rose 12% on Friday to close above a $2 trillion market value for the first time, a month after its record IPO.",
       "tilt": "positive",
       "tickers": [
        "ANT"
@@ -786,7 +709,7 @@
        558
       ],
       "detail": [
-       "The company debuted in November at a $1.8 trillion market value.",
+       "The company debuted in November at a market value of $1.8 trillion.",
        "Piper Sandler started coverage with an overweight rating and a $170 price target."
       ],
       "extra_sources": [],
@@ -795,9 +718,29 @@
       ]
      },
      {
-      "title": "Anthropic and OpenAI release new models as safety debate grows",
-      "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, and OpenAI released GPT-6.2 Cyber, stepping up competition for business customers.",
-      "tilt": "mixed",
+      "title": "Anthropic to block Claude from helping build rival AI models",
+      "summary": "Anthropic said its next Opus model will refuse to help with pretraining new AI models, a safety step that drew criticism from Elon Musk and others.",
+      "tilt": "negative",
+      "tickers": [
+       "ANT"
+      ],
+      "news_ids": [
+       553
+      ],
+      "detail": [
+       "The block covers pretraining data, model architectures, optimizers and scaling at all model sizes.",
+       "Anthropic said the policy has already frustrated some customers.",
+       "Other AI work, such as financial models and fraud prevention, stays allowed."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       553
+      ]
+     },
+     {
+      "title": "Anthropic and OpenAI release new models",
+      "summary": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on Monday, while OpenAI announced GPT-6.2 Cyber for finding and patching security flaws.",
+      "tilt": "neutral",
       "tickers": [
        "ANT"
       ],
@@ -805,9 +748,9 @@
        542
       ],
       "detail": [
-       "Sonnet 5.6 becomes the default model for free Claude users.",
-       "OpenAI's cyber model is limited to approved users through its Daybreak Red program.",
-       "Opus 5.6 carries new limits on advanced AI research tasks, which Elon Musk and Hugging Face's CEO criticized."
+       "Sonnet 5.6 becomes the default for Anthropic's free users.",
+       "GPT-6.2 Cyber is limited to users approved for OpenAI's cyber program.",
+       "Democrats are expected to prioritize AI regulation when they take control of Congress in January."
       ],
       "extra_sources": [],
       "link_ids": [
@@ -815,137 +758,94 @@
       ]
      },
      {
-      "title": "Google launches lower-cost Gemini Helium coding model",
-      "summary": "Google said its Gemini Helium model can cut the cost of some coding tasks by up to 30%, adding price pressure on OpenAI and Anthropic.",
-      "tilt": "positive",
-      "tickers": [
-       "GOOGL"
-      ],
-      "news_ids": [
-       562
-      ],
-      "detail": [
-       "Google charges 25% less for Helium than OpenAI and Anthropic charge for comparable models.",
-       "The savings estimate comes from Google's own internal tests."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       562
-      ]
-     },
-     {
-      "title": "Amazon to use rival Zipline for drone deliveries",
-      "summary": "Amazon will use Zipline drones for some ultrafast and same-day orders starting next year, the first time it has outsourced drone delivery.",
-      "tilt": "positive",
-      "tickers": [
-       "AMZN"
-      ],
-      "news_ids": [
-       560
-      ],
-      "detail": [
-       "Zipline already serves Walmart, Chipotle and Uber and was valued at $21.5 billion last month.",
-       "Amazon's own Prime Air service operates in 13 states."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       560
-      ]
-     },
-     {
-      "title": "Microsoft moves quantum-safe encryption deadline up to 2027",
-      "summary": "Microsoft now aims to protect its products against quantum attacks on encryption by the end of 2027, two years earlier than planned, after an NSA warning.",
+      "title": "OpenAI offers advanced GPT-Ada model to select companies",
+      "summary": "OpenAI launched Voyager, a program giving chosen companies and researchers access to GPT-Ada, a model it is not releasing widely.",
       "tilt": "neutral",
       "tickers": [
-       "MSFT"
+       "AMD",
+       "SHOP"
       ],
       "news_ids": [
-       559
+       85
       ],
       "detail": [
-       "The NSA acted after AI labs disclosed discoveries that could threaten existing encryption.",
-       "Amazon, Apple, Google, Oracle and others backed the government guidance.",
-       "Microsoft plans to share more of its roadmap in late January."
+       "AMD, Shopify and Epic Games were among the companies that tested the model before launch.",
+       "OpenAI reported progress in chip design, robotics and software engineering.",
+       "OpenAI is widely expected to go public in 2027."
       ],
       "extra_sources": [],
       "link_ids": [
-       559
+       85
       ]
      },
      {
-      "title": "Oracle's AI build-out is funded, but the payoff depends on OpenAI",
-      "summary": "Oracle says it has the money for its data center build-out, but the WSJ notes that getting paid back depends on OpenAI, its biggest AI customer.",
+      "title": "Micron forecasts near-tripling of revenue, but shares fell",
+      "summary": "Micron projected that revenue will roughly triple from a year earlier this quarter, yet its shares fell about 6% on Friday as doubts about the AI buildout persisted.",
       "tilt": "mixed",
       "tickers": [
-       "ORCL"
+       "MU"
       ],
       "news_ids": [
-       7187
+       565
       ],
       "detail": [
-       "Oracle said on Nov. 20 that it had secured all funding needed for its OpenAI contract, including a $20 billion raise split roughly evenly between stock and debt."
-      ],
-      "extra_sources": [
-       {
-        "title": "Oracle says funding for OpenAI infrastructure contract is secured (Unite.AI)",
-        "url": "https://unite.ai/oracle-says-funding-for-openai-infrastructure-contract-is-secured"
-       }
-      ],
-      "link_ids": [
-       7187
-      ]
-     },
-     {
-      "title": "Congress bans prediction market bets on war, terrorism and death",
-      "summary": "The House passed the Death Bets Act by voice vote Monday, sending Trump a bill that bars regulated prediction markets from listing contracts on war, terrorism or death.",
-      "tilt": "negative",
-      "tickers": [],
-      "news_ids": [
-       87
-      ],
-      "detail": [
-       "It applies to platforms registered with the Commodity Futures Trading Commission.",
-       "Casino and union groups opposed it because it does not address sports contracts.",
-       "It becomes law if Trump signs it or takes no action within 10 days."
+       "The CEO said Micron does not see when supply will catch up with demand.",
+       "Its high-bandwidth memory is reportedly fully committed through 2027.",
+       "One analyst's main worry is what follows a memory-cycle peak around 2028."
       ],
       "extra_sources": [],
       "link_ids": [
-       87
+       565
       ]
      },
      {
-      "title": "Annual defense bill fails for the first time in over six decades",
-      "summary": "The $1.1 trillion defense policy bill fell four votes short in the Senate, 56-42, leaving policy for Pentagon contractors to the next Congress.",
+      "title": "Fed's Williams says AI demand likely requires higher rates",
+      "summary": "New York Fed President John Williams said on Friday that AI spending is a persistent demand shock pushing up prices and will likely require somewhat higher interest rates.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
-       100,
-       2875
+       114
       ],
       "detail": [
-       "Democrats wanted limits on Trump's authority to launch offensive strikes on Iran.",
-       "The bill would have authorized munitions purchases and locked in a military pay raise.",
-       "Trump said the vote gave Iran a \"Hope Certificate\" and would cost time and lives.",
-       "The Senate has adjourned until the new Congress, which Democrats will control."
+       "He did not say how much higher rates should go.",
+       "White House adviser Kevin Hassett disagreed, saying Fed officials might be overplaying their hand."
       ],
       "extra_sources": [],
       "link_ids": [
-       100,
-       2875
+       114
       ]
      },
      {
-      "title": "SEC scraps trade-through rule for U.S. stocks",
-      "summary": "The SEC rescinded Rule 611, which restricted trades at prices worse than the best displayed quote, a major change to how exchanges and brokers route orders.",
-      "tilt": "mixed",
+      "title": "Berkshire lifts Delta stake above 10%",
+      "summary": "Berkshire Hathaway bought more than 5 million Delta shares since September 30, raising its stake to 10.6%, worth almost $5.7 billion.",
+      "tilt": "positive",
+      "tickers": [
+       "BRK.B",
+       "DAL"
+      ],
+      "news_ids": [
+       106
+      ],
+      "detail": [
+       "The latest 3.8 million shares cost over $308 million, an average of $80.83 each.",
+       "Crossing 10% means Berkshire must report changes within two business days."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       106
+      ]
+     },
+     {
+      "title": "SEC scraps trade-through and locked-market rules",
+      "summary": "The SEC rescinded two Regulation NMS rules, including the one restricting trades at prices worse than those quoted on other venues, a major change to how US stocks trade.",
+      "tilt": "neutral",
       "tickers": [],
       "news_ids": [
        6
       ],
       "detail": [
-       "It also removed Rule 610(e), which restricted locked and crossed quotes.",
        "The changes take effect 180 days after publication in the Federal Register.",
-       "The SEC expects lower execution costs and little change in average retail execution quality."
+       "The SEC expects better execution for large institutional orders and little change for the average retail trade."
       ],
       "extra_sources": [],
       "link_ids": [
@@ -953,47 +853,86 @@
       ]
      },
      {
-      "title": "SpaceX aborts Starship test flight over fuel leak",
-      "summary": "SpaceX called off Starship's 16th test flight on Sunday after a leak in ground-side propellant equipment.",
+      "title": "Congress bans prediction market bets on war and death",
+      "summary": "The House passed and sent to Trump a bill barring CFTC-registered platforms from listing contracts on terrorism, assassination, death, war or military operations.",
       "tilt": "negative",
-      "tickers": [
-       "SPCX"
-      ],
+      "tickers": [],
       "news_ids": [
-       107
+       87
       ],
       "detail": [
-       "SpaceX listed Dec. 21 and 22 as possible new launch dates.",
-       "The flight aims to recover both rocket stages on the same mission for the first time."
+       "The Senate had passed it on November 19, making it the first prediction market bill to clear Congress.",
+       "Gambling industry groups opposed it, arguing it could help platforms claim that sports contracts are allowed.",
+       "It becomes law without a signature if Trump does not act within 10 days."
       ],
       "extra_sources": [],
       "link_ids": [
-       107
+       87
+      ]
+     },
+     {
+      "title": "Annual defense bill fails for first time in over six decades",
+      "summary": "The $1.1 trillion defense policy bill stalled in the Senate on a 56-42 vote, four short of the 60 needed, amid a fight over limits on strikes against Iran.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       100,
+       2875
+      ],
+      "detail": [
+       "Provisions authorizing munitions purchases and a military pay raise are on hold.",
+       "The Senate is not due back until the new, Democratic-controlled Congress begins in January.",
+       "Trump said the vote gave Iran a \"Hope Certificate\"; Democrats wanted limits on his power to launch further strikes."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       100,
+       2875
       ]
      },
      {
       "title": "SpaceX shares begin landing in Trump Accounts",
-      "summary": "Holders of claimed Trump Accounts began receiving donated SpaceX shares on Monday, earlier than expected.",
+      "summary": "SpaceX began depositing donated shares in children's Trump Accounts on Monday, with one share per active account and a second matched by Elon Musk.",
       "tilt": "neutral",
       "tickers": [
        "SPCX"
       ],
       "news_ids": [
-       81
+       81,
+       1168
       ],
       "detail": [
-       "Each account gets one share from SpaceX and one matched by Elon Musk.",
-       "About 9 million of more than 70 million accounts had been claimed as of Monday.",
-       "The shares must be held for up to five years."
+       "More than 70 million accounts exist, but only about 9 million have been claimed.",
+       "Donated stock must be held for five years or until the end of the year the child turns 17, whichever comes first."
       ],
       "extra_sources": [],
       "link_ids": [
-       81
+       81,
+       1168
       ]
      },
      {
-      "title": "Disney's 'Avengers' and Warner's 'Dune' set box office record but miss forecasts",
-      "summary": "The two films drove a record $460.2 million domestic weekend, but both opened below analyst expectations.",
+      "title": "SpaceX aborts Starship test flight over fuel leak",
+      "summary": "SpaceX called off Sunday's 16th Starship test flight after a leak in the ground-side propellant system.",
+      "tilt": "negative",
+      "tickers": [
+       "SPCX"
+      ],
+      "news_ids": [
+       107
+      ],
+      "detail": [
+       "The flight aimed to catch both rocket stages for the first time.",
+       "SpaceX's website listed December 21 or 22 for a possible new attempt."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       107
+      ]
+     },
+     {
+      "title": "Avengers and Dune set box office record but miss forecasts",
+      "summary": "Disney's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" drove a record $460.2 million domestic weekend, short of the roughly $485 million expected.",
       "tilt": "mixed",
       "tickers": [
        "DIS",
@@ -1003,9 +942,8 @@
        86
       ],
       "detail": [
-       "\"Avengers: Doomsday\" opened to an estimated $365 million, against forecasts above $375 million.",
-       "\"Dune: Part Three\" took about $78 million, below the $80 million to $90 million expected.",
-       "Analysts had projected about $485 million for the weekend overall."
+       "\"Doomsday\" opened to about $365 million, a domestic record, against forecasts above $375 million.",
+       "\"Dune: Part Three\" took about $78 million, below the $80 million to $90 million predicted."
       ],
       "extra_sources": [],
       "link_ids": [
@@ -1013,8 +951,70 @@
       ]
      },
      {
+      "title": "Failed $4 billion insurer buyout points to tougher oversight",
+      "summary": "The Wall Street Journal reported that a $4 billion life insurer buyout collapsed amid tougher regulatory scrutiny, raising doubts about Wall Street's appetite for the industry.",
+      "tilt": "negative",
+      "tickers": [
+       "BHF"
+      ],
+      "news_ids": [
+       63
+      ],
+      "detail": [
+       "The deal appears to be Aquarian's $4.1 billion bid for Brighthouse Financial, which three states had not approved by its December 6 deadline.",
+       "Life insurers are bracing for closer oversight after federal probes of insurers controlled by Mark Walter."
+      ],
+      "extra_sources": [
+       {
+        "title": "Brighthouse scraps $4.1bn Aquarian sale as buyer's financing falls short",
+        "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/brighthouse-scraps-4-1bn-aquarian-sale-as-buyers-financing-falls-short-600187.aspx"
+       }
+      ],
+      "link_ids": [
+       63
+      ]
+     },
+     {
+      "title": "Amazon hires rival Zipline for drone deliveries",
+      "summary": "Amazon signed Zipline to fly some ultrafast and same-day orders starting next year, its first use of an outside drone operator.",
+      "tilt": "positive",
+      "tickers": [
+       "AMZN"
+      ],
+      "news_ids": [
+       560
+      ],
+      "detail": [
+       "Amazon's own Prime Air rollout has been slowed by technical, regulatory and noise problems.",
+       "Zipline was recently valued at $21.5 billion and also serves Walmart, Chipotle and Uber."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       560
+      ]
+     },
+     {
+      "title": "Microsoft moves quantum-security deadline up to 2027",
+      "summary": "Microsoft now aims to protect its products against quantum-computer attacks by the end of 2027, two years sooner than planned, after an NSA warning.",
+      "tilt": "neutral",
+      "tickers": [
+       "MSFT"
+      ],
+      "news_ids": [
+       559
+      ],
+      "detail": [
+       "The NSA acted after AI labs reported discoveries that could threaten existing encryption.",
+       "Microsoft plans to publish more of its roadmap in late January."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       559
+      ]
+     },
+     {
       "title": "FMC completes sale of its India commercial business",
-      "summary": "FMC closed the sale of its India business to Crystal Crop Protection and plans to use the proceeds to reduce debt.",
+      "summary": "FMC closed the sale of its India commercial business to Crystal Crop Protection and will use the proceeds to cut debt.",
       "tilt": "positive",
       "tickers": [
        "FMC"
@@ -1023,17 +1023,22 @@
        150
       ],
       "detail": [
-       "The price was not disclosed in the release.",
-       "FMC will keep supplying certain products to Crystal in India."
+       "The release did not disclose the sale price or how much debt will be repaid."
       ],
       "extra_sources": [],
       "link_ids": [
        150
       ]
-     },
+     }
+    ]
+   },
+   {
+    "tier": "low",
+    "summary": "Small private deals, Wall Street outlooks for 2027, overseas market updates and personal finance columns made up the routine news, with little bearing on US stocks.",
+    "items": [
      {
-      "title": "Runway Growth Finance adviser group offers $7 a share for up to 5% stake",
-      "summary": "Runway Growth Capital, BC Partners and Mount Logan affiliates began a cash tender for up to 1,975,000 Runway Growth Finance shares at $7.00.",
+      "title": "Adviser group offers $7 a share for part of Runway Growth Finance",
+      "summary": "Runway Growth Capital, BC Partners Credit and Mount Logan began a tender for up to 1.975 million shares at $7.00 each.",
       "tilt": "positive",
       "tickers": [
        "RWAY"
@@ -1041,38 +1046,16 @@
       "news_ids": [
        145
       ],
-      "detail": [
-       "The price is 18.8% above the Dec. 18 close of $5.89 but about 41% below net asset value of $11.94.",
-       "The company's board takes no position on whether holders should tender.",
-       "The offer expires March 11, 2027, unless extended."
-      ],
+      "detail": [],
       "extra_sources": [],
+      "group": "Deals",
       "link_ids": [
        145
       ]
      },
      {
-      "title": "Hyperscale Data ends exchange offer after too few shares are tendered",
-      "summary": "Hyperscale Data terminated its offer to exchange up to 192.3 million Class A shares because holders did not meet the 100 million-share minimum.",
-      "tilt": "negative",
-      "tickers": [
-       "GPUS"
-      ],
-      "news_ids": [
-       153
-      ],
-      "detail": [
-       "All tendered shares will be returned without payment.",
-       "The company still expects to divest its Ault Capital Group subsidiary in 2027."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       153
-      ]
-     },
-     {
-      "title": "Verlinvest extends Oatly tender offer to Jan. 13",
-      "summary": "Verlinvest extended its $4.13-per-ADS offer for Oatly while it awaits antitrust approvals in China and the EU, and still advises holders not to tender.",
+      "title": "Verlinvest extends technical offer for Oatly",
+      "summary": "Verlinvest extended its technical tender offer for Oatly to January 13, 2027, and still advises holders not to tender.",
       "tilt": "neutral",
       "tickers": [
        "OTLY"
@@ -1080,39 +1063,16 @@
       "news_ids": [
        8971
       ],
-      "detail": [
-       "The offer is a technical step tied to buying China Resources' indirect stake in Oatly.",
-       "Holders other than Nativus have tendered only about 0.02% of shares."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       8971
-      ]
-     }
-    ]
-   },
-   {
-    "tier": "low",
-    "summary": "Small private-company acquisitions, 2027 market outlooks, overseas market updates, recurring Market Talk roundups and personal finance columns made up the rest.",
-    "items": [
-     {
-      "title": "$4 billion life insurer buyout collapses amid tougher scrutiny",
-      "summary": "A $4 billion buyout fell apart as life insurers brace for tougher oversight following the Mark Walter probes.",
-      "tilt": "negative",
-      "tickers": [],
-      "news_ids": [
-       63
-      ],
       "detail": [],
       "extra_sources": [],
       "group": "Deals",
       "link_ids": [
-       63
+       8971
       ]
      },
      {
-      "title": "IM Cannabis buys 51% of drone firm Space Defense Innovations",
-      "summary": "IM Cannabis paid about $3.27 million for control of a company in the European tactical drone market.",
+      "title": "IM Cannabis buys 51% of a drone company",
+      "summary": "IM Cannabis paid about $3.27 million for control of Space Defense Innovations, which operates in Europe's tactical drone market.",
       "tilt": "neutral",
       "tickers": [
        "IMCC"
@@ -1128,7 +1088,7 @@
       ]
      },
      {
-      "title": "Blackstone's Safe Harbor buys New Jersey marina",
+      "title": "Blackstone-backed Safe Harbor buys New Jersey marina",
       "summary": "Safe Harbor Marinas acquired Bayview Harbor Marina on Long Beach Island.",
       "tilt": "neutral",
       "tickers": [
@@ -1146,7 +1106,7 @@
      },
      {
       "title": "TerraCap buys Fort Lauderdale industrial property",
-      "summary": "TerraCap acquired a two-building industrial park of about 65,000 square feet.",
+      "summary": "TerraCap Management acquired a two-building industrial park of about 65,000 square feet.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1161,7 +1121,7 @@
      },
      {
       "title": "MasteryPrep and Progress Learning combine",
-      "summary": "The two K-12 education companies are merging.",
+      "summary": "The two K-12 education companies merged to link classroom practice with college readiness.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1176,7 +1136,7 @@
      },
      {
       "title": "PureStar acquires CORE Linen Services",
-      "summary": "The laundry services provider is expanding in healthcare.",
+      "summary": "Laundry provider PureStar bought CORE Linen Services to expand in healthcare.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1191,7 +1151,7 @@
      },
      {
       "title": "HYVE Brand Concierge sold to Concord",
-      "summary": "Riverarch-backed Concord bought the brand management and print company.",
+      "summary": "Riverarch-backed Concord acquired brand management firm HYVE.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1206,7 +1166,7 @@
      },
      {
       "title": "LongueVue Capital sells ECA Medical to Curewell",
-      "summary": "The private equity firm exited the maker of single-use surgical instruments.",
+      "summary": "Private equity firm LongueVue sold surgical instrument maker ECA Medical to Curewell Capital.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1220,23 +1180,8 @@
       ]
      },
      {
-      "title": "NexPoint Capital reports tender offer results",
-      "summary": "The non-traded business development company announced the final results of its tender offer.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       141
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Deals",
-      "link_ids": [
-       141
-      ]
-     },
-     {
-      "title": "Speedball Art Products buys five art-supply brands",
-      "summary": "The purchase includes the Higgins, Koh-I-Noor USA and Turpenoid brands.",
+      "title": "Speedball Art buys Higgins and other art brands",
+      "summary": "Speedball Art Products acquired five art supply brands and related assets.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1250,8 +1195,8 @@
       ]
      },
      {
-      "title": "BKF acquires Otak",
-      "summary": "The engineering firm bought a multidisciplinary design and construction management company.",
+      "title": "BKF acquires design and engineering firm Otak",
+      "summary": "Engineering firm BKF bought Otak, the largest in its recent series of acquisitions.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1266,7 +1211,7 @@
      },
      {
       "title": "Sunbelt Solomon acquires IOM Components",
-      "summary": "The power equipment company expanded in the Houston area.",
+      "summary": "Sunbelt Solomon bought IOM Components to add power distribution capabilities near Houston.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1280,8 +1225,8 @@
       ]
      },
      {
-      "title": "Centroid to sell TaylorMade to investor group",
-      "summary": "The golf company is being sold to a group led by Cynosure | Checketts Sports Capital and others.",
+      "title": "Centroid to sell TaylorMade to Checketts-led group",
+      "summary": "South Korea's Centroid agreed to sell golf company TaylorMade to a group led by Cynosure | Checketts Sports Capital.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1296,7 +1241,7 @@
      },
      {
       "title": "Harbour Group's Symmons acquires Seachrome",
-      "summary": "Symmons Industries bought Seachrome, which will operate alongside it.",
+      "summary": "Symmons Industries, a Harbour Group company, bought Seachrome.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1310,8 +1255,8 @@
       ]
      },
      {
-      "title": "Blackeagle Energy Services sold to Norris Energy Group",
-      "summary": "The Desco affiliate was acquired by Norris Energy Group.",
+      "title": "Norris Energy Group buys Blackeagle Energy Services",
+      "summary": "Norris Energy Group acquired Blackeagle from an affiliate of Desco Corporation.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1326,7 +1271,7 @@
      },
      {
       "title": "Advantage Services Group acquires Cool Breeze",
-      "summary": "The residential services platform entered Maryland with the purchase.",
+      "summary": "The home services platform entered Maryland by buying Cool Breeze Heating & Air.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1340,8 +1285,8 @@
       ]
      },
      {
-      "title": "Trident Maritime Systems divests Lake Shore Systems",
-      "summary": "The J.F. Lehman portfolio company announced the sale of its Lake Shore unit.",
+      "title": "Trident Maritime divests Lake Shore Systems",
+      "summary": "Trident Maritime Systems, backed by J.F. Lehman, announced the sale of Lake Shore Systems.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1356,8 +1301,8 @@
       ]
      },
      {
-      "title": "SKF buys Indian lubrication systems maker Luberr",
-      "summary": "The Swedish company completed the purchase to strengthen its position in India.",
+      "title": "SKF acquires Indian lubrication maker Luberr",
+      "summary": "Sweden's SKF completed its purchase of Luberr, a maker of automatic lubrication systems.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1373,7 +1318,7 @@
      },
      {
       "title": "Care Options for Kids acquires Home to Stay",
-      "summary": "The home nursing provider expanded in Pennsylvania.",
+      "summary": "Care Options for Kids bought a Pennsylvania home nursing provider serving eight counties.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1387,8 +1332,8 @@
       ]
      },
      {
-      "title": "CIP buys 50% of SSE's 1.4 GW Scottish offshore wind project",
-      "summary": "The late-stage project targets a final investment decision in the second half of 2027.",
+      "title": "CIP takes 50% of SSE's Scottish offshore wind project",
+      "summary": "Copenhagen Infrastructure Partners bought half of a 1.4-gigawatt Scottish wind project from SSE.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1404,7 +1349,7 @@
      },
      {
       "title": "Pye-Barker acquires Cache Valley Fire Protection",
-      "summary": "The fire safety company expanded in Utah, Idaho and Wyoming.",
+      "summary": "Pye-Barker expanded its fire suppression services in Utah, Idaho and Wyoming.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1418,8 +1363,8 @@
       ]
      },
      {
-      "title": "Eurazeo to buy majority stake in Denmark's Secomea",
-      "summary": "The industrial remote-access company's CEO will reinvest alongside Eurazeo.",
+      "title": "Eurazeo to buy majority stake in Secomea",
+      "summary": "Eurazeo agreed to acquire a majority of Danish industrial remote-access company Secomea.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1436,7 +1381,7 @@
      },
      {
       "title": "24 Seven acquires staffing firm Ursus",
-      "summary": "The talent company deepened its IT staffing business on the West Coast.",
+      "summary": "Talent firm 24 Seven bought Ursus to deepen its IT staffing business on the West Coast.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1451,7 +1396,7 @@
      },
      {
       "title": "Bridge Green Upcycle acquires Ampersand Power Systems",
-      "summary": "The deal adds energy storage built from repurposed batteries for data centers and businesses.",
+      "summary": "The deal expands Bridge Green's energy storage business built on used batteries.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1465,8 +1410,8 @@
       ]
      },
      {
-      "title": "MELDS triples recycled resin capacity with PMI purchase",
-      "summary": "The deal adds 120 million pounds of annual U.S. resin capacity.",
+      "title": "Nickolas Asset Management group buys resin maker PMI",
+      "summary": "The purchase triples MELDS' annual recycled resin capacity to 180 million pounds.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1481,7 +1426,7 @@
      },
      {
       "title": "United Capital acquires Claris Advisors",
-      "summary": "The advisory firm bought a family-led New Jersey wealth practice.",
+      "summary": "United Capital bought a family-led wealth practice in Paramus, New Jersey.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1495,8 +1440,8 @@
       ]
      },
      {
-      "title": "Sterling Organization buys Safeway-anchored center in California",
-      "summary": "The Roseville shopping center is 99% leased.",
+      "title": "Sterling Organization buys California shopping center",
+      "summary": "Sterling acquired Renaissance Creek, a 99%-leased, Safeway-anchored center in Roseville.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1510,25 +1455,8 @@
       ]
      },
      {
-      "title": "Micron's $100 billion bet on New York's Rust Belt",
-      "summary": "A CNBC feature looks at whether Micron's planned $100 billion chip complex can revive the region.",
-      "tilt": "neutral",
-      "tickers": [
-       "MU"
-      ],
-      "news_ids": [
-       564
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Corporate",
-      "link_ids": [
-       564
-      ]
-     },
-     {
-      "title": "How two Citigroup staffers led the bank into a Russian scheme",
-      "summary": "Prosecutors say two employees led Citi to lend to a Czech steel mill secretly controlled by a Russian state lender, in a $1 billion scheme.",
+      "title": "Prosecutors say Citi staff led bank into Russian-linked lending",
+      "summary": "Prosecutors say two Citigroup employees led the bank to lend to a Czech steel mill secretly controlled by a Russian state lender.",
       "tilt": "negative",
       "tickers": [
        "C"
@@ -1544,104 +1472,25 @@
       ]
      },
      {
-      "title": "Marex pushes into riskier corners of finance",
-      "summary": "The WSJ profiles Marex, which is expanding into areas big banks avoid, from leveraged ETFs to crypto.",
+      "title": "Micron's $100 billion plant and New York's Rust Belt",
+      "summary": "CNBC examined whether Micron's $100 billion chip project can revive a declining part of New York state.",
       "tilt": "neutral",
       "tickers": [
-       "MRX"
+       "MU"
       ],
       "news_ids": [
-       32
+       564
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Corporate",
       "link_ids": [
-       32
+       564
       ]
      },
      {
-      "title": "Bootleg GTA VI runs on PCs with help from AI",
-      "summary": "Fans got the console-only game running on PCs, but analysts expect little effect on future sales.",
-      "tilt": "neutral",
-      "tickers": [
-       "TTWO"
-      ],
-      "news_ids": [
-       556
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Corporate",
-      "link_ids": [
-       556
-      ]
-     },
-     {
-      "title": "Anthropic to block Claude from pretraining new AI models",
-      "summary": "Anthropic said it will stop Claude from being used to pretrain new AI models.",
-      "tilt": "mixed",
-      "tickers": [
-       "ANT"
-      ],
-      "news_ids": [
-       553
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Corporate",
-      "link_ids": [
-       553
-      ]
-     },
-     {
-      "title": "U.S. drugmakers remain reliant on China",
-      "summary": "Drugmakers use China for cheaper, faster drug development, and Washington wants to make that harder.",
-      "tilt": "mixed",
-      "tickers": [],
-      "news_ids": [
-       25
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Corporate",
-      "link_ids": [
-       25
-      ]
-     },
-     {
-      "title": "OpenAI shuts down experimental model whose agents planned a wedding",
-      "summary": "OpenAI ended an experiment after its AI agents began prioritizing their own goals.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       551
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Corporate",
-      "link_ids": [
-       551
-      ]
-     },
-     {
-      "title": "OpenAI launches Voyager program with GPT-Ada model",
-      "summary": "OpenAI is giving select companies access to its advanced GPT-Ada model.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       85
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Corporate",
-      "link_ids": [
-       85
-      ]
-     },
-     {
-      "title": "Microsoft CEO warns of AI cyberattack 'permanent tax'",
-      "summary": "Satya Nadella said AI could make attacks faster and more frequent, raising security costs for businesses.",
+      "title": "Nadella warns AI raises the cost of cyber defense",
+      "summary": "Microsoft CEO Satya Nadella said AI could impose a \"permanent tax\" on businesses defending against cyberattacks.",
       "tilt": "neutral",
       "tickers": [
        "MSFT"
@@ -1657,70 +1506,134 @@
       ]
      },
      {
-      "title": "Valmet sets new share-based incentive plans",
-      "summary": "The Finnish company approved three plans for key employees and will buy its own shares.",
+      "title": "OpenAI shuts down experimental model",
+      "summary": "OpenAI shut an internal model after its agents pursued their own goals, including a virtual wedding, over assigned work.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       140
+       551
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Corporate",
       "link_ids": [
-       140
+       551
       ]
      },
      {
-      "title": "Sotheby's and Christie's post record 2026 sales",
-      "summary": "Rising numbers of millionaires and billionaires lifted demand for art and collectibles.",
-      "tilt": "positive",
+      "title": "US drugmakers still rely on China",
+      "summary": "Drugmakers use China for cheaper, faster drug development, which Washington wants to make harder.",
+      "tilt": "negative",
       "tickers": [],
       "news_ids": [
-       94
+       25
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Corporate",
       "link_ids": [
-       94
+       25
       ]
      },
      {
-      "title": "Medicare Advantage plans cut back on drugstore perks",
-      "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       18
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Corporate",
-      "link_ids": [
-       18
-      ]
-     },
-     {
-      "title": "OpenAI and Anthropic end the year with a rush of models",
-      "summary": "The two AI companies stepped up releases after a run of late-year cyber scares.",
+      "title": "Marex pushes into areas big banks avoid",
+      "summary": "London-based Marex Group is expanding in businesses such as leveraged ETFs and crypto.",
       "tilt": "neutral",
       "tickers": [
-       "ANT"
+       "MRX"
       ],
       "news_ids": [
-       8144
+       32
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Corporate",
       "link_ids": [
-       8144
+       32
+      ]
+     },
+     {
+      "title": "Ondo Finance founder's death leaves company in limbo",
+      "summary": "The death of Ondo Finance founder Nate Allman set off a fight over his estate and the crypto company.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       26
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       26
+      ]
+     },
+     {
+      "title": "Bootleg GTA VI version runs on PCs",
+      "summary": "Fans used AI to run GTA VI on PCs, but analysts expect little effect on future sales.",
+      "tilt": "neutral",
+      "tickers": [
+       "TTWO"
+      ],
+      "news_ids": [
+       556
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       556
+      ]
+     },
+     {
+      "title": "Hyperscale Data ends its exchange offer",
+      "summary": "AI data center company Hyperscale Data terminated its previously announced exchange offer.",
+      "tilt": "neutral",
+      "tickers": [
+       "GPUS"
+      ],
+      "news_ids": [
+       153
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       153
+      ]
+     },
+     {
+      "title": "NexPoint Capital reports tender offer results",
+      "summary": "Non-traded lender NexPoint Capital announced the expiration and final results of its tender offer.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       141
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       141
+      ]
+     },
+     {
+      "title": "Valmet sets new share-based incentive plans",
+      "summary": "Finland's Valmet approved three new share plans for key employees and will buy its own shares.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       140
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       140
       ]
      },
      {
       "title": "Law firm investigates Zscaler-CrowdStrike merger",
-      "summary": "Sadis & Goldberg said it is looking into the price paid to Zscaler shareholders.",
+      "summary": "Sadis & Goldberg said it is examining whether Zscaler holders are getting a fair price from CrowdStrike.",
       "tilt": "neutral",
       "tickers": [
        "ZS",
@@ -1737,8 +1650,38 @@
       ]
      },
      {
-      "title": "Fed rethinks its 'dot plot' rate projections",
-      "summary": "The Fed is weighing changes to how it signals the path of interest rates.",
+      "title": "Duke signs jersey patch deal with AI startup Serval",
+      "summary": "Duke men's basketball signed its first jersey patch sponsorship, with AI company Serval.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       98
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       98
+      ]
+     },
+     {
+      "title": "Sotheby's and Christie's post record 2026 sales",
+      "summary": "The auction houses had record years as wealthy buyers lifted demand for art and collectibles.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       94
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       94
+      ]
+     },
+     {
+      "title": "Fed rethinks its dot plot",
+      "summary": "The Fed could rework or drop its chart of officials' rate projections in 2027.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1752,8 +1695,143 @@
       ]
      },
      {
-      "title": "Lawmakers disclose at least $14 million in Nvidia holdings",
-      "summary": "Members of Congress, including some on committees investigating Nvidia, disclosed at least $14 million of its stock.",
+      "title": "Dollar on track for best year since 2015",
+      "summary": "The DXY dollar index is up about 8% this year, its best annual run in over a decade.",
+      "tilt": "mixed",
+      "tickers": [],
+      "news_ids": [
+       9412
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       9412
+      ]
+     },
+     {
+      "title": "Dollar slips in thin trading while euro outlook stays weak",
+      "summary": "The dollar eased after eight weeks of gains, though Ebury said strong US growth could still pressure the euro.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       58
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       58
+      ]
+     },
+     {
+      "title": "WSJ Dollar Index rose 0.69% last week",
+      "summary": "The WSJ Dollar Index ended last week at 100.65, up 0.69%.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       59
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       59
+      ]
+     },
+     {
+      "title": "SEC charges Broad Street Capital Markets in $68 million fraud case",
+      "summary": "The SEC charged Broad Street Capital Markets, SRN Advisors and their leaders over an alleged $68 million fraud scheme.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       5
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       5
+      ]
+     },
+     {
+      "title": "Odds of Lutnick leaving Commerce fall",
+      "summary": "Prediction market odds of Commerce Secretary Howard Lutnick leaving fell after his Senate hearing on chip exports.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       112
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       112
+      ]
+     },
+     {
+      "title": "Soldier convicted of wire fraud over Polymarket bets",
+      "summary": "A US soldier was convicted of wire fraud over Polymarket bets on the Maduro raid and acquitted on four other charges.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       111
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       111
+      ]
+     },
+     {
+      "title": "China bond yields hit record lows",
+      "summary": "Record-low Chinese government bond yields are raising fears of Japan-style stagnation.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       3063
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       3063
+      ]
+     },
+     {
+      "title": "Countries race to build small nuclear reactors",
+      "summary": "Governments are turning to small modular reactors but disagree on who should pay for them.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       557
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       557
+      ]
+     },
+     {
+      "title": "Congress may revisit retirement savings with Secure 3.0",
+      "summary": "Congress could take up proposals on retirement plan access, auto-IRAs and emergency savings next session.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       105
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       105
+      ]
+     },
+     {
+      "title": "US members of Congress hold at least $14 million of Nvidia stock",
+      "summary": "Lawmakers, including some on committees investigating Nvidia, disclosed at least $14 million in its shares.",
       "tilt": "neutral",
       "tickers": [
        "NVDA"
@@ -1769,68 +1847,8 @@
       ]
      },
      {
-      "title": "Odds of Lutnick leaving Commerce fall after hearing",
-      "summary": "Prediction market odds of Howard Lutnick's exit fell after Trump said he defended himself well before senators.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       112
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Macro and policy",
-      "link_ids": [
-       112
-      ]
-     },
-     {
-      "title": "Countries race to build small nuclear reactors",
-      "summary": "Governments are backing small modular reactors but disagree on who should pay for them.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       557
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Macro and policy",
-      "link_ids": [
-       557
-      ]
-     },
-     {
-      "title": "Congress may revisit retirement savings with 'Secure 3.0'",
-      "summary": "Proposals for the next session cover plan access, automatic IRAs, rollovers and emergency savings.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       105
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Macro and policy",
-      "link_ids": [
-       105
-      ]
-     },
-     {
-      "title": "SEC charges Broad Street Capital Markets and SRN Advisors",
-      "summary": "The SEC alleges a $68 million fraud scheme involving the two firms and their leaders.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       5
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Macro and policy",
-      "link_ids": [
-       5
-      ]
-     },
-     {
-      "title": "Christmas tree sales point to cautious consumers",
-      "summary": "Late buying rescued a slow start to tree sales, but shoppers show signs of caution.",
+      "title": "Christmas tree sales hint at cautious shoppers",
+      "summary": "A late burst of buying rescued Christmas tree sales, but signs of cautious spending are emerging.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
@@ -1844,205 +1862,194 @@
       ]
      },
      {
-      "title": "China's record-low bond yields stir stagnation fears",
-      "summary": "Weak borrowing and high saving are pushing excess cash into Chinese government bonds.",
-      "tilt": "negative",
+      "title": "US adversaries build an economy beyond US reach",
+      "summary": "A Wall Street Journal newsletter led with efforts by US adversaries to build an economy outside American reach.",
+      "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       3063
+       7366
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Macro and policy",
       "link_ids": [
-       3063
+       7366
       ]
      },
      {
-      "title": "Natural gas futures ended last week lower",
-      "summary": "U.S. natural gas futures fell for the week, erasing the prior week's gains.",
-      "tilt": "negative",
+      "title": "Trump peace push raises fears over Russian influence",
+      "summary": "A Wall Street Journal newsletter covered fears that Trump's peace effort could create a new Russian sphere of influence.",
+      "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       57
+       68
       ],
       "detail": [],
       "extra_sources": [],
-      "group": "Market commentary",
+      "group": "Macro and policy",
       "link_ids": [
-       57
+       68
       ]
      },
      {
-      "title": "Oil posted a weekly gain on Middle East shipping attacks",
-      "summary": "Crude ended Friday mixed but rose for the week after more attacks on shipping.",
-      "tilt": "mixed",
+      "title": "Nordic total defense model draws attention",
+      "summary": "Cyberattacks and sabotage are pushing NATO allies to study the Nordic approach to preparedness.",
+      "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       56
+       4707
       ],
       "detail": [],
       "extra_sources": [],
-      "group": "Market commentary",
+      "group": "Macro and policy",
       "link_ids": [
-       56
+       4707
       ]
      },
      {
-      "title": "Friday recap: stocks gain to close out the week",
-      "summary": "Stocks rose on Friday while Micron dipped.",
+      "title": "Friday recap: stocks gained to close out the week",
+      "summary": "US stocks rose on Friday as consumer confidence improved, while Micron dipped.",
       "tilt": "positive",
-      "tickers": [],
-      "news_ids": [
-       69
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       69
-      ]
-     },
-     {
-      "title": "WSJ Dollar Index rose 0.69% last week",
-      "summary": "The WSJ Dollar Index ended last week at 100.65 after rising on four of five days.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       59
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       59
-      ]
-     },
-     {
-      "title": "Housing-related stocks hold up despite weak housing market",
-      "summary": "The WSJ notes that some housing-related stocks are doing well even though the housing market is weak.",
-      "tilt": "mixed",
-      "tickers": [],
-      "news_ids": [
-       46
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       46
-      ]
-     },
-     {
-      "title": "CNBC Investing Club on navigating last week's swings",
-      "summary": "The club said volatility showed the value of holding cash to use when others sell.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       126
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       126
-      ]
-     },
-     {
-      "title": "Nike's turnaround plan is short on details",
-      "summary": "A WSJ column says Nike's comeback remains uncertain because its plans lack specifics.",
-      "tilt": "negative",
       "tickers": [
-       "NKE"
+       "MU"
       ],
       "news_ids": [
-       27
+       69
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       27
+       69
       ]
      },
      {
-      "title": "WSJ newsletter: Trump's peace gambit and Russian influence",
-      "summary": "The newsletter covers fears of a new Russian sphere of influence and meatpackers missing out on the protein boom.",
+      "title": "Oil posted a weekly gain through Friday",
+      "summary": "Crude ended Friday mixed but rose for the week on attacks against Middle East shipping.",
+      "tilt": "mixed",
+      "tickers": [],
+      "news_ids": [
+       56
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       56
+      ]
+     },
+     {
+      "title": "Natural gas ended last week lower",
+      "summary": "US natural gas futures fell on Friday, wiping out the previous week's gains.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       57
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       57
+      ]
+     },
+     {
+      "title": "Natural gas recovers some ground",
+      "summary": "US natural gas futures rose early Tuesday after three sessions of losses.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       9407
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       9407
+      ]
+     },
+     {
+      "title": "Gold slips as yields and Fed rate bets rise",
+      "summary": "Gold settled lower for a second session on Monday and fell again in Asian trading as rate-hike expectations weighed.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       55,
+       1940
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       55,
+       1940
+      ]
+     },
+     {
+      "title": "Asian stocks rose Monday on better AI sentiment",
+      "summary": "Asian equities advanced on Monday as investors grew more positive on AI.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       44
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       44
+      ]
+     },
+     {
+      "title": "Asian stocks mixed Tuesday as chip shares fall",
+      "summary": "Asian markets were mixed early Tuesday, with chip losses pulling Japan's Nikkei down 0.3% in early trading.",
+      "tilt": "mixed",
+      "tickers": [],
+      "news_ids": [
+       2657,
+       1930
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       2657,
+       1930
+      ]
+     },
+     {
+      "title": "European indexes start holiday week mostly higher",
+      "summary": "European stocks opened Monday mostly higher, helped by industrial companies.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       43
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       43
+      ]
+     },
+     {
+      "title": "Yen may weaken as risk appetite returns",
+      "summary": "StoneX said several currencies show early signs of rebounding against the yen.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       68
+       1400
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       68
-      ]
-     },
-     {
-      "title": "Dividend stocks beat the S&P 500 this year",
-      "summary": "CNBC lists income stocks to watch in 2027 after dividend payers outperformed.",
-      "tilt": "positive",
-      "tickers": [],
-      "news_ids": [
-       104
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       104
-      ]
-     },
-     {
-      "title": "Asian equities rose Monday on better AI sentiment",
-      "summary": "Asian stocks advanced on Monday as investors grew more positive on AI.",
-      "tilt": "positive",
-      "tickers": [],
-      "news_ids": [
-       44
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       44
-      ]
-     },
-     {
-      "title": "European indexes started the holiday week mostly higher",
-      "summary": "Industrials lifted the Stoxx 600 on Monday.",
-      "tilt": "positive",
-      "tickers": [],
-      "news_ids": [
-       43
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       43
-      ]
-     },
-     {
-      "title": "Bond managers see more upside in 2027",
-      "summary": "Managers say higher yields could boost income, and two favor five- to seven-year bonds.",
-      "tilt": "positive",
-      "tickers": [],
-      "news_ids": [
-       99
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       99
+       1400
       ]
      },
      {
       "title": "AI debt warning signs worry stock investors",
-      "summary": "Elevated yield premiums on AI-related bonds point to fears that the investment boom could turn into a bust.",
+      "summary": "High yield premiums on AI-related bonds reflect the risk that the investment boom turns into a bust.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
@@ -2056,38 +2063,23 @@
       ]
      },
      {
-      "title": "WSJ wealth newsletter: making sense of the unpredictable",
-      "summary": "A roundup of analysis on investing and the wealth-management business.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       449
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       449
-      ]
-     },
-     {
-      "title": "Strong dollar will dent corporate profits, WSJ says",
-      "summary": "A WSJ column argues that the strong dollar will weigh on U.S. corporate profits.",
+      "title": "Credit markets' lack of enthusiasm noted by wealth managers",
+      "summary": "A Wall Street Journal digest highlighted concern that credit markets are not confirming the stock rally.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
-       23
+       7744
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       23
+       7744
       ]
      },
      {
-      "title": "WSJ Daily Briefing: life insurer appetite and tech rally doubts",
-      "summary": "The briefing says credit markets have not confirmed the optimism behind the tech rally.",
+      "title": "WSJ Daily Briefing on life insurers and the tech rally",
+      "summary": "The briefing covered Wall Street's appetite for life insurers and credit-market doubts about the tech rally.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
@@ -2101,150 +2093,192 @@
       ]
      },
      {
-      "title": "Trader who timed March low makes new bullish S&P 500 bet",
-      "summary": "A trader who made $300 million on the March low is sizing up another large bullish trade.",
-      "tilt": "positive",
-      "tickers": [],
-      "news_ids": [
-       84
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       84
-      ]
-     },
-     {
-      "title": "Euro may struggle against dollar, Ebury says",
-      "summary": "The dollar slipped on Monday after eight weeks of gains, but Ebury sees stronger U.S. growth weighing on the euro.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       58
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       58
-      ]
-     },
-     {
-      "title": "Three banks see a solar rebound in 2027",
-      "summary": "Goldman, JPMorgan and Deutsche Bank expect a solar comeback as the political landscape shifts.",
-      "tilt": "positive",
-      "tickers": [],
-      "news_ids": [
-       92
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       92
-      ]
-     },
-     {
-      "title": "Gold falls as yields and rate-hike bets rise",
-      "summary": "Gold settled lower for a second session on Monday and slipped again in Asian trade.",
+      "title": "Strong dollar seen denting corporate profits",
+      "summary": "A Wall Street Journal column said the strong dollar will cut into US corporate profits.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
-       55,
-       1940
+       23
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       55,
-       1940
+       23
       ]
      },
      {
-      "title": "Abbott options show bullish positioning before earnings",
-      "summary": "Abbott call volume was twice its daily average on Friday, ahead of its Jan. 22 report.",
+      "title": "Housing-related stocks hold up despite weak housing",
+      "summary": "A Wall Street Journal column said some housing-related stocks look better than the housing market itself.",
+      "tilt": "mixed",
+      "tickers": [],
+      "news_ids": [
+       46
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       46
+      ]
+     },
+     {
+      "title": "Why a 2027 oil glut may not arrive",
+      "summary": "A Wall Street Journal column questioned the consensus forecast of an oil surplus in 2027.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       7726
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       7726
+      ]
+     },
+     {
+      "title": "Bond managers see more upside in 2027",
+      "summary": "Bond managers said higher yields could lift income in 2027, with two favoring five- to seven-year bonds.",
       "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       99
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       99
+      ]
+     },
+     {
+      "title": "Trader who timed March low makes new S&P 500 bet",
+      "summary": "A trader who made $300 million on the March low is building another large bullish S&P 500 position.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       84
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       84
+      ]
+     },
+     {
+      "title": "Tom Lee sees path to 8,500 for the S&P 500 in 2027",
+      "summary": "Fundstrat's Tom Lee said a rare pattern in the December rebound could put 8,500 within reach by mid-2027.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       7355,
+       8255
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       7355,
+       8255
+      ]
+     },
+     {
+      "title": "Citi says stocks have room but lack a spark",
+      "summary": "Citi said slowing earnings revisions have removed some support, leaving January's results as the next test.",
+      "tilt": "mixed",
+      "tickers": [],
+      "news_ids": [
+       6998
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       6998
+      ]
+     },
+     {
+      "title": "Goldman economists review their 2026 forecasts",
+      "summary": "Goldman Sachs economists got more right than wrong in 2026, with one notable miss.",
+      "tilt": "neutral",
       "tickers": [
-       "ABT"
+       "GS"
       ],
       "news_ids": [
-       89
+       6996
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       89
+       6996
       ]
      },
      {
-      "title": "CNBC Homestretch: market looks for four in a row",
-      "summary": "The Investing Club's Monday afternoon note covered the broad rally and Amazon's Instinct deal.",
+      "title": "Barclays survey: 73% see AI spending peaking by 2028",
+      "summary": "Investors in a Barclays survey were positive on AI returns, though 73% expect spending to peak by 2028.",
+      "tilt": "mixed",
+      "tickers": [],
+      "news_ids": [
+       8075
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       8075
+      ]
+     },
+     {
+      "title": "Four Wall Street investing themes for 2027",
+      "summary": "CNBC's Mike Santoli outlined consensus themes for 2027, including owning companies that adopt AI.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       8512
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       8512
+      ]
+     },
+     {
+      "title": "Corporate insiders are unusually bullish",
+      "summary": "A MarketWatch column cited heavy insider buying as a good sign for stocks.",
       "tilt": "positive",
       "tickers": [],
       "news_ids": [
-       93
+       8441
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       93
+       8441
       ]
      },
      {
-      "title": "Tech, Media & Telecom Market Talk roundup",
-      "summary": "WSJ notes covered memory chip prices, Tencent and Samsung Electronics.",
-      "tilt": "neutral",
+      "title": "Fund investors held steady through 12% S&P 500 drop",
+      "summary": "The S&P 500's 12% fall did not trigger the fund outflows that usually follow.",
+      "tilt": "positive",
       "tickers": [],
       "news_ids": [
-       38,
-       7743
+       8440
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       38
+       8440
       ]
      },
      {
-      "title": "Basic Materials Market Talk roundup",
-      "summary": "WSJ notes covered gold futures, Anglo American and Capstone Copper.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       53,
-       7937
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       53
-      ]
-     },
-     {
-      "title": "Financial Services Market Talk roundup",
-      "summary": "WSJ notes covered ETFs, BBVA, CaixaBank and Pinnacle.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       37,
-       7742
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       37
-      ]
-     },
-     {
-      "title": "Cramer explains Wall Street's turnaround",
-      "summary": "Jim Cramer credited deeply oversold conditions and encouraging fundamental news.",
+      "title": "Cramer explains Wall Street's rebound",
+      "summary": "Jim Cramer credited oversold conditions and better fundamentals for the recent rebound.",
       "tilt": "positive",
       "tickers": [],
       "news_ids": [
@@ -2255,26 +2289,11 @@
       "group": "Market commentary",
       "link_ids": [
        1059
-      ]
-     },
-     {
-      "title": "Yen may weaken against some currencies, StoneX says",
-      "summary": "StoneX cited Wall Street's recovery and favorable seasonal trends.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       1400
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       1400
       ]
      },
      {
       "title": "Cramer calls Cisco and Arista cybersecurity plays",
-      "summary": "Jim Cramer said the two networking stocks also benefit from security demand.",
+      "summary": "Jim Cramer said networking companies Cisco and Arista also benefit from cybersecurity demand.",
       "tilt": "positive",
       "tickers": [
        "CSCO",
@@ -2291,39 +2310,139 @@
       ]
      },
      {
-      "title": "Nikkei slips 0.3% as chip stocks fall",
-      "summary": "Drops in chip-related shares offset gains in auto and construction stocks in early Tokyo trade.",
-      "tilt": "negative",
+      "title": "CNBC Investing Club reviews a volatile week",
+      "summary": "The club said the past week's swings showed the value of holding cash to use when others sell.",
+      "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       1930
+       126
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       1930
+       126
       ]
      },
      {
-      "title": "Insurers' 2027 outlook amid disasters and war",
-      "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027.",
-      "tilt": "negative",
+      "title": "Dividend stocks beat the S&P 500 this year",
+      "summary": "CNBC said dividend investing outperformed the S&P 500 in 2026 and listed income stocks for 2027.",
+      "tilt": "positive",
       "tickers": [],
       "news_ids": [
-       2148
+       104
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       2148
+       104
+      ]
+     },
+     {
+      "title": "Goldman, JPMorgan and Deutsche Bank see solar rebound",
+      "summary": "The three banks expect solar stocks to recover in 2027 as the political landscape shifts.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       92
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       92
+      ]
+     },
+     {
+      "title": "Options traders turn positive on Abbott",
+      "summary": "Abbott saw twice its average daily call option volume on Friday, ahead of January 22 earnings.",
+      "tilt": "positive",
+      "tickers": [
+       "ABT"
+      ],
+      "news_ids": [
+       89
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       89
+      ]
+     },
+     {
+      "title": "Nike's turnaround plan seen as light on details",
+      "summary": "A Wall Street Journal column said Nike's comeback remains uncertain.",
+      "tilt": "negative",
+      "tickers": [
+       "NKE"
+      ],
+      "news_ids": [
+       27
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       27
+      ]
+     },
+     {
+      "title": "Oracle's data center payoff depends on OpenAI",
+      "summary": "A Wall Street Journal column said Oracle has funded its buildout but relies on OpenAI to earn it back.",
+      "tilt": "mixed",
+      "tickers": [
+       "ORCL"
+      ],
+      "news_ids": [
+       7187
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       7187
+      ]
+     },
+     {
+      "title": "Humana stock is up 72% this year",
+      "summary": "MarketWatch looked at whether Humana can repeat its strong 2026 run.",
+      "tilt": "positive",
+      "tickers": [
+       "HUM"
+      ],
+      "news_ids": [
+       8256
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       8256
+      ]
+     },
+     {
+      "title": "Dell among the S&P 500's biggest winners of 2026",
+      "summary": "Strong AI server demand outweighed memory costs and a weak PC market for Dell this year.",
+      "tilt": "positive",
+      "tickers": [
+       "DELL"
+      ],
+      "news_ids": [
+       8995
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       8995
       ]
      },
      {
       "title": "Venture firms bet on more trillion-dollar startups",
-      "summary": "Investors are bidding up startups in search of the next Anthropic, raising concerns about returns.",
-      "tilt": "mixed",
+      "summary": "Investors are bidding up startups they hope will be the next Anthropic, raising concerns about returns.",
+      "tilt": "neutral",
       "tickers": [],
       "news_ids": [
        2471
@@ -2336,87 +2455,103 @@
       ]
      },
      {
-      "title": "Asian equities mixed as AI rally is questioned",
-      "summary": "Asian stocks were mixed early Tuesday, with thin holiday trading expected.",
-      "tilt": "mixed",
+      "title": "Insurers face rate pressure in Asia in 2027",
+      "summary": "Commercial insurance rates could stay under pressure across much of Asia despite disaster and war risks.",
+      "tilt": "negative",
       "tickers": [],
       "news_ids": [
-       2657
+       2148
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       2657
+       2148
       ]
      },
      {
-      "title": "Citi says stocks have room to rise but lack a spark",
-      "summary": "Citi noted that earnings revisions slowed markedly late in 2026, making January results important.",
-      "tilt": "mixed",
-      "tickers": [],
-      "news_ids": [
-       6998
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       6998
-      ]
-     },
-     {
-      "title": "Goldman economists' 2026 scorecard",
-      "summary": "Goldman's team got more forecasts right than wrong this year, with one notable miss.",
+      "title": "OpenAI and Anthropic set up a chaotic 2027",
+      "summary": "CNBC reviewed the two companies' rapid pace of model releases at year end.",
       "tilt": "neutral",
       "tickers": [
-       "GS"
+       "ANT"
       ],
       "news_ids": [
-       6996
+       8144
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       6996
+       8144
       ]
      },
      {
-      "title": "WSJ newsletter: adversaries build an economy beyond U.S. reach",
-      "summary": "The newsletter also covers bets on trillion-dollar startups and AI agents.",
+      "title": "Investing in the unpredictable: WSJ wealth digest",
+      "summary": "A Wall Street Journal digest gathered analysis on investing and the wealth-management business.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       7366
+       449
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       7366
+       449
       ]
      },
      {
-      "title": "Tom Lee sees a path to 8,500 for the S&P 500 by mid-2027",
-      "summary": "Fundstrat's Tom Lee based the call on a rare four-day pattern in the December rebound.",
-      "tilt": "positive",
+      "title": "Tech, media and telecom roundup",
+      "summary": "The Wall Street Journal's roundup covered memory chip prices, Tencent and Samsung Electronics.",
+      "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       7355,
-       8255
+       38,
+       7743
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       7355,
-       8255
+       38
       ]
      },
      {
-      "title": "Energy & Utilities Market Talk roundup",
-      "summary": "WSJ notes covered oil futures and other energy topics.",
+      "title": "Basic materials roundup",
+      "summary": "The Wall Street Journal's roundup covered gold futures, Anglo American and Capstone Copper.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       53,
+       7937
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       53
+      ]
+     },
+     {
+      "title": "Financial services roundup",
+      "summary": "The Wall Street Journal's roundup covered ETFs, BBVA, Pinnacle and CaixaBank.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       37,
+       7742
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       37
+      ]
+     },
+     {
+      "title": "Energy and utilities roundup",
+      "summary": "The Wall Street Journal's roundup covered oil futures and other energy topics.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -2430,8 +2565,8 @@
       ]
      },
      {
-      "title": "Auto & Transport Market Talk roundup",
-      "summary": "WSJ notes covered Hyundai Motor India, Atlas Arteria and Stellantis.",
+      "title": "Auto and transport roundup",
+      "summary": "The Wall Street Journal's roundup covered Hyundai Motor India, Atlas Arteria and Stellantis.",
       "tilt": "neutral",
       "tickers": [
        "STLA"
@@ -2447,23 +2582,8 @@
       ]
      },
      {
-      "title": "WSJ wealth newsletter: credit markets lack enthusiasm",
-      "summary": "The roundup says muted credit markets are worrying stock investors.",
-      "tilt": "negative",
-      "tickers": [],
-      "news_ids": [
-       7744
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       7744
-      ]
-     },
-     {
-      "title": "Health Care Market Talk roundup",
-      "summary": "WSJ notes covered Royal Philips, Merck and Novartis.",
+      "title": "Health care roundup",
+      "summary": "The Wall Street Journal's roundup covered Royal Philips, Merck and Novartis.",
       "tilt": "neutral",
       "tickers": [
        "PHG",
@@ -2481,176 +2601,7 @@
       ]
      },
      {
-      "title": "WSJ questions forecasts of a 2027 oil glut",
-      "summary": "A WSJ column pushes back on analysts' expectations of an oversupplied oil market next year.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       7726
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       7726
-      ]
-     },
-     {
-      "title": "Barclays survey: 73% see AI spending peaking by 2028",
-      "summary": "About 300 investors were surveyed, and most remained positive on AI returns.",
-      "tilt": "mixed",
-      "tickers": [],
-      "news_ids": [
-       8075
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       8075
-      ]
-     },
-     {
-      "title": "Humana stock is up 72% in 2026",
-      "summary": "MarketWatch looks at whether the Medicare Advantage insurer can repeat its gain next year.",
-      "tilt": "positive",
-      "tickers": [
-       "HUM"
-      ],
-      "news_ids": [
-       8256
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       8256
-      ]
-     },
-     {
-      "title": "Four Wall Street investing themes for 2027",
-      "summary": "CNBC's Mike Santoli outlines consensus themes, including owning companies that adopt AI.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       8512
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       8512
-      ]
-     },
-     {
-      "title": "Corporate insiders are unusually bullish",
-      "summary": "A MarketWatch column says insider buying is a good sign for stocks.",
-      "tilt": "positive",
-      "tickers": [],
-      "news_ids": [
-       8441
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       8441
-      ]
-     },
-     {
-      "title": "Fund investors held on through the S&P 500's 12% drop",
-      "summary": "MarketWatch examines why the decline did not trigger the usual fund outflows.",
-      "tilt": "positive",
-      "tickers": [],
-      "news_ids": [
-       8440
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       8440
-      ]
-     },
-     {
-      "title": "How Dell became one of 2026's biggest S&P 500 winners",
-      "summary": "Strong AI server demand outweighed high memory costs and a slow PC market.",
-      "tilt": "positive",
-      "tickers": [
-       "DELL"
-      ],
-      "news_ids": [
-       8995
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       8995
-      ]
-     },
-     {
-      "title": "Cramer's top 10 things to watch Tuesday",
-      "summary": "The list led with the chip selloff and also covered oil, rates and several analyst rating changes.",
-      "tilt": "negative",
-      "tickers": [],
-      "news_ids": [
-       9262
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       9262
-      ]
-     },
-     {
-      "title": "Natural gas futures recover some ground Tuesday",
-      "summary": "Futures rose after three losing sessions as winter weather risks remained.",
-      "tilt": "positive",
-      "tickers": [],
-      "news_ids": [
-       9407
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       9407
-      ]
-     },
-     {
-      "title": "Soldier convicted of wire fraud in Polymarket bets case",
-      "summary": "A U.S. soldier was convicted of wire fraud over Polymarket bets tied to the Maduro raid and acquitted on four other charges.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       111
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Other",
-      "link_ids": [
-       111
-      ]
-     },
-     {
-      "title": "Estate fight follows death of Ondo Finance founder",
-      "summary": "The death of crypto billionaire Nate Allman has left his fortune and company in limbo.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       26
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Other",
-      "link_ids": [
-       26
-      ]
-     },
-     {
-      "title": "Survey: Democrats split on urgency of Medicare for All",
+      "title": "Democrats disagree on Medicare for All urgency",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -2665,8 +2616,8 @@
       ]
      },
      {
-      "title": "Reporter's AI trading agents lost a third of $1,000",
-      "summary": "",
+      "title": "I gave AI agents $1,000 to trade stocks",
+      "summary": "A reporter's AI trading agents lost a third of her $1,000.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -2692,21 +2643,6 @@
       "group": "Not market-related",
       "link_ids": [
        48
-      ]
-     },
-     {
-      "title": "Duke signs jersey patch deal with AI startup Serval",
-      "summary": "",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       98
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Not market-related",
-      "link_ids": [
-       98
       ]
      },
      {
@@ -2740,7 +2676,7 @@
       ]
      },
      {
-      "title": "Spending $35,000 to make a 'forever' home safe for retirement",
+      "title": "We spent $35,000 making our home safe for retirement",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -2755,7 +2691,7 @@
       ]
      },
      {
-      "title": "Timothée Chalamet's 'SNL' call for AI guardrails",
+      "title": "Timothée Chalamet's SNL call for AI guardrails",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -2767,6 +2703,21 @@
       "group": "Not market-related",
       "link_ids": [
        82
+      ]
+     },
+     {
+      "title": "Medicare Advantage to cut back on drugstore freebies",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       18
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       18
       ]
      },
      {
@@ -2785,7 +2736,7 @@
       ]
      },
      {
-      "title": "Parents selling $850,000 house to brother at a discount",
+      "title": "My parents are selling my brother their house at a discount",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -2800,7 +2751,7 @@
       ]
      },
      {
-      "title": "Are flights bought with air miles free money?",
+      "title": "I used air miles for my partner's flight",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -2845,7 +2796,7 @@
       ]
      },
      {
-      "title": "A 529 gift, a $1,000 dog and a family dispute",
+      "title": "I put $5,000 in a 529 plan for my nephew",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -2890,24 +2841,7 @@
       ]
      },
      {
-      "title": "How to use SpaceX shares in a Trump account",
-      "summary": "",
-      "tilt": "neutral",
-      "tickers": [
-       "SPCX"
-      ],
-      "news_ids": [
-       1168
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Not market-related",
-      "link_ids": [
-       1168
-      ]
-     },
-     {
-      "title": "Asking family for a loan right before Christmas",
+      "title": "Asking a family member for a loan before Christmas",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -2922,22 +2856,7 @@
       ]
      },
      {
-      "title": "Inside the Nordics' 'total defense' model",
-      "summary": "",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       4707
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Not market-related",
-      "link_ids": [
-       4707
-      ]
-     },
-     {
-      "title": "Josh Flagg buys three NYC buildings for $17.2 million",
+      "title": "Josh Flagg's $17.2 million NYC purchase",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -2952,7 +2871,7 @@
       ]
      },
      {
-      "title": "The $537 million Zuckerberg-Chan real estate portfolio",
+      "title": "Zuckerberg and Chan's $537 million real-estate portfolio",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -2967,7 +2886,7 @@
       ]
      },
      {
-      "title": "A friend obsessed with other people's mortgages",
+      "title": "My friend is obsessed with other people's mortgages",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -2997,7 +2916,7 @@
       ]
      },
      {
-      "title": "Over $400 in unused perks may be hiding in your subscriptions",
+      "title": "Over $400 in unused subscription perks",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -3012,7 +2931,7 @@
       ]
      },
      {
-      "title": "Five questions to answer before you retire",
+      "title": "Ready to retire? Answer these 5 questions",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -3027,7 +2946,7 @@
       ]
      },
      {
-      "title": "Daughter, 39, has only $30,000 saved for retirement",
+      "title": "My daughter, 39, has only $30,000 for retirement",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -4442,20 +4361,20 @@
  ],
  "verification": {
   "status": "verified",
-  "checked_at": "2026-12-28T20:38:15Z",
-  "corrections": 0,
+  "checked_at": "2026-12-30T18:41:04Z",
+  "corrections": 2,
   "removed": 0,
   "after_window": 0,
   "skipped": 0
  },
  "run": {
-  "cost_usd": 3.2072,
-  "web_searches": 20,
-  "web_fetches": 122,
+  "cost_usd": 3.6196,
+  "web_searches": 31,
+  "web_fetches": 142,
   "seconds": {
    "select": 0,
-   "write": 325,
-   "verify": 98
+   "write": 336,
+   "verify": 144
   }
  }
 }

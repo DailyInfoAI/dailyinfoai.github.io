@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
  "date": "2026-12-30",
- "generated_at": "2026-12-30T17:41:38Z",
+ "generated_at": "2026-12-30T19:05:05Z",
  "window_start": "2026-12-29T13:45:00Z",
  "window_end": "2026-12-30T13:45:00Z",
  "model": "claude-opus-5-6",
@@ -9,8 +9,8 @@
  "overall_tilt": "mixed",
  "items": {
   "critical": 0,
-  "high": 3,
-  "medium": 16,
+  "high": 2,
+  "medium": 17,
   "low": 42
  },
  "article_count": 70,
@@ -35,7 +35,7 @@
    "forecast": {
     "tilt": "mixed",
     "expected_move_level": 2,
-    "reason": "Yields near 5.1% and a softer Alphabet weigh on large technology valuations, while cybersecurity and Broadcom gains offset; Fed minutes land in thin year-end trading."
+    "reason": "Pre-market gains in cybersecurity stocks and Broadcom offset pressure from Micron, Alphabet and a 10-year yield near 5.1%, with Fed minutes due in thin holiday trading."
    },
    "inputs": {
     "typical_move_pct": 0.6,
@@ -73,7 +73,7 @@
    "forecast": {
     "tilt": "positive",
     "expected_move_level": 2,
-    "reason": "Broadcom, CrowdStrike, Palo Alto and other chip and software names rose pre-market after two days of technology losses, though Alphabet slipped and high yields still pressure growth stocks."
+    "reason": "Palo Alto Networks, CrowdStrike, Zscaler and Broadcom rose pre-market and Nasdaq 100 futures gained 0.6%, though slower memory pricing for Micron and high yields limit the lift to technology."
    },
    "inputs": {
     "typical_move_pct": 1.09,
@@ -109,9 +109,9 @@
    "name": "Dow Jones Industrial Average",
    "symbol": "^DJI",
    "forecast": {
-    "tilt": "mixed",
+    "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "The Dow's financials, health care and industrials have little exposure to the cybersecurity rally, leaving yields and the Fed minutes as the main drivers; a Dow fund rose only 0.1% pre-market."
+    "reason": "The chip and cybersecurity stories matter less to the Dow's financial, health care and industrial members, leaving the Fed minutes as the main driver, with futures up just 0.1%."
    },
    "inputs": {
     "typical_move_pct": 0.49,
@@ -149,7 +149,7 @@
    "forecast": {
     "tilt": "negative",
     "expected_move_level": 2,
-    "reason": "Small companies and regional banks are more sensitive to borrowing costs, so a 10-year yield near 5.1%, a weak note auction and likely January hike weigh more here."
+    "reason": "A 10-year yield near 5.1% and an 85% chance of a January hike weigh on small companies and regional banks, which are more sensitive to borrowing costs."
    },
    "inputs": {
     "typical_move_pct": 0.68,

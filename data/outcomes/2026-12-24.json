@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
  "date": "2026-12-24",
- "generated_at": "2026-12-28T20:47:34Z",
+ "generated_at": "2026-12-30T18:49:55Z",
  "window_start": "2026-12-23T13:45:00Z",
  "window_end": "2026-12-24T13:45:00Z",
  "model": "claude-opus-5-6",
@@ -9,12 +9,12 @@
  "overall_tilt": "positive",
  "items": {
   "critical": 0,
-  "high": 5,
+  "high": 3,
   "medium": 14,
   "low": 57
  },
  "article_count": 82,
- "story_count": 76,
+ "story_count": 74,
  "flat_band_pct": 0.3,
  "session": {
   "date": "2026-12-24",
@@ -35,7 +35,7 @@
    "forecast": {
     "tilt": "positive",
     "expected_move_level": 1,
-    "reason": "The truce extension and Wednesday's chip rebound support its large technology members, but futures were up only about 0.3% pre-market, with no data due and a 1 p.m. close."
+    "reason": "The truce extension and the rebound in Nvidia and other large chip stocks support the index, but futures were up only 0.27% pre-market ahead of a shortened holiday session."
    },
    "inputs": {
     "typical_move_pct": 0.6,
@@ -73,7 +73,7 @@
    "forecast": {
     "tilt": "positive",
     "expected_move_level": 1,
-    "reason": "Microsoft, Tesla and Alphabet rose pre-market after the truce, but Nvidia slipped 0.2% and the chip export bill is unresolved, pointing to a small move for this technology-heavy index."
+    "reason": "Chip and AI names such as Nvidia benefit from the truce and doubts over the export bill, but Nasdaq 100 futures were up just 0.36% and much of the relief came Wednesday."
    },
    "inputs": {
     "typical_move_pct": 1.09,
@@ -111,7 +111,7 @@
    "forecast": {
     "tilt": "positive",
     "expected_move_level": 2,
-    "reason": "Dow futures were up about 0.3% pre-market, already above its low quiet threshold, as the truce eased tariff risk for its multinational industrial and technology companies."
+    "reason": "Industrials such as Caterpillar gain from calmer US-China trade and cheaper oil, and Nvidia is also a member; Dow futures were up 0.26% pre-market."
    },
    "inputs": {
     "typical_move_pct": 0.49,
@@ -149,7 +149,7 @@
    "forecast": {
     "tilt": "mixed",
     "expected_move_level": 1,
-    "reason": "Small companies gain less from the China truce and are more exposed to borrowing costs, with the 10-year yield near 5.03%, a likely January hike and weak housing."
+    "reason": "Small companies get less from the chip rebound and are more exposed to a 10-year yield near 5% and a likely January rate hike, while cheaper oil and trade calm help."
    },
    "inputs": {
     "typical_move_pct": 0.69,

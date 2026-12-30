@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "date": "2026-12-25",
- "generated_at": "2026-12-28T20:50:54Z",
+ "generated_at": "2026-12-30T18:53:08Z",
  "window_start": "2026-12-24T13:45:00Z",
  "window_end": "2026-12-25T13:45:00Z",
  "timezone": "America/New_York",
@@ -15,217 +15,104 @@
   "PR Newswire M&A": 4,
   "WSJ Markets": 5
  },
- "index_bands": {
-  "multiples": [
-   0.5,
-   1.5,
-   2.5,
-   4.0
-  ],
-  "indexes": {
-   "sp500": {
-    "typical": 0.62,
-    "sessions": 60,
-    "edges": [
-     0.31,
-     0.93,
-     1.55,
-     2.48
-    ]
-   },
-   "nasdaq": {
-    "typical": 1.09,
-    "sessions": 60,
-    "edges": [
-     0.55,
-     1.64,
-     2.73,
-     4.36
-    ]
-   },
-   "dow": {
-    "typical": 0.49,
-    "sessions": 60,
-    "edges": [
-     0.24,
-     0.73,
-     1.23,
-     1.96
-    ]
-   },
-   "russell2000": {
-    "typical": 0.69,
-    "sessions": 60,
-    "edges": [
-     0.34,
-     1.03,
-     1.72,
-     2.76
-    ]
-   }
-  }
- },
+ "index_bands": null,
  "report": {
-  "impact_level": 3,
-  "tilt": "mixed",
-  "index_impact": [
-   {
-    "index": "sp500",
-    "tilt": "mixed",
-    "level": 1,
-    "reason": "For Monday's session, truce relief was already priced in Thursday, while the pending chip-export bill weighs on semiconductors and offsets support for banks and other sectors in this broad index."
-   },
-   {
-    "index": "nasdaq",
-    "tilt": "mixed",
-    "level": 2,
-    "reason": "Chipmakers such as Marvell, AMD and Micron fell Thursday, and Trump said he would sign AI chip export curbs; gains in Microsoft, Alphabet and cybersecurity names pull the other way."
-   },
-   {
-    "index": "dow",
-    "tilt": "positive",
-    "level": 1,
-    "reason": "The truce extension and cheaper diesel help its industrial and financial members, and it has less chip exposure, but Thursday's 0.86% gain already reflected much of that."
-   },
-   {
-    "index": "russell2000",
-    "tilt": "mixed",
-    "level": 2,
-    "reason": "Small companies are sensitive to borrowing costs, so a 10-year yield above 5% and 7.21% mortgages weigh against the lift from cheaper fuel and the trade truce."
-   }
-  ],
-  "headline": "As of 7:00 a.m. ET Friday, with US markets closed for Christmas, the last word was Thursday's broad rally: the S&P 500 closed up 0.71% at the 1 p.m. early close after Washington and Beijing extended their trade truce to July 10. Chip stocks lagged, and the 10-year Treasury yield stayed above 5%.",
+  "impact_level": 2,
+  "tilt": null,
+  "index_impact": [],
+  "headline": "US stocks closed higher in Thursday's shortened session after Washington and Beijing extended their trade truce to July 10, 2027. The S&P 500 rose 0.71% to 7,430.93 at the 1 p.m. close, in light trading with Treasury yields little changed. As of 8:45 a.m. ET Friday, nothing market-moving had followed, and markets were closed for Christmas.",
   "tiers": [
    {
     "tier": "high",
-    "summary": "Diesel slipped under $5 a gallon for the first time since July, and cybersecurity funds hit record highs on demand tied to AI-driven attacks.",
+    "summary": "The US and China extended their trade truce by six months to July 10, 2027, and the S&P 500 rose 0.71% on Christmas Eve with all 11 sectors higher.",
     "items": [
      {
-      "title": "Stocks rise on Christmas Eve after US-China truce extension",
-      "summary": "The S&P 500 rose 0.71% to about 7,431 in Thursday's shortened session after the US and China extended their trade truce by six months, to July 10, 2027. The Dow gained 0.86% to about 50,539 and the Nasdaq Composite 0.63% to 25,187.",
+      "title": "US-China trade truce extended six months; stocks rise",
+      "summary": "The US and China extended their trade truce to July 10, 2027, removing a January 10 deadline that had threatened higher tariffs. The S&P 500 rose 0.71% to 7,430.93 in Thursday's shortened session, its highest close since November 13.",
       "tilt": "positive",
       "tickers": [
-       "NVDA",
-       "MSFT",
-       "GOOGL",
-       "MRVL",
-       "AMD",
-       "MU",
-       "INTC",
-       "XIFR"
+       "NVDA"
       ],
       "news_ids": [
        34520,
-       34330,
-       32551
+       34330
       ],
       "detail": [
-       "The truce keeps tariff caps, rare earth exports and China's farm purchases in place; the previous deadline was January 10.",
-       "For the week, the Dow rose about 2.0%, the S&P 500 1.8% and the Nasdaq 1.2%, leaving the S&P 500 nearly 5% below its record close.",
-       "Chip stocks lagged: Marvell fell about 3% and Intel, AMD and Micron each lost more than 1%, while Microsoft gained 1.4% and Alphabet 1.2%.",
-       "Trump told NBC News he would sign a bill passed by Congress that tightens AI chip export controls on China, a separate source of trade tension.",
-       "The 10-year Treasury yield was little changed at about 5.03%, a day after November PCE inflation came in hotter than expected.",
-       "XPLR Infrastructure rose more than 90% pre-market Thursday after an Ares Management fund agreed to buy it for $11 per unit in cash.",
-       "Trading resumes Monday; minutes of the Federal Reserve's December meeting are due Wednesday."
+       "The Dow gained 0.86% to 50,539.15 and the Nasdaq Composite rose 0.63% to 25,187.15 at the 1 p.m. ET close.",
+       "US officials announced the extension late Wednesday, and China's Ministry of Commerce confirmed it on Thursday.",
+       "The truce keeps higher US reciprocal tariffs and China's October 2025 rare earth export controls suspended.",
+       "Chips remain a risk: a US official said the extension does not cover export controls, and Trump said he will sign a bill restricting AI chip sales to China, over which Beijing has threatened retaliation.",
+       "Chip stocks lagged, with the PHLX Semiconductor index down 0.90%, although Nvidia rose 0.72%.",
+       "Anthropic shares rose 2.71% to $157.05.",
+       "The 10-year Treasury yield was little changed at about 5.03%, and volume of 10.42 billion shares was well below the 20-day average of 18.6 billion."
       ],
       "extra_sources": [
        {
-        "title": "CNBC: Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
-        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
-       },
-       {
-        "title": "investingLive: US stocks close early on Christmas Eve but not without a few gifts for the bulls",
-        "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
-       },
-       {
-        "title": "StockAnalysis: US and China push trade truce deadline from January 10 to July 10",
+        "title": "US and China push trade truce deadline from January 10 to July 10 as chip bill tensions linger",
         "url": "https://stockanalysis.com/news/us-china-extend-trade-truce-july-2027/"
        },
        {
-        "title": "CNBC Investing Club: Christmas Eve rally lifts our stocks (Fed minutes date)",
-        "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html"
-       }
-      ],
-      "tier_reason": "All 11 S&P 500 sectors closed higher on Thursday and the S&P 500 rose 0.71% after the truce extension, while the 10-year Treasury yield held at about 5.03%, above the 5% mark.",
-      "link_ids": [
-       34520,
-       34330,
-       32551
-      ]
-     },
-     {
-      "title": "Diesel falls below $5 a gallon for first time since July",
-      "summary": "The average US retail diesel price fell to $4.988 a gallon on Thursday, below $5 for the first time since July, easing one source of inflation pressure on freight and goods prices.",
-      "tilt": "positive",
-      "tickers": [],
-      "news_ids": [
-       34155
-      ],
-      "detail": [
-       "Diesel is down 3.1% over the past week and nearly 14% over the past month, according to AAA.",
-       "The price is about 24% below the record of $6.528 set on September 22 but still about 39% higher than a year ago.",
-       "The government's separate weekly average fell 22.9 cents to $4.786 for the week ending December 21.",
-       "Regular gasoline averaged $3.35 a gallon, down from $3.61 a month earlier.",
-       "The drop came alongside increases in US gasoline and diesel stockpiles, MarketWatch reported."
-      ],
-      "extra_sources": [
-       {
-        "title": "Anadolu Agency: US diesel prices fall below $5 per gallon for 1st time since July",
-        "url": "https://aa.com.tr/en/economy/us-diesel-prices-fall-below-5-per-gallon-for-1st-time-since-july/4169823"
-       }
-      ],
-      "tier_reason": "The AAA national diesel average fell to $4.988 a gallon from $5.005 a day earlier, its first time below $5 since July, which matters because inflation has been running hotter than expected.",
-      "link_ids": [
-       34155
-      ]
-     },
-     {
-      "title": "Cybersecurity funds hit records on AI-driven attack fears",
-      "summary": "Cybersecurity ETFs reached record intraday highs on Thursday as investors bet that AI-powered attacks will lift security spending. FirstMark Capital's Rick Heitzmann called the sector his top play for 2027.",
-      "tilt": "positive",
-      "tickers": [
-       "BUG",
-       "CIBR",
-       "HACK",
-       "PANW",
-       "CRWD",
-       "OKTA"
-      ],
-      "news_ids": [
-       33549
-      ],
-      "detail": [
-       "Palo Alto Networks hit a new intraday high, while CrowdStrike was about 7% below its October 6 record close as of late morning Thursday.",
-       "More than one-third of BUG's gain this year came in the current quarter.",
-       "Heitzmann expects more takeovers in the sector and named Okta as a possible target during 2027.",
-       "Microsoft CEO Satya Nadella warned last weekend that AI-powered cyberattacks could become a \"permanent tax\" on businesses.",
-       "Heitzmann was negative on weaker data center operators, saying rising yields are raising their cost of capital."
-      ],
-      "extra_sources": [
-       {
-        "title": "CNBC Investing Club: Christmas Eve rally lifts our stocks",
-        "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html"
+        "title": "S&P 500 up 0.71%: Dow leads as all 11 sectors rise",
+        "url": "https://deanfi.com/insights/marketpulse/2026-12-24/"
        },
        {
-        "title": "CNBC: Stocks close higher in shortened session",
-        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        "title": "Market Brief, Dec 24, 2026",
+        "url": "https://kavimarketbrief.substack.com/p/market-brief-dec-24-2026-a-three"
+       },
+       {
+        "title": "Stock Market Today, December 24, 2026",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
        }
       ],
-      "tier_reason": "Three cybersecurity ETFs (CIBR, HACK and BUG) hit intraday record highs on Thursday, with BUG up nearly 2% on the day and more than 100% this year.",
+      "tier_reason": "The gain was broad: 443 S&P 500 stocks rose against 60 that fell and all 11 sectors advanced on Thursday, lifting the index 0.71% as investors cheered the truce extension.",
       "link_ids": [
-       33549
+       34520,
+       34330
       ]
      }
     ]
    },
    {
     "tier": "medium",
-    "summary": "A Dutch court halted Meta's smart glasses sales, mortgage rates rose to 7.21%, Centerspace set its merger date, and copper, SpaceX and Conduent also made news.",
+    "summary": "XPLR Infrastructure nearly doubled on an $11-a-unit Ares buyout, a Dutch court halted Meta smart glasses sales, mortgage rates reached 7.21%, and diesel fell below $5 a gallon.",
     "items": [
      {
-      "title": "Dutch court orders Meta to stop selling smart glasses",
-      "summary": "An Amsterdam court ordered Meta to halt smart glasses sales in the Netherlands immediately over privacy concerns. Investors shrugged it off: Meta shares closed about 1% higher on Thursday.",
-      "tilt": "negative",
+      "title": "XPLR Infrastructure nearly doubles on Ares buyout",
+      "summary": "An Ares Management fund agreed to buy clean energy partnership XPLR Infrastructure for $11.00 per unit in cash, about double Wednesday's $5.51 close. The units closed up about 96% at $10.78 on Thursday.",
+      "tilt": "positive",
+      "tickers": [
+       "XIFR",
+       "ARES",
+       "NEE"
+      ],
+      "news_ids": [
+       32551
+      ],
+      "detail": [
+       "The price is about 79% above the 30-day volume-weighted average.",
+       "Closing is expected in the second quarter of 2027, after a 45-day go-shop period in which XPLR can seek other bids.",
+       "The Ares fund would own about 70% of the operating partnership, with a NextEra Energy subsidiary holding about 30%.",
+       "XPLR does not expect to pay common unit distributions before closing.",
+       "The units had been down 45% for the year before the deal."
+      ],
+      "extra_sources": [
+       {
+        "title": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash",
+        "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+       },
+       {
+        "title": "Market Brief, Dec 24, 2026",
+        "url": "https://kavimarketbrief.substack.com/p/market-brief-dec-24-2026-a-three"
+       }
+      ],
+      "link_ids": [
+       32551
+      ]
+     },
+     {
+      "title": "Dutch court halts Meta smart glasses sales",
+      "summary": "An Amsterdam court ordered Meta to stop selling its smart glasses in the Netherlands over covert-filming risks. Investors looked past it: Meta shares rose on Thursday and touched a two-month high.",
+      "tilt": "mixed",
       "tickers": [
        "META"
       ],
@@ -233,19 +120,19 @@
        33559
       ],
       "detail": [
-       "Meta faces fines of 100,000 euros a day from January 18, up to 10 million euros, if it does not comply.",
-       "The court also barred Meta from using recordings of Dutch residents to train its AI models.",
-       "Meta disagrees with the ruling and plans to appeal.",
-       "CNBC's Investing Club said the larger risk is a precedent for other European markets; Western Europe is roughly 18% of Meta's smart glasses sales, according to Omdia."
+       "Meta faces fines of €100,000 a day for non-compliance from January 18, capped at €10 million.",
+       "The interim ruling also bars Meta from using recordings of Dutch residents to train AI models.",
+       "Meta disagrees with the decision and will appeal.",
+       "The larger risk is a precedent elsewhere: Western Europe accounts for roughly 18% of Meta's smart glasses sales, according to Omdia."
       ],
       "extra_sources": [
        {
-        "title": "AP via ABC News: Dutch court bans sales of Meta glasses in the Netherlands",
-        "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747"
+        "title": "Dutch court orders Meta to halt sales of smart glasses in Netherlands",
+        "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
        },
        {
-        "title": "investingLive: US stocks close early on Christmas Eve",
-        "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
+        "title": "Meta shares rise despite Dutch court ban on smart glasses sales",
+        "url": "https://businessupturn.com/usa/business/meta-shares-rise-despite-dutch-court-ban-on-smart-glasses-sales-as-investors-look-beyond-privacy-setback/"
        }
       ],
       "link_ids": [
@@ -253,22 +140,26 @@
       ]
      },
      {
-      "title": "30-year mortgage rate rises to 7.21%",
-      "summary": "Freddie Mac's average 30-year mortgage rate rose to 7.21% from 7.15% a week earlier, keeping pressure on home buyers and housing-related companies going into 2027.",
+      "title": "Mortgage rates rise to 7.21%",
+      "summary": "The average 30-year fixed mortgage rate rose to 7.21% from 7.15% a week earlier, Freddie Mac said, keeping pressure on housing demand heading into 2027.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
        34156
       ],
       "detail": [
-       "The 30-year rate is about a full percentage point above its year-ago level of 6.18%.",
-       "The 15-year rate rose to 6.59% from 6.55%.",
-       "Rates have been stuck in a narrow range above 7% for several months, MarketWatch reported."
+       "The rate was 6.18% a year earlier.",
+       "The 15-year fixed rate averaged 6.59%.",
+       "Rates have been stuck in a narrow range above 7% for several months."
       ],
       "extra_sources": [
        {
-        "title": "Freddie Mac Primary Mortgage Market Survey",
-        "url": "https://freddiemac.com/pmms"
+        "title": "Mortgage Rates Average 7.21%",
+        "url": "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html"
+       },
+       {
+        "title": "Freddie Mac says 30-year mortgage rate rises to 7.21%",
+        "url": "https://unitedstatestribune.com/business/freddie-mac-says-30-year-mortgage-rate-rises-to-7-21/"
        }
       ],
       "link_ids": [
@@ -276,13 +167,41 @@
       ]
      },
      {
-      "title": "Jefferies: SpaceX could lead 2027 AI buildout, lifting power stocks",
-      "summary": "Jefferies said SpaceX could be the largest contributor to the AI buildout in 2027, and that progress toward its goal of 10 gigawatts of computing capacity could lift valuations of power stocks.",
+      "title": "Diesel falls below $5 a gallon",
+      "summary": "The national average diesel price fell to about $4.99 a gallon, its first time below $5 since July, easing freight costs and inflation worries.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       34155
+      ],
+      "detail": [
+       "Diesel averaged $5.80 a month earlier.",
+       "The price is roughly 24% below September's record but still about 39% above a year ago.",
+       "The drop came as US gasoline and diesel stockpiles increased.",
+       "The government's separate weekly survey had already fallen below $5, at $4.79 on December 21."
+      ],
+      "extra_sources": [
+       {
+        "title": "U.S. diesel prices below $5 per gallon for first time since July",
+        "url": "https://www.upi.com/Top_News/US/2026/12/24/diesel-prices-below-5-dollars/2521798131013"
+       },
+       {
+        "title": "National diesel prices fall below $5 for first time in months",
+        "url": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/"
+       }
+      ],
+      "link_ids": [
+       34155
+      ]
+     },
+     {
+      "title": "Jefferies ties power stocks to SpaceX's AI spending",
+      "summary": "Jefferies said SpaceX could be the largest contributor to the AI buildout, with an estimated $1.5 trillion of spending from 2027 to 2030 that could lift power equipment and gas suppliers.",
       "tilt": "positive",
       "tickers": [
        "SPCX",
-       "BE",
        "GEV",
+       "BE",
        "KGS",
        "WMB"
       ],
@@ -290,18 +209,19 @@
        34830
       ],
       "detail": [
-       "Jefferies named Bloom Energy, GE Vernova, Kodiak Gas Services and Williams as companies that could benefit from SpaceX's power purchases.",
-       "SpaceX disclosed more than $2.8 billion of gas-turbine purchase agreements in its May IPO filing.",
-       "The note did not lift Bloom Energy, which fell 2.7% on Thursday."
+       "Jefferies named GE Vernova, Bloom Energy, Kodiak Gas Services and Williams as potential beneficiaries.",
+       "It estimates the spending would add about 26 gigawatts of computing capacity.",
+       "SpaceX could fund nearly 70% internally, leaving about $430 billion to raise from outside.",
+       "Estimates differ: Jefferies cites a SpaceX target of about 10 gigawatts for 2027, while Evercore ISI expects 7.3 gigawatts."
       ],
       "extra_sources": [
        {
-        "title": "Stocktwits: SpaceX Could Become A Key Power-Sector Catalyst In 2027, Says Analyst",
-        "url": "https://stocktwits.com/news-articles/markets/equity/space-x-could-become-a-key-power-sector-catalyst-in-2027-says-analyst/cNdlb7xRaJn"
+        "title": "SpaceX Could Become A Key Power-Sector Catalyst In 2027, Says Analyst",
+        "url": "https://finance.yahoo.com/energy/articles/spacex-could-become-key-power-175728344.html"
        },
        {
-        "title": "investingLive: US stocks close early on Christmas Eve",
-        "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
+        "title": "SpaceX Has Stalled Since June: Why Jefferies Sees 35% Upside",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stalled-since-june-why-205017199.html"
        }
       ],
       "link_ids": [
@@ -309,30 +229,34 @@
       ]
      },
      {
-      "title": "Copper slide adds to doubts over $332 billion mine funding gap",
-      "summary": "Copper fell to a one-year low of about $11,500 a metric ton on December 15, even as BloombergNEF estimates $332 billion of new mine investment is needed to close a supply gap by 2050.",
-      "tilt": "mixed",
-      "tickers": [
-       "BHP",
-       "RIO"
-      ],
+      "title": "Natural gas futures fall on mild weather outlook",
+      "summary": "US natural gas futures fell on Thursday as forecasts pointed to subdued heating demand, a drag on gas producers. The January contract settled at about $3.44 per million Btu, according to secondary reports, down from $3.543 on Wednesday.",
+      "tilt": "negative",
+      "tickers": [],
       "news_ids": [
-       38535
+       32179
       ],
       "detail": [
-       "The low was roughly 23% below the September 10 record of $14,875.",
-       "CNBC tied the fall to a stronger dollar, weaker Chinese demand and doubts about the pace of AI data center building.",
-       "ING expects copper to average about $12,900 in the first half of 2027, and BloombergNEF sees a supply deficit emerging in 2028.",
-       "BHP and Lundin Mining approved the $8.7 billion first stage of their Vicuña project in Argentina."
+       "Gas in storage was reported at 227 billion cubic feet above the five-year average.",
+       "Wednesday's government report showed the season's first triple-digit storage withdrawal, leaving 3,655 billion cubic feet."
       ],
-      "extra_sources": [],
+      "extra_sources": [
+       {
+        "title": "Natural Gas Price Forecast: NGF27",
+        "url": "https://www.tradingnews.com/news/natural-gas-price-forecast-ngf27-drops-3-6-percent-to-3-41-a-december-low-3-51-close-opens-3-60-usd-target"
+       },
+       {
+        "title": "Natural Gas Futures Settle Lower With First Triple-Digit Storage Draw of Season",
+        "url": "https://www.archynewsy.com/natural-gas-futures-settle-lower-first-triple-digit-storage-draw/"
+       }
+      ],
       "link_ids": [
-       38535
+       32179
       ]
      },
      {
-      "title": "Centerspace and Independence Realty expect to merge January 4",
-      "summary": "Apartment landlord Centerspace expects its all-stock merger with Independence Realty Trust to close on or about January 4, 2027, after the market close, with each Centerspace share converting into 3.8 IRT shares.",
+      "title": "Centerspace-Independence Realty merger set for January 4",
+      "summary": "Apartment landlord Centerspace expects its merger with Independence Realty Trust to close on or about January 4, 2027, after the market close, subject to remaining conditions.",
       "tilt": "neutral",
       "tickers": [
        "CSR",
@@ -342,24 +266,18 @@
        34300
       ],
       "detail": [
-       "The combined company would have an enterprise value of about $8.1 billion and 44,354 apartment units in 17 states.",
-       "IRT holders would own about 78% and Centerspace holders about 22%.",
-       "IRT expects about $24 million in annual synergies and about 5% added to 2027 core funds from operations per share.",
-       "Centerspace declared a prorated dividend of $0.004 per share, payable January 6 if the deal closes on schedule; its shares will then be delisted from the NYSE."
+       "Each Centerspace share converts into 3.800 Independence Realty shares, with cash paid for fractions.",
+       "Centerspace declared a $0.004 per share dividend payable January 6, which will not be paid if closing slips past January 4.",
+       "Centerspace shares will be delisted from the NYSE after the merger."
       ],
-      "extra_sources": [
-       {
-        "title": "CRE Daily: IRT, Centerspace Merge in $8.1B Multifamily REIT Deal",
-        "url": "https://www.credaily.com/briefs/irt-centerspace-merge-in-8-1b-multifamily-reit-deal/"
-       }
-      ],
+      "extra_sources": [],
       "link_ids": [
        34300
       ]
      },
      {
-      "title": "Quarterhill closes $70 million purchase of Conduent's tolling unit",
-      "summary": "Toronto-listed Quarterhill completed its purchase of Conduent's tolling business for $70 million in cash, a deal it says will roughly triple its tolling revenue.",
+      "title": "Quarterhill closes purchase of Conduent's tolling unit",
+      "summary": "Quarterhill completed its $70 million cash purchase of Conduent's tolling business, making it one of the largest US tolling operators.",
       "tilt": "positive",
       "tickers": [
        "CNDT",
@@ -369,8 +287,8 @@
        33963
       ],
       "detail": [
-       "Quarterhill expects combined annual revenue above $400 million, assuming planned synergies, and an adjusted EBITDA margin of 10% to 15%.",
-       "The purchase was funded with debt, including a new $75.4 million term loan.",
+       "The deal is expected to roughly triple Quarterhill's tolling revenue, with combined annual revenue above $400 million.",
+       "Quarterhill funded it with debt, including a new $75.4 million term loan.",
        "Conduent could also receive up to 3% of Quarterhill's shares if certain post-closing conditions are not met."
       ],
       "extra_sources": [],
@@ -382,26 +300,11 @@
    },
    {
     "tier": "low",
-    "summary": "Natural gas fell on mild weather, two aerospace and defense deals advanced, hedge funds reviewed a rough year, and the rest was holiday reading.",
+    "summary": "Multimanager hedge funds including Balyasny struggled in 2026, copper faced a $332 billion mine investment gap, and UAE investors gave up their World Liberty stake, a source said.",
     "items": [
      {
-      "title": "Trident completes integration of Ibeos",
-      "summary": "Defense electronics company Trident, backed by private equity, finished folding Ibeos into its space electronic systems business.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       32792
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Deals",
-      "link_ids": [
-       32792
-      ]
-     },
-     {
-      "title": "Continental Aerospace Technologies buys AeroTec Engines",
-      "summary": "Continental Aerospace Technologies, owned by private equity firm Arcline, announced the acquisition of AeroTec Engines Ltd.",
+      "title": "Continental Aerospace buys AeroTec Engines",
+      "summary": "Arcline-backed Continental Aerospace Technologies announced the acquisition of AeroTec Engines.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -415,56 +318,91 @@
       ]
      },
      {
-      "title": "UAE investors exit Trump family's proposed crypto bank",
-      "summary": "Investors backed by UAE national security advisor Sheikh Tahnoon gave up a 49% stake in the holding company for the Trump family's proposed crypto bank, a source told CNBC, as Democrats prepare to investigate.",
+      "title": "Trident completes Ibeos integration",
+      "summary": "Defense electronics company Trident finished integrating Ibeos into its space electronic systems business.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       35896
+       32792
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Corporate",
       "link_ids": [
-       35896
+       32792
       ]
      },
      {
-      "title": "Natural gas futures fall on mild weather outlook",
-      "summary": "US natural gas futures fell Thursday as weather-driven demand looked subdued and inventories stayed comfortably above the five-year average.",
-      "tilt": "negative",
+      "title": "UAE investors exit Trump family's proposed crypto bank",
+      "summary": "Investors backed by the UAE's Sheikh Tahnoon gave up a 49% stake in the Trump family's proposed crypto bank, a source told CNBC, as Democrats prepared to investigate.",
+      "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       32179
+       35896
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Macro and policy",
       "link_ids": [
-       32179
+       35896
       ]
      },
      {
-      "title": "2026 market swings hit multimanager hedge funds",
-      "summary": "Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard by 2026's market swings and are telling investors they are responding, the WSJ reported.",
-      "tilt": "neutral",
+      "title": "Multimanager hedge funds stumbled in 2026",
+      "summary": "Balyasny, Hudson Bay and Walleye were caught off guard by 2026's market swings, with Balyasny's flagship fund down 1.2% through November.",
+      "tilt": "negative",
       "tickers": [],
       "news_ids": [
        42405
       ],
       "detail": [],
-      "extra_sources": [],
+      "extra_sources": [
+       {
+        "title": "This Year's Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit (Tiger Brokers copy)",
+        "url": "https://www.itiger.com/news/2694835104"
+       }
+      ],
       "group": "Market commentary",
       "link_ids": [
        42405
       ]
      },
      {
-      "title": "MarketWatch: Cyberattacks are driving the next big AI trade",
-      "summary": "MarketWatch's weekend roundup highlights cybersecurity as the next AI trade, along with stocks seeing heavy insider buying.",
+      "title": "Copper faces a $332 billion mine investment gap",
+      "summary": "BloombergNEF sees $332 billion of new mine investment needed by 2050 to close a supply gap, even after copper hit a one-year low in mid-December.",
+      "tilt": "mixed",
+      "tickers": [],
+      "news_ids": [
+       38535
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       38535
+      ]
+     },
+     {
+      "title": "FirstMark's Heitzmann picks cybersecurity for 2027",
+      "summary": "Venture investor Rick Heitzmann said he is investing aggressively in cybersecurity because of the rise in AI-driven attacks.",
       "tilt": "positive",
       "tickers": [],
       "news_ids": [
+       33549
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       33549
+      ]
+     },
+     {
+      "title": "MarketWatch weekend reads: cyberattacks as an AI trade",
+      "summary": "A weekend roundup pointed to cyberattacks as the driver of the next big AI trade and covered stocks with heavy insider buying.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
        33482
       ],
       "detail": [],
@@ -475,8 +413,8 @@
       ]
      },
      {
-      "title": "AI speeds up cyberattacks, but tactics stay familiar",
-      "summary": "AI is making cyberattacks faster, but hackers still rely on phishing and stolen passwords, security experts told CNBC.",
+      "title": "AI speeds up cyberattacks, but tactics are familiar",
+      "summary": "AI is accelerating cyberattacks, though hackers still rely on familiar break-in tactics such as phishing and stolen credentials.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -490,8 +428,8 @@
       ]
      },
      {
-      "title": "Opinion: A Blue Wave, French Riots, Yen and a Year to Remember",
-      "summary": "A WSJ columnist reviews his predictions for 2026.",
+      "title": "Opinion: A blue wave, French riots, yen and a year to remember",
+      "summary": "A columnist reviewed his hits and misses among his 2026 predictions.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -520,7 +458,7 @@
       ]
      },
      {
-      "title": "Are you wealthy for your age? Top 10% net worth by age",
+      "title": "The net worth that puts you in the top 10% for your age",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -550,7 +488,7 @@
       ]
      },
      {
-      "title": "How to use the new $2,000 charitable tax deduction",
+      "title": "The new $2,000 charitable tax deduction",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -777,20 +715,20 @@
  ],
  "verification": {
   "status": "verified",
-  "checked_at": "2026-12-28T20:51:34Z",
+  "checked_at": "2026-12-30T18:54:31Z",
   "corrections": 0,
   "removed": 0,
   "after_window": 0,
   "skipped": 0
  },
  "run": {
-  "cost_usd": 1.2402,
-  "web_searches": 16,
-  "web_fetches": 42,
+  "cost_usd": 1.3108,
+  "web_searches": 20,
+  "web_fetches": 51,
   "seconds": {
    "select": 0,
-   "write": 127,
-   "verify": 41
+   "write": 107,
+   "verify": 82
   }
  }
 }

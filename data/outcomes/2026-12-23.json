@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
  "date": "2026-12-23",
- "generated_at": "2026-12-28T20:42:31Z",
+ "generated_at": "2026-12-30T18:45:14Z",
  "window_start": "2026-12-22T13:45:00Z",
  "window_end": "2026-12-23T13:45:00Z",
  "model": "claude-opus-5-6",
@@ -9,12 +9,12 @@
  "overall_tilt": "mixed",
  "items": {
   "critical": 0,
-  "high": 5,
+  "high": 4,
   "medium": 18,
-  "low": 62
+  "low": 64
  },
  "article_count": 97,
- "story_count": 85,
+ "story_count": 86,
  "flat_band_pct": 0.3,
  "session": {
   "date": "2026-12-23",
@@ -34,8 +34,8 @@
    "symbol": "^GSPC",
    "forecast": {
     "tilt": "mixed",
-    "expected_move_level": 2,
-    "reason": "Hotter annual PCE inflation and chip-bill uncertainty weigh on its large technology companies, while lower early oil prices, firm consumer spending and Tuesday's gains in most sectors offset part of that."
+    "expected_move_level": 1,
+    "reason": "Hot PCE inflation and the unresolved chip bill weigh on its large technology members, while easing oil and Nvidia's small pre-market rebound offset them in thin pre-holiday trading."
    },
    "inputs": {
     "typical_move_pct": 0.59,
@@ -71,9 +71,9 @@
    "name": "Nasdaq Composite",
    "symbol": "^IXIC",
    "forecast": {
-    "tilt": "negative",
-    "expected_move_level": 2,
-    "reason": "Its heavy chip and software exposure leaves it most open to the China export bill, Nvidia's downgrade and higher rate expectations, though Trump's doubts and SpaceX's reported order cushion."
+    "tilt": "mixed",
+    "expected_move_level": 1,
+    "reason": "Chip export risk and higher-rate pressure hit its heavy semiconductor and software weighting, but Trump's doubts about the bill and SpaceX's reported Nvidia purchases pull the other way."
    },
    "inputs": {
     "typical_move_pct": 1.09,
@@ -111,7 +111,7 @@
    "forecast": {
     "tilt": "mixed",
     "expected_move_level": 2,
-    "reason": "Its tilt to financials, health care and industrials limits chip damage, and its futures led before the data, but hotter inflation raises rate pressure on economically sensitive members."
+    "reason": "Less exposed to chips, its financial, health care and industrial members had futures up 0.32% pre-market, though sticky inflation and weak consumer confidence limit the benefit."
    },
    "inputs": {
     "typical_move_pct": 0.49,
@@ -149,7 +149,7 @@
    "forecast": {
     "tilt": "negative",
     "expected_move_level": 2,
-    "reason": "Small companies and regional banks are sensitive to borrowing costs, so 3.8% PCE inflation, a likely January hike and 10-year yields near 5% weigh more than chip news."
+    "reason": "Small companies and regional banks are sensitive to borrowing costs, so above-forecast inflation, a 10-year yield near 5% and falling consumer confidence weigh on them most."
    },
    "inputs": {
     "typical_move_pct": 0.69,

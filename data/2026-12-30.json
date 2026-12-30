@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "date": "2026-12-30",
- "generated_at": "2026-12-30T17:41:38Z",
+ "generated_at": "2026-12-30T19:05:05Z",
  "window_start": "2026-12-29T13:45:00Z",
  "window_end": "2026-12-30T13:45:00Z",
  "timezone": "America/New_York",
@@ -74,109 +74,76 @@
     "index": "sp500",
     "tilt": "mixed",
     "level": 2,
-    "reason": "Yields near 5.1% and a softer Alphabet weigh on large technology valuations, while cybersecurity and Broadcom gains offset; Fed minutes land in thin year-end trading."
+    "reason": "Pre-market gains in cybersecurity stocks and Broadcom offset pressure from Micron, Alphabet and a 10-year yield near 5.1%, with Fed minutes due in thin holiday trading."
    },
    {
     "index": "nasdaq",
     "tilt": "positive",
     "level": 2,
-    "reason": "Broadcom, CrowdStrike, Palo Alto and other chip and software names rose pre-market after two days of technology losses, though Alphabet slipped and high yields still pressure growth stocks."
+    "reason": "Palo Alto Networks, CrowdStrike, Zscaler and Broadcom rose pre-market and Nasdaq 100 futures gained 0.6%, though slower memory pricing for Micron and high yields limit the lift to technology."
    },
    {
     "index": "dow",
-    "tilt": "mixed",
+    "tilt": "neutral",
     "level": 2,
-    "reason": "The Dow's financials, health care and industrials have little exposure to the cybersecurity rally, leaving yields and the Fed minutes as the main drivers; a Dow fund rose only 0.1% pre-market."
+    "reason": "The chip and cybersecurity stories matter less to the Dow's financial, health care and industrial members, leaving the Fed minutes as the main driver, with futures up just 0.1%."
    },
    {
     "index": "russell2000",
     "tilt": "negative",
     "level": 2,
-    "reason": "Small companies and regional banks are more sensitive to borrowing costs, so a 10-year yield near 5.1%, a weak note auction and likely January hike weigh more here."
+    "reason": "A 10-year yield near 5.1% and an 85% chance of a January hike weigh on small companies and regional banks, which are more sensitive to borrowing costs."
    }
   ],
-  "headline": "As of 8:25 a.m. ET Wednesday, news pulled the US market two ways. The 10-year Treasury yield topped 5.1% on Tuesday, helping push the S&P 500 down 0.3% at the close. Pre-market, a breach at Google lifted cybersecurity stocks 3% to 4%, and at 7:45 a.m. an S&P 500 fund was up 0.2% before the afternoon's Fed minutes.",
+  "headline": "As of 8:05 a.m. ET Wednesday, S&P 500 futures were up 0.2% pre-market ahead of the Fed's December minutes. On Tuesday the index slipped 0.3% as yields rose and Micron fell 4.5% on slower memory price forecasts. Cybersecurity stocks gained after Google disclosed the theft of Gemini AI code.",
   "tiers": [
    {
     "tier": "high",
-    "summary": "The 10-year Treasury yield topped 5.1% after a weak note auction, the dollar hit its highest since March 2025, and Google's Gemini code theft lifted cybersecurity stocks.",
+    "summary": "Micron fell 4.5% on Tuesday after a forecast of slower memory price gains, while the theft of Google's Gemini AI code lifted cybersecurity stocks and hurt Alphabet.",
     "items": [
      {
-      "title": "10-year Treasury yield tops 5.1% before Fed minutes; stocks slip",
-      "summary": "The 10-year Treasury yield climbed as high as 5.118% on Tuesday, its highest in about four weeks, raising the pressure on stock valuations. The S&P 500 closed down 0.34% at 7,393.40.",
+      "title": "Micron slides 4.5% as memory price gains are forecast to slow",
+      "summary": "Micron fell 4.5% to $712.35 on Tuesday after TrendForce forecast that contract DRAM prices would rise only 3% to 8% in the first quarter of 2027, down from 10% to 15% this quarter. It was among the heaviest drags on chip stocks and the Nasdaq.",
       "tilt": "negative",
-      "tickers": [],
+      "tickers": [
+       "MU"
+      ],
       "news_ids": [
-       96584,
-       91894,
-       97294,
-       97730
+       91046
       ],
       "detail": [
-       "The Nasdaq Composite fell 0.61% Tuesday, the Dow 0.05% and the Russell 2000 0.22%; a semiconductor fund (SMH) lost 1.70%.",
-       "A $44 billion sale of 7-year notes drew weak demand on Tuesday, with the lowest bid-to-cover ratio since December 2021.",
-       "Early Wednesday the 10-year yield was about 5.08%, the 2-year about 4.87% and the 30-year about 5.48%.",
-       "The Fed raised its rate to 4%-4.25% on Dec. 9, and markets put an 85% chance on another quarter-point hike at the Jan. 26-27 meeting.",
-       "Minutes of the December meeting are due at 2 p.m. ET Wednesday.",
-       "At 7:45 a.m. ET Wednesday, funds tracking the S&P 500 and Russell 2000 were each up 0.2% pre-market and the Nasdaq 100 fund was up 0.6%."
+       "The drop was Micron's seventh straight loss, a run that has cost the stock about 17%.",
+       "TrendForce also expects prices for NAND flash, the other main memory type, to fall 3% to 8% in the first quarter.",
+       "The Pentagon's removal of Chinese memory maker CXMT from its military-linked list added pressure, because it could make US customers more willing to buy from a rival.",
+       "The SMH semiconductor fund closed down 1.7% and Nvidia fell 1.2% on Tuesday.",
+       "Micron's CEO has said supply and demand should stay tight in 2027 and 2028, and the company has guided to about $68 billion of revenue this quarter."
       ],
       "extra_sources": [
        {
-        "title": "Sluggish U.S. 7-year Treasury auction; 10-year yield closes at 5.064%",
-        "url": "https://news.jkn.co.kr/editions/english/post/1211167"
+        "title": "Why Micron Stock Keeps Falling",
+        "url": "https://www.fool.com/investing/2026/12/29/why-micron-stock-keeps-falling/"
        },
        {
-        "title": "Market Digest - Tuesday, December 29, 2026",
-        "url": "https://stockmarketwatch.com/digest/2026-12-29"
+        "title": "TrendForce Sees Memory Price Gains Slowing to 3%-8%. Micron Stock Falls",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-memory-price-gains-203942757.html"
        },
        {
-        "title": "Stock Market Today, December 29, 2026: Tech Stocks Drag the Market Lower",
+        "title": "Stock Market Today, December 29, 2026",
         "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
        },
        {
-        "title": "Nasdaq fund up 0.6% before the bell; tech steadies ahead of Fed minutes",
-        "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-fed-minutes-2026-12-30"
+        "title": "Micron Stock Forecast (TradingKey)",
+        "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262365343-micron-stock-forecast-mu-loses-774-99-pivot-trendforce-dram-price-gains-slow-nand-falls-653-04-support-4-times-earnings-december-30-2026-tradingkey"
        }
       ],
-      "tier_reason": "The 10-year Treasury yield reached 5.118% intraday Tuesday, its highest in about four weeks, and closed up 2.8 basis points at 5.064% as the S&P 500 and Nasdaq fell.",
+      "tier_reason": "Micron, valued at roughly $800 billion, fell 4.5% on Tuesday after a new TrendForce forecast, and the SMH semiconductor fund lost 1.7%.",
       "link_ids": [
-       96584,
-       91894,
-       97294,
-       97730
+       91046
       ]
      },
      {
-      "title": "Dollar hits highest since March 2025 as bets against euro build",
-      "summary": "The dollar index reached 106.77 on Tuesday, its highest since March 2025, which reduces the value of US companies' overseas sales. Hedge funds' net bets against the euro were the most bearish since 2020, Saxo Markets said.",
-      "tilt": "negative",
-      "tickers": [],
-      "news_ids": [
-       93715
-      ],
-      "detail": [
-       "The euro traded near $1.063, down from about $1.20 in late January.",
-       "Expectations of further Fed rate hikes and demand for safe havens have supported the dollar.",
-       "Some analysts called the dollar overbought and said it may need to pull back or move sideways first."
-      ],
-      "extra_sources": [
-       {
-        "title": "Dollar index hits highest since March 2025",
-        "url": "https://globaleye24.com/news/dollar-index-hits-highest-since-march-2025-7543"
-       },
-       {
-        "title": "Dollar Index Approaches 22-Month High Ahead of FED Minutes! Analyst Warns of Correction",
-        "url": "https://en.bitcoinsistemi.com/dollar-index-approaches-22-month-high-ahead-of-fed-minutes-analyst-warns-of-correction/"
-       }
-      ],
-      "tier_reason": "The dollar index reached 106.77 on Tuesday, its highest since March 2025 and about 11% above its January low, a headwind for large companies with overseas sales.",
-      "link_ids": [
-       93715
-      ]
-     },
-     {
-      "title": "Google says attacker stole Gemini AI code; cybersecurity stocks climb",
-      "summary": "Alphabet disclosed that an attacker stole code from two Gemini 4 AI models, sending its shares down 1.6% on Tuesday. Cybersecurity stocks rallied on expectations of more security spending.",
+      "title": "Theft of Google's Gemini code lifts cybersecurity stocks",
+      "summary": "Alphabet said in a filing that an attacker used an employee credential to copy code from two Gemini AI models. Alphabet fell 1.6% on Tuesday, while cybersecurity stocks rallied on expectations of higher security demand.",
       "tilt": "mixed",
       "tickers": [
        "GOOGL",
@@ -191,11 +158,9 @@
        89545
       ],
       "detail": [
-       "The attacker exploited a vulnerability involving an employee credential to enter a cloud testing environment on Dec. 24 and 25.",
-       "The code came from versions of Gemini 4 Hydrogen and Gemini 4 Carbon.",
-       "Google said it blocked the access and found no sign of model tampering or of access to customer, user or training data.",
-       "CrowdStrike and Palo Alto Networks each rose about 1.5% on Tuesday, and Okta gained about 5%.",
-       "Pre-market Wednesday, Okta was up 4.3%, Zscaler 3.7%, CrowdStrike 3.6%, Palo Alto Networks 3.4% and Fortinet 3.2%, while Alphabet slipped 0.5%.",
+       "The attacker got into a cloud testing environment on Dec. 24 and 25 and copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon.",
+       "Alphabet reported no signs of model tampering, insider involvement or access to customer, user or training data, and said its products were running normally.",
+       "At about 7:50 a.m. ET Wednesday, pre-market gains included Okta 4.3%, Zscaler 3.7%, CrowdStrike 3.6%, Palo Alto Networks 3.4% and Fortinet 3.2%.",
        "Google is working with law enforcement to identify the attacker."
       ],
       "extra_sources": [
@@ -204,15 +169,11 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-cybersecurity-stocks-jump-125223652.html"
        },
        {
-        "title": "Stock Market Today, December 29, 2026: Tech Stocks Drag the Market Lower",
+        "title": "Stock Market Today, December 29, 2026",
         "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
-       },
-       {
-        "title": "Nasdaq fund up 0.6% before the bell; tech steadies ahead of Fed minutes",
-        "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-fed-minutes-2026-12-30"
        }
       ],
-      "tier_reason": "The BUG cybersecurity fund rose 2.31% Tuesday, and Okta, Zscaler, CrowdStrike, Palo Alto Networks and Fortinet were up a further 3.2% to 4.3% in Wednesday's pre-market.",
+      "tier_reason": "The BUG cybersecurity fund rose 2.3% on Tuesday, and at least five large security stocks were up a further 3.2% to 4.3% in Wednesday pre-market trading after the disclosure.",
       "link_ids": [
        89568,
        89545
@@ -222,11 +183,74 @@
    },
    {
     "tier": "medium",
-    "summary": "Oracle reportedly lined up $15.7 billion from Broadcom for OpenAI chips, SK Hynix ordered $7 billion of ASML tools, and a judge froze single-stock perpetual futures.",
+    "summary": "The 10-year Treasury yield held near 5.1% before Fed minutes, oil fell, Oracle arranged Broadcom financing for OpenAI chips, and a judge halted single-stock perpetual futures.",
     "items": [
      {
-      "title": "Oracle reportedly lines up $15.7 billion from Broadcom for OpenAI chips",
-      "summary": "Oracle arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño chips, The Information reported. The chips could reduce OpenAI's reliance on Nvidia.",
+      "title": "10-year yield nears 5.1% as investors await Fed minutes",
+      "summary": "The 10-year Treasury yield rose about 1 basis point to 5.08% early Wednesday, after touching 5.10% on Tuesday, ahead of minutes from the Fed's December meeting. Rising yields weighed on stocks in light Tuesday trading.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       96584,
+       91894,
+       97294,
+       97730
+      ],
+      "detail": [
+       "The minutes were due at 2:00 p.m. ET Wednesday and cover the Dec. 8-9 meeting, when the Fed raised its rate a quarter point to 4%-4.25%.",
+       "Futures pricing showed an 85% chance of another quarter-point hike at the Jan. 26-27 meeting.",
+       "On Tuesday the S&P 500 fell 0.3% to 7,393.40, the Nasdaq Composite 0.6%, the Dow 0.1% and the Russell 2000 0.2%.",
+       "A $44 billion sale of 7-year notes drew weak demand, pricing 1.5 basis points above the pre-auction level.",
+       "At about 8:05 a.m. ET Wednesday, S&P 500 futures were up 0.2% and Nasdaq 100 futures 0.6%."
+      ],
+      "extra_sources": [
+       {
+        "title": "How major US stock indexes fared Tuesday 12/29/2026",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+       },
+       {
+        "title": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides",
+        "url": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides"
+       }
+      ],
+      "link_ids": [
+       96584,
+       91894,
+       97294,
+       97730
+      ]
+     },
+     {
+      "title": "Oil falls as US stockpile estimate outweighs Iran tension",
+      "summary": "US crude fell 2.3% to $77.14 a barrel by about 8:05 a.m. ET Wednesday after an industry estimate showed US stockpiles jumped 8.5 million barrels last week. Traders looked past Tehran's rejection of direct talks with the US.",
+      "tilt": "mixed",
+      "tickers": [],
+      "news_ids": [
+       93860
+      ],
+      "detail": [
+       "Brent crude was down 2.6% at $87.07 at the same time.",
+       "The American Petroleum Institute's estimated build would be the largest since early August if official data confirmed it.",
+       "Official US inventory data was due at 10:30 a.m. ET Wednesday.",
+       "Iran wants sanctions lifted and the US naval blockade ended before it will negotiate."
+      ],
+      "extra_sources": [
+       {
+        "title": "Oil falls as US stockpile build offsets Hormuz risks, renewed Iran tensions",
+        "url": "https://in.investing.com/news/commodities-news/oil-falls-as-us-stockpile-build-offsets-hormuz-risks-renewed-iran-tensions-5775614"
+       },
+       {
+        "title": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides",
+        "url": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides"
+       }
+      ],
+      "link_ids": [
+       93860
+      ]
+     },
+     {
+      "title": "Oracle lines up $15.7 billion from Broadcom for OpenAI chips",
+      "summary": "Oracle arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño chips, The Information reported. The chips could reduce OpenAI's reliance on Nvidia for running AI models.",
       "tilt": "mixed",
       "tickers": [
        "ORCL",
@@ -237,15 +261,15 @@
        95835
       ],
       "detail": [
-       "Oracle could buy the chips and lease them to OpenAI.",
-       "Both companies disclosed matching loan terms in filings, but neither named the other or the chips.",
-       "The loan carries a fixed 5.5% rate, can be drawn through March 29, 2029, and had no borrowings as of Nov. 30.",
-       "Broadcom was up 1.3% and Oracle 0.7% in pre-market trading, according to a report published at 8:11 a.m. ET Wednesday."
+       "Oracle could buy the chips and lease them to OpenAI, and total purchases could exceed the loan.",
+       "Filings by both companies show matching terms without naming the counterparty: a fixed 5.5% rate, draws allowed through March 29, 2029, and repayment over five years.",
+       "Oracle had drawn nothing as of Nov. 30, when it also had $263 billion of additional lease commitments, nearly all for data centers.",
+       "Broadcom was up 1.3% in pre-market trading at about 8:05 a.m. ET Wednesday."
       ],
       "extra_sources": [
        {
-        "title": "Why Broadcom Bankrolling Oracle's Chip Purchases for OpenAI Would Matter",
-        "url": "https://247wallst.com/investing/2026/12/30/why-broadcom-bankrolling-oracles-chip-purchases-for-openai-would-matter/"
+        "title": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides",
+        "url": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides"
        }
       ],
       "link_ids": [
@@ -253,8 +277,8 @@
       ]
      },
      {
-      "title": "SK Hynix to buy about $7 billion of ASML chipmaking equipment",
-      "summary": "SK Hynix plans to buy €6.53 billion ($6.94 billion) of lithography machines from ASML, a sign that memory makers are still spending heavily to expand.",
+      "title": "SK Hynix to buy about $7 billion of ASML equipment",
+      "summary": "SK Hynix plans to buy about $6.9 billion of deep ultraviolet chipmaking scanners from ASML to support memory-chip production. The order adds to ASML's sales but also points to more memory supply.",
       "tilt": "positive",
       "tickers": [
        "ASML",
@@ -264,23 +288,18 @@
        97295
       ],
       "detail": [
-       "The order covers deep ultraviolet scanners, with the final delivery due by Dec. 31, 2028.",
-       "SK Hynix will pay as each machine is delivered, and the filing does not say how many are included.",
-       "The order could help ASML offset expected tighter restrictions on equipment sales to China.",
-       "ASML's US shares were reported up about 0.6% to 0.7% in pre-market trading."
+       "Payments are made as machines arrive, with final delivery expected by Dec. 31, 2028.",
+       "The order follows a March deal worth about $7.9 billion for ASML's more advanced extreme ultraviolet scanners.",
+       "SK Hynix's US-listed shares were up 1.3% in pre-market trading at about 8:05 a.m. ET Wednesday."
       ],
       "extra_sources": [
        {
-        "title": "SK Hynix to buy €6.5B of ASML chipmaking machines for memory production",
-        "url": "https://stockanalysis.com/news/sk-hynix-asml-duv-scanner-order/"
+        "title": "SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028",
+        "url": "https://finance.yahoo.com/technology/articles/sk-hynix-buy-6-9-091107732.html"
        },
        {
-        "title": "ASML wins SK hynix order equal to a third of its China sales for two years",
-        "url": "https://www.techi.com/asml-sk-hynix-order-duv-scanners-china-sales/"
-       },
-       {
-        "title": "SK Hynix to buy $7 billion of ASML lithography machines to boost AI chip output",
-        "url": "https://finance.yahoo.com/markets/stocks/article/sk-hynix-to-buy-7-billion-of-asml-lithography-machines-to-boost-ai-chip-output-152120310.html"
+        "title": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides",
+        "url": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides"
        }
       ],
       "link_ids": [
@@ -288,33 +307,30 @@
       ]
      },
      {
-      "title": "Judge freezes approvals for single-stock perpetual futures",
-      "summary": "A New York federal judge on Tuesday stayed regulatory approvals that let Kalshi, Coinbase and Bitnomial offer single-stock perpetual futures. The ruling favors established exchanges such as Cboe and CME.",
+      "title": "Judge halts single-stock perpetual futures at Kalshi and Coinbase",
+      "summary": "A New York federal judge on Tuesday stayed regulatory approval of single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial. The ruling blocks a new product line and helps established exchanges such as Cboe and CME.",
       "tilt": "mixed",
       "tickers": [
        "COIN",
        "CBOE",
        "CME",
+       "ICE",
        "PURR"
       ],
       "news_ids": [
        98974
       ],
       "detail": [
-       "Judge Lorna Schofield found the contracts are likely swaps under the SEC's authority rather than futures under the Commodity Futures Trading Commission (CFTC).",
-       "The CFTC has seven days to comply and its chairman said it plans to appeal.",
-       "Kalshi's stock contracts recorded $10.75 billion in notional volume in November, their first month.",
-       "Hyperliquid Strategies shares fell 8.5% on Tuesday, and the related HYPE token lost more than 7%.",
-       "The suit came from a trade group whose members include Cboe and Citadel Securities."
+       "The exchanges have seven days to comply, according to CNBC.",
+       "The judge found that the Commodity Futures Trading Commission (CFTC) likely lacked authority, because the contracts look like swaps that fall under the SEC.",
+       "The CFTC's chairman said the agency plans to appeal.",
+       "Kalshi had listed more than 100 of these contracts since the November approval.",
+       "Hyperliquid Strategies fell 8.5% on Tuesday, and Hyperliquid's HYPE token fell more than 7%."
       ],
       "extra_sources": [
        {
         "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency 'acted unlawfully'",
         "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004"
-       },
-       {
-        "title": "Judge Freezes the CFTC Approvals That Let Coinbase and Kalshi Offer Stock Perpetuals",
-        "url": "https://finance.yahoo.com/markets/options/articles/judge-freezes-cftc-approvals-let-102036465.html"
        }
       ],
       "link_ids": [
@@ -322,61 +338,41 @@
       ]
      },
      {
-      "title": "Micron falls despite forecast for higher DRAM prices",
-      "summary": "Micron fell 4.54% on Tuesday even as TrendForce projected DRAM memory prices will rise 3% to 8% in the first quarter of 2027. NAND memory prices are seen falling by the same range.",
-      "tilt": "mixed",
+      "title": "Aptiv to drop from S&P 500 to the SmallCap 600",
+      "summary": "Aptiv will leave the S&P 500 for the S&P SmallCap 600 after its shares fell 42% in 2026, adjusted for a spin-off. Funds tracking the S&P 500 will have to sell the stock, though small-cap funds will buy.",
+      "tilt": "negative",
       "tickers": [
-       "MU"
+       "APTV",
+       "AXM",
+       "FLEX",
+       "WRLD"
       ],
       "news_ids": [
-       91046
+       90070
       ],
       "detail": [
-       "Micron's CEO has said supply should stay tight through 2027 and 2028.",
-       "The shares were up about 150% for the year but more than 40% below their June 25 intraday high of $1,255.",
-       "Concern that Apple could use memory from China's CXMT had weighed on the stock; Jefferies said CXMT's removal from a US military list does not meaningfully raise that chance."
+       "Axiom Solutions, a Flex spin-off that makes power and cooling systems for AI data centers, takes its S&P 500 place before the open on Jan. 4.",
+       "Aptiv joins the SmallCap 600 on Jan. 5, replacing World Acceptance.",
+       "Aptiv's market value was about $7.6 billion at Monday's close of $37.73.",
+       "MarketWatch reported that Wall Street still thinks the stock can rebound."
       ],
       "extra_sources": [
        {
-        "title": "Stock Market Today, December 29, 2026: Tech Stocks Drag the Market Lower",
-        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
-       }
-      ],
-      "link_ids": [
-       91046
-      ]
-     },
-     {
-      "title": "Oil slips as supply recovery outweighs stalled Iran talks",
-      "summary": "US crude fell about 1.25% to $77.90 a barrel early Wednesday as recovering supply outweighed Tehran's rejection of direct talks with the US. Lower oil eases inflation pressure but weighs on energy producers.",
-      "tilt": "mixed",
-      "tickers": [],
-      "news_ids": [
-       93860
-      ],
-      "detail": [
-       "Brent crude fell about 1.4% to roughly $88.15 early Wednesday.",
-       "On Tuesday, US crude settled at $78.93, down 1.2%, and Brent at $89.37, down 0.9%.",
-       "Iran wants sanctions lifted and the naval blockade ended before negotiations.",
-       "Expectations of a global oil surplus next year have also limited prices."
-      ],
-      "extra_sources": [
-       {
-        "title": "Brent settles at $89.37 and WTI at $78.93 as Hormuz attacks fail to lift oil",
-        "url": "https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t"
+        "title": "Aptiv Is Out of the S&P 500, and It's Going Strait to the Small-Cap Index",
+        "url": "https://247wallst.com/investing/2026/12/29/aptiv-is-out-of-the-sp-500-and-its-going-strait-to-the-small-cap-index/"
        },
        {
-        "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-        "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+        "title": "What S&P Dow Jones Indices' Year-End Shuffle Means for Aptiv, IonQ and Aveanna",
+        "url": "https://kalkine.com/news/general-news/what-sp-dow-jones-indices-year-end-shuffle-means-for-aptiv-ionq-and-aveanna"
        }
       ],
       "link_ids": [
-       93860
+       90070
       ]
      },
      {
       "title": "S&P 500 and Dow form first 'death crosses' since April 2025",
-      "summary": "The S&P 500 and Dow both saw their 50-day average price fall below the 200-day average at Tuesday's close, a sign of weaker momentum. Analysts say the signal often lags the market.",
+      "summary": "The 50-day averages of the S&P 500 and the Dow fell below their 200-day averages at Tuesday's close, the first such 'death crosses' since April 2025. Analysts called it a lagging signal that does not guarantee more losses.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
@@ -384,14 +380,17 @@
        98317
       ],
       "detail": [
-       "The S&P 500's 50-day average was about 7,394 against a 200-day average of about 7,399.",
-       "The index closed about 5.4% below its October record close.",
-       "The Nasdaq Composite formed the same pattern earlier in December and the Russell 2000 in November."
+       "The S&P 500's 50-day average was near 7,394 and its 200-day average near 7,399.",
+       "The S&P 500 was higher a month later after 13 of 22 earlier crosses since 1980."
       ],
       "extra_sources": [
        {
         "title": "S&P 500 and Dow hit death crosses as 50-day averages sink below 200-day",
         "url": "https://stockanalysis.com/news/sp-500-dow-death-crosses-first-since-april-2025/"
+       },
+       {
+        "title": "The S&P 500 and the Dow Just Flashed Death Crosses on the Same Day",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-dow-just-flashed-120330010.html"
        }
       ],
       "link_ids": [
@@ -400,35 +399,12 @@
       ]
      },
      {
-      "title": "US growth may have stalled in the fourth quarter",
-      "summary": "US gross domestic product could show no growth for the final months of 2026, MarketWatch reported, after the fastest pace in three years. The report cautions that the weak figure may mislead.",
-      "tilt": "mixed",
-      "tickers": [],
-      "news_ids": [
-       90519
-      ],
-      "detail": [
-       "The Atlanta Fed's tracking model cut its fourth-quarter growth estimate to 0.8% from 1.5% on Dec. 23, its lowest of the quarter.",
-       "Trade has been a major drag on that estimate.",
-       "The model's next update is scheduled for Jan. 4."
-      ],
-      "extra_sources": [
-       {
-        "title": "Atlanta Fed's GDPNow model estimate of fourth-quarter GDP growth falls from 1.5% to 0.8%",
-        "url": "https://stockanalysis.com/news/atlanta-fed-gdpnow-q4-december-23-2026/"
-       }
-      ],
-      "link_ids": [
-       90519
-      ]
-     },
-     {
-      "title": "House Democrats call AI chiefs to testify in February",
-      "summary": "The incoming House Energy and Commerce chair, Frank Pallone, set a Feb. 9 hearing with the heads of leading AI companies, pointing to tougher regulation under the new Democratic Congress.",
+      "title": "AI chiefs called to testify before House panel in February",
+      "summary": "Incoming House Energy and Commerce Chair Frank Pallone said the heads of Alphabet, Meta, SpaceX, Anthropic and OpenAI would testify on Feb. 9. It signals tougher AI oversight as Democrats take control of Congress.",
       "tilt": "mixed",
       "tickers": [
-       "META",
        "GOOGL",
+       "META",
        "SPCX",
        "ANT"
       ],
@@ -437,9 +413,9 @@
        92620
       ],
       "detail": [
-       "Those called are Dario Amodei (Anthropic), Sam Altman (OpenAI), Elon Musk (SpaceX), Mark Zuckerberg (Meta) and Sundar Pichai (Alphabet).",
-       "Senator Bernie Sanders separately asked the same leaders and Microsoft's Satya Nadella to testify, with no date set.",
-       "Some experts told MarketWatch that safety rules could help Big Tech by raising rivals' costs, while others called the hearings political theater."
+       "Pallone said lawmakers want 'strong, enforceable guardrails' for AI.",
+       "Senator Bernie Sanders separately asked the same executives and Microsoft's Satya Nadella to testify publicly, with no date set.",
+       "Some experts told MarketWatch that new safety rules could help Big Tech by raising rivals' costs, while others called the hearings political theater."
       ],
       "extra_sources": [],
       "link_ids": [
@@ -448,9 +424,31 @@
       ]
      },
      {
-      "title": "Trump keeps pressure on Cuba after strikes; defense stocks dip",
-      "summary": "President Trump said US patience with Cuba's government \"is not unlimited\" after Monday's strikes near Havana's port. Markets showed little alarm, and Northrop Grumman fell 3.5% pre-market Wednesday on signs of easing tension.",
-      "tilt": "mixed",
+      "title": "Anthropic ends Claude Desktop data test after backlash",
+      "summary": "Anthropic ended an undisclosed fraud test that collected device data from fewer than 10% of eligible Claude Desktop accounts. The backlash challenges its safety image, but the shares still rose 1.5% on Tuesday.",
+      "tilt": "negative",
+      "tickers": [
+       "ANT"
+      ],
+      "news_ids": [
+       88930,
+       94632
+      ],
+      "detail": [
+       "The test ran from Dec. 15 to Dec. 27, and Anthropic says it did not read chats or documents.",
+       "Anthropic is deleting the data, except where the law requires it to be kept, and ended a similar test on its phone apps.",
+       "In July the company removed code from Claude Code that was found to be monitoring users in China."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       88930,
+       94632
+      ]
+     },
+     {
+      "title": "Trump keeps pressure on Cuba after US strike",
+      "summary": "Trump said US patience with Cuba 'is not unlimited' after Monday's strike on military facilities near Havana's port, which the UN chief called illegal. Markets have reacted little so far.",
+      "tilt": "neutral",
       "tickers": [
        "NOC",
        "LMT"
@@ -459,9 +457,9 @@
        94481
       ],
       "detail": [
-       "Lockheed Martin was down 0.7% pre-market.",
-       "UN Secretary-General António Guterres called the strikes a violation of international law, and Russia, China, Mexico and France condemned them.",
-       "Trump described talks with Cuba as very good, but Cuba's UN envoy said there had been none."
+       "Trump said Secretary of State Marco Rubio was holding 'very good talks' with Havana, while Cuba's UN ambassador denied any talks.",
+       "Russia, China, Mexico and France condemned the attack.",
+       "Northrop Grumman was down 3.5% in pre-market trading at about 7:50 a.m. ET Wednesday, which Investing.com tied to easing US-Cuba tension."
       ],
       "extra_sources": [
        {
@@ -474,17 +472,17 @@
       ]
      },
      {
-      "title": "China chip export bill nears law as Taiwan worries rise",
-      "summary": "A bill tightening controls on chip exports to China becomes law Friday unless Trump vetoes it, which he has said he will not do. Axios reported he privately called a Chinese attack on Taiwan \"inevitable\" as a result.",
+      "title": "Chip export bill and Cuba strike sharpen Taiwan concerns",
+      "summary": "Trump privately told lawmakers a Chinese attack on Taiwan is 'inevitable' now that Congress has passed tighter chip export controls, Axios reported. Analysts told CNBC an invasion is unlikely in the near future.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
        91931
       ],
       "detail": [
-       "Congress passed the bill unanimously this month, and it also strengthens penalties for violations.",
-       "Taiwan leads the global semiconductor industry, so any conflict there would threaten chip supply.",
-       "Experts said the US strike on Cuba could strengthen Beijing's argument for acting against Taiwan."
+       "The bill expands limits on chip exports to China and stiffens penalties, and becomes law automatically on Friday unless vetoed.",
+       "Trump objects to the bill but has said he will not veto it.",
+       "Analysts said Beijing is studying how the US justified its Cuba strike."
       ],
       "extra_sources": [],
       "link_ids": [
@@ -492,59 +490,79 @@
       ]
      },
      {
-      "title": "Anthropic ends Claude Desktop data test after privacy backlash",
-      "summary": "Anthropic shut down an undisclosed fraud-prevention test that collected device data from fewer than 10% of eligible Claude Desktop accounts. The episode challenges its safety-focused reputation.",
+      "title": "US economy may show no growth in the fourth quarter",
+      "summary": "US growth could come in near zero for the fourth quarter after the fastest pace in three years, MarketWatch reported, while cautioning that the weak figure may mislead.",
       "tilt": "negative",
-      "tickers": [
-       "ANT"
-      ],
+      "tickers": [],
       "news_ids": [
-       88930,
-       94632
+       90519
       ],
       "detail": [
-       "The test ran from Dec. 15 to 27 and excluded Team and Enterprise accounts.",
-       "Anthropic said the tool did not read chats or documents, but acknowledged the code could have accessed more than it collected.",
-       "It was the second time in about six months that the company removed data-collection code found by outside researchers.",
-       "The shares still rose 1.5% on Tuesday."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       88930,
-       94632
-      ]
-     },
-     {
-      "title": "Aptiv to leave S&P 500 for small-cap index",
-      "summary": "Aptiv will drop from the S&P 500 to the S&P SmallCap 600 after its shares fell 42% this year, forcing index funds to adjust their holdings. Wall Street analysts still see room for a recovery, MarketWatch reported.",
-      "tilt": "negative",
-      "tickers": [
-       "APTV",
-       "FLEX",
-       "WRLD"
-      ],
-      "news_ids": [
-       90070
-      ],
-      "detail": [
-       "Axiom Solutions, an AI data-center power and cooling business being spun off from Flex, takes its place on Jan. 4.",
-       "Aptiv joins the SmallCap 600 on Jan. 5, replacing World Acceptance.",
-       "Aptiv's market value is about $7.64 billion.",
-       "The auto supplier has flagged about $700 million of chip cost inflation for 2027."
+       "The Atlanta Fed's tracking model put fourth-quarter growth at 0.8% on Dec. 23, down from 1.5% on Dec. 17.",
+       "Official data put third-quarter growth at 4.3%.",
+       "The model's next update was scheduled for Jan. 4."
       ],
       "extra_sources": [
        {
-        "title": "Aptiv Is Out of the S&P 500, and It's Going Strait to the Small-Cap Index",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/aptiv-p-500-going-strait-210245930.html"
+        "title": "Atlanta Fed's GDPNow model estimate of fourth-quarter GDP growth falls from 1.5% to 0.8%",
+        "url": "https://stockanalysis.com/news/atlanta-fed-gdpnow-q4-december-23-2026/"
+       },
+       {
+        "title": "Atlanta Fed GDPNow estimate for Q4 growth falls sharply to 0.8% from 1.5%",
+        "url": "https://investinglive.com/central-banks/atlanta-fed-gdpnow-estimate-for-q4-growth-falls-sharply-to-0-8-from-1-5/"
        }
       ],
       "link_ids": [
-       90070
+       90519
       ]
      },
      {
-      "title": "Bass Pro parent opens $3.05-a-share offer for Sportsman's Warehouse",
-      "summary": "Great Outdoors Group, the parent of Bass Pro Shops, began its tender offer for Sportsman's Warehouse at $3.05 a share in cash, about 118% above the price before the deal was announced.",
+      "title": "Tesla faces pressure to deliver in 2027 without SpaceX deal",
+      "summary": "With a SpaceX merger off the table, investors will want Tesla to hit milestones in 2027 rather than rely on its story, MarketWatch wrote.",
+      "tilt": "negative",
+      "tickers": [
+       "TSLA",
+       "SPCX"
+      ],
+      "news_ids": [
+       98318
+      ],
+      "detail": [
+       "Merger talks collapsed on Dec. 7 over price and other terms, and Tesla shares fell 10.4% that day.",
+       "The Cybercab robotaxi and Optimus robot remain unproven and could face engineering or regulatory delays, Reuters reported."
+      ],
+      "extra_sources": [
+       {
+        "title": "Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse",
+        "url": "https://www.investing.com/news/stock-market-news/tesla-faces-pressure-to-prove-cybercab-optimus-plans-after-spacex-deal-collapse-5071698"
+       }
+      ],
+      "link_ids": [
+       98318
+      ]
+     },
+     {
+      "title": "Starbucks to test pizza bites and new sandwiches in 2027",
+      "summary": "Starbucks will test pizza-inspired bites, new bakery items and upgraded breakfast sandwiches in fiscal 2027 to extend its turnaround. Food brings in about $6 billion a year in North America.",
+      "tilt": "positive",
+      "tickers": [
+       "SBUX"
+      ],
+      "news_ids": [
+       88479
+      ],
+      "detail": [
+       "Food makes up about a quarter of sales at US company-operated cafes.",
+       "Starbucks projects 4% North American same-store sales growth for fiscal 2027, after US growth of 7.7% in the latest quarter."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       88479
+      ]
+     },
+     {
+      "title": "Bass Pro parent opens $3.05 tender for Sportsman's Warehouse",
+      "summary": "Great Outdoors Group, the parent of Bass Pro Shops, began its tender offer for Sportsman's Warehouse at $3.05 a share in cash. The offer expires just after midnight ET at the end of Jan. 12 unless extended.",
       "tilt": "positive",
       "tickers": [
        "SPWH"
@@ -553,14 +571,13 @@
        88397
       ],
       "detail": [
-       "The offer expires one minute after 11:59 p.m. ET on Jan. 12, unless extended.",
-       "A majority of shares must be tendered; there is no financing condition and no shareholder vote is needed.",
-       "One outlet valued the offer at roughly $119 million.",
-       "An earlier $18-a-share deal was abandoned after opposition from the Federal Trade Commission."
+       "The price is a premium of about 118% to the Dec. 11 close, before the deal was announced.",
+       "The offer needs a majority of shares, counting those the buyer already owns, and has no financing condition.",
+       "A 2020 deal at $18 a share was dropped after the Federal Trade Commission opposed it."
       ],
       "extra_sources": [
        {
-        "title": "Great American Outdoors to acquire Sportsman's Warehouse",
+        "title": "Great American Outdoors acquire Sportsman's Warehouse",
         "url": "https://www.retail-insight-network.com/newsletters/great-american-outdoors-acquire-sportsmans-warehouse"
        },
        {
@@ -573,57 +590,8 @@
       ]
      },
      {
-      "title": "Starbucks to test new food items in 2027",
-      "summary": "Starbucks plans to test pizza-inspired bites, new bakery items and upgraded breakfast sandwiches in fiscal 2027 to support its turnaround. Food brings in about $6 billion a year in North America.",
-      "tilt": "positive",
-      "tickers": [
-       "SBUX"
-      ],
-      "news_ids": [
-       88479
-      ],
-      "detail": [
-       "Food makes up about a quarter of sales at US company-operated cafes.",
-       "The company projects 4% same-store sales growth in North America for fiscal 2027.",
-       "More grilled cheese options arrive in early 2027, with sandwich upgrades later in the year."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       88479
-      ]
-     },
-     {
-      "title": "Sumitomo Mitsui to take control of India's Yes Bank",
-      "summary": "Sumitomo Mitsui plans to take control of Yes Bank by merging its Indian branches into the lender and injecting up to $5.7 billion.",
-      "tilt": "neutral",
-      "tickers": [
-       "SMFG"
-      ],
-      "news_ids": [
-       98038
-      ],
-      "detail": [
-       "The Japanese group already owned about 25% of Yes Bank.",
-       "Local media reported before the announcement that it aimed to lift its stake above 60%.",
-       "The full source article could not be opened, so the terms come from its summary."
-      ],
-      "extra_sources": [
-       {
-        "title": "Japan's Sumitomo Mitsui plans to acquire India's Yes Bank",
-        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/28/japan-s-sumitomo-mitsui-plans-to-acquire-india-s-yes-bank"
-       },
-       {
-        "title": "SMFG Set to Own 24.2% Stake in Yes Bank After CA Basque Deal",
-        "url": "https://news.bloombergtax.com/bankruptcy-law/smfg-set-to-own-24-2-stake-in-yes-bank-after-ca-basque-deal"
-       }
-      ],
-      "link_ids": [
-       98038
-      ]
-     },
-     {
-      "title": "NESR completes majority purchase of DyVaR water technology",
-      "summary": "National Energy Services Reunited bought a majority stake in Salttech, the Dutch developer of DyVaR desalination technology, to expand its oilfield water treatment business.",
+      "title": "NESR buys majority of water technology developer",
+      "summary": "National Energy Services Reunited completed the purchase of a majority stake in Salttech, the Dutch developer of DyVaR desalination technology. It did not disclose the price or exact stake.",
       "tilt": "positive",
       "tickers": [
        "NESR"
@@ -632,24 +600,17 @@
        98744
       ],
       "detail": [
-       "The release gave neither the price nor the exact stake.",
-       "The technology treats very salty water for reuse and concentrates brine for recovery of minerals such as lithium.",
-       "Salttech will join NESR's Environment & Decarbonization Applications segment."
+       "DyVaR treats very salty water that standard desalination struggles with, recovering fresh water and concentrating brine for minerals such as lithium.",
+       "Salttech joins NESR's Environment & Decarbonization Applications segment."
       ],
       "extra_sources": [],
       "link_ids": [
        98744
       ]
-     }
-    ]
-   },
-   {
-    "tier": "low",
-    "summary": "Smaller private deals, year-end outlooks for bitcoin, gold and Chinese stocks, overseas market updates, and personal finance columns made up the routine news.",
-    "items": [
+     },
      {
-      "title": "Concord Medical sells Ascendium unit to its chairman's company",
-      "summary": "Concord Medical agreed to sell Ascendium Group for about $4.48 million to a company controlled by its chairman and CEO.",
+      "title": "Concord Medical sells unit to its chairman for $4.48 million",
+      "summary": "Concord Medical agreed to sell its Ascendium Group unit for $4.48 million to a company controlled by its chairman and CEO, Jianyu Yang.",
       "tilt": "neutral",
       "tickers": [
        "CCM"
@@ -657,16 +618,73 @@
       "news_ids": [
        91850
       ],
+      "detail": [
+       "Payment comes in two equal parts, the second due within five months of closing.",
+       "The release describes Ascendium as a former intermediate holding company."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       91850
+      ]
+     }
+    ]
+   },
+   {
+    "tier": "low",
+    "summary": "Sumitomo Mitsui moved to take control of India's Yes Bank, Asian stocks were mixed, gold was steady, and commentators debated bitcoin, the Fed and year-end trading.",
+    "items": [
+     {
+      "title": "Sumitomo Mitsui to take control of India's Yes Bank",
+      "summary": "Sumitomo Mitsui plans to merge its Indian branches into Yes Bank and inject up to $5.7 billion.",
+      "tilt": "neutral",
+      "tickers": [
+       "SMFG"
+      ],
+      "news_ids": [
+       98038
+      ],
       "detail": [],
       "extra_sources": [],
       "group": "Deals",
       "link_ids": [
-       91850
+       98038
       ]
      },
      {
-      "title": "Sentinel Capital sells Total Military Management",
-      "summary": "Private equity firm Sentinel Capital Partners sold Total Military Management, a relocation services provider for US military personnel.",
+      "title": "Assa Abloy completes sale of PKI unit to Vista",
+      "summary": "Assa Abloy closed the sale of HID's PKI business to Vista Equity Partners, expecting a gain of about 850 million Swedish kronor.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       92001,
+       92000
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Deals",
+      "link_ids": [
+       92001
+      ]
+     },
+     {
+      "title": "Huhtamaki to buy Spanish packaging maker Cemosa",
+      "summary": "Finland's Huhtamaki agreed to buy a molded-fiber egg and fruit packaging supplier in Spain and Portugal.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       98596,
+       98595
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Deals",
+      "link_ids": [
+       98596
+      ]
+     },
+     {
+      "title": "Sentinel sells Total Military Management",
+      "summary": "Sentinel Capital Partners sold the military relocation services provider.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -681,7 +699,7 @@
      },
      {
       "title": "Wand AI acquires Quantillium",
-      "summary": "Wand AI bought financial data company Quantillium to expand its AI agents for financial research and analysis.",
+      "summary": "Private company Wand AI bought Quantillium to add financial data to its AI agent platform.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -711,7 +729,7 @@
      },
      {
       "title": "Meridian Luxury Group buys motorcoach maker Foretravel",
-      "summary": "Meridian Luxury Group completed its purchase of Texas luxury motorcoach manufacturer Foretravel from its longtime owners.",
+      "summary": "Meridian Luxury Group completed its purchase of the Texas motorcoach manufacturer.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -722,43 +740,11 @@
       "group": "Deals",
       "link_ids": [
        89149
-      ]
-     },
-     {
-      "title": "ASSA ABLOY completes sale of PKI unit to Vista Equity",
-      "summary": "ASSA ABLOY closed the sale of HID's PKI business to Vista Equity Partners and expects a pre-tax gain of about 850 million Swedish kronor.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       92001,
-       92000
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Deals",
-      "link_ids": [
-       92001
-      ]
-     },
-     {
-      "title": "Huhtamaki to acquire Spanish packaging maker Cemosa",
-      "summary": "Finland's Huhtamaki agreed to buy Grupo Celulosas Moldeadas, a molded fiber egg and fruit packaging supplier in Spain and Portugal.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       98596,
-       98595
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Deals",
-      "link_ids": [
-       98596
       ]
      },
      {
       "title": "Hall Lidar and Velodyne Space buy Montana headquarters",
-      "summary": "The two sister companies acquired an 80,000-square-foot Montana site for drone defense and space launch work, opening in the first quarter of 2027.",
+      "summary": "The sister companies bought an 80,000-square-foot site for drone defense and space launch work, opening in the first quarter of 2027.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -772,8 +758,8 @@
       ]
      },
      {
-      "title": "WSJ examines Kalshi's tools for market makers",
-      "summary": "The Wall Street Journal reported that Kalshi quietly gave market makers tools to avoid sharp bettors and overstated its Wall Street clientele.",
+      "title": "Kalshi gave market-makers tools to avoid sharp bettors",
+      "summary": "A WSJ investigation said Kalshi quietly gave market-makers such tools and overstated its Wall Street clientele.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
@@ -788,7 +774,7 @@
      },
      {
       "title": "Swatch sales bump may not last",
-      "summary": "A recent rise in Swatch Group sales appears tied to a one-off Audemars Piguet collaboration rather than a deeper recovery, the WSJ said.",
+      "summary": "WSJ attributed Swatch Group's recent sales gain to a one-off Audemars Piguet collaboration rather than a deeper recovery.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -803,8 +789,8 @@
      },
      {
       "title": "Asian bank cyberattacks led to $20 million in transfers",
-      "summary": "Four attacks on Asian banks caused about $20 million in unauthorized transfers, and customers could face tighter limits in 2027.",
-      "tilt": "negative",
+      "summary": "Four attacks on Asian banks caused about $20 million in unauthorized transfers and could bring tighter customer limits in 2027.",
+      "tilt": "neutral",
       "tickers": [],
       "news_ids": [
        93733
@@ -817,9 +803,9 @@
       ]
      },
      {
-      "title": "Rare disease patients got first treatments in 2026",
-      "summary": "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.",
-      "tilt": "positive",
+      "title": "FDA approvals bring first treatments for some rare diseases",
+      "summary": "About half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.",
+      "tilt": "neutral",
       "tickers": [],
       "news_ids": [
        98536
@@ -832,8 +818,8 @@
       ]
      },
      {
-      "title": "Agencies update Community Reinvestment Act size thresholds",
-      "summary": "Federal bank regulators released their annual asset-size thresholds under Community Reinvestment Act rules, a routine adjustment.",
+      "title": "Agencies set annual Community Reinvestment Act thresholds",
+      "summary": "US bank regulators released their routine yearly update of the asset-size thresholds used in community lending rules.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -847,8 +833,38 @@
       ]
      },
      {
-      "title": "US natural gas steadies after big drop",
-      "summary": "US natural gas futures stabilized Tuesday after heavy losses in the previous session on expectations of limited heating demand well into January.",
+      "title": "Cuba strikes raise stakes for Rubio in 2028",
+      "summary": "CNBC looked at how the strikes affect the 2028 Republican race, where JD Vance's polling lead has narrowed.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       98377
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       98377
+      ]
+     },
+     {
+      "title": "What courts and Congress may do on prediction markets in 2027",
+      "summary": "Sports drove prediction market growth in 2026, and courts and Congress may shape what comes next.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       88929
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       88929
+      ]
+     },
+     {
+      "title": "US natural gas futures steady after sharp drop",
+      "summary": "Natural gas futures stabilized after Monday's heavy losses on forecasts for limited heating demand well into January.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -856,14 +872,14 @@
       ],
       "detail": [],
       "extra_sources": [],
-      "group": "Macro and policy",
+      "group": "Market commentary",
       "link_ids": [
        89058
       ]
      },
      {
       "title": "Gold steady despite US strike on Cuba",
-      "summary": "Gold held steady in early Asian trading Wednesday, drawing little safe-haven demand from the US strike on a Cuban naval facility.",
+      "summary": "Gold drew little safe-haven buying after the strike, broker XM said.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -877,8 +893,8 @@
       ]
      },
      {
-      "title": "Gold may bottom before Fed hikes end",
-      "summary": "A MarketWatch column says gold's November low of $3,426 an ounce is the key level for judging whether prices have bottomed.",
+      "title": "Gold may bottom before the Fed stops hiking",
+      "summary": "MarketWatch cited November's low of $3,426 an ounce as the key technical level for judging whether gold has bottomed.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -892,8 +908,98 @@
       ]
      },
      {
-      "title": "Ten things to watch in the market Tuesday",
-      "summary": "CNBC's Tuesday preview noted muted stock futures heading into the last trading days of the year.",
+      "title": "Hedge fund bets against the euro most bearish since 2020",
+      "summary": "Net hedge fund bets against the euro reached their most bearish since 2020, Saxo Markets said.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       93715
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       93715
+      ]
+     },
+     {
+      "title": "Asian stocks mixed ahead of Fed minutes",
+      "summary": "Asian stocks were mixed early Wednesday in thin holiday trading.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       93999
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       93999
+      ]
+     },
+     {
+      "title": "Nikkei slips 0.2% early as chip stocks fall",
+      "summary": "Japan's Nikkei was down 0.2% in early Wednesday trading as chip declines offset auto gains.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       93549
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       93549
+      ]
+     },
+     {
+      "title": "China stocks head for worst year since 2022",
+      "summary": "Chinese stocks lagged tech-heavy Asian markets in 2026 despite the country's strength in AI.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       92983
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       92983
+      ]
+     },
+     {
+      "title": "Strategist Tom Lee sees Fed turning neutral in 2027",
+      "summary": "Lee forecast that the Fed will finish raising rates sooner than markets expect and later begin easing.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       98319
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       98319
+      ]
+     },
+     {
+      "title": "A missing Santa Claus rally is no reason to panic",
+      "summary": "MarketWatch said stock declines between Christmas and New Year's do not doom the following year.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       90219
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       90219
+      ]
+     },
+     {
+      "title": "CNBC's top 10 things to watch Tuesday",
+      "summary": "CNBC's Investing Club flagged muted futures heading into the year's final trading days.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -907,23 +1013,8 @@
       ]
      },
      {
-      "title": "What 2027 holds for prediction markets",
-      "summary": "Sports helped drive prediction market growth in 2026, and courts and Congress may shape the industry next year.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       88929
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       88929
-      ]
-     },
-     {
-      "title": "Amazon options look expensive versus stock moves",
-      "summary": "A CNBC options column says Amazon's 30-day implied volatility of 29.7% is about three points above the stock's recent actual volatility.",
+      "title": "Amazon options look expensive against a calmer stock",
+      "summary": "A CNBC options column noted that Amazon options price in more movement than the stock has recently shown.",
       "tilt": "neutral",
       "tickers": [
        "AMZN"
@@ -939,8 +1030,23 @@
       ]
      },
      {
+      "title": "Oil analyst who called Iran war impact expects surplus",
+      "summary": "WSJ profiled an analyst's outlook, with crude still moving through the Strait of Hormuz and surpluses projected for 2027.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       94310
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       94310
+      ]
+     },
+     {
       "title": "Basic materials roundup",
-      "summary": "The WSJ collected short market notes on rare earth companies, gold and other basic materials.",
+      "summary": "WSJ collected short notes on rare earth companies, gold and other materials.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -954,83 +1060,23 @@
       ]
      },
      {
-      "title": "A missing Santa Claus rally need not spoil 2027",
-      "summary": "MarketWatch says stock declines between Christmas and New Year's have not reliably signaled a bad year ahead.",
+      "title": "Wall Street again faces trillions in new issues",
+      "summary": "A WSJ roundup of investing commentary highlighted the trillions of dollars of new issues facing Wall Street.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       90219
+       98191
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       90219
+       98191
       ]
      },
      {
-      "title": "Chinese stocks head for worst year since 2022",
-      "summary": "Chinese stocks are on course for their worst year since 2022 even as AI has lifted other technology-heavy Asian indexes.",
-      "tilt": "negative",
-      "tickers": [],
-      "news_ids": [
-       92983
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       92983
-      ]
-     },
-     {
-      "title": "Nikkei slips 0.2% in early trade on chip stocks",
-      "summary": "Japan's Nikkei was down 0.2% early Wednesday as declines in chip-related shares offset gains in auto stocks.",
-      "tilt": "negative",
-      "tickers": [],
-      "news_ids": [
-       93549
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       93549
-      ]
-     },
-     {
-      "title": "Asian stocks mixed ahead of Fed minutes",
-      "summary": "Asian stocks were mixed early Wednesday in holiday-thinned trading as investors awaited the Fed's meeting minutes.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       93999
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       93999
-      ]
-     },
-     {
-      "title": "Oil analyst sees surpluses next year",
-      "summary": "An analyst who correctly judged the Iran war's effect on oil spoke to the WSJ about what comes next, with surpluses projected for 2027.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       94310
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       94310
-      ]
-     },
-     {
-      "title": "Bitcoin forecasts range from $25,000 to $150,000",
-      "summary": "CNBC reviewed bitcoin price predictions after hoped-for new highs in 2026 did not arrive because of security concerns and economic pressures.",
+      "title": "Bitcoin forecasts for 2026 missed as new highs never came",
+      "summary": "CNBC reviewed predictions ranging from $25,000 to $150,000 after security and macro concerns weighed on bitcoin.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1045,69 +1091,22 @@
      },
      {
       "title": "How bitcoin lost its mojo",
-      "summary": "A WSJ feature argues that bitcoin, about to turn 18, is already in a midlife crisis.",
-      "tilt": "negative",
-      "tickers": [],
-      "news_ids": [
-       97731
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       97731
-      ]
-     },
-     {
-      "title": "Wall Street faces trillions in new issues",
-      "summary": "A WSJ roundup of investing analysis highlights the trillions of dollars in new securities that markets must absorb.",
+      "summary": "A WSJ feature argued that bitcoin, nearly 18 years old, is in a midlife crisis.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       98191
+       97731
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       98191
-      ]
-     },
-     {
-      "title": "Tom Lee sees Fed finishing hikes sooner than expected",
-      "summary": "Strategist Tom Lee forecast that the Fed will turn neutral in 2027 before starting to loosen policy.",
-      "tilt": "positive",
-      "tickers": [],
-      "news_ids": [
-       98319
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       98319
-      ]
-     },
-     {
-      "title": "Tesla must deliver milestones in 2027",
-      "summary": "MarketWatch says that without the SpaceX \"safety net,\" Tesla investors will look for concrete milestones next year.",
-      "tilt": "negative",
-      "tickers": [
-       "TSLA"
-      ],
-      "news_ids": [
-       98318
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       98318
+       97731
       ]
      },
      {
       "title": "Six stocks beaten down by tax-loss selling",
-      "summary": "A MarketWatch column lists six stocks it considers discounted because of year-end tax-loss selling.",
+      "summary": "MarketWatch listed six stocks it said look attractive after year-end tax-driven selling.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1121,7 +1120,7 @@
       ]
      },
      {
-      "title": "Corporate insiders used trusts to pass on $178 billion",
+      "title": "Insiders used trusts to pass $178 billion to heirs",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1151,7 +1150,7 @@
       ]
      },
      {
-      "title": "Opinion: Should credit-card rates be capped?",
+      "title": "Opinion: Should credit-card interest rates be capped?",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1166,7 +1165,7 @@
       ]
      },
      {
-      "title": "Should I sell my mutual funds for tax losses by Dec. 31?",
+      "title": "Should I start tax-loss harvesting by Dec. 31?",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1181,7 +1180,7 @@
       ]
      },
      {
-      "title": "Four prediction market wagers to avoid",
+      "title": "Four types of prediction market wagers to avoid",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1196,7 +1195,7 @@
       ]
      },
      {
-      "title": "How to work less without retiring",
+      "title": "Want to work less but not ready to retire?",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1211,7 +1210,7 @@
       ]
      },
      {
-      "title": "Who can get the $1,000 Saver's Match",
+      "title": "The Saver's Match starts in 2027: who can get $1,000",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1226,7 +1225,7 @@
       ]
      },
      {
-      "title": "Luxury collectibles lag but pay 'emotional dividends'",
+      "title": "Luxury collectibles slump but pay 'emotional dividends'",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1256,7 +1255,7 @@
       ]
      },
      {
-      "title": "My husband, 62, wants to retire. Can I ask him to wait?",
+      "title": "My husband, 62, wants to retire. Is it selfish to ask him to wait?",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1268,21 +1267,6 @@
       "group": "Not market-related",
       "link_ids": [
        97570
-      ]
-     },
-     {
-      "title": "Cuba strikes raise stakes for Rubio in 2028",
-      "summary": "",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       98377
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Not market-related",
-      "link_ids": [
-       98377
       ]
      }
     ]
@@ -1783,20 +1767,20 @@
  ],
  "verification": {
   "status": "verified",
-  "checked_at": "2026-12-30T17:43:08Z",
-  "corrections": 1,
+  "checked_at": "2026-12-30T19:06:15Z",
+  "corrections": 2,
   "removed": 0,
   "after_window": 0,
   "skipped": 0
  },
  "run": {
-  "cost_usd": 2.7523,
-  "web_searches": 34,
-  "web_fetches": 85,
+  "cost_usd": 2.1497,
+  "web_searches": 18,
+  "web_fetches": 76,
   "seconds": {
    "select": 0,
-   "write": 215,
-   "verify": 90
+   "write": 196,
+   "verify": 69
   }
  }
 }
