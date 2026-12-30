@@ -22,15 +22,15 @@
  "story_count": 63,
  "flat_band_pct": 0.3,
  "session": {
-  "date": null,
+  "date": "2026-12-30",
   "market_closed": false,
   "holiday": null
  },
  "flags": {
-  "scored": null,
-  "not_scored_reason": null,
-  "in_track_record": null,
-  "not_in_record_reason": null
+  "scored": false,
+  "not_scored_reason": "written_after_open",
+  "in_track_record": false,
+  "not_in_record_reason": "written_after_open"
  },
  "indexes": [
   {
@@ -89,20 +89,20 @@
     "baseline_futures_rps_size": null
    },
    "actual": {
-    "prev_close": null,
-    "open": null,
-    "high": null,
-    "low": null,
-    "close": null,
-    "volume": null,
-    "change_pct": null,
-    "change_pct_graded": null,
-    "multiple_of_typical": null,
-    "actual_move_level": null
+    "prev_close": 7393.4,
+    "open": 7397.32,
+    "high": 7401.7,
+    "low": 7300.64,
+    "close": 7331.44,
+    "volume": 1962085000,
+    "change_pct": -0.8380447426082682,
+    "change_pct_graded": -0.84,
+    "multiple_of_typical": 1.4,
+    "actual_move_level": 2
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
+    "direction": "none",
+    "size": "none",
     "size_error_levels": null
    }
   },
@@ -162,20 +162,20 @@
     "baseline_futures_rps_size": null
    },
    "actual": {
-    "prev_close": null,
-    "open": null,
-    "high": null,
-    "low": null,
-    "close": null,
-    "volume": null,
-    "change_pct": null,
-    "change_pct_graded": null,
-    "multiple_of_typical": null,
-    "actual_move_level": null
+    "prev_close": 24936.33,
+    "open": 24973.02,
+    "high": 24999.65,
+    "low": 24565.92,
+    "close": 24729.82,
+    "volume": 6864863000,
+    "change_pct": -0.8281491302048138,
+    "change_pct_graded": -0.83,
+    "multiple_of_typical": 0.7614678899082568,
+    "actual_move_level": 2
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
+    "direction": "none",
+    "size": "none",
     "size_error_levels": null
    }
   },
@@ -235,20 +235,20 @@
     "baseline_futures_rps_size": null
    },
    "actual": {
-    "prev_close": null,
-    "open": null,
-    "high": null,
-    "low": null,
-    "close": null,
-    "volume": null,
-    "change_pct": null,
-    "change_pct_graded": null,
-    "multiple_of_typical": null,
-    "actual_move_level": null
+    "prev_close": 50455.94,
+    "open": 50448.66,
+    "high": 50495.69,
+    "low": 49858.83,
+    "close": 49962.51,
+    "volume": 363251180,
+    "change_pct": -0.9779423393955211,
+    "change_pct_graded": -0.98,
+    "multiple_of_typical": 2.0,
+    "actual_move_level": 3
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
+    "direction": "none",
+    "size": "none",
     "size_error_levels": null
    }
   },
@@ -308,20 +308,20 @@
     "baseline_futures_rps_size": null
    },
    "actual": {
-    "prev_close": null,
-    "open": null,
-    "high": null,
-    "low": null,
-    "close": null,
+    "prev_close": 2686.33,
+    "open": 2685.46,
+    "high": 2685.65,
+    "low": 2634.96,
+    "close": 2645.17,
     "volume": null,
-    "change_pct": null,
-    "change_pct_graded": null,
-    "multiple_of_typical": null,
-    "actual_move_level": null
+    "change_pct": -1.5322019260478048,
+    "change_pct_graded": -1.53,
+    "multiple_of_typical": 2.25,
+    "actual_move_level": 3
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
+    "direction": "none",
+    "size": "none",
     "size_error_levels": null
    }
   }
