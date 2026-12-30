@@ -1,25 +1,25 @@
 {
  "schema_version": 5,
  "date": "2026-12-28",
- "generated_at": "2026-12-30T18:57:07Z",
+ "generated_at": "2026-12-30T20:56:15Z",
  "window_start": "2026-12-27T13:45:00Z",
  "window_end": "2026-12-28T13:45:00Z",
  "model": "claude-opus-5-6",
  "prompts": {
-  "writer": "unknown",
-  "forecaster": "unknown",
-  "verifier": "unknown"
+  "writer": "2026-12-30.c5c34a7a",
+  "forecaster": "2026-12-30.c56785aa",
+  "verifier": "2026-12-30.317d81ba"
  },
  "news_impact_level": 3,
  "overall_tilt": "negative",
  "items": {
   "critical": 0,
   "high": 1,
-  "medium": 9,
-  "low": 30
+  "medium": 4,
+  "low": 34
  },
  "article_count": 47,
- "story_count": 40,
+ "story_count": 39,
  "flat_band_pct": 0.3,
  "session": {
   "date": "2026-12-28",
@@ -40,18 +40,18 @@
    "forecast": {
     "tilt": "negative",
     "expected_move_level": 2,
-    "reason": "Chip export curbs hit Nvidia and Micron while Alphabet and Meta also fell pre-market; the Cuba strike added caution, and futures were down 0.6%, within a typical day's range.",
+    "reason": "Futures down 0.54% on the AI chip export bill and the Cuba strike tilt the odds toward a decline through the index's large technology weight; the quiet holiday week and a possible intraday recovery hold down the chance of an extreme move.",
     "band_probs": [
-     null,
-     null,
-     null,
-     null,
-     null
+     0.25,
+     0.47,
+     0.19,
+     0.07,
+     0.02
     ],
     "direction_probs": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 0.21,
+     "down": 0.61,
+     "flat": 0.18
     }
    },
    "inputs": {
@@ -65,20 +65,20 @@
      2.48
     ],
     "base_rate_bands_pct": [
-     null,
-     null,
-     null,
-     null,
-     null
+     22,
+     42,
+     18,
+     10,
+     8
     ],
     "base_rate_direction_pct": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 42,
+     "down": 38,
+     "flat": 20
     },
-    "flat_band_pct": null,
-    "futures_change_pct": null,
-    "futures_quote_time": null
+    "flat_band_pct": 0.3,
+    "futures_change_pct": -0.5438,
+    "futures_quote_time": "2026-12-28T13:00:00Z"
    },
    "scores": {
     "rps_size": null,
@@ -113,18 +113,18 @@
    "forecast": {
     "tilt": "negative",
     "expected_move_level": 2,
-    "reason": "Chipmakers and large tech companies dominate this index, so the China chip bill hits it hardest; Nasdaq 100 futures were down about 1%, near its typical daily move.",
+    "reason": "Nasdaq-100 futures were down 0.91% as Nvidia, AMD, Micron and Intel fell about 3% to 4% on the chip export bill; this index is dominated by such companies, so a decline is likeliest, though thin holiday trading limits extreme moves.",
     "band_probs": [
-     null,
-     null,
-     null,
-     null,
-     null
+     0.27,
+     0.52,
+     0.15,
+     0.05,
+     0.01
     ],
     "direction_probs": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 0.21,
+     "down": 0.67,
+     "flat": 0.12
     }
    },
    "inputs": {
@@ -138,20 +138,20 @@
      4.36
     ],
     "base_rate_bands_pct": [
-     null,
-     null,
-     null,
-     null,
-     null
+     25,
+     50,
+     13,
+     7,
+     5
     ],
     "base_rate_direction_pct": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 45,
+     "down": 42,
+     "flat": 13
     },
-    "flat_band_pct": null,
-    "futures_change_pct": null,
-    "futures_quote_time": null
+    "flat_band_pct": 0.3,
+    "futures_change_pct": -0.9108,
+    "futures_quote_time": "2026-12-28T13:00:00Z"
    },
    "scores": {
     "rps_size": null,
@@ -186,18 +186,18 @@
    "forecast": {
     "tilt": "negative",
     "expected_move_level": 2,
-    "reason": "Its heavier mix of financial, health care and industrial companies softens the chip hit, but Nvidia, Microsoft and caution over Cuba weighed; futures were down 0.41%.",
+    "reason": "Dow futures were down a milder 0.35%, because the index leans on financials, health care and industrials more than chips; the Cuba strike adds caution, but a small or flat close is more likely here than elsewhere in a holiday week.",
     "band_probs": [
-     null,
-     null,
-     null,
-     null,
-     null
+     0.29,
+     0.44,
+     0.18,
+     0.07,
+     0.02
     ],
     "direction_probs": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 0.23,
+     "down": 0.49,
+     "flat": 0.28
     }
    },
    "inputs": {
@@ -211,20 +211,20 @@
      1.96
     ],
     "base_rate_bands_pct": [
-     null,
-     null,
-     null,
-     null,
-     null
+     23,
+     38,
+     17,
+     10,
+     12
     ],
     "base_rate_direction_pct": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 38,
+     "down": 35,
+     "flat": 27
     },
-    "flat_band_pct": null,
-    "futures_change_pct": null,
-    "futures_quote_time": null
+    "flat_band_pct": 0.3,
+    "futures_change_pct": -0.3538,
+    "futures_quote_time": "2026-12-28T13:00:00Z"
    },
    "scores": {
     "rps_size": null,
@@ -257,20 +257,20 @@
    "name": "Russell 2000",
    "symbol": "^RUT",
    "forecast": {
-    "tilt": "mixed",
+    "tilt": "negative",
     "expected_move_level": 2,
-    "reason": "Small companies have less exposure to China chip sales and gain from slightly lower Treasury yields, but caution after the Cuba strike and thin holiday trading work against them.",
+    "reason": "Russell 2000 futures were down 0.43% on general caution after the Cuba strike; small, mostly domestic companies have less direct exposure to the chip export bill, so the downward tilt is smaller than for the Nasdaq, and holiday trading trims extreme moves.",
     "band_probs": [
-     null,
-     null,
-     null,
-     null,
-     null
+     0.27,
+     0.46,
+     0.19,
+     0.06,
+     0.02
     ],
     "direction_probs": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 0.28,
+     "down": 0.54,
+     "flat": 0.18
     }
    },
    "inputs": {
@@ -284,20 +284,20 @@
      2.76
     ],
     "base_rate_bands_pct": [
-     null,
-     null,
-     null,
-     null,
-     null
+     23,
+     42,
+     20,
+     7,
+     8
     ],
     "base_rate_direction_pct": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 47,
+     "down": 35,
+     "flat": 18
     },
-    "flat_band_pct": null,
-    "futures_change_pct": null,
-    "futures_quote_time": null
+    "flat_band_pct": 0.3,
+    "futures_change_pct": -0.4265,
+    "futures_quote_time": "2026-12-28T13:00:00Z"
    },
    "scores": {
     "rps_size": null,

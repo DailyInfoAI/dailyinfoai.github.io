@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "date": "2026-12-28",
- "generated_at": "2026-12-30T18:57:07Z",
+ "generated_at": "2026-12-30T20:56:15Z",
  "window_start": "2026-12-27T13:45:00Z",
  "window_end": "2026-12-28T13:45:00Z",
  "timezone": "America/New_York",
@@ -22,6 +22,7 @@
    2.5,
    4.0
   ],
+  "flat_band_pct": 0.3,
   "indexes": {
    "sp500": {
     "typical": 0.62,
@@ -31,7 +32,19 @@
      0.93,
      1.55,
      2.48
-    ]
+    ],
+    "shares": [
+     22,
+     42,
+     18,
+     10,
+     8
+    ],
+    "direction_shares": {
+     "up": 42,
+     "down": 38,
+     "flat": 20
+    }
    },
    "nasdaq": {
     "typical": 1.09,
@@ -41,7 +54,19 @@
      1.64,
      2.73,
      4.36
-    ]
+    ],
+    "shares": [
+     25,
+     50,
+     13,
+     7,
+     5
+    ],
+    "direction_shares": {
+     "up": 45,
+     "down": 42,
+     "flat": 13
+    }
    },
    "dow": {
     "typical": 0.49,
@@ -51,7 +76,19 @@
      0.73,
      1.23,
      1.96
-    ]
+    ],
+    "shares": [
+     23,
+     38,
+     17,
+     10,
+     12
+    ],
+    "direction_shares": {
+     "up": 38,
+     "down": 35,
+     "flat": 27
+    }
    },
    "russell2000": {
     "typical": 0.69,
@@ -61,9 +98,79 @@
      1.03,
      1.72,
      2.76
-    ]
+    ],
+    "shares": [
+     23,
+     42,
+     20,
+     7,
+     8
+    ],
+    "direction_shares": {
+     "up": 47,
+     "down": 35,
+     "flat": 18
+    }
    }
   }
+ },
+ "forecast_cutoff": "2026-12-28T13:45:00Z",
+ "futures": {
+  "source": "yfinance",
+  "mode": "historical",
+  "fetched_at": "2026-12-30T20:54:08Z",
+  "note": null,
+  "quotes": {
+   "sp500": {
+    "symbol": "ES=F",
+    "name": "S&P 500 futures",
+    "price": 7453.5,
+    "prior_settle": 7494.25,
+    "change_pct": -0.5438,
+    "quote_time": "2026-12-28T13:00:00Z",
+    "time_label": "8:00 AM EST on Monday, December 28",
+    "age_minutes": 45,
+    "stale": false
+   },
+   "nasdaq": {
+    "symbol": "NQ=F",
+    "name": "Nasdaq-100 futures",
+    "price": 28015.0,
+    "prior_settle": 28272.5,
+    "change_pct": -0.9108,
+    "quote_time": "2026-12-28T13:00:00Z",
+    "time_label": "8:00 AM EST on Monday, December 28",
+    "age_minutes": 45,
+    "stale": false
+   },
+   "dow": {
+    "symbol": "YM=F",
+    "name": "Dow futures",
+    "price": 50700.0,
+    "prior_settle": 50880.0,
+    "change_pct": -0.3538,
+    "quote_time": "2026-12-28T13:00:00Z",
+    "time_label": "8:00 AM EST on Monday, December 28",
+    "age_minutes": 45,
+    "stale": false
+   },
+   "russell2000": {
+    "symbol": "RTY=F",
+    "name": "Russell 2000 futures",
+    "price": 2707.9,
+    "prior_settle": 2719.5,
+    "change_pct": -0.4265,
+    "quote_time": "2026-12-28T13:00:00Z",
+    "time_label": "8:00 AM EST on Monday, December 28",
+    "age_minutes": 45,
+    "stale": false
+   }
+  }
+ },
+ "prompts": {
+  "writer": "2026-12-30.c5c34a7a",
+  "forecaster": "2026-12-30.c56785aa",
+  "verifier": "2026-12-30.317d81ba"
  },
  "report": {
   "impact_level": 3,
@@ -73,90 +180,124 @@
     "index": "sp500",
     "tilt": "negative",
     "level": 2,
-    "reason": "Chip export curbs hit Nvidia and Micron while Alphabet and Meta also fell pre-market; the Cuba strike added caution, and futures were down 0.6%, within a typical day's range."
+    "reason": "Futures down 0.54% on the AI chip export bill and the Cuba strike tilt the odds toward a decline through the index's large technology weight; the quiet holiday week and a possible intraday recovery hold down the chance of an extreme move.",
+    "band_probs": [
+     0.25,
+     0.47,
+     0.19,
+     0.07,
+     0.02
+    ],
+    "direction_probs": {
+     "up": 0.21,
+     "down": 0.61,
+     "flat": 0.18
+    }
    },
    {
     "index": "nasdaq",
     "tilt": "negative",
     "level": 2,
-    "reason": "Chipmakers and large tech companies dominate this index, so the China chip bill hits it hardest; Nasdaq 100 futures were down about 1%, near its typical daily move."
+    "reason": "Nasdaq-100 futures were down 0.91% as Nvidia, AMD, Micron and Intel fell about 3% to 4% on the chip export bill; this index is dominated by such companies, so a decline is likeliest, though thin holiday trading limits extreme moves.",
+    "band_probs": [
+     0.27,
+     0.52,
+     0.15,
+     0.05,
+     0.01
+    ],
+    "direction_probs": {
+     "up": 0.21,
+     "down": 0.67,
+     "flat": 0.12
+    }
    },
    {
     "index": "dow",
     "tilt": "negative",
     "level": 2,
-    "reason": "Its heavier mix of financial, health care and industrial companies softens the chip hit, but Nvidia, Microsoft and caution over Cuba weighed; futures were down 0.41%."
+    "reason": "Dow futures were down a milder 0.35%, because the index leans on financials, health care and industrials more than chips; the Cuba strike adds caution, but a small or flat close is more likely here than elsewhere in a holiday week.",
+    "band_probs": [
+     0.29,
+     0.44,
+     0.18,
+     0.07,
+     0.02
+    ],
+    "direction_probs": {
+     "up": 0.23,
+     "down": 0.49,
+     "flat": 0.28
+    }
    },
    {
     "index": "russell2000",
-    "tilt": "mixed",
+    "tilt": "negative",
     "level": 2,
-    "reason": "Small companies have less exposure to China chip sales and gain from slightly lower Treasury yields, but caution after the Cuba strike and thin holiday trading work against them."
+    "reason": "Russell 2000 futures were down 0.43% on general caution after the Cuba strike; small, mostly domestic companies have less direct exposure to the chip export bill, so the downward tilt is smaller than for the Nasdaq, and holiday trading trims extreme moves.",
+    "band_probs": [
+     0.27,
+     0.46,
+     0.19,
+     0.06,
+     0.02
+    ],
+    "direction_probs": {
+     "up": 0.28,
+     "down": 0.54,
+     "flat": 0.18
+    }
    }
   ],
-  "headline": "As of 8:05 a.m. ET Monday, US stocks were set to open lower after Trump said he would let a bill curbing AI chip exports to China become law and the US struck Cuba. Pre-market, Nasdaq 100 futures were down about 1% and S&P 500 futures 0.6%, with chipmakers leading the losses. Oil barely moved.",
+  "headline": "As of 8:05 a.m. ET Monday, chip stocks led a pre-market decline after President Trump said he would let a bill curbing AI chip exports become law. Nasdaq 100 futures were down about 1% and S&P 500 futures 0.6%. An overnight U.S. strike on Cuba added to the caution, hitting cruise and airline shares, while oil gave back part of its initial jump.",
   "tiers": [
    {
     "tier": "high",
-    "summary": "Nvidia, Micron, Intel and AMD fell 2% to 3% pre-market after Trump said he would let a bill tightening AI chip exports to China become law.",
+    "summary": "Chip stocks fell in pre-market trading Monday, with the iShares Semiconductor ETF down 2.5%, after President Trump said he would let an AI chip export-control bill become law.",
     "items": [
      {
-      "title": "Chip stocks slide as Trump lets export-control bill become law",
-      "summary": "President Trump said Sunday he will neither sign nor veto the Export Controls Modernization Act, so tighter limits on AI chip sales to China become law automatically. Nvidia fell 2% to 2.7% pre-market and Micron 3.2%, pulling Nasdaq 100 futures down about 1%.",
+      "title": "Chip stocks fall as Trump lets export-control bill become law",
+      "summary": "President Trump said Sunday he would neither sign nor veto a bill tightening controls on advanced AI chip exports, so it will become law automatically. Chip stocks fell in response, with the iShares Semiconductor ETF down 2.5% in pre-market trading Monday.",
       "tilt": "negative",
       "tickers": [
        "NVDA",
-       "MU",
-       "INTC",
        "AMD",
-       "MP",
-       "USAR",
-       "CRML"
+       "INTC",
+       "MU",
+       "ARM",
+       "MRVL",
+       "SOXX",
+       "MP"
       ],
       "news_ids": [
        70393,
-       71278,
        72040,
+       71278,
        76609
       ],
       "detail": [
-       "The bill bans sales of Nvidia's more advanced Blackwell chips to China, requires location verification on exported chips and raises penalties for violations.",
-       "It becomes law if Trump takes no action within 10 days of receiving it; press reports expect that on January 1.",
-       "Trump called the bill \"not necessary\" and damaging to relations with China, and Axios reported a text sent on his behalf telling Republican lawmakers it makes a Chinese attack on Taiwan \"inevitable.\"",
-       "Asian chip shares fell first: South Korea's Kospi closed down 2.05%, with Samsung Electronics off 2.45%, while Japan's Nikkei lost 0.49%.",
-       "China's Commerce Ministry had threatened retaliation the previous week, and Beijing was reportedly weighing wider rare-earth export limits; MP Materials rose about 4% and USA Rare Earth 8.5% pre-market."
+       "Pre-market declines included Arm at 3.9%, Marvell at 3.7%, Micron and Intel at 3.3% each, and Nvidia and AMD at 2.8% each.",
+       "The Export Controls Modernization Act bans sales of Nvidia's Blackwell chips to China, requires location verification or similar safeguards on exported chips, and raises penalties for violations.",
+       "The bill becomes law if Trump takes no action within 10 days of receiving it; he called it \"bad and dangerous for our Country.\"",
+       "Nasdaq 100 futures were down 0.99% and S&P 500 futures 0.6% at 8:05 a.m. ET, a drop that reports attributed to both the chip bill and the U.S. strike on Cuba.",
+       "Asian chipmakers fell first: SK Hynix lost 3.74% and Samsung Electronics 2.72%, taking South Korea's Kospi down 2.05%, while Japan's Nikkei slipped 0.49%.",
+       "China has threatened retaliation and was reported to be weighing rare-earth export limits; U.S.-listed rare-earth miners rose pre-market, with MP Materials up about 4% and USA Rare Earth 8.5%."
       ],
       "extra_sources": [
        {
+        "title": "Chip Stocks Broadly Weaker in US Premarket; Arm Leads Declines (BigGo Finance)",
+        "url": "https://finance.biggo.com/news/e90f1891-5e88-47e3-ae85-f80f5aca396e"
+       },
+       {
         "title": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite (Reuters via Investing.com)",
         "url": "https://za.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-4643949"
-       },
-       {
-        "title": "Chip stocks fall as export bill heads to law; Nasdaq futures drop 1% (Chip Dispatch)",
-        "url": "https://chipdispatch.com/articles/chip-export-bill-and-cuba-strike-knock-nasdaq-futures-1-lower"
-       },
-       {
-        "title": "Stock Futures Sink as U.S. Strikes Cuba and China Chip Curbs Hit Nvidia (Latin Times)",
-        "url": "https://www.latintimes.com/us-stock-futures-fall-cuba-strikes-china-chip-curbs-603555"
-       },
-       {
-        "title": "Kospi Drops Over 2%, Nikkei 225 Falls Below 60,000 (HK MoneyClub)",
-        "url": "https://www.hkmoneyclub.com/en/2026/12/28/kospi-drops-over-2-nikkei-225-falls-below-60000-as-sk-hynix-and-kioxia-slump-over-3/"
-       },
-       {
-        "title": "White House warns chip bill makes Chinese attack on Taiwan \"inevitable\" (Axios)",
-        "url": "https://axios.com/2026/12/27/trump-china-taiwan-invasion"
-       },
-       {
-        "title": "Trump Warns of 'Inevitable' China Attack on Taiwan Over AI Chip Bill (IBTimes)",
-        "url": "https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101"
        }
       ],
-      "tier_reason": "Pre-market, Nvidia fell 2% to 2.7%, Micron 3.2%, Intel 2.7% and AMD 2.6%, Nasdaq 100 futures were down 0.99% at 8:05 a.m. ET, and SK Hynix closed down 3.82% in Seoul.",
+      "tier_reason": "The iShares Semiconductor ETF was down 2.5% in pre-market trading Monday, with Nvidia, AMD, Intel, Micron and Arm down 2.8% to 3.9%, and the reports tied the drop to Trump's Sunday statement on the export bill.",
       "link_ids": [
        70393,
-       71278,
        72040,
+       71278,
        76609
       ]
      }
@@ -164,111 +305,50 @@
    },
    {
     "tier": "medium",
-    "summary": "The US struck Cuba, hitting cruise stocks and briefly lifting oil, while UnitedHealth bid $28 a share for Surgery Partners and a 50% tariff threatened Canadian-built cars.",
+    "summary": "The U.S. struck Cuba, weighing on cruise lines and airlines; UnitedHealth's $28-a-share bid challenged Surgery Partners' existing sale agreement; and a possible 50% U.S. tariff on Canadian vehicles approached.",
     "items": [
      {
-      "title": "US strikes Cuba's drone and missile program; stock futures fall",
-      "summary": "Trump said early Monday that the US launched a \"precision strike\" on Cuba's drone and missile program. S&P 500 futures were down 0.6% and Dow futures 0.41% at 8:05 a.m. ET, though the chip export bill was also weighing on them.",
+      "title": "U.S. strikes Cuba's drone and missile program",
+      "summary": "Trump said the U.S. launched a \"precision strike\" on Cuba's drone and missile program, adding to pressure on stock futures. The clearest stock effect was on cruise lines: Royal Caribbean, Carnival and Norwegian were each down more than 3% in pre-market trading.",
       "tilt": "negative",
       "tickers": [
-       "NCLH",
        "RCL",
-       "CCL"
+       "CCL",
+       "NCLH"
       ],
       "news_ids": [
        74364,
        75403,
        75540,
+       75261,
+       77252,
        76003
       ],
       "detail": [
-       "Cruise lines took the clearest hit: Norwegian, Royal Caribbean and Carnival each fell more than 3% pre-market.",
-       "Defense contractors Northrop Grumman and Lockheed Martin rose pre-market.",
-       "The wider reaction was limited: oil was little changed after an early spike, and Germany's DAX was up 0.3% in early trading."
+       "Targets included a military facility and a naval shipyard in the port of Havana.",
+       "Trump warned of a \"much more powerful and severe attack\" if Cuba makes any offensive move against the U.S.",
+       "S&P 500 futures were down 0.6% and Dow futures 0.41% at 8:05 a.m. ET, with the chip export bill also weighing.",
+       "Oil benchmarks rose on the news and then pared their gains.",
+       "Treasury yields fell on demand for safe assets, according to the WSJ; the size of the move before 8:45 a.m. ET could not be confirmed."
       ],
       "extra_sources": [
        {
         "title": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite (Reuters via Investing.com)",
         "url": "https://za.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-4643949"
-       },
-       {
-        "title": "Chip stocks fall as export bill heads to law; Nasdaq futures drop 1% (Chip Dispatch)",
-        "url": "https://chipdispatch.com/articles/chip-export-bill-and-cuba-strike-knock-nasdaq-futures-1-lower"
-       },
-       {
-        "title": "Stock Futures Sink as U.S. Strikes Cuba and China Chip Curbs Hit Nvidia (Latin Times)",
-        "url": "https://www.latintimes.com/us-stock-futures-fall-cuba-strikes-china-chip-curbs-603555"
        }
       ],
       "link_ids": [
        74364,
        75403,
        75540,
+       75261,
+       77252,
        76003
       ]
      },
      {
-      "title": "Treasury yields dip on safe-haven demand after Cuba strike",
-      "summary": "Treasury yields fell as investors sought safety after the US strike on Cuba. The 10-year yield touched 4.995% overnight, compared with about 5.04% at Thursday's close, a modest move.",
-      "tilt": "mixed",
-      "tickers": [],
-      "news_ids": [
-       77252
-      ],
-      "detail": [
-       "The Treasury was due to auction $69 billion of two-year notes and $70 billion of five-year notes on Monday, a test of demand in thin holiday trading.",
-       "Weak auction demand could push yields back up."
-      ],
-      "extra_sources": [
-       {
-        "title": "Treasury Yields Edge Lower After Cuba Attack (Finimize)",
-        "url": "https://finimize.com/content/treasury-yields-edge-lower-after-cuba-attack"
-       },
-       {
-        "title": "Asian shares and US futures slip as a tumultuous year winds down (AP via WSLS)",
-        "url": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
-       }
-      ],
-      "link_ids": [
-       77252
-      ]
-     },
-     {
-      "title": "Oil jumps on Cuba strike, then gives back most of the gain",
-      "summary": "Oil rose after the US strike on Cuba but pared its gains, leaving US crude up just 0.1% at $80.96 a barrel pre-market. The brief move suggests traders saw little threat to supply.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       70982,
-       75261
-      ],
-      "detail": [
-       "Brent crude was up about 0.2% at $88.39 a barrel pre-market.",
-       "Cuba is not a major oil supplier, which limits the direct effect on world supply.",
-       "Oil had slipped on Sunday evening in thin holiday trading, with Middle East tensions seen as a support for prices."
-      ],
-      "extra_sources": [
-       {
-        "title": "Stock Futures Sink as U.S. Strikes Cuba and China Chip Curbs Hit Nvidia (Latin Times)",
-        "url": "https://www.latintimes.com/us-stock-futures-fall-cuba-strikes-china-chip-curbs-603555"
-       },
-       {
-        "title": "Chip stocks fall as export bill heads to law; Nasdaq futures drop 1% (Chip Dispatch)",
-        "url": "https://chipdispatch.com/articles/chip-export-bill-and-cuba-strike-knock-nasdaq-futures-1-lower"
-       },
-       {
-        "title": "Oil Barely Moves After US Strike on Cuba (Rio Times)",
-        "url": "https://www.riotimesonline.com/oil-barely-moves-after-us-strike-on-cuba-2026/"
-       }
-      ],
-      "link_ids": [
-       70982,
-       75261
-      ]
-     },
-     {
-      "title": "UnitedHealth's $28-a-share bid for Surgery Partners opens talks",
-      "summary": "Surgery Partners said an unsolicited UnitedHealth bid of $28 a share in cash is reasonably likely to lead to a better offer than its $25-a-share deal with HealthSpan Partners. That lets it negotiate with UnitedHealth.",
+      "title": "UnitedHealth's $28 bid challenges Surgery Partners' sale",
+      "summary": "Surgery Partners said an unsolicited $28-a-share cash bid from UnitedHealth is reasonably likely to lead to a better offer than its agreed $25-a-share sale to HealthSpan Partners. The finding allows it to open talks with UnitedHealth.",
       "tilt": "positive",
       "tickers": [
        "SGRY",
@@ -278,15 +358,20 @@
        77251
       ],
       "detail": [
-       "UnitedHealth would also pay $0.20 a share for each month from March 1, 2027 until closing, up to $2, for a maximum of $30.",
-       "The bid is 12% above the HealthSpan price.",
-       "The HealthSpan deal stays in force and the board still recommends it; Surgery Partners cannot yet end it or sign with UnitedHealth.",
-       "Stockholders are due to vote on the HealthSpan deal on January 25, 2027, with closing expected by the end of that month."
+       "UnitedHealth's offer is 12% above HealthSpan's price and adds a fee for delays of $0.20 a month from March 1, 2027, up to $2, for a maximum of $30 a share.",
+       "The $28 price is about 78% above the $15.75 close on October 23, the last trading day before the HealthSpan deal was announced.",
+       "Surgery Partners cannot yet end the HealthSpan agreement or sign with UnitedHealth, and its board still recommends the HealthSpan deal.",
+       "Shareholders are due to vote on the HealthSpan deal on January 25, with closing expected by the end of January.",
+       "HealthSpan is an affiliate of Bon Secours Mercy Health."
       ],
       "extra_sources": [
        {
-        "title": "Surgery Partners' Special Committee determination on UnitedHealth proposal (press release via Yahoo Finance)",
+        "title": "Surgery Partners' Special Committee Determines Unsolicited Proposal from UnitedHealth Group Reasonably Likely to Result in a \"Superior Proposal\" (Business Wire via Yahoo Finance)",
         "url": "https://finance.yahoo.com/markets/stocks/articles/surgery-partners-special-committee-board-123000204.html"
+       },
+       {
+        "title": "UnitedHealth bids $28 a share for Surgery Partners, 12% above agreed HealthSpan deal",
+        "url": "https://stockanalysis.com/news/unitedhealth-bids-surgery-partners/"
        }
       ],
       "link_ids": [
@@ -294,8 +379,36 @@
       ]
      },
      {
-      "title": "Canadian vehicles and parts face possible 50% US tariff on Jan. 1",
-      "summary": "US tariffs on Canadian vehicles and auto parts could double to 50% from 25% on January 1, a deadline Trump set in August. No order putting the increase into effect had been reported.",
+      "title": "U.S. closes Cuban airspace to commercial flights",
+      "summary": "The U.S. closed Cuban airspace to commercial flights after the strike, disrupting American Airlines most because it flies more U.S.-Cuba service than any other U.S. carrier. American and Delta shares were each down 1.5% in pre-market trading at 4:56 a.m. ET.",
+      "tilt": "negative",
+      "tickers": [
+       "AAL",
+       "DAL",
+       "UAL",
+       "LUV"
+      ],
+      "news_ids": [
+       76672
+      ],
+      "detail": [
+       "United Airlines was down 1.1% in the same pre-market snapshot.",
+       "American operates about a third of December's scheduled Cuba flights.",
+       "Cuba is a shrinking market: Cirium counted 941 scheduled flights in and out this month, down from 1,688 a year earlier."
+      ],
+      "extra_sources": [
+       {
+        "title": "Airline, cruise stocks fall premarket after U.S. attacks Cuba (Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/airline-cruise-stocks-fall-premarket-after-us-attacks-cuba-5104302"
+       }
+      ],
+      "link_ids": [
+       76672
+      ]
+     },
+     {
+      "title": "Tariffs on Canadian vehicles could double to 50% on Jan. 1",
+      "summary": "U.S. tariffs on Canadian vehicles and auto parts could rise from 25% to 50% on January 1 under a deadline Trump set in August. Honda and Toyota are the most exposed, building 76.5% of Canada's vehicles last year.",
       "tilt": "negative",
       "tickers": [
        "HMC",
@@ -305,102 +418,25 @@
        77293
       ],
       "detail": [
-       "Toyota and Honda are the most exposed producers, building about 1.23 million vehicles in Canada last year, or 76.5% of the country's total.",
-       "A Honda executive called a 50% tariff \"catastrophic\" for the industry.",
-       "The US ambassador to Canada said the increase could be delayed depending on talks, but that the threat should be taken very seriously.",
-       "Parts can cross the border several times before installation, so suppliers would be hit as well."
+       "Trump had not issued an order putting the increase into effect.",
+       "The U.S. ambassador to Canada said on December 17 that the increase could be postponed depending on trade talks, but that the threat should be taken \"very, very seriously.\"",
+       "Honda and Toyota built about 1.23 million vehicles in Canada last year; a Honda executive called a 50% tariff \"catastrophic\" for the industry.",
+       "Parts can cross the border several times before installation, so the tariffs hit supply chains as well as finished vehicles."
       ],
       "extra_sources": [],
       "link_ids": [
        77293
-      ]
-     },
-     {
-      "title": "US closes Cuban airspace to commercial flights",
-      "summary": "The FAA closed Cuban airspace to US airlines after the strike. American Airlines is the most exposed because it operates more US-Cuba flights than any other US carrier.",
-      "tilt": "negative",
-      "tickers": [
-       "AAL",
-       "LUV",
-       "DAL"
-      ],
-      "news_ids": [
-       76672
-      ],
-      "detail": [
-       "The market is small and shrinking: Cirium counted 941 flights in and out of Cuba in December, down from 1,688 a year earlier.",
-       "American operates about a third of those flights; Southwest and Delta each have limited service."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       76672
-      ]
-     },
-     {
-      "title": "Singapore charges former Nvidia customer Megaspeed",
-      "summary": "Singapore charged Megaspeed, a former Nvidia customer, with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime. The case keeps attention on how Nvidia chips reach China.",
-      "tilt": "negative",
-      "tickers": [
-       "NVDA"
-      ],
-      "news_ids": [
-       72834
-      ],
-      "detail": [
-       "The charges cover 512 Dell servers valued at $142.8 million and 64 Asus servers valued at $19.04 million.",
-       "Each charge carries a maximum fine of S$1 million or twice the value of the proceeds, whichever is higher.",
-       "A US indictment unsealed December 8 separately alleges that a Chinese executive who allegedly worked for Megaspeed conspired to divert Nvidia-chip servers to China; Megaspeed denies the diversion allegations."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       72834
-      ]
-     },
-     {
-      "title": "Trump calls the Fed the country's 'most dangerous enemy'",
-      "summary": "Trump attacked the Federal Reserve on Sunday as the country's \"most dangerous enemy\" and demanded lower rates, less than three weeks after the Fed raised them to 4%-4.25%. The post renews political pressure on the central bank.",
-      "tilt": "mixed",
-      "tickers": [],
-      "news_ids": [
-       72225
-      ],
-      "detail": [
-       "The Fed raised its benchmark rate by a quarter point on December 9, and Chair Kevin Warsh said inflation was still too high.",
-       "US inflation was 3.7% in November, well above the Fed's 2% target.",
-       "Federal interest costs were $1.05 trillion in the fiscal year ended September, more than the $965 billion spent on defense."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       72225
-      ]
-     },
-     {
-      "title": "Week ahead: Fed minutes and Treasury auctions",
-      "summary": "Minutes of the Fed's December meeting, due Wednesday at 2 p.m. ET, are the main scheduled event of a short, thinly traded week. Investors will look for clues on further rate increases.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       70404
-      ],
-      "detail": [
-       "The December quarter-point increase was unanimous, and the median Fed projection implies two more in 2027.",
-       "Two-year and five-year Treasury notes are auctioned Monday and seven-year notes Tuesday.",
-       "Weekly jobless claims are due Thursday, no major earnings are scheduled, and US markets are closed Friday for New Year's Day."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       70404
       ]
      }
     ]
    },
    {
     "tier": "low",
-    "summary": "Gold fell on rate-hike expectations, the yen held steady, Turpaz bought a supplement maker, and columnists debated the Santa Claus rally and 2027 investing.",
+    "summary": "Trump attacked the Federal Reserve over interest rates, gold slipped on rate-hike expectations, Singapore charged former Nvidia customer Megaspeed, and columnists weighed the odds of a year-end Santa Claus rally.",
     "items": [
      {
       "title": "Turpaz to buy Herbal Remedies Laboratories",
-      "summary": "Israel's Turpaz agreed to buy the dietary supplement maker for an initial NIS 65 million.",
+      "summary": "Turpaz agreed to buy 100% of the dietary supplement maker for an initial NIS 65 million.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -414,8 +450,40 @@
       ]
      },
      {
-      "title": "Gold falls on rate-hike expectations and a strong dollar",
-      "summary": "Gold fell as investors expected more Fed rate increases and the dollar stayed strong.",
+      "title": "Singapore charges former Nvidia customer Megaspeed",
+      "summary": "Singapore charged Megaspeed with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime; no share price effect was reported.",
+      "tilt": "neutral",
+      "tickers": [
+       "NVDA"
+      ],
+      "news_ids": [
+       72834
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       72834
+      ]
+     },
+     {
+      "title": "Trump calls the Fed the country's \"most dangerous enemy\"",
+      "summary": "Trump renewed his demand for lower interest rates, less than three weeks after the Fed raised its benchmark rate to 4%-4.25%; no market reaction was reported.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       72225
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       72225
+      ]
+     },
+     {
+      "title": "Gold falls on rate-hike expectations",
+      "summary": "Gold fell as investors expected more Fed rate hikes and the dollar strengthened.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
@@ -429,8 +497,23 @@
       ]
      },
      {
+      "title": "Oil slips in thin Sunday evening trade",
+      "summary": "Oil fell in holiday-thinned trading before the Cuba strike, with Middle East tensions seen as a possible support.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       70982
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       70982
+      ]
+     },
+     {
       "title": "Yen steady against the dollar",
-      "summary": "The yen held steady in early trade, though the wide gap between US and Japanese interest rates may weigh on it.",
+      "summary": "The yen was little changed in early trade, though the wide gap between U.S. and Japanese interest rates may weigh on it.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -444,8 +527,8 @@
       ]
      },
      {
-      "title": "Lawmakers objected to a Cuba war before the strike",
-      "summary": "Members of both parties voiced concern about military action against Cuba on Sunday, days before Democrats take control of Congress.",
+      "title": "Lawmakers push back on potential war with Cuba",
+      "summary": "Before the strike was announced, lawmakers from both parties objected to military action against Cuba; Democrats take control of Congress next week.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -456,11 +539,26 @@
       "group": "Macro and policy",
       "link_ids": [
        70545
+      ]
+     },
+     {
+      "title": "The week ahead: Fed minutes are the main event",
+      "summary": "CNBC's Investing Club highlights Wednesday's 2 p.m. ET release of the Fed's December minutes and this week's Treasury note auctions.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       70404
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       70404
       ]
      },
      {
       "title": "Will the Santa Claus rally fail for a fourth year?",
-      "summary": "MarketWatch asked whether the traditional year-end rally will fail to appear for a fourth straight year.",
+      "summary": "MarketWatch looks at whether the usual year-end stock rally will fail to appear for a fourth straight year.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -474,8 +572,8 @@
       ]
      },
      {
-      "title": "CNBC Investing Club looks beyond tech",
-      "summary": "CNBC's Investing Club said it is seeking opportunities outside tech as chip export concerns cloud year-end rally hopes.",
+      "title": "CNBC's Investing Club on chip export concerns and its portfolio",
+      "summary": "CNBC's Investing Club says it is looking for opportunities outside tech as chip export concerns cloud hopes for a year-end rally.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -489,24 +587,9 @@
       ]
      },
      {
-      "title": "Megacap tech stocks back on top",
-      "summary": "The Wall Street Journal said the largest tech stocks are leading again, though no longer as the \"Magnificent Seven\" group.",
+      "title": "Google's AI comeback",
+      "summary": "MarketWatch explains how Google's Gemini models returned to the AI race after missed deadlines and a selloff in Alphabet shares.",
       "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       67735
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       67735
-      ]
-     },
-     {
-      "title": "Google's Gemini models back in the AI race",
-      "summary": "MarketWatch said Google's Gemini models have recovered competitively, for now, after missed deadlines and a selloff in Alphabet shares.",
-      "tilt": "positive",
       "tickers": [
        "GOOGL"
       ],
@@ -521,53 +604,23 @@
       ]
      },
      {
-      "title": "Analog chip stocks as a lower-risk AI play",
-      "summary": "The Wall Street Journal highlighted analog chip makers, citing fast-growing use in cars, medical devices and smartphones.",
+      "title": "Megacap tech stocks are back on top",
+      "summary": "A WSJ newsletter says the largest tech stocks are leading again, though not as the \"Magnificent Seven.\"",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       75850
+       67735
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       75850
-      ]
-     },
-     {
-      "title": "Municipal bond yields near 20-year highs",
-      "summary": "The Wall Street Journal said municipal bond yields are the highest in nearly 20 years, offering returns that rival stocks.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       75851
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       75851
-      ]
-     },
-     {
-      "title": "A columnist reviews 2026 investing calls",
-      "summary": "A Wall Street Journal columnist reviewed three 2026 calls: an AI bubble, a gold bubble and buying the dollar.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       75849
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       75849
+       67735
       ]
      },
      {
       "title": "2026 markets in six charts",
-      "summary": "CNBC reviewed a year of record stock highs, AI swings, oil disruptions and a return to Fed rate increases.",
+      "summary": "CNBC reviews a year of record stock highs, AI volatility, oil disruptions and a reversal in monetary policy.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -581,8 +634,8 @@
       ]
      },
      {
-      "title": "How the super rich plan to invest in 2027",
-      "summary": "Wealthy investors are becoming more selective on AI for 2027 and are divided on private credit, CNBC reported.",
+      "title": "How the super rich are investing in 2027",
+      "summary": "CNBC reports that wealthy investors are becoming selective on AI and are divided on private credit.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -596,8 +649,53 @@
       ]
      },
      {
-      "title": "Profiting from swings in Asian markets",
-      "summary": "A Wall Street Journal roundup collected investing and wealth-management analysis, led by volatility in Asian markets.",
+      "title": "A WSJ columnist's right and wrong calls of 2026",
+      "summary": "The column reviews three big calls for 2026: an AI bubble, a gold bubble and a stronger dollar.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       75849
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       75849
+      ]
+     },
+     {
+      "title": "Analog chip stocks as a lower-risk AI play",
+      "summary": "The WSJ looks at makers of older-style analog chips, whose use is growing in cars, medical devices and smartphones.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       75850
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       75850
+      ]
+     },
+     {
+      "title": "Municipal bond yields near a 20-year high",
+      "summary": "The WSJ says municipal bond yields are the highest in nearly 20 years, offering returns that rival stocks.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       75851
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       75851
+      ]
+     },
+     {
+      "title": "Profiting from wild swings in Asian markets",
+      "summary": "A WSJ roundup collects investing and wealth-management analysis, led by a piece on volatile Asian markets.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -608,86 +706,11 @@
       "group": "Market commentary",
       "link_ids": [
        76323
-      ]
-     },
-     {
-      "title": "What people put in their 'death boxes'",
-      "summary": "",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       73441
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Not market-related",
-      "link_ids": [
-       73441
-      ]
-     },
-     {
-      "title": "How to help a nervous child at every age",
-      "summary": "",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       66570
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Not market-related",
-      "link_ids": [
-       66570
-      ]
-     },
-     {
-      "title": "Retired with $3 million and feeling guilty",
-      "summary": "",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       67572
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Not market-related",
-      "link_ids": [
-       67572
-      ]
-     },
-     {
-      "title": "At 69 with $146,000 in debt, how do I recover?",
-      "summary": "",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       67726
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Not market-related",
-      "link_ids": [
-       67726
-      ]
-     },
-     {
-      "title": "Opinion: Rhode Island's pension reform success",
-      "summary": "",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       69443
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Not market-related",
-      "link_ids": [
-       69443
       ]
      },
      {
       "title": "Opinion: A proxy adviser conflict exposed",
-      "summary": "",
+      "summary": "The piece says a House report shows how proxy adviser ISS exploits its market power.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -731,6 +754,36 @@
       ]
      },
      {
+      "title": "Opinion: Rhode Island's pension reform success",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       69443
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       69443
+      ]
+     },
+     {
+      "title": "Op-ed: The hidden economic cost of measles",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       76215
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       76215
+      ]
+     },
+     {
       "title": "Asia's year in review: who had it best and worst",
       "summary": "",
       "tilt": "neutral",
@@ -743,6 +796,66 @@
       "group": "Not market-related",
       "link_ids": [
        71009
+      ]
+     },
+     {
+      "title": "What people put in their \"death boxes\"",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       73441
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       73441
+      ]
+     },
+     {
+      "title": "How to help a nervous child at every age",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       66570
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       66570
+      ]
+     },
+     {
+      "title": "Retired with $3 million: why do I feel guilty?",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       67572
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       67572
+      ]
+     },
+     {
+      "title": "At 69 with $146,000 in debt, how do I recover?",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       67726
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       67726
       ]
      },
      {
@@ -761,37 +874,7 @@
       ]
      },
      {
-      "title": "James Taylor on the likely cause of his house fire",
-      "summary": "",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       75531
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Not market-related",
-      "link_ids": [
-       75531
-      ]
-     },
-     {
-      "title": "Holiday decor at Jonathan Scott and Zooey Deschanel's home",
-      "summary": "",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       75530
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Not market-related",
-      "link_ids": [
-       75530
-      ]
-     },
-     {
-      "title": "My brother is evicting my sisters from the family home",
+      "title": "My brother is evicting my sisters from our family home",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -803,21 +886,6 @@
       "group": "Not market-related",
       "link_ids": [
        75838
-      ]
-     },
-     {
-      "title": "Op-ed: The hidden economic cost of the measles resurgence",
-      "summary": "",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       76215
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Not market-related",
-      "link_ids": [
-       76215
       ]
      },
      {
@@ -848,6 +916,36 @@
       "group": "Not market-related",
       "link_ids": [
        77229
+      ]
+     },
+     {
+      "title": "James Taylor reveals likely cause of house fire",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       75531
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       75531
+      ]
+     },
+     {
+      "title": "Holiday decor at Jonathan Scott and Zooey Deschanel's home",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       75530
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       75530
       ]
      }
     ]
@@ -1185,22 +1283,115 @@
    "published_at": "2026-12-28T13:30:00Z"
   }
  ],
+ "forecast": {
+  "status": "ok",
+  "error": null,
+  "generated_at": "2026-12-30T20:56:22Z",
+  "missing": [],
+  "inputs": {
+   "date_label": "Monday, December 28, 2026",
+   "session": {
+    "type": "regular",
+    "close": "4:00 PM ET"
+   },
+   "cutoff": {
+    "label": "Monday, December 28, 2026, 8:45 AM EST",
+    "after_window": false
+   },
+   "web": false,
+   "report": {
+    "headline": "As of 8:05 a.m. ET Monday, chip stocks led a pre-market decline after President Trump said he would let a bill curbing AI chip exports become law. Nasdaq 100 futures were down about 1% and S&P 500 futures 0.6%. An overnight U.S. strike on Cuba added to the caution, hitting cruise and airline shares, while oil gave back part of its initial jump.",
+    "news_impact_level": 3,
+    "items": [
+     {
+      "tier": "high",
+      "title": "Chip stocks fall as Trump lets export-control bill become law",
+      "summary": "President Trump said Sunday he would neither sign nor veto a bill tightening controls on advanced AI chip exports, so it will become law automatically. Chip stocks fell in response, with the iShares Semiconductor ETF down 2.5% in pre-market trading Monday.",
+      "tier_reason": "The iShares Semiconductor ETF was down 2.5% in pre-market trading Monday, with Nvidia, AMD, Intel, Micron and Arm down 2.8% to 3.9%, and the reports tied the drop to Trump's Sunday statement on the export bill."
+     },
+     {
+      "tier": "medium",
+      "title": "U.S. strikes Cuba's drone and missile program",
+      "summary": "Trump said the U.S. launched a \"precision strike\" on Cuba's drone and missile program, adding to pressure on stock futures. The clearest stock effect was on cruise lines: Royal Caribbean, Carnival and Norwegian were each down more than 3% in pre-market trading."
+     },
+     {
+      "tier": "medium",
+      "title": "UnitedHealth's $28 bid challenges Surgery Partners' sale",
+      "summary": "Surgery Partners said an unsolicited $28-a-share cash bid from UnitedHealth is reasonably likely to lead to a better offer than its agreed $25-a-share sale to HealthSpan Partners. The finding allows it to open talks with UnitedHealth."
+     },
+     {
+      "tier": "medium",
+      "title": "U.S. closes Cuban airspace to commercial flights",
+      "summary": "The U.S. closed Cuban airspace to commercial flights after the strike, disrupting American Airlines most because it flies more U.S.-Cuba service than any other U.S. carrier. American and Delta shares were each down 1.5% in pre-market trading at 4:56 a.m. ET."
+     },
+     {
+      "tier": "medium",
+      "title": "Tariffs on Canadian vehicles could double to 50% on Jan. 1",
+      "summary": "U.S. tariffs on Canadian vehicles and auto parts could rise from 25% to 50% on January 1 under a deadline Trump set in August. Honda and Toyota are the most exposed, building 76.5% of Canada's vehicles last year."
+     }
+    ]
+   },
+   "earlier": {
+    "last_trading_day": "Thursday, December 24",
+    "reports": [
+     {
+      "date": "Friday, December 25, 2026",
+      "closed": "Christmas Day",
+      "headline": "As of 8:45 a.m. ET Friday, with US markets shut for Christmas, the news had added up to a modest gain. The S&P 500 rose 0.7% to 7,430.93 by Thursday's early 1 p.m. close after the US and China extended their trade truce to July 10. The largest reactions were in single stocks, led by XPLR Infrastructure's 96% jump on a buyout.",
+      "items": []
+     },
+     {
+      "date": "Saturday, December 26, 2026",
+      "closed": "weekend",
+      "headline": "As of 8:01 a.m. ET Saturday, the news had added up to nothing market-moving for US stocks. Markets were closed for Christmas on Friday and for the weekend on Saturday. The few stories were commentary: Nvidia and Micron's outsized role in expected 2027 S&P 500 profit growth, and the rising cost of premium-card competition for American Express.",
+      "items": []
+     },
+     {
+      "date": "Sunday, December 27, 2026",
+      "closed": "weekend",
+      "headline": "As of 8:45 a.m. ET Sunday, December 27, the weekend's news had produced no reported US market reaction, with exchanges closed. Filings confirmed that Warren Buffett's estate held about 29.6% of Berkshire Hathaway's votes, under his three children's joint control. A US Navy ship seen off Cuba kept attention on possible military action.",
+      "items": []
+     }
+    ]
+   }
+  }
+ },
  "verification": {
   "status": "verified",
-  "checked_at": "2026-12-30T18:57:50Z",
+  "checked_at": "2026-12-30T20:56:59Z",
   "corrections": 0,
   "removed": 0,
   "after_window": 0,
-  "skipped": 0
+  "skipped": 0,
+  "regraded": 0
  },
  "run": {
-  "cost_usd": 1.3089,
-  "web_searches": 14,
-  "web_fetches": 47,
+  "cost_usd": 1.1906,
+  "web_searches": 15,
+  "web_fetches": 39,
+  "steps": {
+   "write": {
+    "cost_usd": 0.7982,
+    "web_searches": 10,
+    "web_fetches": 26
+   },
+   "forecast": {
+    "cost_usd": 0.0431,
+    "web_searches": 0,
+    "web_fetches": 0
+   },
+   "verify": {
+    "cost_usd": 0.3493,
+    "web_searches": 5,
+    "web_fetches": 13
+   }
+  },
   "seconds": {
    "select": 0,
-   "write": 154,
-   "verify": 43
+   "futures": 2,
+   "write": 125,
+   "forecast": 7,
+   "verify": 37
   }
  }
 }
