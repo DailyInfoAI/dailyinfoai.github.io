@@ -1,22 +1,22 @@
 {
  "schema_version": 5,
  "date": "2026-12-27",
- "generated_at": "2026-12-30T19:13:04Z",
+ "generated_at": "2026-12-30T20:53:43Z",
  "window_start": "2026-12-26T13:45:00Z",
  "window_end": "2026-12-27T13:45:00Z",
  "model": "claude-opus-5-6",
  "prompts": {
-  "writer": "unknown",
-  "forecaster": "unknown",
-  "verifier": "unknown"
+  "writer": "2026-12-30.c5c34a7a",
+  "forecaster": null,
+  "verifier": "2026-12-30.317d81ba"
  },
- "news_impact_level": 2,
+ "news_impact_level": 1,
  "overall_tilt": null,
  "items": {
   "critical": 0,
   "high": 0,
-  "medium": 3,
-  "low": 9
+  "medium": 2,
+  "low": 10
  },
  "article_count": 12,
  "story_count": 12,

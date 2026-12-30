@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "date": "2026-12-27",
- "generated_at": "2026-12-30T19:13:04Z",
+ "generated_at": "2026-12-30T20:53:43Z",
  "window_start": "2026-12-26T13:45:00Z",
  "window_end": "2026-12-27T13:45:00Z",
  "timezone": "America/New_York",
@@ -14,19 +14,26 @@
   "WSJ Markets": 5
  },
  "index_bands": null,
+ "forecast_cutoff": null,
+ "futures": null,
+ "prompts": {
+  "writer": "2026-12-30.c5c34a7a",
+  "forecaster": null,
+  "verifier": "2026-12-30.317d81ba"
+ },
  "report": {
-  "impact_level": 2,
+  "impact_level": 1,
   "tilt": null,
   "index_impact": [],
-  "headline": "As of 8:42 a.m. ET Sunday, the holiday weekend had brought no news that moved the US market. Filings showed Warren Buffett's estate holding 29.6% of Berkshire Hathaway's votes, with his three children in joint control. Tensions with Cuba and Iran were the main geopolitical risks, with no market reaction in the reports while trading was closed.",
+  "headline": "As of 8:45 a.m. ET Sunday, December 27, the weekend's news had produced no reported US market reaction, with exchanges closed. Filings confirmed that Warren Buffett's estate held about 29.6% of Berkshire Hathaway's votes, under his three children's joint control. A US Navy ship seen off Cuba kept attention on possible military action.",
   "tiers": [
    {
     "tier": "medium",
-    "summary": "Buffett's estate held 29.6% of Berkshire Hathaway's votes, a US Navy ship was seen off Cuba as Washington weighed strikes, and Iran ruled out nuclear inspections.",
+    "summary": "Buffett's estate formally reported a Berkshire Hathaway stake carrying about 29.6% of the votes, and a US Navy ship was seen off Cuba as Washington weighed military options.",
     "items": [
      {
-      "title": "Buffett's estate holds 29.6% of Berkshire votes",
-      "summary": "Warren Buffett's estate is now the official owner of Berkshire Hathaway shares carrying 29.6% of the voting power, SEC filings show. His three children jointly control that vote, which keeps a large block in family hands for now.",
+      "title": "Buffett's estate formally takes over his Berkshire stake",
+      "summary": "SEC filings showed the Estate of Warren E. Buffett now owns Berkshire Hathaway shares carrying about 29.6% of the votes. His three children administer it jointly, so voting control stays with the family for now.",
       "tilt": "neutral",
       "tickers": [
        "BRK.A",
@@ -36,65 +43,50 @@
        55339
       ],
       "detail": [
-       "The estate holds 182,140 Class A shares, or 38.4% of that class, worth $160.6 billion with its Class B shares at Thursday's close.",
-       "A Nebraska probate court appointed Susan, Howard and Peter Buffett on December 14 to administer the estate, and they must act jointly on voting and selling shares unless the will says otherwise.",
-       "Buffett said in July that he wanted all his Berkshire shares donated by the end of 2034, so the voting block is set to shrink.",
-       "That has raised board-level concern about activist investors, who could target a cash pile of $377.4 billion as of September 30, and some shareholders may push for a dividend.",
-       "Governance expert Lawrence Cunningham said any activist attack is probably several years away."
+       "The estate holds 182,140 Class A shares, or 38.4% of that class, and 1,162 Class B shares; together they are 12.9% of Berkshire's economic value.",
+       "The stake was worth $160.6 billion at Thursday's close, and the share count is unchanged since mid-November.",
+       "Susan, Howard and Peter Buffett were appointed on December 14 and must act jointly in voting or disposing of the shares unless the will says otherwise.",
+       "Buffett said in July that he wanted all his Berkshire shares donated by the end of 2034, which would gradually dissolve the voting block.",
+       "The planned distribution has raised concern about activist investors, though longtime Buffett friend Lawrence Cunningham expects any attack to be several years away."
       ],
-      "extra_sources": [],
+      "extra_sources": [
+       {
+        "title": "Berkshire Hathaway Schedule 13D/A, SEC",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001067983/000119312526505717/primary_doc.xml"
+       }
+      ],
       "link_ids": [
        55339
       ]
      },
      {
       "title": "US Navy ship seen off Cuba as strike fears grow",
-      "summary": "Cruise passengers saw the USS Hershel \"Woody\" Williams off Cuba on Christmas Eve while US officials weighed military options. A strike would add a new geopolitical risk for markets, though CNBC's report cited no market reaction.",
+      "summary": "Cruise passengers saw the USS Hershel \"Woody\" Williams about 7.5 miles off Cuba on Christmas Eve while US officials weighed military options. The report cited no market reaction, and US markets were closed.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
        56726
       ],
       "detail": [
-       "A passenger video showed the ship about 7.5 miles from a Cuban beach, and US Southern Command has not explained its purpose.",
-       "More than a dozen aerial-refueling tankers landed in Florida on Friday and Saturday, the Miami Herald reported, citing flight-tracking data.",
-       "The Wall Street Journal reported Wednesday that President Trump was weighing options including killing or capturing senior Cuban leaders or attacking some military defenses.",
-       "Asked on December 24 whether he wanted Cuba's leaders ousted, Trump said: \"We'll see what happens with Cuba.\"",
-       "Republican Senator Bill Cassidy said Congress should approve any preemptive strike absent an imminent threat, and House Democrats plan legislation to block funding."
+       "The Wall Street Journal reported on Wednesday that President Trump was weighing options that included killing or capturing senior Cuban leaders or attacking some military defenses.",
+       "More than a dozen Air Force refueling tankers landed in Florida on Friday and Saturday, according to the Miami Herald, and the Defense Department has not publicly explained the flights.",
+       "Trump said on December 24 that Secretary of State Marco Rubio had been speaking with the Cuban government.",
+       "Republican Senator Bill Cassidy said Congress should approve any preemptive strike absent an imminent threat, and Democrats plan legislation to block funding."
       ],
       "extra_sources": [],
       "link_ids": [
        56726
-      ]
-     },
-     {
-      "title": "Iran says nuclear work has sped up, rules out inspectors",
-      "summary": "Iran's atomic energy chief Mohammad Eslami said nuclear activities are \"stronger than before\" despite US-led strikes, and that there are no plans to admit international inspectors. The stance keeps alive a conflict that has been a risk for oil supply, though CNBC's report gave no oil price move.",
-      "tilt": "negative",
-      "tickers": [],
-      "news_ids": [
-       66256
-      ],
-      "detail": [
-       "Eslami said the volume of nuclear activity has not decreased, in remarks reported by state news agency IRNA.",
-       "An interim US-Iran peace deal signed in June gave UN inspectors access to nuclear sites, but it broke down weeks later.",
-       "The current war began on February 28 with US and Israeli airstrikes.",
-       "Iran says its program is peaceful, while Western countries and Israel accuse it of seeking nuclear weapons."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       66256
       ]
      }
     ]
    },
    {
     "tier": "low",
-    "summary": "Commentary covered analysts' AI stock picks for 2027, crash risk in oil and gold stocks, private credit's niche lending and Chinese lookalike cars, alongside several personal finance columns.",
+    "summary": "Iran's atomic energy chief ruled out international inspections, BYD challenged Jaguar Land Rover's Defender design rights in London, and columns covered 2027 tech picks, private credit and crash risk in oil and gold.",
     "items": [
      {
-      "title": "BYD challenges Land Rover Defender design rights in UK",
-      "summary": "BYD asked London's High Court in early December to invalidate Jaguar Land Rover's Defender design rights, after a Dutch court provisionally barred its Ti 7 SUV from sale in the EU.",
+      "title": "BYD challenges Land Rover Defender design rights",
+      "summary": "BYD asked London's High Court earlier in December to invalidate design rights on Jaguar Land Rover's Defender, while a Dutch court temporarily barred EU sales of the hybrid version of BYD's Ti 7 SUV.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -108,23 +100,23 @@
       ]
      },
      {
-      "title": "Private equity moves into an affordable youth sport",
-      "summary": "Private equity firms are rushing into a youth sport known for being affordable, according to a Wall Street Journal news roundup.",
-      "tilt": "neutral",
+      "title": "Iran says nuclear work is 'stronger than before'",
+      "summary": "Iran's atomic energy chief, Mohammad Eslami, said nuclear activities had accelerated despite US-led strikes and that there were no plans to admit international inspectors; the report cited no oil price reaction to his remarks.",
+      "tilt": "negative",
       "tickers": [],
       "news_ids": [
-       65602
+       66256
       ],
       "detail": [],
       "extra_sources": [],
-      "group": "Corporate",
+      "group": "Macro and policy",
       "link_ids": [
-       65602
+       66256
       ]
      },
      {
-      "title": "Analysts favor AI giants over the Magnificent Seven for 2027",
-      "summary": "Stock analysts are backing Amazon and Alphabet for 2027, along with SpaceX and Oracle, The Wall Street Journal reported.",
+      "title": "Analysts' 2027 tech favorites shift to AI giants",
+      "summary": "The Wall Street Journal reported that stock analysts are betting on Amazon and Alphabet for 2027, along with SpaceX and Oracle.",
       "tilt": "positive",
       "tickers": [
        "AMZN",
@@ -142,9 +134,9 @@
       ]
      },
      {
-      "title": "Column flags crash risk in oil and gold stocks",
-      "summary": "A MarketWatch column citing research said the oil and gold industries look particularly vulnerable to a crash, while a broad market crash is less of a concern.",
-      "tilt": "negative",
+      "title": "Research flags crash risk in oil and gold stocks",
+      "summary": "A MarketWatch column cited research finding the oil and gold industries particularly vulnerable to a crash, while playing down the risk of a broad stock-market crash.",
+      "tilt": "mixed",
       "tickers": [],
       "news_ids": [
        66040
@@ -158,7 +150,7 @@
      },
      {
       "title": "Private credit pushes into niche asset-backed loans",
-      "summary": "Asset-backed lending has become private credit's recent growth engine, taking lenders into niches such as cult movies, garbage trucks and whiskey.",
+      "summary": "Asset-backed lending has become private credit's recent growth engine, taking lenders into niches such as cult movies, garbage trucks and whiskey, the Wall Street Journal reported.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -172,9 +164,9 @@
       ]
      },
      {
-      "title": "Vintage luxury outsells new, but investors can't buy in",
-      "summary": "Demand for clothing and handbags from luxury brands' old collections is stronger than for their new ones, a trend the Journal called off-limits to investors.",
-      "tilt": "negative",
+      "title": "Luxury resale demand outpaces new collections",
+      "summary": "Demand for clothing and handbags from luxury brands' old collections is stronger than for their new ones, a trend the Wall Street Journal described as off-limits to investors.",
+      "tilt": "neutral",
       "tickers": [],
       "news_ids": [
        64825
@@ -187,7 +179,22 @@
       ]
      },
      {
-      "title": "What to do if your home insurance claim is denied",
+      "title": "Private equity rushes into an affordable youth sport",
+      "summary": "A Wall Street Journal roundup led with private equity's rush into a youth sport known for being affordable; the feed summary did not name the sport or any companies.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       65602
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       65602
+      ]
+     },
+     {
+      "title": "Your Home Insurance Claim Was Denied. What to Do Next",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -202,7 +209,7 @@
       ]
      },
      {
-      "title": "Advice column: a $450,000 home with $80,000 in cash",
+      "title": "My wife wants a $450,000 home, but we have only $80,000 in cash",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -217,7 +224,7 @@
       ]
      },
      {
-      "title": "Advice column: leaving NYC for the countryside",
+      "title": "Should we ditch NYC with 2 young kids for the countryside?",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -323,20 +330,33 @@
  ],
  "verification": {
   "status": "verified",
-  "checked_at": "2026-12-30T19:13:30Z",
+  "checked_at": "2026-12-30T20:54:02Z",
   "corrections": 0,
   "removed": 0,
   "after_window": 0,
-  "skipped": 0
+  "skipped": 0,
+  "regraded": 0
  },
  "run": {
-  "cost_usd": 0.4049,
-  "web_searches": 5,
-  "web_fetches": 12,
+  "cost_usd": 0.3072,
+  "web_searches": 3,
+  "web_fetches": 9,
+  "steps": {
+   "write": {
+    "cost_usd": 0.2485,
+    "web_searches": 3,
+    "web_fetches": 6
+   },
+   "verify": {
+    "cost_usd": 0.0587,
+    "web_searches": 0,
+    "web_fetches": 3
+   }
+  },
   "seconds": {
    "select": 0,
-   "write": 50,
-   "verify": 27
+   "write": 48,
+   "verify": 19
   }
  }
 }
