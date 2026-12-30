@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "date": "2026-12-24",
- "generated_at": "2026-12-30T18:49:55Z",
+ "generated_at": "2026-12-30T20:48:01Z",
  "window_start": "2026-12-23T13:45:00Z",
  "window_end": "2026-12-24T13:45:00Z",
  "timezone": "America/New_York",
@@ -23,6 +23,7 @@
    2.5,
    4.0
   ],
+  "flat_band_pct": 0.3,
   "indexes": {
    "sp500": {
     "typical": 0.6,
@@ -32,7 +33,19 @@
      0.9,
      1.5,
      2.4
-    ]
+    ],
+    "shares": [
+     22,
+     42,
+     18,
+     10,
+     8
+    ],
+    "direction_shares": {
+     "up": 40,
+     "down": 38,
+     "flat": 22
+    }
    },
    "nasdaq": {
     "typical": 1.09,
@@ -42,7 +55,19 @@
      1.64,
      2.73,
      4.36
-    ]
+    ],
+    "shares": [
+     27,
+     48,
+     13,
+     7,
+     5
+    ],
+    "direction_shares": {
+     "up": 43,
+     "down": 42,
+     "flat": 15
+    }
    },
    "dow": {
     "typical": 0.49,
@@ -52,7 +77,19 @@
      0.73,
      1.23,
      1.96
-    ]
+    ],
+    "shares": [
+     23,
+     38,
+     17,
+     10,
+     12
+    ],
+    "direction_shares": {
+     "up": 37,
+     "down": 37,
+     "flat": 27
+    }
    },
    "russell2000": {
     "typical": 0.69,
@@ -62,134 +99,254 @@
      1.03,
      1.72,
      2.76
-    ]
+    ],
+    "shares": [
+     23,
+     42,
+     20,
+     7,
+     8
+    ],
+    "direction_shares": {
+     "up": 45,
+     "down": 37,
+     "flat": 18
+    }
    }
   }
  },
+ "forecast_cutoff": "2026-12-24T13:45:00Z",
+ "futures": {
+  "source": "yfinance",
+  "mode": "historical",
+  "fetched_at": "2026-12-30T20:44:38Z",
+  "note": null,
+  "quotes": {
+   "sp500": {
+    "symbol": "ES=F",
+    "name": "S&P 500 futures",
+    "price": 7454.75,
+    "prior_settle": 7441.5,
+    "change_pct": 0.1781,
+    "quote_time": "2026-12-24T05:00:00Z",
+    "time_label": "12:00 AM EST on Thursday, December 24",
+    "age_minutes": 525,
+    "stale": true
+   },
+   "nasdaq": {
+    "symbol": "NQ=F",
+    "name": "Nasdaq-100 futures",
+    "price": 28152.0,
+    "prior_settle": 28142.5,
+    "change_pct": 0.0338,
+    "quote_time": "2026-12-24T05:00:00Z",
+    "time_label": "12:00 AM EST on Thursday, December 24",
+    "age_minutes": 525,
+    "stale": true
+   },
+   "dow": {
+    "symbol": "YM=F",
+    "name": "Dow futures",
+    "price": 50645.0,
+    "prior_settle": 50484.0,
+    "change_pct": 0.3189,
+    "quote_time": "2026-12-24T05:00:00Z",
+    "time_label": "12:00 AM EST on Thursday, December 24",
+    "age_minutes": 525,
+    "stale": true
+   },
+   "russell2000": {
+    "symbol": "RTY=F",
+    "name": "Russell 2000 futures",
+    "price": 2714.1,
+    "prior_settle": 2709.1,
+    "change_pct": 0.1846,
+    "quote_time": "2026-12-24T05:00:00Z",
+    "time_label": "12:00 AM EST on Thursday, December 24",
+    "age_minutes": 525,
+    "stale": true
+   }
+  }
+ },
+ "prompts": {
+  "writer": "2026-12-30.c5c34a7a",
+  "forecaster": "2026-12-30.c56785aa",
+  "verifier": "2026-12-30.317d81ba"
+ },
  "report": {
   "impact_level": 3,
-  "tilt": "positive",
+  "tilt": "neutral",
   "index_impact": [
    {
     "index": "sp500",
-    "tilt": "positive",
-    "level": 1,
-    "reason": "The truce extension and the rebound in Nvidia and other large chip stocks support the index, but futures were up only 0.27% pre-market ahead of a shortened holiday session."
+    "tilt": "neutral",
+    "level": 2,
+    "reason": "The 1:00 PM close on Christmas Eve points to a smaller move than usual; futures up 0.18% in an old midnight quote and the extended U.S.-China truce tilt slightly up, while 3.4% core PCE inflation limits that for this broad, technology-heavy index.",
+    "band_probs": [
+     0.41,
+     0.42,
+     0.11,
+     0.04,
+     0.02
+    ],
+    "direction_probs": {
+     "up": 0.38,
+     "down": 0.21,
+     "flat": 0.41
+    }
    },
    {
     "index": "nasdaq",
     "tilt": "positive",
     "level": 1,
-    "reason": "Chip and AI names such as Nvidia benefit from the truce and doubts over the export bill, but Nasdaq 100 futures were up just 0.36% and much of the relief came Wednesday."
+    "reason": "The shortened session favors a smaller move, and Nasdaq-100 futures were nearly unchanged at midnight; the truce helps chip stocks, but Wednesday's Nvidia rebound is already priced and the unsigned chip export bill keeps two-way risk in this semiconductor-heavy index.",
+    "band_probs": [
+     0.47,
+     0.41,
+     0.08,
+     0.03,
+     0.01
+    ],
+    "direction_probs": {
+     "up": 0.41,
+     "down": 0.31,
+     "flat": 0.28
+    }
    },
    {
     "index": "dow",
-    "tilt": "positive",
+    "tilt": "neutral",
     "level": 2,
-    "reason": "Industrials such as Caterpillar gain from calmer US-China trade and cheaper oil, and Nvidia is also a member; Dow futures were up 0.26% pre-market."
+    "reason": "The early close shrinks the likely move, but Dow futures led at up 0.32% in an old midnight quote; the trade truce extension favors its industrial members, and it depends less on chip stocks than the Nasdaq.",
+    "band_probs": [
+     0.35,
+     0.44,
+     0.13,
+     0.05,
+     0.03
+    ],
+    "direction_probs": {
+     "up": 0.41,
+     "down": 0.19,
+     "flat": 0.4
+    }
    },
    {
     "index": "russell2000",
-    "tilt": "mixed",
-    "level": 1,
-    "reason": "Small companies get less from the chip rebound and are more exposed to a 10-year yield near 5% and a likely January rate hike, while cheaper oil and trade calm help."
+    "tilt": "neutral",
+    "level": 2,
+    "reason": "The half-day session points to a smaller move, with futures up 0.18% at midnight; a 10-year yield at 5.03%, a possible January Fed hike and weak new home sales restrain rate-sensitive small companies, which gain less directly from the China truce.",
+    "band_probs": [
+     0.37,
+     0.44,
+     0.13,
+     0.04,
+     0.02
+    ],
+    "direction_probs": {
+     "up": 0.4,
+     "down": 0.27,
+     "flat": 0.33
+    }
    }
   ],
-  "headline": "As of 6:50 a.m. ET Thursday, S&P 500 futures were up 0.27% pre-market after Washington and Beijing extended their trade truce to July 10. On Wednesday the S&P 500 closed up 0.82%, led by a chip rebound and a 4.4% gain in Nvidia. Oil fell more than 3%, though hot inflation kept a January rate hike in play.",
+  "headline": "As of 8:15 a.m. ET Thursday, a chip rebound had outweighed hot inflation data: the S&P 500 closed up 0.8% Wednesday, with Nvidia up 4.4% and Anthropic up 10.9%. Oil settled about 3.5% lower as fears of a U.S. strike on Iran eased. Stock futures edged higher in early pre-market trading Thursday after the U.S. and China extended their trade truce.",
   "tiers": [
    {
     "tier": "high",
-    "summary": "Nvidia led a chip rebound as Trump questioned an AI chip export bill and the US-China truce was extended, crude oil fell more than 3%, and Anthropic jumped about 11%.",
+    "summary": "Nvidia rose 4.4% on doubts that President Trump would sign a chip export bill, oil fell about 3.5% on easing Iran fears, and Anthropic jumped 10.9%.",
     "items": [
      {
-      "title": "Chips rebound as Trump doubts export bill and US-China truce is extended",
-      "summary": "Nvidia rose 4.36% on Wednesday and led a broad rally after President Trump warned that a bill tightening AI chip exports could start a trade war. Late in the session, the US and China extended their trade truce by six months to July 10.",
+      "title": "Nvidia leads chip rebound as Trump wavers on export bill",
+      "summary": "Nvidia closed up 4.4% at $140.81 on Wednesday, recovering most of Tuesday's 4.6% drop, after President Trump left open whether he would sign a bill limiting AI chip sales to China. The rebound helped lift the S&P 500 by 0.8%.",
       "tilt": "positive",
       "tickers": [
        "NVDA",
        "AVGO",
        "AMD",
-       "INTC"
+       "INTC",
+       "MU"
       ],
       "news_ids": [
-       23634,
        23592,
-       23756,
-       30130,
-       26039
+       23756
       ],
       "detail": [
-       "The S&P 500 closed up 0.82% at 7,378.44, the Nasdaq Composite gained 1.14% and the Dow rose 0.65% to 50,106.46.",
-       "The Philadelphia Semiconductor index gained 1.75% after falling 4.57% on Tuesday; Broadcom rose about 2.8% and AMD about 2.5%.",
-       "Most of Nvidia's gain came before the truce was announced at about 3:50 p.m. ET, which points to the chip bill as the main driver.",
-       "The truce had been due to expire on January 10. It is the second extension since September.",
-       "The export bill has passed both chambers of Congress and awaits Trump's decision. It would ban sales of the most powerful data center chips to China, and Beijing has threatened countermeasures.",
-       "S&P 500 futures were up 0.27% and Nasdaq 100 futures 0.36% in pre-market trading at 6:50 a.m. ET Thursday."
+       "The New York Times reported that SpaceX was on track to buy about $250 billion of Nvidia chips in 2027; neither company has confirmed the figure.",
+       "The S&P 500 closed at 7,378.44, the Nasdaq Composite rose 1.1% to 25,028.96 and the Dow rose 0.7% to 50,106.46.",
+       "Broadcom gained 2.8% and AMD 2.5%, while Micron slipped 0.4%.",
+       "The PHLX Semiconductor Index rose 1.75%, recovering only about a third of Tuesday's 4.6% fall.",
+       "Trump has until January 1 to sign or veto the bill, which he said would \"likely cause a large-scale trade war.\""
       ],
       "extra_sources": [
        {
-        "title": "Stock Market Today, December 23, 2026: US and China Agree to Extend Trade Truce",
-        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+        "title": "How major US stock indexes fared Wednesday 12/23/2026",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html"
        },
        {
-        "title": "US Stock Market Today: Dow Gains 325 Points, Nasdaq Rallies",
-        "url": "https://hdfcsky.com/news/nasdaq-jumps-1-14percent-as-nvidia-rebounds-4-28percent-and-us-china-trade-truce-extension-lifts-closing-us-markets-dec-24-2026"
+        "title": "Market Close: Wednesday, December 23, 2026",
+        "url": "https://ndaq.com/market-close-wednesday-december-23-2026/"
        },
        {
-        "title": "Market Brief: Dec 23, 2026",
+        "title": "US Close 23 Dec 2026",
+        "url": "https://swingfolio.com/daily/us/2026-12-23/afternoon"
+       },
+       {
+        "title": "Market Brief, Dec 23, 2026",
         "url": "https://kavimarketbrief.substack.com/p/market-brief-dec-23-2026-the-dow"
        },
        {
-        "title": "End-of-Day Briefing: Wednesday, December 23, 2026",
-        "url": "https://www.theboombust.com/post/end-of-day-briefing-wednesday-december-23-2026"
-       },
-       {
-        "title": "US stock futures rise as US-China trade truce lifts sentiment",
-        "url": "http://www.kitco.com/news/off-the-wire/2026-12-24/us-stock-futures-rise-us-china-trade-truce-lifts-sentiment"
+        "title": "SpaceX Eyes $250B in Nvidia Chips in 2027",
+        "url": "https://www.eweek.com/news/spacex-nvidia-250-billion-ai-chip-purchases-2027/"
        }
       ],
-      "tier_reason": "Nvidia closed up 4.36% and the Philadelphia Semiconductor index rose 1.75% on Wednesday, with chip stocks extending gains in the final minutes after the truce announcement.",
+      "tier_reason": "Nvidia, one of the largest US companies, closed up 4.36% at $140.81 on Wednesday, a move reports tied to Trump's reservations about the chip export bill and to reported SpaceX chip orders.",
       "link_ids": [
-       23634,
        23592,
-       23756,
-       30130,
-       26039
+       23756
       ]
      },
      {
-      "title": "Oil falls more than 3% as Trump signals no immediate action on Iran",
-      "summary": "Brent crude settled down 3.5% at $90.65 on Wednesday after Trump said the US had no immediate plans for new military action against Iran. Cheaper oil eases inflation worries at a time when a Fed rate hike is expected.",
+      "title": "Oil falls about 3.5% as Iran strike fears ease",
+      "summary": "Brent crude settled down 3.5% at $90.65 a barrel on Wednesday after President Trump signaled no immediate plan for military action against Iran. Cheaper oil lifted airline stocks and eased one source of inflation pressure.",
       "tilt": "mixed",
       "tickers": [],
       "news_ids": [
        26048
       ],
       "detail": [
-       "WTI, the US benchmark, settled down 3.6% at $81.29 a barrel.",
-       "The drop ended a five-session run in which Brent had gained about 13%.",
-       "An unexpected rise of 828,000 barrels in US crude inventories and the reopening of a Libyan pipeline added to the pressure.",
-       "Supply risks remain: drones struck three oil tankers in Iraqi waters near Basra on Wednesday.",
-       "Prices slipped further early Thursday, with Brent at $89.89 at 2:26 a.m. ET in thin holiday trading."
+       "February WTI settled down 3.6% at $81.29 a barrel, reversing Tuesday's geopolitical gains.",
+       "A surprise build in U.S. crude inventories added to the pressure on prices.",
+       "Energy was the weakest S&P 500 sector on Wednesday, up only about 0.15%.",
+       "Supply risk remained: drones struck three tankers near Basra, Iraq, on Wednesday, and Trump told Israeli television he was still considering an attack on Iran.",
+       "Prices were mixed in thin holiday trading Wednesday evening."
       ],
       "extra_sources": [
        {
-        "title": "Oil Price 24 December 2026: Brent Near $90 After 3.5% Drop",
-        "url": "https://admiralmarkets.com/analytics/traders-blog/oil-price-today-24-december-2026"
+        "title": "Brent Crude Price: $90.65 Close as Tankers Are Hit Off Iraq",
+        "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
        },
        {
-        "title": "Market Review: December 23, 2026",
-        "url": "https://investrade.com/market-review-december-23-2026/"
+        "title": "How major US stock indexes fared Wednesday 12/23/2026",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html"
+       },
+       {
+        "title": "US Close 23 Dec 2026",
+        "url": "https://swingfolio.com/daily/us/2026-12-23/afternoon"
+       },
+       {
+        "title": "Morgan Downey's Commodity News, December 23, 2026",
+        "url": "https://commoditynews.morgandowney.com/news/2026-12-23"
        }
       ],
-      "tier_reason": "Brent crude settled down 3.5% at $90.65 and WTI down 3.6% at $81.29 on Wednesday, ending a five-session Brent gain of about 13% and easing one source of inflation pressure.",
+      "tier_reason": "February Brent settled down 3.5% at $90.65 and WTI down 3.6% at $81.29 on Wednesday after Trump's Iran remarks, a large move in a driver of inflation at a time when markets expect more Fed rate hikes.",
       "link_ids": [
        26048
       ]
      },
      {
-      "title": "Anthropic jumps about 11%, back near a $2 trillion value",
-      "summary": "Anthropic closed up 10.92% at $152.91 on Wednesday as analysts laid out a case for further gains in 2027. The move put its market value at about $2.04 trillion.",
+      "title": "Anthropic jumps 10.9%, back above $2 trillion",
+      "summary": "Anthropic closed up 10.9% at $152.91 on Wednesday, lifting its market value back to about $2 trillion, as analysts reaffirmed bullish views and AI stocks recovered.",
       "tilt": "positive",
       "tickers": [
        "ANT"
@@ -198,31 +355,27 @@
        21941
       ],
       "detail": [
-       "The stock had already been up 8.33% at 11:03 a.m. ET, so most of the gain came early in the session.",
-       "Banks that underwrote the IPO began covering the stock on December 14; one report put most initial price targets between $140 and $185.",
-       "Another report put the full range of targets at $90 (HSBC) to $300 (Arete Research).",
-       "The shares were sold at $83 in the initial public offering.",
-       "No single company announcement was confirmed as the cause of the jump."
+       "Jefferies reaffirmed the stock as a top pick with a $165 target, citing the new Claude Opus and Sonnet 5.6 models.",
+       "Citi reiterated a buy rating with a $185 target.",
+       "The gain recovered most of an 11% two-day drop that followed Congress's passage of AI chip export limits and was also linked to profit-taking.",
+       "The stock was the best performer in the Nasdaq-100 on Wednesday.",
+       "Another block of shares held under IPO lockup becomes eligible for sale on January 5."
       ],
       "extra_sources": [
        {
-        "title": "Stock Market Today, December 23, 2026",
-        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+        "title": "Why Anthropic Stock Surged Today",
+        "url": "https://www.fool.com/investing/2026/12/23/why-anthropic-stock-surged-today/"
        },
        {
-        "title": "Dow Closes Above 50,000 as Year-End Rally Builds",
-        "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+        "title": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
        },
        {
-        "title": "Analysts set Anthropic price targets of $140 to $185 after IPO quiet period ends",
-        "url": "https://cryptobriefing.com/analysts-anthropic-price-targets-ipo-quiet-period/"
-       },
-       {
-        "title": "Here Are Wall Street's Price Targets for Anthropic Stock",
-        "url": "https://leverageshares.com/us/insights/here-are-wall-streets-price-targets-for-anthropic-stock/"
+        "title": "US Close 23 Dec 2026",
+        "url": "https://swingfolio.com/daily/us/2026-12-23/afternoon"
        }
       ],
-      "tier_reason": "Anthropic, a mega-cap with a market value of about $2 trillion, closed up 10.92% on Wednesday.",
+      "tier_reason": "Anthropic, valued at about $2 trillion, closed up 10.92% at $152.91 on Wednesday as analysts reaffirmed buy ratings and AI stocks rebounded.",
       "link_ids": [
        21941
       ]
@@ -231,29 +384,54 @@
    },
    {
     "tier": "medium",
-    "summary": "November inflation ran hot at 3.8%, new home sales hit a four-year low, Ares agreed to buy XPLR for $11 a unit, and Imperial Brands warmed to Altria and Japan Tobacco's bid.",
+    "summary": "The U.S. and China extended their trade truce to July 10, core PCE inflation hit 3.4%, new home sales slumped, Ares agreed to buy XPLR, and Imperial Brands warmed to Altria's joint bid.",
     "items": [
      {
-      "title": "November PCE inflation tops forecasts, keeping a January rate hike in play",
-      "summary": "The Fed's preferred inflation gauge rose 3.8% from a year earlier in November, above the 3.7% forecast. Stocks shrugged it off and the 10-year Treasury yield rose only 1 to 2 basis points, to about 5.02%-5.03%.",
+      "title": "U.S. and China extend trade truce to July 10",
+      "summary": "The U.S. and China extended their trade truce by six months, from January 10 to July 10, reducing the near-term risk of new tariffs. Stock futures edged higher in early pre-market trading Thursday.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       23634,
+       30130
+      ],
+      "detail": [
+       "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the extension in a joint statement on Wednesday.",
+       "Chip stocks extended their gains in the final minutes of Wednesday's session.",
+       "The pending U.S. chip export bill still threatens the calm: China's Commerce Ministry has warned of retaliation.",
+       "It is unclear whether Washington will also extend its suspension of a rule on subsidiaries of blacklisted companies, which expires January 10."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       23634,
+       30130
+      ]
+     },
+     {
+      "title": "Core PCE inflation hits three-year high of 3.4%",
+      "summary": "November core PCE inflation rose to 3.4% from a year earlier, one tick above consensus and the highest since November 2023, keeping a January Fed rate hike in view. The market reaction was small: the 10-year Treasury yield rose about 2 basis points to 5.03%.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
        20041
       ],
       "detail": [
-       "Core PCE, which excludes food and energy, rose 3.4%, one tick above forecasts and the fastest in three years.",
-       "CME FedWatch showed about an 85% chance of a quarter-point hike in January, up from 83% on Tuesday.",
-       "Initial jobless claims were 181,000, below the 190,000 expected, a sign of a tight labor market."
+       "Headline PCE rose 3.8% from a year earlier, against a 3.7% consensus.",
+       "Futures priced about an 85% chance of a quarter-point hike at the January 26-27 meeting, up only slightly from about 83% before the data.",
+       "Initial jobless claims were 181,000, below the 190,000 expected."
       ],
       "extra_sources": [
        {
-        "title": "Market Review: December 23, 2026",
-        "url": "https://investrade.com/market-review-december-23-2026/"
+        "title": "Treasury Yields Rise After Hotter PCE Reading",
+        "url": "https://www.briefs.co/news/treasury-yields-rise-after-hotter-than-expected-pce-reading/"
        },
        {
-        "title": "Market Brief: Dec 23, 2026",
+        "title": "Market Brief, Dec 23, 2026",
         "url": "https://kavimarketbrief.substack.com/p/market-brief-dec-23-2026-the-dow"
+       },
+       {
+        "title": "Core PCE inflation hits 3.4% in November",
+        "url": "https://startupfortune.com/core-pce-inflation-hits-34-in-november-a-three-year-high-and-january-hike-odds-climb/"
        }
       ],
       "link_ids": [
@@ -261,35 +439,27 @@
       ]
      },
      {
-      "title": "New home sales fall 11.1% to lowest in more than four years",
-      "summary": "New home sales dropped 11.1% in November to an annual rate of 562,000, far below the 650,000 economists expected. High mortgage rates are weighing on builders.",
+      "title": "New home sales fall 11.1% to four-year low",
+      "summary": "November new home sales fell 11.1% to an annual rate of 562,000, the lowest since September 2022 and far below the 650,000 economists expected, a negative sign for homebuilders.",
       "tilt": "negative",
-      "tickers": [
-       "DHI",
-       "LEN",
-       "KBH"
-      ],
+      "tickers": [],
       "news_ids": [
        20931
       ],
       "detail": [
        "October sales were revised down to 632,000 from 701,000.",
-       "It would take 10.1 months to sell the homes on the market at November's pace, up from 8.9 months.",
-       "Lennar and D.R. Horton still finished modestly higher on Wednesday along with the wider market."
+       "Inventory rose to 10.1 months of supply from 8.9 months.",
+       "Homebuilder confidence fell to a 15-year low in December.",
+       "Economists do not expect a housing recovery until 2028."
       ],
-      "extra_sources": [
-       {
-        "title": "Why Lennar Edged Higher: Homebuilders Held up Despite a Slump in New Home Sales",
-        "url": "https://kalkine.com/news/real-estate/why-lennar-nyselen-edged-higher-on-the-sp-500-homebuilders-held-up-despite-a-slump-in-new-home-sales"
-       }
-      ],
+      "extra_sources": [],
       "link_ids": [
        20931
       ]
      },
      {
-      "title": "Rare-earth miners spike on China export threat, then give it back",
-      "summary": "US rare-earth stocks surged Wednesday after Reuters reported that China was weighing wider export limits on critical minerals, including a possible ban. MP Materials gained as much as 11% but closed nearly 2% lower after the trade truce was extended.",
+      "title": "Rare-earth stocks swing on reported China export curbs",
+      "summary": "Rare-earth miners surged Wednesday on a report that China was weighing wider export limits, possibly a full ban, then lost much of the gain after the trade truce was extended. MP Materials rose as much as 11% but closed nearly 2% lower.",
       "tilt": "mixed",
       "tickers": [
        "MP",
@@ -300,18 +470,13 @@
        21220
       ],
       "detail": [
-       "USA Rare Earth had been up 23% and Critical Metals 35.7% earlier in the session.",
-       "Beijing has not decided, and any limits would depend on the US chip export bill becoming law.",
-       "The group fell further in Thursday pre-market trading: MP Materials 6.4%, USA Rare Earth 10.2% and Critical Metals 6.9%."
+       "Critical Metals still closed up 14.3% and USA Rare Earth up 4.3%.",
+       "Reuters reported that Beijing was considering the limits as retaliation for the U.S. chip export bill."
       ],
       "extra_sources": [
        {
-        "title": "US rare earth miners rally after Reuters report on China export curbs",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/us-rare-earth-miners-rally-184423567.html"
-       },
-       {
-        "title": "US stock futures rise as US-China trade truce lifts sentiment",
-        "url": "http://www.kitco.com/news/off-the-wire/2026-12-24/us-stock-futures-rise-us-china-trade-truce-lifts-sentiment"
+        "title": "US Close 23 Dec 2026",
+        "url": "https://swingfolio.com/daily/us/2026-12-23/afternoon"
        },
        {
         "title": "U.S., China extend trade truce by six months",
@@ -323,11 +488,11 @@
       ]
      },
      {
-      "title": "XPLR Infrastructure to be bought by Ares for $11 a unit, about double its price",
-      "summary": "Ares agreed to buy XPLR Infrastructure's public units for $11.00 each in cash, a premium of about 100% to Wednesday's $5.51 close. The units nearly doubled to about $10.70 in Thursday pre-market trading.",
+      "title": "Ares to buy XPLR Infrastructure for $11 a unit",
+      "summary": "An Ares infrastructure fund agreed to buy XPLR Infrastructure's public units for $11.00 each in cash, about double Wednesday's $5.51 close.",
       "tilt": "positive",
       "tickers": [
-       "XPLR",
+       "XIFR",
        "ARES",
        "NEE"
       ],
@@ -335,24 +500,18 @@
        31609
       ],
       "detail": [
-       "Ares will also put in about $1.5 billion of equity to help retire roughly $3.3 billion of convertible equity financing.",
-       "The Ares fund would own about 70% of the operating company and a NextEra Energy unit about 30%; NextEra will keep running the roughly 10 GW portfolio.",
-       "Closing is expected in the second quarter of 2027, subject to a vote of unaffiliated unitholders and regulatory approvals.",
-       "XPLR has 45 days to seek a better offer, does not expect to pay distributions before closing and withdrew its financial guidance."
+       "The deal is expected to close in the second quarter of 2027, subject to approval by unaffiliated unitholders and regulators.",
+       "NextEra Energy will keep about 30% of the operating partnership and continue to run its roughly 10-gigawatt portfolio.",
+       "NextEra will also buy surplus grid-connection rights, bringing the partnership about $400 million in net proceeds."
       ],
-      "extra_sources": [
-       {
-        "title": "Trade Truce Lifts Futures as Rare Earths Give It Back on Christmas Eve",
-        "url": "https://optionsoracle.substack.com/p/trade-truce-lifts-futures-as-rare"
-       }
-      ],
+      "extra_sources": [],
       "link_ids": [
        31609
       ]
      },
      {
-      "title": "Imperial Brands ready to back Altria and Japan Tobacco's $38.5 billion bid",
-      "summary": "Imperial Brands said it would be minded to recommend a £40-a-share cash proposal from Altria and Japan Tobacco if they make a firm offer. That brings Marlboro owner Altria closer to a major overseas deal.",
+      "title": "Imperial Brands leans toward Altria and Japan Tobacco bid",
+      "summary": "Imperial Brands said it was prepared to recommend a $38.5 billion cash proposal from Altria and Japan Tobacco, a step toward one of the tobacco sector's largest deals. The deadline for a firm offer moved to January 15.",
       "tilt": "mixed",
       "tickers": [
        "MO"
@@ -362,18 +521,15 @@
        30950
       ],
       "detail": [
-       "It is the fifth proposal and the bidders call it best and final; Imperial rejected four earlier ones, the last at £38.50.",
-       "The deadline for a firm offer was extended to January 15.",
-       "Japan Tobacco would take Imperial's US business and Altria would combine with the rest."
+       "The \"best and final\" £40-a-share proposal is the bidders' fifth and carries a 32% premium to Imperial's November 25 close.",
+       "Altria would take most of Imperial's business, while Japan Tobacco would take its U.S. arm.",
+       "Imperial's London shares rose 4.9% to £38.31 on Thursday, their highest since April 2017.",
+       "No firm offer has been made, and one large shareholder has called for more than £50 a share."
       ],
       "extra_sources": [
        {
-        "title": "Altria and Japan Tobacco Set GBP 40 Best and Final Proposal for Imperial Brands",
-        "url": "https://edgeconsultancykw.com/altria-japan-tobacco-best-final-proposal-imperial-brands-gbp-40/"
-       },
-       {
-        "title": "Imperial Backs $38.5B Altria-Japan Tobacco Takeover Offer",
-        "url": "https://www.globalbankingandfinance.com/imperial-brands-consider-38-billion-takeover-offer-altria/"
+        "title": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco offer",
+        "url": "https://wkzo.com/2026/12/24/imperial-provisionally-backs-final-38-5-billion-altria-japan-tobacco-offer/"
        }
       ],
       "link_ids": [
@@ -383,7 +539,7 @@
      },
      {
       "title": "Palo Alto Networks to buy Terra Security",
-      "summary": "Palo Alto Networks agreed to buy Terra Security, whose AI agents continuously test systems for weaknesses attackers could exploit. The price was not disclosed.",
+      "summary": "Palo Alto Networks agreed to buy Terra Security, whose AI agents continuously test customers' systems for weaknesses. The company did not disclose the price.",
       "tilt": "neutral",
       "tickers": [
        "PANW"
@@ -393,19 +549,24 @@
        22928
       ],
       "detail": [
+       "Israeli media put the value at $500 million to $550 million, which the company has not confirmed.",
        "The deal is expected to close in Palo Alto's fiscal third quarter of 2027.",
-       "Terra, founded in 2024, will be folded into the Cortex platform and Unit 42 services.",
-       "It follows the purchase of Clutch Security last week and a $4.5 billion all-stock deal for Applied Compute agreed in November."
+       "It follows last week's agreement to buy Clutch Security and November's $4.5 billion all-stock deal for Applied Compute."
       ],
-      "extra_sources": [],
+      "extra_sources": [
+       {
+        "title": "Palo Alto Networks to buy Terra Security as AI cyber threats accelerate",
+        "url": "https://www.proactiveinvestors.com/companies/news/1104048/palo-alto-networks-to-buy-terra-security-as-ai-cyber-threats-accelerate-1104048.html"
+       }
+      ],
       "link_ids": [
        19758,
        22928
       ]
      },
      {
-      "title": "ASML plans to lobby against US chip equipment limits",
-      "summary": "ASML plans to push for changes to US legislation that could stop it selling and servicing some chipmaking machines in China. The company expects China to provide about 20% of 2026 sales.",
+      "title": "ASML to lobby against U.S. chip-equipment curbs",
+      "summary": "ASML plans a lobbying push to soften a U.S. bill that would stop it from selling some chipmaking machines to China and servicing those already there. China is expected to be about 20% of its 2026 sales.",
       "tilt": "negative",
       "tickers": [
        "ASML"
@@ -414,9 +575,10 @@
        21114
       ],
       "detail": [
-       "ASML wants licenses decided case by case instead of a blanket ban, and changes to the servicing rules.",
-       "If the bill becomes law, allied countries would have 150 days to align their rules before it takes effect.",
-       "The shares fell 3% on Tuesday and are down 21% this quarter."
+       "ASML wants case-by-case licensing instead of a blanket ban on sales.",
+       "A Mizuho analyst called lost maintenance revenue the bigger risk; ASML has about 345 deep-ultraviolet machines in China.",
+       "Allies would have 150 days to align their rules before the measure took effect.",
+       "The shares fell 3% on Tuesday and were down 21% for the fourth quarter."
       ],
       "extra_sources": [],
       "link_ids": [
@@ -424,62 +586,35 @@
       ]
      },
      {
-      "title": "Altimeter's Gerstner buys back into Nvidia and CoreWeave",
-      "summary": "Altimeter Capital's Brad Gerstner said his firm bought Nvidia and CoreWeave again after steep selloffs made them \"too cheap to ignore.\" He had cut exposure to AI infrastructure in May.",
+      "title": "Altimeter buys back into Nvidia and CoreWeave",
+      "summary": "Altimeter's Brad Gerstner said his firm had bought Nvidia and CoreWeave again after their selloffs made them \"too cheap to ignore.\" CoreWeave closed up 6.6% at $55.74 on Wednesday.",
       "tilt": "positive",
       "tickers": [
-       "NVDA",
-       "CRWV"
+       "CRWV",
+       "NVDA"
       ],
       "news_ids": [
        22374
       ],
       "detail": [
-       "Nvidia hit a 2026 low of $119.22 on December 15, more than 50% below its October record.",
-       "Nvidia trades at 8.7 times expected earnings, compared with 27.3 times for AMD.",
-       "CoreWeave trades above $55, up from a closing low of $39.51 on November 20."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       22374
-      ]
-     },
-     {
-      "title": "Trump signs farm bill, delaying SNAP cost shift by two years",
-      "summary": "Trump signed a $1.4 trillion farm bill that delays by two years a rule making some states share food-stamp costs. That helps grocers, ethanol makers and beef producers.",
-      "tilt": "positive",
-      "tickers": [
-       "KR",
-       "WMT"
-      ],
-      "news_ids": [
-       21654,
-       21942
-      ],
-      "detail": [
-       "It is the first new farm bill since 2018 and expands the use of ethanol in gasoline.",
-       "Imported beef must now carry a country-of-origin label.",
-       "Evercore analysts said the delay should limit further falls in SNAP enrollment but would not be a huge catalyst for grocery stocks."
+       "Altimeter had cut its AI infrastructure holdings in May and bought Nvidia again about two weeks before the interview.",
+       "CoreWeave had fallen more than 70% from its May high to a closing low of $39.51 on November 20.",
+       "CoreWeave also committed more than $6.1 billion to a Mississippi data center, another factor cited for its gain."
       ],
       "extra_sources": [
        {
-        "title": "Farm Bill Signing Delays SNAP Cost Shift Two Years",
-        "url": "https://marketintellabs.com/research/farm-bill-signing-delays-snap-cost-shift-two-years"
-       },
-       {
-        "title": "What the 2026 Farm Bill Means for Grocery and F&B",
-        "url": "https://abasto.com/en/news/what-the-2026-farm-bill-means-for-grocery-and-fb/"
+        "title": "US Close 23 Dec 2026",
+        "url": "https://swingfolio.com/daily/us/2026-12-23/afternoon"
        }
       ],
       "link_ids": [
-       21654,
-       21942
+       22374
       ]
      },
      {
-      "title": "SpaceX reports extensive unauthorized drone use of Starlink in Ukraine",
-      "summary": "SpaceX said it found \"extensive\" unauthorized drone use on Starlink in Ukraine after it slowed the service. The dispute has brought scrutiny in Congress.",
-      "tilt": "mixed",
+      "title": "SpaceX reports unauthorized Starlink drone use in Ukraine",
+      "summary": "SpaceX said it found \"extensive\" unauthorized drone use on Starlink in Ukraine after it limited speeds there, a dispute that has drawn scrutiny in Congress.",
+      "tilt": "negative",
       "tickers": [
        "SPCX"
       ],
@@ -487,14 +622,14 @@
        21833
       ],
       "detail": [
-       "Much of the use ran through small Starlink terminals bought at retail stores, not authorized military units.",
-       "Rep. Sam Liccardo introduced a bill to pause federal funds to SpaceX until probes are complete.",
-       "SpaceX shares still closed up 3.03% at $154.91 on Wednesday; reports tied the gain to a successful Starship flight."
+       "A House bill would pause federal funds to SpaceX until probes into the restrictions are complete.",
+       "SpaceX said much of the use came through retail-bought terminals rather than authorized military ones.",
+       "The shares still closed up 3.0% at $154.91 on Wednesday, a gain one market report linked to a successful Starship flight."
       ],
       "extra_sources": [
        {
-        "title": "SpaceX Stock (SPCX) Rises 3.0% After Starship Double Catch",
-        "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-24-2026/"
+        "title": "US Close 23 Dec 2026",
+        "url": "https://swingfolio.com/daily/us/2026-12-23/afternoon"
        }
       ],
       "link_ids": [
@@ -502,8 +637,102 @@
       ]
      },
      {
-      "title": "TransDigm completes $240 million purchase of Woodward product lines",
-      "summary": "TransDigm's Extant Aerospace unit completed its purchase of hydraulic actuation and motion control product lines from Woodward for about $240 million in cash.",
+      "title": "Farm bill signed, delaying food-aid cost shift",
+      "summary": "President Trump signed the first new farm bill since 2018, which delays by two years a rule making some states share food-stamp costs. Evercore ISI saw upside for food retailers but not a major catalyst for their stocks.",
+      "tilt": "positive",
+      "tickers": [
+       "KR",
+       "ACI",
+       "WMT"
+      ],
+      "news_ids": [
+       21654,
+       21942
+      ],
+      "detail": [
+       "The state cost-sharing rule moves from October 2027 to October 2029.",
+       "The bill expands ethanol use in gasoline, helping corn growers and ethanol producers.",
+       "It requires country-of-origin labels on imported beef, which U.S. beef producers had sought.",
+       "It is projected to cost $1.4 trillion over 10 years."
+      ],
+      "extra_sources": [
+       {
+        "title": "As Trump Signs Farm Bill into Law, There's a Boost in it for Grocery Stocks",
+        "url": "https://www.itiger.com/news/2693873114"
+       }
+      ],
+      "link_ids": [
+       21654,
+       21942
+      ]
+     },
+     {
+      "title": "Bitmine chairman defends $188 million pay package",
+      "summary": "Bitmine chairman Tom Lee defended a $188 million pay package disclosed in a filing, with the stock down about 51% this year and ether down about 48%.",
+      "tilt": "negative",
+      "tickers": [
+       "BMNR"
+      ],
+      "news_ids": [
+       25394
+      ],
+      "detail": [
+       "The package includes $33 million in cash and $155 million in stock.",
+       "Lee said 75% of it depends on performance, including annual revenue of at least $200 million at first and $500 million by year five.",
+       "Bitmine's unrealized losses on its 6.1 million ether are estimated at about $11 billion."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       25394
+      ]
+     },
+     {
+      "title": "Hyperscale Data plans $5 million share tender",
+      "summary": "Hyperscale Data said it intended to offer $0.19 a share in cash for up to $5 million of its stock, about 12% of shares outstanding at the end of September.",
+      "tilt": "positive",
+      "tickers": [
+       "GPUS"
+      ],
+      "news_ids": [
+       31099
+      ],
+      "detail": [
+       "The offer is expected to start around January 8 and still needs board and regulatory approval.",
+       "The company put its net book value at $0.54 a share."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       31099
+      ]
+     },
+     {
+      "title": "SVAQ shareholders approve EigenQ merger",
+      "summary": "Shareholders of Silicon Valley Acquisition Corp. approved its merger with quantum-security company EigenQ, clearing a key step toward a Nasdaq listing.",
+      "tilt": "positive",
+      "tickers": [
+       "SVAQ"
+      ],
+      "news_ids": [
+       23542
+      ],
+      "detail": [
+       "Closing is expected before the end of 2026, subject to Nasdaq's listing approval.",
+       "The combined company plans to trade under the ticker EIGQ."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       23542
+      ]
+     }
+    ]
+   },
+   {
+    "tier": "low",
+    "summary": "Small private deals, TransDigm's and Conagra's minor portfolio moves, overnight Asian market reports, 2027 outlook pieces and personal finance columns carried no expected price effect.",
+    "items": [
+     {
+      "title": "TransDigm closes purchase of Woodward product lines",
+      "summary": "TransDigm's Extant Aerospace completed its purchase of Woodward hydraulic actuation product lines, announced in September, for about $240 million.",
       "tilt": "neutral",
       "tickers": [
        "TDG",
@@ -513,17 +742,16 @@
        19757,
        19934
       ],
-      "detail": [
-       "The deal was first announced on September 21, 2026."
-      ],
+      "detail": [],
       "extra_sources": [],
+      "group": "Deals",
       "link_ids": [
        19757
       ]
      },
      {
-      "title": "Conagra to sell its Canadian tomato business",
-      "summary": "Conagra Brands agreed to sell its Canadian tomato business, including the Aylmer brand and a plant in Dresden, Ontario, to Highbury Canco. The price was not disclosed.",
+      "title": "Conagra to sell Canadian tomato business",
+      "summary": "Conagra agreed to sell its Canadian tomato business, with about C$100 million in annual sales, to Highbury Canco and expects no material effect on fiscal 2027 profit.",
       "tilt": "neutral",
       "tickers": [
        "CAG"
@@ -531,82 +759,16 @@
       "news_ids": [
        31948
       ],
-      "detail": [
-       "The business had about CAD 100 million in fiscal 2026 net sales.",
-       "Closing is expected in early 2027, and Conagra expects no material effect on fiscal 2027 profit.",
-       "Management described the sale as part of building a simpler, more focused company."
-      ],
+      "detail": [],
       "extra_sources": [],
+      "group": "Deals",
       "link_ids": [
        31948
       ]
      },
      {
-      "title": "Bitmine's Tom Lee defends $188 million pay package",
-      "summary": "Bitmine chairman Tom Lee defended a $188 million pay package while the ether-holding company's shares are down about 51% this year.",
-      "tilt": "negative",
-      "tickers": [
-       "BMNR"
-      ],
-      "news_ids": [
-       25394
-      ],
-      "detail": [
-       "The package is $33 million in cash and $155 million in stock; Lee said 75% is incentive-based and paid over five years.",
-       "Bitmine's unrealized losses on ether are estimated at roughly $11 billion.",
-       "The shares closed at $13.25 on Wednesday, while some awards require a price above $125."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       25394
-      ]
-     },
-     {
-      "title": "Hyperscale Data plans $5 million share buyback offer at $0.19",
-      "summary": "Hyperscale Data said it intends to offer $0.19 a share in cash for up to $5 million of its own stock, arguing the market undervalues its balance sheet.",
-      "tilt": "positive",
-      "tickers": [
-       "GPUS"
-      ],
-      "news_ids": [
-       31099
-      ],
-      "detail": [
-       "The offer is expected to start around January 8, 2027, and still needs board approval.",
-       "Management puts net book value at $0.54 a share, well above the offer price.",
-       "The company had about $45.1 million in cash and restricted cash at September 30."
-      ],
-      "extra_sources": [],
-      "link_ids": [
-       31099
-      ]
-     }
-    ]
-   },
-   {
-    "tier": "low",
-    "summary": "Small private deals, year-end market outlooks, a small rise in US crude inventories, early-close holiday trading hours and personal finance columns made up the minor news.",
-    "items": [
-     {
-      "title": "EigenQ merger approved by Silicon Valley Acquisition holders",
-      "summary": "Shareholders of Silicon Valley Acquisition Corp. approved its merger with EigenQ, which plans to list on Nasdaq as EIGQ.",
-      "tilt": "positive",
-      "tickers": [
-       "SVAQ"
-      ],
-      "news_ids": [
-       23542
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Deals",
-      "link_ids": [
-       23542
-      ]
-     },
-     {
-      "title": "Hometown Financial and Primary Bank mail election forms",
-      "summary": "Primary Bank shareholders were sent forms and a deadline to choose their form of payment in the Hometown Financial merger.",
+      "title": "Primary Bank merger election deadline set",
+      "summary": "Primary Bank shareholders have until January 19 to choose $33.00 in cash or 3.1 Hometown Financial Group shares for each share.",
       "tilt": "neutral",
       "tickers": [
        "PRMY"
@@ -623,7 +785,7 @@
      },
      {
       "title": "First Principles Tech acquires PAIRIN",
-      "summary": "First Principles Tech bought workforce development software firm PAIRIN to serve government agencies.",
+      "summary": "First Principles Tech bought workforce development software company PAIRIN.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -638,7 +800,7 @@
      },
      {
       "title": "H.I.G. Capital sells CORE Linen Services",
-      "summary": "H.I.G. Capital sold CORE Linen Services to PureStar Linen Group, a Cornell Capital company.",
+      "summary": "H.I.G. Capital sold CORE Linen Services to PureStar, a Cornell Capital portfolio company.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -652,8 +814,8 @@
       ]
      },
      {
-      "title": "Century Living buys Denver theater site for apartments",
-      "summary": "Century Living bought the former Regal Continental site in Denver and began building 333 apartments.",
+      "title": "Century Living buys Denver theater site",
+      "summary": "Century Living acquired a former Regal theater site in Denver and began building 333 apartments.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -682,8 +844,8 @@
       ]
      },
      {
-      "title": "Warriors parent stake sold at about $11 billion valuation",
-      "summary": "A 7% stake in the Golden State Warriors' parent company is being sold for roughly $700 million.",
+      "title": "Golden State Warriors parent stake sale",
+      "summary": "A 7% stake in the Warriors' parent is being sold for roughly $700 million, valuing the group at about $11 billion.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -697,7 +859,7 @@
       ]
      },
      {
-      "title": "Active Interest Media buys Annie's Attic brands",
+      "title": "Active Interest Media buys Annie's brands",
       "summary": "Active Interest Media acquired substantially all assets of craft publisher Annie's Publishing.",
       "tilt": "neutral",
       "tickers": [],
@@ -713,7 +875,7 @@
      },
      {
       "title": "XKIG acquires Right of Way Services",
-      "summary": "Infrastructure services firm XKIG bought Right of Way Services to expand in Texas and Oklahoma.",
+      "summary": "Infrastructure services company XKIG bought Right of Way Services to expand in Texas and Oklahoma.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -727,8 +889,8 @@
       ]
      },
      {
-      "title": "UAE sheikh gives up 49% stake in Trump family crypto firm",
-      "summary": "An entity backed by the UAE's Sheikh Tahnoon gave up its 49% stake in World Liberty Financial shortly before Democrats take over Congress.",
+      "title": "UAE sheikh exits Trump crypto venture",
+      "summary": "An entity backed by a UAE sheikh gave up its 49% stake in the Trump family's World Liberty Financial, donating it to a U.S. charitable trust.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -742,8 +904,8 @@
       ]
      },
      {
-      "title": "US crude inventories rise",
-      "summary": "US crude stockpiles rose last week as imports increased and exports fell, the EIA said.",
+      "title": "U.S. crude inventories rise",
+      "summary": "U.S. crude inventories rose last week as imports increased and exports fell, while fuel stocks also grew.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
@@ -758,7 +920,7 @@
      },
      {
       "title": "Natural gas futures slip before storage data",
-      "summary": "US natural gas futures fell ahead of weekly EIA inventory data.",
+      "summary": "U.S. natural gas futures fell Wednesday morning ahead of weekly inventory data.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
@@ -772,23 +934,8 @@
       ]
      },
      {
-      "title": "Altman calls for a federal agency to limit AI",
-      "summary": "OpenAI's Sam Altman proposed a federal agency that would limit how smart AI can be relative to people.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       26517
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Macro and policy",
-      "link_ids": [
-       26517
-      ]
-     },
-     {
-      "title": "India moves to curb children's social media and AI use",
-      "summary": "India proposed guidelines limiting children's use of social media and AI, a large market for US platforms.",
+      "title": "India proposes limits on children's social media and AI use",
+      "summary": "Draft Indian guidelines would set age limits on children's use of social media and AI, which experts expect to raise compliance costs for U.S. tech companies.",
       "tilt": "negative",
       "tickers": [
        "META"
@@ -804,8 +951,23 @@
       ]
      },
      {
-      "title": "UK's Rosebank oil field highlights energy tension",
-      "summary": "Britain's Rosebank North Sea oil field has become a test of balancing economic and climate goals.",
+      "title": "Altman proposes federal AI agency",
+      "summary": "OpenAI CEO Sam Altman outlined a federal agency that would limit how smart AI can be relative to people.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       26517
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       26517
+      ]
+     },
+     {
+      "title": "Britain's Rosebank oil field debate",
+      "summary": "The Rosebank field in the North Sea has become a test of how governments balance the economy and climate goals.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -819,38 +981,8 @@
       ]
      },
      {
-      "title": "US markets close early on Christmas Eve",
-      "summary": "The US stock market closes at 1 p.m. ET on Thursday and stays shut on Friday for Christmas.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       23565
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       23565
-      ]
-     },
-     {
-      "title": "Santa Claus rally window opens",
-      "summary": "The seasonal Santa Claus rally period starts Thursday, with the S&P 500 trying to end a losing streak in that window.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       31292
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       31292
-      ]
-     },
-     {
       "title": "Nikkei rises 1.1% on chip stocks",
-      "summary": "Japan's Nikkei rose 1.1% as chip shares followed US technology gains and energy price worries eased.",
+      "summary": "Japan's Nikkei was up 1.1% in early trading, following gains in U.S. technology shares.",
       "tilt": "positive",
       "tickers": [],
       "news_ids": [
@@ -864,8 +996,23 @@
       ]
      },
      {
-      "title": "Asian currencies steady as Fed hike bets loom",
-      "summary": "Asian currencies held steady against the dollar, though expected Fed rate hikes may weigh on them.",
+      "title": "Asian stocks rise on chip-bill veto hopes",
+      "summary": "Asian equities rose on hopes that Trump would veto the U.S. chip export bill.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       26039
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       26039
+      ]
+     },
+     {
+      "title": "Asian currencies steady against the dollar",
+      "summary": "Asian currencies consolidated, with the prospect of Fed rate hikes seen as a possible weight.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -879,8 +1026,8 @@
       ]
      },
      {
-      "title": "Gold edges lower as yields stay high",
-      "summary": "Gold slipped in thin pre-holiday trading, with high global yields favoring interest-bearing assets.",
+      "title": "Gold edges lower in thin trading",
+      "summary": "Gold slipped Wednesday evening, with high global yields favoring interest-bearing assets.",
       "tilt": "negative",
       "tickers": [],
       "news_ids": [
@@ -894,23 +1041,8 @@
       ]
      },
      {
-      "title": "A rare bullish setup for gold and silver",
-      "summary": "A MarketWatch column argues the Fed will turn dovish sooner than markets expect, helping precious metals.",
-      "tilt": "positive",
-      "tickers": [],
-      "news_ids": [
-       30439
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       30439
-      ]
-     },
-     {
-      "title": "Basic materials market talk",
-      "summary": "A WSJ roundup collected short comments on gold, coal and other materials.",
+      "title": "Basic materials market roundup",
+      "summary": "The Wall Street Journal's recurring roundup covered gold, coal and other materials.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -924,23 +1056,38 @@
       ]
      },
      {
-      "title": "Bitcoin's four-year cycle faces a 2027 test",
-      "summary": "Bitcoin's usual cycle is in doubt for 2027 because of rate hike bets and quantum computing worries.",
-      "tilt": "mixed",
+      "title": "Holiday trading hours",
+      "summary": "U.S. stock markets close at 1 p.m. ET Thursday and stay closed Friday for Christmas.",
+      "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       21830
+       23565
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       21830
+       23565
       ]
      },
      {
-      "title": "How Nvidia lost its place as most valuable US company",
-      "summary": "A MarketWatch chart traces Nvidia's fall from the top spot over the past two years.",
+      "title": "Santa Claus rally period begins",
+      "summary": "The seasonal Santa Claus rally window opened Thursday after a historic holiday losing streak for the S&P 500.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       31292
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       31292
+      ]
+     },
+     {
+      "title": "How Nvidia lost its top spot",
+      "summary": "MarketWatch charted Nvidia's fall from its position as America's most valuable company.",
       "tilt": "neutral",
       "tickers": [
        "NVDA"
@@ -956,8 +1103,8 @@
       ]
      },
      {
-      "title": "Citi names Meta a top internet pick for 2027",
-      "summary": "Citi's favored internet stocks for 2027 include Meta, Carvana and Airbnb.",
+      "title": "Citi's top internet picks for 2027",
+      "summary": "Citi named Meta its headline internet pick for 2027, with Carvana and Airbnb also favored.",
       "tilt": "positive",
       "tickers": [
        "META",
@@ -975,26 +1122,9 @@
       ]
      },
      {
-      "title": "What could revive Goldman Sachs stock in 2027",
-      "summary": "CNBC's Investing Club looked at what Goldman Sachs needs to do to restart its cooled-off shares.",
+      "title": "Cramer's trust adds to Constellation Brands",
+      "summary": "Jim Cramer's charitable trust bought 100 more Constellation Brands shares at about $134 ahead of January 6 earnings.",
       "tilt": "neutral",
-      "tickers": [
-       "GS"
-      ],
-      "news_ids": [
-       23288
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       23288
-      ]
-     },
-     {
-      "title": "CNBC club adds to Constellation Brands",
-      "summary": "CNBC's Investing Club bought more Constellation Brands, calling the risk and reward favorable.",
-      "tilt": "positive",
       "tickers": [
        "STZ"
       ],
@@ -1002,20 +1132,15 @@
        21665
       ],
       "detail": [],
-      "extra_sources": [
-       {
-        "title": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
-        "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html"
-       }
-      ],
+      "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
        21665
       ]
      },
      {
-      "title": "An options trade in Chewy",
-      "summary": "A CNBC contributor outlined an options trade in Chewy after a sharp shift in its momentum.",
+      "title": "Options column on Chewy",
+      "summary": "A CNBC contributor outlined an options trade on Chewy following its post-earnings surge.",
       "tilt": "neutral",
       "tickers": [
        "CHWY"
@@ -1031,8 +1156,25 @@
       ]
      },
      {
-      "title": "Pimco promotes bond ETFs for volatile markets",
-      "summary": "Pimco's Jerome Schneider said high-yield bond ETFs can help investors handle volatile stocks.",
+      "title": "What could revive Goldman Sachs stock",
+      "summary": "CNBC's Investing Club reviewed what Goldman Sachs needs to do to reignite its cooling shares in 2027.",
+      "tilt": "neutral",
+      "tickers": [
+       "GS"
+      ],
+      "news_ids": [
+       23288
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       23288
+      ]
+     },
+     {
+      "title": "Pimco on bond ETFs and volatility",
+      "summary": "Pimco's Jerome Schneider argued that high-yield bond ETFs can help investors handle turbulent markets.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1046,9 +1188,9 @@
       ]
      },
      {
-      "title": "Is the AI investment boom losing steam?",
-      "summary": "MarketWatch asked whether the AI spending that drove the 2026 economy is fading after a month of selling in AI stocks.",
-      "tilt": "mixed",
+      "title": "Is the AI investment boom fading?",
+      "summary": "MarketWatch asked whether the AI spending that drove the 2026 economy is losing steam.",
+      "tilt": "neutral",
       "tickers": [],
       "news_ids": [
        21040
@@ -1061,8 +1203,8 @@
       ]
      },
      {
-      "title": "Municipal bonds could help fund AI's energy needs",
-      "summary": "\"Prepay\" energy municipal bonds are emerging as a way for individual investors to fund AI power demand.",
+      "title": "Municipal bonds as a source of AI funding",
+      "summary": "\"Prepay\" energy municipal bonds are emerging as a new way to fund AI's power needs.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1076,8 +1218,8 @@
       ]
      },
      {
-      "title": "History gives stocks a 74.1% chance of rising in 2027",
-      "summary": "A MarketWatch column says history puts the odds of a stock market gain in 2027 at 74.1%.",
+      "title": "Historical odds for stocks in 2027",
+      "summary": "A MarketWatch column discussed how often the stock market has risen in any given year.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1091,38 +1233,53 @@
       ]
      },
      {
-      "title": "Columnist buys stocks despite seeing no bottom",
-      "summary": "A MarketWatch columnist explains buying stocks when the VIX tops 30, even with more downside possible.",
-      "tilt": "mixed",
-      "tickers": [],
-      "news_ids": [
-       31801
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       31801
-      ]
-     },
-     {
-      "title": "Derivative-income ETFs drew a record $64 billion",
-      "summary": "A record $64 billion went into derivative-income ETFs this year, and investors are now facing a reality check.",
+      "title": "Bitcoin's four-year cycle in 2027",
+      "summary": "CNBC looked at how bets on rate hikes and quantum computing concerns could test bitcoin's usual cycle.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       31119
+       21830
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       31119
+       21830
       ]
      },
      {
-      "title": "Big IPOs did not reverse the shrinking public market",
-      "summary": "The WSJ says the number of public companies keeps falling despite this year's blockbuster IPOs.",
+      "title": "South Korea's AI boom in 2026",
+      "summary": "CNBC reviewed how AI reshaped South Korea's chip pay, education and stock market this year.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       27849
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       27849
+      ]
+     },
+     {
+      "title": "AI-driven cyberattacks in 2027",
+      "summary": "Cybersecurity experts warned that AI-assisted attacks could do more damage in 2027.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       28117
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       28117
+      ]
+     },
+     {
+      "title": "Blockbuster IPOs and shrinking public markets",
+      "summary": "The number of U.S. public companies keeps shrinking despite this year's very large IPOs.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1137,7 +1294,7 @@
      },
      {
       "title": "Luxury hotel owners gain pricing power",
-      "summary": "Wealthy travelers are giving US hotel owners rare pricing power, lifting their stocks, the WSJ reports.",
+      "summary": "Wealthy travelers have given lesser-known owners of U.S. hotels rare pricing power.",
       "tilt": "positive",
       "tickers": [],
       "news_ids": [
@@ -1151,8 +1308,23 @@
       ]
      },
      {
+      "title": "Bullish case for gold and silver",
+      "summary": "A MarketWatch column argued that an earlier dovish turn by the Fed would help precious metals.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       30439
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       30439
+      ]
+     },
+     {
       "title": "Four charts that defined investing in 2026",
-      "summary": "The WSJ reviewed the year in investing through four charts.",
+      "summary": "The Wall Street Journal reviewed the investing year in four charts.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
@@ -1166,52 +1338,37 @@
       ]
      },
      {
-      "title": "AI is speeding up cyberattacks",
-      "summary": "Security experts warn that AI-assisted cyberattacks could do more damage in 2027.",
+      "title": "Record flows into derivative-income ETFs",
+      "summary": "A record $64 billion went into derivative-income ETFs this year, and investors are now facing a reality check.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       28117
+       31119
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       28117
+       31119
       ]
      },
      {
-      "title": "How AI reshaped South Korea in 2026",
-      "summary": "South Korea's AI boom changed chip workers' pay and drew more students to semiconductor degrees.",
+      "title": "Column on buying before the market bottoms",
+      "summary": "A MarketWatch columnist explained a personal rule of buying stocks when the VIX volatility index tops 30.",
       "tilt": "neutral",
       "tickers": [],
       "news_ids": [
-       27849
+       31801
       ],
       "detail": [],
       "extra_sources": [],
       "group": "Market commentary",
       "link_ids": [
-       27849
+       31801
       ]
      },
      {
-      "title": "Executives' 2027 predictions for sports and media",
-      "summary": "Twelve anonymous sports and media executives each gave CNBC a prediction for 2027.",
-      "tilt": "neutral",
-      "tickers": [],
-      "news_ids": [
-       30849
-      ],
-      "detail": [],
-      "extra_sources": [],
-      "group": "Market commentary",
-      "link_ids": [
-       30849
-      ]
-     },
-     {
-      "title": "Talking about your will over the holidays",
+      "title": "Talking about your will this holiday",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1226,7 +1383,7 @@
       ]
      },
      {
-      "title": "OpenAI's poetry-writing agents procrastinate too",
+      "title": "OpenAI's poetry-writing agents",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1241,7 +1398,7 @@
       ]
      },
      {
-      "title": "Gifting $19,000 tax-free sounds simple",
+      "title": "Gifting $19,000 tax-free",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1286,7 +1443,7 @@
       ]
      },
      {
-      "title": "Software engineers are having an identity crisis",
+      "title": "Software engineers' identity crisis",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1316,7 +1473,7 @@
       ]
      },
      {
-      "title": "It pays to book your spring-break flight now",
+      "title": "Booking your spring-break flight now",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1331,7 +1488,7 @@
       ]
      },
      {
-      "title": "How to stop exchanging holiday gifts with friends",
+      "title": "Getting out of holiday gifts with friends",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1346,7 +1503,7 @@
       ]
      },
      {
-      "title": "My brother needs $2,000 for his kids' Christmas gifts",
+      "title": "My brother needs $2,000 for Christmas gifts",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1376,7 +1533,7 @@
       ]
      },
      {
-      "title": "Artemi Panarin sells $6.8 million Connecticut mansion",
+      "title": "Artemi Panarin sells Connecticut mansion",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1391,7 +1548,7 @@
       ]
      },
      {
-      "title": "2 tax moves for retirees before December 31",
+      "title": "2 year-end tax moves for retirees",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1421,7 +1578,22 @@
       ]
      },
      {
-      "title": "Business is booming in the year-round Christmas town",
+      "title": "12 executives' sports and media predictions for 2027",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       30849
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       30849
+      ]
+     },
+     {
+      "title": "Business is booming in a year-round Christmas town",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -1436,7 +1608,7 @@
       ]
      },
      {
-      "title": "I'm the Secret Santa for an unpopular coworker",
+      "title": "Secret Santa for an unpopular coworker",
       "summary": "",
       "tilt": "neutral",
       "tickers": [],
@@ -2045,22 +2217,155 @@
    "published_at": "2026-12-24T13:15:01Z"
   }
  ],
+ "forecast": {
+  "status": "ok",
+  "error": null,
+  "generated_at": "2026-12-30T20:48:08Z",
+  "missing": [],
+  "inputs": {
+   "date_label": "Thursday, December 24, 2026",
+   "session": {
+    "type": "early_close",
+    "close": "1:00 PM ET"
+   },
+   "cutoff": {
+    "label": "Thursday, December 24, 2026, 8:45 AM EST",
+    "after_window": false
+   },
+   "web": false,
+   "report": {
+    "headline": "As of 8:15 a.m. ET Thursday, a chip rebound had outweighed hot inflation data: the S&P 500 closed up 0.8% Wednesday, with Nvidia up 4.4% and Anthropic up 10.9%. Oil settled about 3.5% lower as fears of a U.S. strike on Iran eased. Stock futures edged higher in early pre-market trading Thursday after the U.S. and China extended their trade truce.",
+    "news_impact_level": 3,
+    "items": [
+     {
+      "tier": "high",
+      "title": "Nvidia leads chip rebound as Trump wavers on export bill",
+      "summary": "Nvidia closed up 4.4% at $140.81 on Wednesday, recovering most of Tuesday's 4.6% drop, after President Trump left open whether he would sign a bill limiting AI chip sales to China. The rebound helped lift the S&P 500 by 0.8%.",
+      "tier_reason": "Nvidia, one of the largest US companies, closed up 4.36% at $140.81 on Wednesday, a move reports tied to Trump's reservations about the chip export bill and to reported SpaceX chip orders."
+     },
+     {
+      "tier": "high",
+      "title": "Oil falls about 3.5% as Iran strike fears ease",
+      "summary": "Brent crude settled down 3.5% at $90.65 a barrel on Wednesday after President Trump signaled no immediate plan for military action against Iran. Cheaper oil lifted airline stocks and eased one source of inflation pressure.",
+      "tier_reason": "February Brent settled down 3.5% at $90.65 and WTI down 3.6% at $81.29 on Wednesday after Trump's Iran remarks, a large move in a driver of inflation at a time when markets expect more Fed rate hikes."
+     },
+     {
+      "tier": "high",
+      "title": "Anthropic jumps 10.9%, back above $2 trillion",
+      "summary": "Anthropic closed up 10.9% at $152.91 on Wednesday, lifting its market value back to about $2 trillion, as analysts reaffirmed bullish views and AI stocks recovered.",
+      "tier_reason": "Anthropic, valued at about $2 trillion, closed up 10.92% at $152.91 on Wednesday as analysts reaffirmed buy ratings and AI stocks rebounded."
+     },
+     {
+      "tier": "medium",
+      "title": "U.S. and China extend trade truce to July 10",
+      "summary": "The U.S. and China extended their trade truce by six months, from January 10 to July 10, reducing the near-term risk of new tariffs. Stock futures edged higher in early pre-market trading Thursday."
+     },
+     {
+      "tier": "medium",
+      "title": "Core PCE inflation hits three-year high of 3.4%",
+      "summary": "November core PCE inflation rose to 3.4% from a year earlier, one tick above consensus and the highest since November 2023, keeping a January Fed rate hike in view. The market reaction was small: the 10-year Treasury yield rose about 2 basis points to 5.03%."
+     },
+     {
+      "tier": "medium",
+      "title": "New home sales fall 11.1% to four-year low",
+      "summary": "November new home sales fell 11.1% to an annual rate of 562,000, the lowest since September 2022 and far below the 650,000 economists expected, a negative sign for homebuilders."
+     },
+     {
+      "tier": "medium",
+      "title": "Rare-earth stocks swing on reported China export curbs",
+      "summary": "Rare-earth miners surged Wednesday on a report that China was weighing wider export limits, possibly a full ban, then lost much of the gain after the trade truce was extended. MP Materials rose as much as 11% but closed nearly 2% lower."
+     },
+     {
+      "tier": "medium",
+      "title": "Ares to buy XPLR Infrastructure for $11 a unit",
+      "summary": "An Ares infrastructure fund agreed to buy XPLR Infrastructure's public units for $11.00 each in cash, about double Wednesday's $5.51 close."
+     },
+     {
+      "tier": "medium",
+      "title": "Imperial Brands leans toward Altria and Japan Tobacco bid",
+      "summary": "Imperial Brands said it was prepared to recommend a $38.5 billion cash proposal from Altria and Japan Tobacco, a step toward one of the tobacco sector's largest deals. The deadline for a firm offer moved to January 15."
+     },
+     {
+      "tier": "medium",
+      "title": "Palo Alto Networks to buy Terra Security",
+      "summary": "Palo Alto Networks agreed to buy Terra Security, whose AI agents continuously test customers' systems for weaknesses. The company did not disclose the price."
+     },
+     {
+      "tier": "medium",
+      "title": "ASML to lobby against U.S. chip-equipment curbs",
+      "summary": "ASML plans a lobbying push to soften a U.S. bill that would stop it from selling some chipmaking machines to China and servicing those already there. China is expected to be about 20% of its 2026 sales."
+     },
+     {
+      "tier": "medium",
+      "title": "Altimeter buys back into Nvidia and CoreWeave",
+      "summary": "Altimeter's Brad Gerstner said his firm had bought Nvidia and CoreWeave again after their selloffs made them \"too cheap to ignore.\" CoreWeave closed up 6.6% at $55.74 on Wednesday."
+     },
+     {
+      "tier": "medium",
+      "title": "SpaceX reports unauthorized Starlink drone use in Ukraine",
+      "summary": "SpaceX said it found \"extensive\" unauthorized drone use on Starlink in Ukraine after it limited speeds there, a dispute that has drawn scrutiny in Congress."
+     },
+     {
+      "tier": "medium",
+      "title": "Farm bill signed, delaying food-aid cost shift",
+      "summary": "President Trump signed the first new farm bill since 2018, which delays by two years a rule making some states share food-stamp costs. Evercore ISI saw upside for food retailers but not a major catalyst for their stocks."
+     },
+     {
+      "tier": "medium",
+      "title": "Bitmine chairman defends $188 million pay package",
+      "summary": "Bitmine chairman Tom Lee defended a $188 million pay package disclosed in a filing, with the stock down about 51% this year and ether down about 48%."
+     },
+     {
+      "tier": "medium",
+      "title": "Hyperscale Data plans $5 million share tender",
+      "summary": "Hyperscale Data said it intended to offer $0.19 a share in cash for up to $5 million of its stock, about 12% of shares outstanding at the end of September."
+     },
+     {
+      "tier": "medium",
+      "title": "SVAQ shareholders approve EigenQ merger",
+      "summary": "Shareholders of Silicon Valley Acquisition Corp. approved its merger with quantum-security company EigenQ, clearing a key step toward a Nasdaq listing."
+     }
+    ]
+   },
+   "earlier": null
+  }
+ },
  "verification": {
   "status": "verified",
-  "checked_at": "2026-12-30T18:51:19Z",
+  "checked_at": "2026-12-30T20:49:18Z",
   "corrections": 1,
   "removed": 0,
   "after_window": 0,
-  "skipped": 0
+  "skipped": 0,
+  "regraded": 0
  },
  "run": {
-  "cost_usd": 2.1991,
-  "web_searches": 21,
-  "web_fetches": 71,
+  "cost_usd": 2.1586,
+  "web_searches": 22,
+  "web_fetches": 80,
+  "steps": {
+   "write": {
+    "cost_usd": 1.444,
+    "web_searches": 17,
+    "web_fetches": 44
+   },
+   "forecast": {
+    "cost_usd": 0.0502,
+    "web_searches": 0,
+    "web_fetches": 0
+   },
+   "verify": {
+    "cost_usd": 0.6644,
+    "web_searches": 5,
+    "web_fetches": 36
+   }
+  },
   "seconds": {
    "select": 0,
-   "write": 184,
-   "verify": 83
+   "futures": 3,
+   "write": 200,
+   "forecast": 7,
+   "verify": 70
   }
  }
 }

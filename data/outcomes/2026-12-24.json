@@ -1,25 +1,25 @@
 {
  "schema_version": 5,
  "date": "2026-12-24",
- "generated_at": "2026-12-30T18:49:55Z",
+ "generated_at": "2026-12-30T20:48:01Z",
  "window_start": "2026-12-23T13:45:00Z",
  "window_end": "2026-12-24T13:45:00Z",
  "model": "claude-opus-5-6",
  "prompts": {
-  "writer": "unknown",
-  "forecaster": "unknown",
-  "verifier": "unknown"
+  "writer": "2026-12-30.c5c34a7a",
+  "forecaster": "2026-12-30.c56785aa",
+  "verifier": "2026-12-30.317d81ba"
  },
  "news_impact_level": 3,
- "overall_tilt": "positive",
+ "overall_tilt": "neutral",
  "items": {
   "critical": 0,
   "high": 3,
   "medium": 14,
-  "low": 57
+  "low": 59
  },
  "article_count": 82,
- "story_count": 74,
+ "story_count": 76,
  "flat_band_pct": 0.3,
  "session": {
   "date": "2026-12-24",
@@ -38,20 +38,20 @@
    "name": "S&P 500",
    "symbol": "^GSPC",
    "forecast": {
-    "tilt": "positive",
-    "expected_move_level": 1,
-    "reason": "The truce extension and the rebound in Nvidia and other large chip stocks support the index, but futures were up only 0.27% pre-market ahead of a shortened holiday session.",
+    "tilt": "neutral",
+    "expected_move_level": 2,
+    "reason": "The 1:00 PM close on Christmas Eve points to a smaller move than usual; futures up 0.18% in an old midnight quote and the extended U.S.-China truce tilt slightly up, while 3.4% core PCE inflation limits that for this broad, technology-heavy index.",
     "band_probs": [
-     null,
-     null,
-     null,
-     null,
-     null
+     0.41,
+     0.42,
+     0.11,
+     0.04,
+     0.02
     ],
     "direction_probs": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 0.38,
+     "down": 0.21,
+     "flat": 0.41
     }
    },
    "inputs": {
@@ -65,20 +65,20 @@
      2.4
     ],
     "base_rate_bands_pct": [
-     null,
-     null,
-     null,
-     null,
-     null
+     22,
+     42,
+     18,
+     10,
+     8
     ],
     "base_rate_direction_pct": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 40,
+     "down": 38,
+     "flat": 22
     },
-    "flat_band_pct": null,
-    "futures_change_pct": null,
-    "futures_quote_time": null
+    "flat_band_pct": 0.3,
+    "futures_change_pct": 0.1781,
+    "futures_quote_time": "2026-12-24T05:00:00Z"
    },
    "scores": {
     "rps_size": null,
@@ -113,18 +113,18 @@
    "forecast": {
     "tilt": "positive",
     "expected_move_level": 1,
-    "reason": "Chip and AI names such as Nvidia benefit from the truce and doubts over the export bill, but Nasdaq 100 futures were up just 0.36% and much of the relief came Wednesday.",
+    "reason": "The shortened session favors a smaller move, and Nasdaq-100 futures were nearly unchanged at midnight; the truce helps chip stocks, but Wednesday's Nvidia rebound is already priced and the unsigned chip export bill keeps two-way risk in this semiconductor-heavy index.",
     "band_probs": [
-     null,
-     null,
-     null,
-     null,
-     null
+     0.47,
+     0.41,
+     0.08,
+     0.03,
+     0.01
     ],
     "direction_probs": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 0.41,
+     "down": 0.31,
+     "flat": 0.28
     }
    },
    "inputs": {
@@ -138,20 +138,20 @@
      4.36
     ],
     "base_rate_bands_pct": [
-     null,
-     null,
-     null,
-     null,
-     null
+     27,
+     48,
+     13,
+     7,
+     5
     ],
     "base_rate_direction_pct": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 43,
+     "down": 42,
+     "flat": 15
     },
-    "flat_band_pct": null,
-    "futures_change_pct": null,
-    "futures_quote_time": null
+    "flat_band_pct": 0.3,
+    "futures_change_pct": 0.0338,
+    "futures_quote_time": "2026-12-24T05:00:00Z"
    },
    "scores": {
     "rps_size": null,
@@ -184,20 +184,20 @@
    "name": "Dow Jones Industrial Average",
    "symbol": "^DJI",
    "forecast": {
-    "tilt": "positive",
+    "tilt": "neutral",
     "expected_move_level": 2,
-    "reason": "Industrials such as Caterpillar gain from calmer US-China trade and cheaper oil, and Nvidia is also a member; Dow futures were up 0.26% pre-market.",
+    "reason": "The early close shrinks the likely move, but Dow futures led at up 0.32% in an old midnight quote; the trade truce extension favors its industrial members, and it depends less on chip stocks than the Nasdaq.",
     "band_probs": [
-     null,
-     null,
-     null,
-     null,
-     null
+     0.35,
+     0.44,
+     0.13,
+     0.05,
+     0.03
     ],
     "direction_probs": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 0.41,
+     "down": 0.19,
+     "flat": 0.4
     }
    },
    "inputs": {
@@ -211,20 +211,20 @@
      1.96
     ],
     "base_rate_bands_pct": [
-     null,
-     null,
-     null,
-     null,
-     null
+     23,
+     38,
+     17,
+     10,
+     12
     ],
     "base_rate_direction_pct": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 37,
+     "down": 37,
+     "flat": 27
     },
-    "flat_band_pct": null,
-    "futures_change_pct": null,
-    "futures_quote_time": null
+    "flat_band_pct": 0.3,
+    "futures_change_pct": 0.3189,
+    "futures_quote_time": "2026-12-24T05:00:00Z"
    },
    "scores": {
     "rps_size": null,
@@ -257,20 +257,20 @@
    "name": "Russell 2000",
    "symbol": "^RUT",
    "forecast": {
-    "tilt": "mixed",
-    "expected_move_level": 1,
-    "reason": "Small companies get less from the chip rebound and are more exposed to a 10-year yield near 5% and a likely January rate hike, while cheaper oil and trade calm help.",
+    "tilt": "neutral",
+    "expected_move_level": 2,
+    "reason": "The half-day session points to a smaller move, with futures up 0.18% at midnight; a 10-year yield at 5.03%, a possible January Fed hike and weak new home sales restrain rate-sensitive small companies, which gain less directly from the China truce.",
     "band_probs": [
-     null,
-     null,
-     null,
-     null,
-     null
+     0.37,
+     0.44,
+     0.13,
+     0.04,
+     0.02
     ],
     "direction_probs": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 0.4,
+     "down": 0.27,
+     "flat": 0.33
     }
    },
    "inputs": {
@@ -284,20 +284,20 @@
      2.76
     ],
     "base_rate_bands_pct": [
-     null,
-     null,
-     null,
-     null,
-     null
+     23,
+     42,
+     20,
+     7,
+     8
     ],
     "base_rate_direction_pct": {
-     "up": null,
-     "down": null,
-     "flat": null
+     "up": 45,
+     "down": 37,
+     "flat": 18
     },
-    "flat_band_pct": null,
-    "futures_change_pct": null,
-    "futures_quote_time": null
+    "flat_band_pct": 0.3,
+    "futures_change_pct": 0.1846,
+    "futures_quote_time": "2026-12-24T05:00:00Z"
    },
    "scores": {
     "rps_size": null,
