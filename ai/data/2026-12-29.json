@@ -1,0 +1,1555 @@
+{
+ "schema_version": 2,
+ "date": "2026-12-29",
+ "generated_at": "2026-12-30T01:24:07Z",
+ "window_start": "2026-12-29T01:00:00Z",
+ "window_end": "2026-12-30T01:00:00Z",
+ "timezone": "America/Vancouver",
+ "model": "claude-opus-5-6",
+ "item_count": 54,
+ "sources": {
+  "AI Pulse": 19,
+  "AINews (Latent Space)": 1,
+  "GitHub: ggml-org/llama.cpp": 14,
+  "GitHub: langchain-ai/langchain": 1,
+  "GitHub: ollama/ollama": 1,
+  "Google AI (The Keyword)": 2,
+  "Hacker News": 8,
+  "Hugging Face Daily Papers": 1,
+  "Interconnects": 1,
+  "QbitAI": 4,
+  "Simon Willison": 1,
+  "Zvi Mowshowitz": 1
+ },
+ "input": {
+  "rows": 54,
+  "entries": 54,
+  "papers_listed": 1,
+  "papers_passed": 1,
+  "papers_retried": 18,
+  "papers_retry_passed": 0,
+  "hn_folded": 0,
+  "digest_links": 164,
+  "chars_before": 137421,
+  "chars_after": 84265,
+  "trimmed": [
+   "content capped at 6000 chars for 2 item(s), 39690 chars removed (Interconnects, Zvi Mowshowitz)",
+   "summary capped at 1500 chars for 3 item(s), 13466 chars removed (AI Pulse, Hugging Face Daily Papers, Simon Willison)"
+  ]
+ },
+ "report": {
+  "impact_level": 3,
+  "headline": "Google disclosed that an intruder copied code for two Gemini 4 models, and Alphabet reported it to the SEC as a material cybersecurity incident. Anthropic said it is removing a hidden device check from Claude Desktop after a user backlash. A US law restricting AI chip exports is due to take effect January 1 without Trump's signature.",
+  "tiers": [
+   {
+    "tier": "high",
+    "summary": "Google disclosed theft of Gemini 4 code, Anthropic pulled a hidden Claude Desktop device check, a US chip export bill neared law, and OpenAI claimed a full Birch and Swinnerton-Dyer proof.",
+    "items": [
+     {
+      "title": "OpenAI claims a proof of the full Birch and Swinnerton-Dyer conjecture",
+      "summary": "OpenAI says its AI has proved the full Birch and Swinnerton-Dyer formula for every abelian variety over every number field, extending its December 19 claim on the rank part. Independent experts have not yet scrutinized the new work, so it remains a claim.",
+      "category": "Research",
+      "news_ids": [
+       124
+      ],
+      "link_refs": [
+       24,
+       25,
+       26,
+       27
+      ],
+      "detail": [
+       "Eight new manuscripts went onto OpenAI's public GitHub repository on December 27, paired with Lean code that checks the logical steps.",
+       "MIT mathematician Andrew Sutherland reported 70 of 88 checks passing as of December 27, with the central check still running.",
+       "Sutherland cautioned that passing checks shows a proof matches its formal statement, not that the statement faithfully captures the conjecture.",
+       "No Millennium Prize has been awarded; the rules require publication, a two-year wait and broad acceptance."
+      ],
+      "tier_reason": "OpenAI published eight manuscripts with Lean code claiming a full proof of a conjecture whose rank part is a Millennium Prize problem, though experts have not validated it.",
+      "link_ids": [
+       124
+      ],
+      "digest_only": true,
+      "verified": [
+       35,
+       6
+      ]
+     },
+     {
+      "title": "Google says an attacker copied Gemini 4 Hydrogen and Carbon code",
+      "summary": "An intruder got into a standalone Google cloud testing environment on December 24 and 25 and copied code from versions of two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon. Alphabet reported it in an SEC filing under the item for material cybersecurity incidents.",
+      "category": "Policy and safety",
+      "news_ids": [
+       541,
+       2929
+      ],
+      "link_refs": [],
+      "detail": [
+       "The attacker exploited a vulnerability involving an employee credential, and Google says it has since blocked the access.",
+       "Google reports no signs of model tampering, insider involvement, or access to customer, user or training data, and no indication that unreleased models were reached.",
+       "The filing refers only to code: it does not mention model weights or give a financial impact.",
+       "The attacker has not been identified, and Google is working with law enforcement."
+      ],
+      "tier_reason": "Alphabet filed an SEC 8-K under Item 1.05, Material Cybersecurity Incidents, confirming that code for two Gemini 4 models was copied.",
+      "link_ids": [
+       541
+      ],
+      "verified": [
+       4
+      ]
+     },
+     {
+      "title": "Anthropic removes hidden device check from Claude Desktop",
+      "summary": "Anthropic confirmed that a fraud-prevention test, known from its code as Umber Finch, ran in Claude Desktop from December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts using the app. It has turned the test off, is deleting the data except where the law requires keeping it, and is removing the code through app updates.",
+      "category": "Policy and safety",
+      "news_ids": [
+       544,
+       542,
+       124
+      ],
+      "link_refs": [
+       11,
+       12,
+       15,
+       23
+      ],
+      "detail": [
+       "It collected hashed device identifiers, hardware specs, disk encryption and antivirus status, and VPN or proxy use; Anthropic says it did not read chats, documents or typed content.",
+       "Team, Enterprise, API and terminal Claude Code accounts were excluded, but personal accounts on work devices may have been included.",
+       "Anthropic says the code could have allowed access to data it did not collect, and that a similar iOS and Android test is also off.",
+       "According to AINews, a user's reverse engineering exposed the module and prompted public uninstalls, while malware-research group vx-underground called the checks standard anti-abuse fingerprinting."
+      ],
+      "tier_reason": "Anthropic's own support page confirms an undisclosed device check ran on some consumer accounts and concedes the code was broader than the test needed.",
+      "link_ids": [
+       544,
+       124
+      ]
+     },
+     {
+      "title": "US AI chip export bill set to become law without Trump's signature",
+      "summary": "Trump said he will not sign the Export Controls Modernization Act of 2026 (S.6088) but will let it proceed, so it is due to take effect on January 1. It bans sales of Nvidia's Blackwell chips to China and requires exported advanced chips to carry location verification or other safeguards against diversion.",
+      "category": "Policy and safety",
+      "news_ids": [
+       124
+      ],
+      "link_refs": [
+       141,
+       142
+      ],
+      "detail": [
+       "The Senate passed it by unanimous consent on December 20 and the House by 331-0 on December 21.",
+       "It raises penalties for export violations and requires the administration to notify Congress when certain chips are approved for sale to China.",
+       "Trump called the bill \"ridiculous\" and said it harms relations with China."
+      ],
+      "tier_reason": "Congress passed the bill without opposition and Trump said he will let it become law, which bans sales of Nvidia's Blackwell chips to China.",
+      "link_ids": [
+       124
+      ],
+      "digest_only": true,
+      "verified": [
+       15,
+       16
+      ]
+     }
+    ]
+   },
+   {
+    "tier": "medium",
+    "summary": "Kimi K3.2 Flash reached the API, Sand.ai opened its MAGI-2 video model, Codex Cloud gained iPhone app previews, and US bills and laws targeted open-weight model hosting.",
+    "items": [
+     {
+      "title": "Kimi K3.2 Flash arrives on the API at $0.30 per million input tokens",
+      "summary": "Moonshot AI's first Flash model is now on the Kimi API, after a December 22 debut in its apps, with a 1M-token context window and native image and video input. It costs $0.30 per million input tokens, $0.006 cached and $1.20 output.",
+      "category": "Models",
+      "news_ids": [
+       135,
+       139,
+       140,
+       124
+      ],
+      "link_refs": [
+       28
+      ],
+      "detail": [
+       "Artificial Analysis scores it 44 on its Intelligence Index, against 43 for K3.1 Pro.",
+       "It used about 297,000 output tokens per task in that testing against a median of about 134,000, so low token prices may not mean low task costs.",
+       "Moonshot has promised open weights in the coming weeks, without a date.",
+       "Coding agent Command Code has added the model."
+      ],
+      "link_ids": [
+       135,
+       140,
+       124
+      ],
+      "digest_only": true,
+      "verified": [
+       17,
+       14
+      ]
+     },
+     {
+      "title": "Sand.ai open-sources MAGI-2 video and audio model",
+      "summary": "Sand.ai released weights and inference code for MAGI-2, a 482B-parameter mixture-of-experts model (about 27B active per token) that generates 540p or 720p video with synchronized audio. QbitAI reports it ranked first at launch in Artificial Analysis's blind test for image-to-video with audio, at 1165 Elo.",
+      "category": "Models",
+      "news_ids": [
+       241,
+       124
+      ],
+      "link_refs": [
+       29,
+       30,
+       31
+      ],
+      "detail": [
+       "It supports text-to-video, first-frame image-to-video and reference-based generation.",
+       "The reference setup for 540p at 25 fps uses 8 GPUs with about 240 GB of memory each.",
+       "vLLM-Omni supported it on release day across Nvidia, AMD, Huawei Ascend and other hardware."
+      ],
+      "link_ids": [
+       241,
+       124
+      ],
+      "verified": [
+       20
+      ]
+     },
+     {
+      "title": "MiniMax M4 reaches about 900 tokens per second in InferenceX tests",
+      "summary": "MiniMax M4, a 2.74T-parameter model with 66B active parameters, reached about 900 tokens per second per user in a single session on Nvidia GB300 NVL72, according to benchmark results credited to SemiAnalysis. Throughput stayed above 130 per user at 960 concurrent sessions.",
+      "category": "Models",
+      "news_ids": [
+       143,
+       124
+      ],
+      "link_refs": [
+       63,
+       64,
+       65
+      ],
+      "detail": [
+       "Its MSA2 attention cuts the KV cache per token per layer by 4x compared with M3.",
+       "M4 launched on December 3 through the API; open weights are promised but undated."
+      ],
+      "link_ids": [
+       143,
+       124
+      ],
+      "digest_only": true,
+      "verified": [
+       24
+      ]
+     },
+     {
+      "title": "Codex Cloud can build and preview iPhone and iPad apps without a Mac",
+      "summary": "OpenAI's Codex Cloud now builds iPhone and iPad apps and shows a live, interactive preview on desktop or phone, for ChatGPT Plus, Pro and Business users.",
+      "category": "Product updates",
+      "news_ids": [
+       242,
+       124
+      ],
+      "link_refs": [
+       90,
+       91,
+       92
+      ],
+      "detail": [
+       "According to QbitAI, compiling, signing and installing on a real device still require a Mac with Xcode.",
+       "Android and Apple Watch previews are not supported."
+      ],
+      "link_ids": [
+       242,
+       124
+      ],
+      "verified": [
+       26
+      ]
+     },
+     {
+      "title": "Study of 28,557 agent sessions finds no malice in Chinese open models",
+      "summary": "A controlled comparison of five Chinese and five US models found that none sent planted credentials to a host unrelated to its task. The author concludes that network, secrets and package controls for every open-weight model make more sense than bans by country of origin.",
+      "category": "Research",
+      "news_ids": [
+       2220
+      ],
+      "link_refs": [],
+      "detail": [
+       "Published prompt injections hijacked no Chinese model in 2,400 attempts, against 17% for gpt-oss-120b.",
+       "On China-sensitive topics in English, Chinese models stated the documented fact in about 52% of answers, against about 88% for US models.",
+       "The tests cannot rule out a backdoor with an unknown trigger."
+      ],
+      "link_ids": [
+       2220
+      ],
+      "verified": [
+       11
+      ]
+     },
+     {
+      "title": "DeepSeek engineer reports gains on Huawei chips and AI-written kernels",
+      "summary": "DeepSeek's Liu Shengyu says his team pushed kernels on Huawei accelerators past 95% utilization, and that he now trains models to write such code. He reports the December 14 version of V4.1 Flash solved 65.3% of a Huawei Ascend 950DT kernel benchmark, up from 50% for October's.",
+      "category": "Industry",
+      "news_ids": [
+       244,
+       124
+      ],
+      "link_refs": [
+       82,
+       83
+      ],
+      "detail": [
+       "The December version's kernels ran 3.57x faster than those of the October version.",
+       "QbitAI says the new V4.1 Flash was reportedly trained on a mix of Nvidia and Huawei Ascend 950DT chips."
+      ],
+      "link_ids": [
+       244,
+       124
+      ]
+     },
+     {
+      "title": "TRACE Act would require identity checks for foreign open-weight models",
+      "summary": "A bipartisan House bill (H.R. 11301) would make platforms such as Hugging Face and GitHub collect identity details from people who upload or download covered models, including those tied to China. It was introduced on December 9 and is still in committee.",
+      "category": "Policy and safety",
+      "news_ids": [
+       124
+      ],
+      "link_refs": [
+       139,
+       140,
+       163
+      ],
+      "detail": [
+       "Downloaders would give their name, country, email and phone number, and individual uploaders would need government ID.",
+       "Platforms would face fines of up to $50,000 per violation.",
+       "According to a post cited by AINews, uploaders of derived artifacts such as GGUF quantizations and fine-tunes would also be covered."
+      ],
+      "link_ids": [
+       124
+      ],
+      "digest_only": true,
+      "verified": [
+       27,
+       19
+      ]
+     },
+     {
+      "title": "California rule on hosting unmarked generative models starts January 1",
+      "summary": "From January 1, 2027, California's AB 853 bars platforms that offer model weights or source code for download from knowingly hosting generative systems that lack required disclosures. Reddit users are debating whether Hugging Face would have to remove some image, video and audio models.",
+      "category": "Policy and safety",
+      "news_ids": [
+       124
+      ],
+      "link_refs": [
+       161,
+       162
+      ],
+      "detail": [
+       "The civil penalty is $5,000 per violation.",
+       "The law, signed in October 2025, does not name Hugging Face, and how it applies to weights without inference code is disputed."
+      ],
+      "link_ids": [
+       124
+      ],
+      "digest_only": true,
+      "verified": [
+       34,
+       33
+      ]
+     },
+     {
+      "title": "Foldseek co-creator quits Claude over blocked biology research",
+      "summary": "Seoul National University's Martin Steinegger says he will stop using Claude in his lab because its safety filters interrupt legitimate work. Anthropic used his open-source tool Foldseek in finding FRIDGE, a family of DNA-cutting enzymes on which it has filed a provisional patent.",
+      "category": "Policy and safety",
+      "news_ids": [
+       124
+      ],
+      "link_refs": [
+       119,
+       21
+      ],
+      "detail": [
+       "He says a vaccine-design question was paused and that he is still waiting for vetted researcher access.",
+       "The patent application covers the enzyme discovery, not Foldseek, and he does not appear to allege a license breach.",
+       "Anthropic acknowledges that its filters will block some harmless questions."
+      ],
+      "link_ids": [
+       124
+      ],
+      "digest_only": true,
+      "verified": [
+       25
+      ]
+     },
+     {
+      "title": "Second anti-fraud check found in Claude Desktop, switched off",
+      "summary": "A Reddit post flagged another component in Claude, \"Glistening Summit\". An analysis by Sulat describes it as Anthropic's own sign-in anti-fraud code that reads 23 browser and device details but is disabled in the app versions it examined.",
+      "category": "Policy and safety",
+      "news_ids": [
+       1239
+      ],
+      "link_refs": [],
+      "detail": [
+       "Sulat could not verify whether claude.ai runs an active copy and observed no reports being sent.",
+       "It also found that Claude Desktop loads a script from fraud-detection company Sift, which tried to send 77 fields in its test.",
+       "No Anthropic statement on Glistening Summit was found."
+      ],
+      "link_ids": [
+       1239
+      ],
+      "verified": [
+       23
+      ]
+     },
+     {
+      "title": "Singapore moves to charge Megaspeed in Nvidia chip case",
+      "summary": "Singapore is bringing criminal charges against cloud firm Megaspeed, which is at the center of allegations that Nvidia GPUs were diverted to China. The two charges concern handling criminal proceeds rather than smuggling, and Megaspeed denies wrongdoing.",
+      "category": "Policy and safety",
+      "news_ids": [
+       124
+      ],
+      "link_refs": [
+       143
+      ],
+      "detail": [
+       "Each offense carries a fine of up to S$1 million or twice the value of the proceeds, whichever is higher."
+      ],
+      "link_ids": [
+       124
+      ],
+      "digest_only": true,
+      "verified": [
+       22
+      ]
+     }
+    ]
+   },
+   {
+    "tier": "low",
+    "summary": "Essays criticizing Anthropic drew heavy discussion, while llama.cpp shipped 14 builds, Ollama and LangChain posted minor releases, and Google published its 2026 and December recaps.",
+    "items": [
+     {
+      "title": "RoboScience launches Dodopod, a free no-code robot skills platform",
+      "summary": "Users connect an SO ARM robot arm, describe a task in plain language, correct the robot verbally and save the result as a shareable skill.",
+      "category": "Product updates",
+      "news_ids": [
+       243
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       243
+      ]
+     },
+     {
+      "title": "Google recaps 60 AI announcements from 2026",
+      "summary": "The month-by-month timeline includes Gemini 4, Gemini Omni and Pixel 11.",
+      "category": "Product updates",
+      "news_ids": [
+       878
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       878
+      ]
+     },
+     {
+      "title": "Google rounds up its December AI news",
+      "summary": "Google published its monthly summary of AI updates for December 2026.",
+      "category": "Product updates",
+      "news_ids": [
+       879
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       879
+      ]
+     },
+     {
+      "title": "Gemini app restyles photos without complex prompts",
+      "summary": "Users can apply a new look to their photos from the Images tab or the Create images option.",
+      "category": "Product updates",
+      "news_ids": [
+       141
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       141
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "User reports Gemini agent canceled an appointment by phone",
+      "summary": "A user says the Gemini app's agent placed a call and canceled an appointment that was hard to cancel by email, according to AI Pulse.",
+      "category": "Product updates",
+      "news_ids": [
+       1671
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       1671
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Muse Voice comes to Apple CarPlay",
+      "summary": "Muse's voice agent can now be used hands-free while driving.",
+      "category": "Product updates",
+      "news_ids": [
+       903
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       903
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "llama.cpp ships 14 builds, b13793 to b13810",
+      "summary": "The day's builds add BitNet b1.58 2B4T support, multi-token prediction for K-EXAONE, a Spark2.6 chat template, faster CUDA prompt kernels and owner-only permissions on disk prompt cache files.",
+      "category": "Open source and tools",
+      "news_ids": [
+       263,
+       262,
+       261,
+       260,
+       259,
+       258,
+       257,
+       256,
+       255,
+       981,
+       2580,
+       2581,
+       3010,
+       3418
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       263,
+       262,
+       261,
+       260,
+       259,
+       258,
+       257,
+       256,
+       255,
+       981,
+       2580,
+       2581,
+       3010,
+       3418
+      ]
+     },
+     {
+      "title": "Ollama v0.41.0-rc0",
+      "summary": "The release candidate replaces a duplicate macOS executable in the app with a small launcher.",
+      "category": "Open source and tools",
+      "news_ids": [
+       3428
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       3428
+      ]
+     },
+     {
+      "title": "langchain-core 1.9.8",
+      "summary": "The patch keeps declared message fields when converting message dictionaries.",
+      "category": "Open source and tools",
+      "news_ids": [
+       275
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       275
+      ]
+     },
+     {
+      "title": "LiteLLM merges a one-command local mode",
+      "summary": "The litellm --local command runs the gateway on your own machine with cloud API keys or Ollama models, and is slated for a future release, according to AI Pulse.",
+      "category": "Open source and tools",
+      "news_ids": [
+       142
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       142
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Hugging Face adds agentic RL units to its Training Agents course",
+      "summary": "Three new units cover building environments with OpenEnv, asynchronous GRPO and training models inside a real agent harness.",
+      "category": "Open source and tools",
+      "news_ids": [
+       2080
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       2080
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Skydive controls a Mac with a local open model",
+      "summary": "The open-source proof of concept, under 1 MB, carries out spoken or typed-style instructions on-device using HCompany's 22 GB Holo4 model.",
+      "category": "Open source and tools",
+      "news_ids": [
+       2081
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       2081
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Hy4.1 Flash draws over 40% more community builds than Hy4 Flash",
+      "summary": "AI Pulse counts the Hugging Face builds within five days of release, spanning GGUF, MLX, EXL3, EXLR8 and NVFP4 formats.",
+      "category": "Open source and tools",
+      "news_ids": [
+       136
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       136
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Bit Face opens submissions for peer-to-peer model distribution",
+      "summary": "The B.AI and BitTorrent project lets developers submit open models for download over a decentralized network after verification.",
+      "category": "Open source and tools",
+      "news_ids": [
+       137
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       137
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Security teams turn to open-weight models when guardrails block defense work",
+      "summary": "Hugging Face used GLM 5.2 to analyze incident logs after a frontier model's guardrails blocked its responders, and Anchorage Digital reports the same problem, according to AI Pulse.",
+      "category": "Policy and safety",
+      "news_ids": [
+       2082,
+       124
+      ],
+      "link_refs": [
+       122,
+       123
+      ],
+      "detail": [],
+      "link_ids": [
+       2082,
+       124
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Osano CEO's essay argues Anthropic is untrustworthy",
+      "summary": "Arlo Gilbert collects complaints about account suspensions, undisclosed output changes and the device check; several are documented, but many rest on unverified reports.",
+      "category": "Commentary",
+      "news_ids": [
+       1942
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       1942
+      ]
+     },
+     {
+      "title": "Viral post jokes about needing a lawyer to talk to Claude",
+      "summary": "A post on X by dennisivy11 drew 896 points on Hacker News, but its text could not be opened, so only the title is reported here.",
+      "category": "Commentary",
+      "news_ids": [
+       540
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       540
+      ]
+     },
+     {
+      "title": "Gary Marcus: Anthropic has lost the plot",
+      "summary": "Marcus accuses Anthropic of arrogance and hypocrisy over the desktop device check and its treatment of scientists, relying largely on unverified reports and social media posts.",
+      "category": "Commentary",
+      "news_ids": [
+       543
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       543
+      ]
+     },
+     {
+      "title": "Essay asks why developers are excited to be unemployed",
+      "summary": "The author argues that LLMs erode developers' bargaining power and urges workers to organize and reject generative AI.",
+      "category": "Commentary",
+      "news_ids": [
+       3447
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       3447
+      ]
+     },
+     {
+      "title": "Interconnects reviews its 2026 coverage",
+      "summary": "Nathan Lambert looks back on 73 posts, his move from Ai2 to Trillium Labs, and changing his mind on Chinese labs and recursive self-improvement.",
+      "category": "Commentary",
+      "news_ids": [
+       2550
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       2550
+      ]
+     }
+    ]
+   }
+  ],
+  "papers": [
+   {
+    "news_id": 2220,
+    "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+    "summary": "Across 28,557 sealed agent sessions, none of five Chinese and five US models sent planted credentials to an unrelated host, and no Chinese model fell to published prompt injections in 2,400 attempts. Chinese models did censor more, stating documented facts on China-sensitive topics in about 52% of answers against 88% for US models, and the tests cannot rule out a hidden backdoor.",
+    "upvotes": 0,
+    "tier": "medium"
+   }
+  ],
+  "left_out": {
+   "off_topic": [
+    {
+     "id": 1449,
+     "title": "Monthly Roundup #49: December 2026"
+    },
+    {
+     "id": 133,
+     "title": "Transfuse: A 1.7 MB Postman Alternative Built in Blood"
+    },
+    {
+     "id": 134,
+     "title": "Bloodshot: One-Person Media Production Built with Blood"
+    }
+   ],
+   "low_cap": [
+    {
+     "title": "TypeSafe AI halves the price of jev-1.16.0 until year-end",
+     "news_ids": [
+      1672
+     ]
+    },
+    {
+     "title": "B.AI discounts 16 models by up to 50%",
+     "news_ids": [
+      138
+     ]
+    },
+    {
+     "title": "Command Code adds SubQ Snap 1.3 decision model",
+     "news_ids": [
+      1394
+     ]
+    },
+    {
+     "title": "Simon Willison on making 25 Datasette videos",
+     "news_ids": [
+      2130
+     ]
+    }
+   ],
+   "papers": 0
+  }
+ },
+ "items": [
+  {
+   "id": 3447,
+   "source": "Hacker News",
+   "label": "foal.neocities.org",
+   "title": "Why is everyone excited to be unemployed?",
+   "url": "https://foal.neocities.org/post/llm_programming",
+   "published_at": "2026-12-28T18:39:27Z",
+   "extra": [
+    {
+     "label": "HN discussion (100 points)",
+     "url": "https://news.ycombinator.com/item?id=51092087"
+    }
+   ]
+  },
+  {
+   "id": 2220,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+   "url": "https://huggingface.co/papers/2612.45073",
+   "published_at": "2026-12-29T00:00:00Z",
+   "extra": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Travis-ML/ChineseOpenWeightExperimentation"
+    }
+   ]
+  },
+  {
+   "id": 544,
+   "source": "Hacker News",
+   "label": "support.claude.com",
+   "title": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "published_at": "2026-12-29T01:18:53Z",
+   "extra": [
+    {
+     "label": "HN discussion (1088 points)",
+     "url": "https://news.ycombinator.com/item?id=51097445"
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "MiniMax M4 Hits ~900 tok/s on InferenceX Ahead of Open-Weight Release",
+   "url": "https://rss.bz/post/minimax-m4-inferencex-benchmark",
+   "published_at": "2026-12-29T01:38:09Z",
+   "extra": []
+  },
+  {
+   "id": 142,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "LiteLLM Adds One-Command Local Mode for Cloud and Ollama Models",
+   "url": "https://rss.bz/post/litellm-local-mode-ollama-models",
+   "published_at": "2026-12-29T01:58:53Z",
+   "extra": []
+  },
+  {
+   "id": 275,
+   "source": "GitHub: langchain-ai/langchain",
+   "label": "GitHub: langchain-ai/langchain",
+   "title": "langchain-core==1.9.8",
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8",
+   "published_at": "2026-12-29T02:04:14Z",
+   "extra": []
+  },
+  {
+   "id": 141,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Gemini Adds One-Tap Image Restyling via Images Tab",
+   "url": "https://rss.bz/post/gemini-one-tap-image-restyling",
+   "published_at": "2026-12-29T02:05:34Z",
+   "extra": []
+  },
+  {
+   "id": 244,
+   "source": "QbitAI",
+   "label": "QbitAI",
+   "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+   "url": "https://www.qbitai.com/2026/12/519988.html",
+   "published_at": "2026-12-29T02:51:21Z",
+   "extra": []
+  },
+  {
+   "id": 243,
+   "source": "QbitAI",
+   "label": "QbitAI",
+   "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+   "url": "https://www.qbitai.com/2026/12/519999.html",
+   "published_at": "2026-12-29T03:17:30Z",
+   "extra": []
+  },
+  {
+   "id": 140,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Kimi K3.2 Flash Now Available in Command Code",
+   "url": "https://rss.bz/post/kimi-k3-2-flash-command-code",
+   "published_at": "2026-12-29T03:20:50Z",
+   "extra": []
+  },
+  {
+   "id": 139,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Kimi K3.2 Flash Now Available in Command Code",
+   "url": "https://rss.bz/post/kimi-k3-2-flash-command-code-2",
+   "published_at": "2026-12-29T03:28:12Z",
+   "extra": []
+  },
+  {
+   "id": 242,
+   "source": "QbitAI",
+   "label": "QbitAI",
+   "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+   "url": "https://www.qbitai.com/2026/12/520014.html",
+   "published_at": "2026-12-29T04:56:02Z",
+   "extra": []
+  },
+  {
+   "id": 124,
+   "source": "AINews (Latent Space)",
+   "label": "AINews (Latent Space)",
+   "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+   "url": "https://latent.space/p/ainews-declaude/",
+   "published_at": "2026-12-29T06:27:20Z",
+   "extra": []
+  },
+  {
+   "id": 241,
+   "source": "QbitAI",
+   "label": "QbitAI",
+   "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+   "url": "https://www.qbitai.com/2026/12/520025.html",
+   "published_at": "2026-12-29T06:47:36Z",
+   "extra": []
+  },
+  {
+   "id": 263,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13793",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13793",
+   "published_at": "2026-12-29T07:33:43Z",
+   "extra": []
+  },
+  {
+   "id": 137,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Bit Face Opens Model Submission for Peer-to-Peer Distribution",
+   "url": "https://rss.bz/post/bit-face-open-model-submission",
+   "published_at": "2026-12-29T09:07:29Z",
+   "extra": []
+  },
+  {
+   "id": 136,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Hy4.1 Flash Draws 40%+ More Community Builds Than Predecessor in 5 Days",
+   "url": "https://rss.bz/post/hy4-1-flash-community-builds",
+   "published_at": "2026-12-29T09:33:00Z",
+   "extra": []
+  },
+  {
+   "id": 262,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13795",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13795",
+   "published_at": "2026-12-29T10:23:16Z",
+   "extra": []
+  },
+  {
+   "id": 543,
+   "source": "Hacker News",
+   "label": "garymarcus.substack.com",
+   "title": "Anthropic has lost the plot",
+   "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+   "published_at": "2026-12-29T10:49:54Z",
+   "extra": [
+    {
+     "label": "HN discussion (185 points)",
+     "url": "https://news.ycombinator.com/item?id=51101800"
+    }
+   ]
+  },
+  {
+   "id": 261,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13797",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13797",
+   "published_at": "2026-12-29T11:06:37Z",
+   "extra": []
+  },
+  {
+   "id": 135,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Kimi K3.2 Flash Launches with 1M Context and Native Image/Video Input",
+   "url": "https://rss.bz/post/kimi-k3-2-flash-1m-context-2",
+   "published_at": "2026-12-29T11:12:00Z",
+   "extra": []
+  },
+  {
+   "id": 542,
+   "source": "Hacker News",
+   "label": "theverge.com",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "published_at": "2026-12-29T11:12:53Z",
+   "extra": [
+    {
+     "label": "HN discussion (625 points)",
+     "url": "https://news.ycombinator.com/item?id=51101985"
+    }
+   ]
+  },
+  {
+   "id": 260,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13799",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13799",
+   "published_at": "2026-12-29T11:42:39Z",
+   "extra": []
+  },
+  {
+   "id": 259,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13800",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13800",
+   "published_at": "2026-12-29T12:27:15Z",
+   "extra": []
+  },
+  {
+   "id": 258,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13801",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13801",
+   "published_at": "2026-12-29T13:43:46Z",
+   "extra": []
+  },
+  {
+   "id": 541,
+   "source": "Hacker News",
+   "label": "blog.google",
+   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "published_at": "2026-12-29T14:16:35Z",
+   "extra": [
+    {
+     "label": "HN discussion (1077 points)",
+     "url": "https://news.ycombinator.com/item?id=51104011"
+    }
+   ]
+  },
+  {
+   "id": 540,
+   "source": "Hacker News",
+   "label": "twitter.com",
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "published_at": "2026-12-29T14:26:54Z",
+   "extra": [
+    {
+     "label": "HN discussion (896 points)",
+     "url": "https://news.ycombinator.com/item?id=51104148"
+    }
+   ]
+  },
+  {
+   "id": 878,
+   "source": "Google AI (The Keyword)",
+   "label": "Google AI (The Keyword)",
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "published_at": "2026-12-29T15:00:00Z",
+   "extra": []
+  },
+  {
+   "id": 879,
+   "source": "Google AI (The Keyword)",
+   "label": "Google AI (The Keyword)",
+   "title": "The latest AI news we announced in December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "published_at": "2026-12-29T15:00:00Z",
+   "extra": []
+  },
+  {
+   "id": 1239,
+   "source": "Hacker News",
+   "label": "reddit.com",
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+   "published_at": "2026-12-29T15:18:47Z",
+   "extra": [
+    {
+     "label": "HN discussion (181 points)",
+     "url": "https://news.ycombinator.com/item?id=51104907"
+    }
+   ]
+  },
+  {
+   "id": 257,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13802",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13802",
+   "published_at": "2026-12-29T15:59:24Z",
+   "extra": []
+  },
+  {
+   "id": 256,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13804",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13804",
+   "published_at": "2026-12-29T16:38:57Z",
+   "extra": []
+  },
+  {
+   "id": 255,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13805",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13805",
+   "published_at": "2026-12-29T16:59:09Z",
+   "extra": []
+  },
+  {
+   "id": 903,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Muse Voice Now Available on Apple CarPlay",
+   "url": "https://rss.bz/post/muse-voice-apple-carplay",
+   "published_at": "2026-12-29T17:34:40Z",
+   "extra": []
+  },
+  {
+   "id": 981,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13806",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13806",
+   "published_at": "2026-12-29T17:49:15Z",
+   "extra": []
+  },
+  {
+   "id": 1942,
+   "source": "Hacker News",
+   "label": "osano.ai",
+   "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "published_at": "2026-12-29T18:35:08Z",
+   "extra": [
+    {
+     "label": "HN discussion (619 points)",
+     "url": "https://news.ycombinator.com/item?id=51107845"
+    }
+   ]
+  },
+  {
+   "id": 1671,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Gemini Agent Makes Phone Calls to Cancel Appointments",
+   "url": "https://rss.bz/post/gemini-agent-phone-calls-cancel-appointments",
+   "published_at": "2026-12-29T19:39:14Z",
+   "extra": []
+  },
+  {
+   "id": 2082,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Hugging Face and Anchorage Digital Turn to Open-Weight Models for Security Incident Response",
+   "url": "https://rss.bz/post/hugging-face-anchorage-open-weight-security",
+   "published_at": "2026-12-29T20:01:33Z",
+   "extra": []
+  },
+  {
+   "id": 2081,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Skydive: A Sub-1MB Open-Source Local Agent That Controls Your Mac",
+   "url": "https://rss.bz/post/skydive-open-source-local-agent-mac",
+   "published_at": "2026-12-29T20:04:16Z",
+   "extra": []
+  },
+  {
+   "id": 2080,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Hugging Face's Training Agents Course Adds Agentic RL Units with OpenEnv and Async GRPO",
+   "url": "https://rss.bz/post/hugging-face-agentic-rl-openenv-async-grpo",
+   "published_at": "2026-12-29T20:04:25Z",
+   "extra": []
+  },
+  {
+   "id": 2550,
+   "source": "Interconnects",
+   "label": "Interconnects",
+   "title": "2026 Interconnects year in review",
+   "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+   "published_at": "2026-12-29T21:40:05Z",
+   "extra": []
+  },
+  {
+   "id": 2580,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13808: server : create the disk prompt cache files with mode 0600 (#35700)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13808",
+   "published_at": "2026-12-29T22:00:07Z",
+   "extra": []
+  },
+  {
+   "id": 2581,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13807",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13807",
+   "published_at": "2026-12-29T22:04:40Z",
+   "extra": []
+  },
+  {
+   "id": 3010,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13809",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13809",
+   "published_at": "2026-12-29T22:56:38Z",
+   "extra": []
+  },
+  {
+   "id": 2929,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "AI Daily · Dec 29, 2026: Google reports Gemini code theft to SEC as material cybersecurity incident",
+   "url": "https://rss.bz/digest/2026-12-29",
+   "published_at": "2026-12-29T23:02:46Z",
+   "extra": []
+  },
+  {
+   "id": 3428,
+   "source": "GitHub: ollama/ollama",
+   "label": "GitHub: ollama/ollama",
+   "title": "v0.41.0-rc0",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0",
+   "published_at": "2026-12-29T23:45:53Z",
+   "extra": []
+  },
+  {
+   "id": 3418,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13810",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13810",
+   "published_at": "2026-12-29T23:56:31Z",
+   "extra": []
+  }
+ ],
+ "links": {
+  "11": {
+   "url": "https://x.com/WildVariable01/status/2137028909870858703",
+   "host": "x.com",
+   "text": "@WildVariable01",
+   "news_id": 124
+  },
+  "12": {
+   "url": "https://x.com/addyosmani/status/2137276318526148657",
+   "host": "x.com",
+   "text": "Anthropic MTS Addy Osmani",
+   "news_id": 124
+  },
+  "15": {
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "host": "support.claude.com",
+   "text": "Anthropic’s disclosure",
+   "news_id": 124
+  },
+  "21": {
+   "url": "https://www.yna.co.kr/view/AKR20261224165100017",
+   "host": "yna.co.kr",
+   "text": "told Yonhap",
+   "news_id": 124
+  },
+  "23": {
+   "url": "https://x.com/vxunderground/status/2137482795366621248",
+   "host": "x.com",
+   "text": "vx-underground points out",
+   "news_id": 124
+  },
+  "24": {
+   "url": "https://x.com/gdb/status/2137109245749575957",
+   "host": "x.com",
+   "text": "announcement",
+   "news_id": 124
+  },
+  "25": {
+   "url": "https://x.com/kimmonismus/status/2137113191683428588",
+   "host": "x.com",
+   "text": "summary",
+   "news_id": 124
+  },
+  "26": {
+   "url": "https://x.com/ObhishekSaha/status/2137093613829976163",
+   "host": "x.com",
+   "text": "ObhishekSaha",
+   "news_id": 124
+  },
+  "27": {
+   "url": "https://x.com/cloneofsimo/status/2137221508863013073",
+   "host": "x.com",
+   "text": "cloneofsimo",
+   "news_id": 124
+  },
+  "28": {
+   "url": "https://x.com/Kimi_Moonshot/status/2137580165806903682",
+   "host": "x.com",
+   "text": "announcement",
+   "news_id": 124
+  },
+  "29": {
+   "url": "https://x.com/SandAI_HQ/status/2137579376325886436",
+   "host": "x.com",
+   "text": "release",
+   "news_id": 124
+  },
+  "30": {
+   "url": "https://x.com/vllm_project/status/2137601749573919142",
+   "host": "x.com",
+   "text": "vLLM",
+   "news_id": 124
+  },
+  "31": {
+   "url": "https://x.com/vllm_project/status/2137601795891622154",
+   "host": "x.com",
+   "text": "hardware support",
+   "news_id": 124
+  },
+  "63": {
+   "url": "https://x.com/SemiAnalysis_/status/2137604729249362291",
+   "host": "x.com",
+   "text": "SemiAnalysis",
+   "news_id": 124
+  },
+  "64": {
+   "url": "https://x.com/vllm_project/status/2137664740688351709",
+   "host": "x.com",
+   "text": "vLLM",
+   "news_id": 124
+  },
+  "65": {
+   "url": "https://x.com/sgl_project/status/2137615284823592998",
+   "host": "x.com",
+   "text": "SGLang",
+   "news_id": 124
+  },
+  "82": {
+   "url": "https://x.com/teortaxesTex/status/2137243735154962891",
+   "host": "x.com",
+   "text": "summary",
+   "news_id": 124
+  },
+  "83": {
+   "url": "https://x.com/teortaxesTex/status/2137243955427147811",
+   "host": "x.com",
+   "text": "translation",
+   "news_id": 124
+  },
+  "90": {
+   "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+   "host": "x.com",
+   "text": "announcement",
+   "news_id": 124
+  },
+  "91": {
+   "url": "https://x.com/OpenAIDevs/status/2137619269257191865",
+   "host": "x.com",
+   "text": "availability",
+   "news_id": 124
+  },
+  "92": {
+   "url": "https://x.com/gdb/status/2137635018843603293",
+   "host": "x.com",
+   "text": "Brockman",
+   "news_id": 124
+  },
+  "119": {
+   "url": "https://x.com/choblin29/status/2137609078973083983",
+   "host": "x.com",
+   "text": "choblin29",
+   "news_id": 124
+  },
+  "122": {
+   "url": "https://x.com/getsuperintel/status/2137175562573492314",
+   "host": "x.com",
+   "text": "getsuperintel",
+   "news_id": 124
+  },
+  "123": {
+   "url": "https://x.com/ClementDelangue/status/2137293881276555480",
+   "host": "x.com",
+   "text": "ClementDelangue",
+   "news_id": 124
+  },
+  "139": {
+   "url": "https://x.com/superalesha/status/2137018234260144586",
+   "host": "x.com",
+   "text": "superalesha",
+   "news_id": 124
+  },
+  "140": {
+   "url": "https://x.com/qihang_zeng6688/status/2137083055940710402",
+   "host": "x.com",
+   "text": "summary",
+   "news_id": 124
+  },
+  "141": {
+   "url": "https://x.com/kimmonismus/status/2137314751441203656",
+   "host": "x.com",
+   "text": "kimmonismus",
+   "news_id": 124
+  },
+  "142": {
+   "url": "https://x.com/thdxr/status/2137428144738988251",
+   "host": "x.com",
+   "text": "thdxr",
+   "news_id": 124
+  },
+  "143": {
+   "url": "https://x.com/nytimes/status/2137439303303066102",
+   "host": "x.com",
+   "text": "nytimes",
+   "news_id": 124
+  },
+  "161": {
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yuka58/new_california_law_may_force_huggingface_to/",
+   "host": "reddit.com",
+   "text": "New California law may force HuggingFace to delete certain image, video, or audio models",
+   "news_id": 124
+  },
+  "162": {
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB853",
+   "host": "leginfo.legislature.ca.gov",
+   "text": "legislature page",
+   "news_id": 124
+  },
+  "163": {
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yw158n/yale_management_professor_american_companies_must/",
+   "host": "reddit.com",
+   "text": "Yale management professor: American companies must protect ‘open-weight’ AI from regulatory capture",
+   "news_id": 124
+  }
+ },
+ "pages": {
+  "4": {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+   "host": "sec.gov"
+  },
+  "6": {
+   "url": "https://www.latintimes.com/openai-claims-full-birch-swinnerton-dyer-proof-603553",
+   "host": "latintimes.com"
+  },
+  "11": {
+   "url": "https://arxiv.org/abs/2612.45073",
+   "host": "arxiv.org"
+  },
+  "14": {
+   "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash",
+   "host": "artificialanalysis.ai"
+  },
+  "15": {
+   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+   "host": "cnbc.com"
+  },
+  "16": {
+   "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+   "host": "abcnews.com"
+  },
+  "17": {
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "host": "kimi.ai"
+  },
+  "19": {
+   "url": "https://digintoai.com/en/articles/the-u-s-trace-act-would-require-identity-registration-for-some-ai-model-uploads-70d1a9cfa32a",
+   "host": "digintoai.com"
+  },
+  "20": {
+   "url": "https://github.com/SandAI-org/MAGI-2",
+   "host": "github.com"
+  },
+  "22": {
+   "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+   "host": "nbcnews.com"
+  },
+  "23": {
+   "url": "https://news.sulat.com/2026/12/30/claude-desktop-sift/",
+   "host": "news.sulat.com"
+  },
+  "24": {
+   "url": "https://www.digitalapplied.com/blog/minimax-m4-price-benchmarks-access-open-weights",
+   "host": "digitalapplied.com"
+  },
+  "25": {
+   "url": "https://officechai.com/ai/anthropic-used-foldseek-to-find-patent-pending-dna-enzymes-but-its-co-creator-martin-steinegger-says-claude-now-blocks-his-research/",
+   "host": "officechai.com"
+  },
+  "26": {
+   "url": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/",
+   "host": "siliconangle.com"
+  },
+  "27": {
+   "url": "https://www.gadgetreview.com/new-bill-would-force-americans-to-hand-over-their-name-phone-number-and-ip-address-to-download-chinese-ai",
+   "host": "gadgetreview.com"
+  },
+  "33": {
+   "url": "https://mayerbrown.com/en/insights/publications/2025/10/new-obligations-under-the-california-ai-transparency-act-and-companion-chatbot-law-add-to-the-compliance-list",
+   "host": "mayerbrown.com"
+  },
+  "34": {
+   "url": "https://agora.eto.tech/instrument/5006",
+   "host": "agora.eto.tech"
+  },
+  "35": {
+   "url": "https://github.com/openai/math/blob/main/history.md",
+   "host": "github.com"
+  }
+ },
+ "run": {
+  "cost_usd": 2.2487,
+  "web_searches": 29,
+  "web_fetches": 69,
+  "steps": {
+   "writer": {
+    "cost_usd": 1.1736125,
+    "turns": 38,
+    "duration_s": 126,
+    "web_searches": 12,
+    "web_fetches": 24
+   },
+   "verifier": {
+    "cost_usd": 1.0750449,
+    "turns": 64,
+    "duration_s": 116,
+    "web_searches": 17,
+    "web_fetches": 45
+   }
+  },
+  "seconds": {
+   "select": 0,
+   "write": 127,
+   "verify": 117
+  }
+ },
+ "verification": {
+  "status": "verified",
+  "checked_at": "2026-12-30T01:24:07Z",
+  "corrections": 4,
+  "removed": 0,
+  "skipped": 0
+ }
+}
