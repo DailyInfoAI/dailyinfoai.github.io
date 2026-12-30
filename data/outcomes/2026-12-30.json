@@ -1,20 +1,20 @@
 {
  "schema_version": 3,
  "date": "2026-12-30",
- "generated_at": "2026-12-30T13:53:38Z",
+ "generated_at": "2026-12-30T17:41:38Z",
  "window_start": "2026-12-29T13:45:00Z",
  "window_end": "2026-12-30T13:45:00Z",
  "model": "claude-opus-5-6",
  "news_impact_level": 3,
- "overall_tilt": "positive",
+ "overall_tilt": "mixed",
  "items": {
   "critical": 0,
-  "high": 5,
-  "medium": 15,
+  "high": 3,
+  "medium": 16,
   "low": 42
  },
  "article_count": 70,
- "story_count": 62,
+ "story_count": 61,
  "flat_band_pct": 0.3,
  "session": {
   "date": null,
@@ -33,9 +33,9 @@
    "name": "S&P 500",
    "symbol": "^GSPC",
    "forecast": {
-    "tilt": "positive",
-    "expected_move_level": 1,
-    "reason": "Futures were up only about 0.1% pre-market; firmer technology shares and cheaper oil were offset by a 10-year yield near 5.08%, with holiday trading thin before the Fed minutes."
+    "tilt": "mixed",
+    "expected_move_level": 2,
+    "reason": "Yields near 5.1% and a softer Alphabet weigh on large technology valuations, while cybersecurity and Broadcom gains offset; Fed minutes land in thin year-end trading."
    },
    "inputs": {
     "typical_move_pct": 0.6,
@@ -73,7 +73,7 @@
    "forecast": {
     "tilt": "positive",
     "expected_move_level": 2,
-    "reason": "Nasdaq-100 futures led with a 0.5% pre-market gain as cybersecurity stocks and Broadcom rose, though chipmakers and Alphabet, which fell Tuesday, remain exposed to high yields and new China export limits."
+    "reason": "Broadcom, CrowdStrike, Palo Alto and other chip and software names rose pre-market after two days of technology losses, though Alphabet slipped and high yields still pressure growth stocks."
    },
    "inputs": {
     "typical_move_pct": 1.09,
@@ -109,9 +109,9 @@
    "name": "Dow Jones Industrial Average",
    "symbol": "^DJI",
    "forecast": {
-    "tilt": "neutral",
-    "expected_move_level": 1,
-    "reason": "Dow futures were roughly flat pre-market, and the day's chip, cybersecurity and Alphabet stories matter less to its mix of financial, health care and industrial companies."
+    "tilt": "mixed",
+    "expected_move_level": 2,
+    "reason": "The Dow's financials, health care and industrials have little exposure to the cybersecurity rally, leaving yields and the Fed minutes as the main drivers; a Dow fund rose only 0.1% pre-market."
    },
    "inputs": {
     "typical_move_pct": 0.49,
@@ -149,7 +149,7 @@
    "forecast": {
     "tilt": "negative",
     "expected_move_level": 2,
-    "reason": "Small companies and regional banks are sensitive to borrowing costs, so a 10-year yield near 5.08% and about 85% odds of a January Fed hike weigh on them most."
+    "reason": "Small companies and regional banks are more sensitive to borrowing costs, so a 10-year yield near 5.1%, a weak note auction and likely January hike weigh more here."
    },
    "inputs": {
     "typical_move_pct": 0.68,
