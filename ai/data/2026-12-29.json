@@ -1,12 +1,12 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "date": "2026-12-29",
- "generated_at": "2026-12-30T20:46:16Z",
+ "generated_at": "2026-12-30T21:08:57Z",
  "window_start": "2026-12-29T01:00:00Z",
  "window_end": "2026-12-30T01:00:00Z",
  "timezone": "America/Vancouver",
  "model": "claude-opus-5-6",
- "item_count": 54,
+ "item_count": 87,
  "sources": {
   "AI Pulse": 19,
   "AINews (Latent Space)": 1,
@@ -15,39 +15,43 @@
   "GitHub: ollama/ollama": 1,
   "Google AI (The Keyword)": 2,
   "Hacker News": 8,
-  "Hugging Face Daily Papers": 1,
+  "Hugging Face Daily Papers": 34,
   "Interconnects": 1,
   "QbitAI": 4,
   "Simon Willison": 1,
   "Zvi Mowshowitz": 1
  },
  "input": {
-  "rows": 54,
-  "entries": 53,
-  "papers_listed": 1,
-  "papers_passed": 0,
-  "papers_retried": 18,
+  "rows": 87,
+  "entries": 68,
+  "papers_listed": 34,
+  "papers_passed": 15,
+  "papers_retried": 10,
   "papers_retry_passed": 0,
   "hn_folded": 0,
   "digest_links": 164,
-  "chars_before": 135708,
-  "chars_after": 82766,
+  "chars_before": 146216,
+  "chars_after": 92130,
   "trimmed": [
    "content capped at 6000 chars for 2 item(s), 39690 chars removed (Interconnects, Zvi Mowshowitz)",
-   "summary capped at 1500 chars for 2 item(s), 13252 chars removed (AI Pulse, Simon Willison)"
+   "summary capped at 1500 chars for 6 item(s), 14396 chars removed (AI Pulse, Hugging Face Daily Papers, Simon Willison)"
+  ],
+  "history": [
+   "2026-12-28"
   ]
  },
  "report": {
   "impact_level": 3,
-  "headline": "Google disclosed that an attacker copied code for two Gemini 4 models, and Alphabet reported it to the SEC as a material cybersecurity incident. Anthropic is removing a covert device check from Claude Desktop amid a user backlash. A US bill barring top AI chips from China is set to become law on January 1.",
+  "impact_reason": "The confirmed theft of code from two widely available Gemini 4 models matters to anyone relying on or securing frontier models, but Google reports no customer data access and nobody has to change plans.",
+  "headline": "Alphabet told the SEC that an attacker copied code from two Gemini 4 models, leaving open whether weights were taken. In Washington, a bill barring Nvidia's Blackwell-class chips from China is set to become law without President Trump's signature. Anthropic set out the scope of its withdrawn Claude device check, which also had mobile versions.",
   "tiers": [
    {
     "tier": "high",
-    "summary": "Google disclosed the theft of Gemini 4 code, Anthropic pulled a covert device check from Claude Desktop, and a US bill curbing AI chip exports to China neared becoming law.",
+    "summary": "Google disclosed that an attacker copied code from Gemini 4 Hydrogen and Carbon, and a US bill barring Blackwell-class chip exports to China is set to become law unsigned.",
     "items": [
      {
-      "title": "Google says an attacker copied Gemini 4 Hydrogen and Carbon code",
-      "summary": "Google disclosed that an attacker got into a standalone cloud testing environment on December 24-25 and copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Alphabet reported it to the SEC as a material cybersecurity incident on December 29.",
+      "title": "Attacker copied Gemini 4 Hydrogen and Carbon code, Google says",
+      "summary": "Google says an attacker obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon on December 24 and 25. Alphabet reported the intrusion to the SEC on December 29. Neither Google's post nor the filing says whether model weights were taken.",
       "category": "Policy and safety",
       "news_ids": [
        541,
@@ -55,52 +59,22 @@
       ],
       "link_refs": [],
       "detail": [
-       "The attacker exploited a vulnerability involving an employee credential, and Google has since cut off the access.",
+       "The attacker exploited a vulnerability involving an employee credential to reach a standalone cloud testing environment that hosted Gemini models.",
        "Google reports no signs of model tampering, insider involvement, or access to customer, user or training data.",
-       "It has seen no sign that other models, including unreleased ones, were reached, and says products are running normally.",
-       "Both the post and the filing refer to copies of code and do not say whether model weights were taken; law enforcement is involved and the attacker is not identified."
+       "It has no indication that other models, including unreleased ones, were reached, and says products are operating normally.",
+       "The attacker has not been identified; Google is working with law enforcement, and the filing gives no financial estimate."
       ],
-      "tier_reason": "Alphabet filed the theft of code from two widely available Gemini 4 models with the SEC under Item 1.05, the category for material cybersecurity incidents.",
+      "tier_reason": "Alphabet reported the theft in an SEC Form 8-K under Item 1.05, the item for material cybersecurity incidents, and Google confirmed it in its own post.",
       "link_ids": [
-       541,
-       2929
+       541
       ],
       "verified": [
-       5
+       4
       ]
      },
      {
-      "title": "Anthropic removes covert device check from Claude Desktop",
-      "summary": "Anthropic is removing a fraud prevention test, known as Umber Finch, that collected device data from fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop between December 15 and 27. It was exposed by outside reverse engineering, and Anthropic says the test is off and the data is being deleted except where law requires retention.",
-      "category": "Policy and safety",
-      "news_ids": [
-       544,
-       542,
-       1239,
-       124
-      ],
-      "link_refs": [
-       11,
-       12,
-       15,
-       115
-      ],
-      "detail": [
-       "Data collected included hashed device identifiers, hardware details, disk encryption and antivirus status, VPN or proxy use, and whether an employer managed the device.",
-       "Anthropic says it did not read chats, documents or typing, but acknowledges the code could have allowed access to data it did not collect.",
-       "Team, Enterprise and API accounts and Claude Code in the terminal were excluded, though a personal account on a work device may have been included; the inactive code is gone from stable version 20.3155.2 onward.",
-       "Users then reported a second component, Glistening Summit, in that same build; reports conflict on whether it is active, and no Anthropic statement on it was found."
-      ],
-      "tier_reason": "Anthropic confirmed it ran an undisclosed device check on consumer Claude Desktop accounts and conceded the code was broader than the test required.",
-      "link_ids": [
-       544,
-       1239,
-       124
-      ]
-     },
-     {
-      "title": "US chip export bill S.6088 set to become law without Trump's signature",
-      "summary": "President Trump said on December 27 that he will neither sign nor veto S.6088, so press reports expect it to become law on January 1, 2027. The bill reportedly bars the most advanced AI chips, such as Nvidia's Blackwell line, from going to China and requires licenses for other covered chips.",
+      "title": "China AI chip export bill set to become US law without Trump's signature",
+      "summary": "President Trump said on December 27 that he will not sign the Export Controls Modernization Act (S.6088) but will let it become law. It bars export licences for restricted chips, including Nvidia's Blackwell, to companies in China. He had said three days earlier that he would sign it.",
       "category": "Policy and safety",
       "news_ids": [
        124
@@ -110,57 +84,30 @@
        142
       ],
       "detail": [
-       "The House passed it 331-0 and the Senate without objection, according to press reports.",
-       "Rules on remote access and manufacturing equipment depend on later Commerce Department regulations.",
-       "Trump reportedly called the bill unnecessary and damaging to relations with China, reversing an earlier statement that he would sign it."
+       "A second category of chips, including Nvidia's H200, could still be exported with 15 days' notice to Congress.",
+       "The bill also limits Chinese companies' access to advanced US chips through cloud providers and requires tracking of advanced AI chips shipped abroad.",
+       "The Senate passed it unanimously and the House by 331 to 0.",
+       "Trump called it unnecessary and said it does serious damage to the relationship with China."
       ],
-      "tier_reason": "A bill that reportedly bars the most advanced AI chips from going to China passed both chambers and is due to become law on January 1, 2027.",
+      "tier_reason": "ABC News reports that both chambers passed the bill without opposition and that Trump will let it become law, barring export licences for Blackwell-class chips to companies in China.",
       "link_ids": [
        124
       ],
       "digest_only": true,
       "verified": [
-       9,
-       6
+       15,
+       14
       ]
      }
     ]
    },
    {
     "tier": "medium",
-    "summary": "OpenAI added iPhone app previews to Codex Cloud and claimed a proof of the Birch and Swinnerton-Dyer conjecture, while Kimi K3.2 Flash, MAGI-2 and the TRACE Act also drew notice.",
+    "summary": "Anthropic detailed its withdrawn Claude device check, OpenAI claimed the full Birch and Swinnerton-Dyer conjecture, Sand.ai released MAGI-2 weights, and California's rule for model hosting platforms nears.",
     "items": [
      {
-      "title": "Moonshot's Kimi K3.2 Flash: 1M context at $0.30 per million input tokens",
-      "summary": "Moonshot AI's first Flash model offers a 1M-token context window and native image and video input for $0.30 input and $1.20 output per million tokens. It targets coding and agent workloads.",
-      "category": "Models",
-      "news_ids": [
-       135,
-       140,
-       139,
-       124
-      ],
-      "link_refs": [
-       28
-      ],
-      "detail": [
-       "Cached input costs $0.006 per million tokens, 98% below the uncached rate.",
-       "Open weights are reportedly promised in the coming weeks, with no date or license named.",
-       "It is already available in the Command Code coding agent."
-      ],
-      "link_ids": [
-       135,
-       140,
-       124
-      ],
-      "digest_only": true,
-      "verified": [
-       4
-      ]
-     },
-     {
-      "title": "Sand.ai open-sources MAGI-2 video and audio generation model",
-      "summary": "Sand.ai released weights and inference code for MAGI-2, a 482B-parameter mixture-of-experts model with about 27B active per token. It generates 540p or 720p video with synchronized audio.",
+      "title": "Sand.ai releases MAGI-2 weights for video with synchronized audio",
+      "summary": "Sand.ai published code and weights for MAGI-2, a 482B-parameter model with about 27B active per token that generates 540p or 720p video with stereo sound. The weights are free for non-commercial use only; commercial use needs a separate written licence.",
       "category": "Models",
       "news_ids": [
        241,
@@ -173,21 +120,45 @@
       ],
       "detail": [
        "It supports text-to-video, first-frame image-to-video and reference-based generation.",
-       "The reference setup for 540p at 25 fps uses 8 GPUs with about 240 GB of memory each.",
-       "vLLM-Omni supports it from launch on Nvidia, AMD, Huawei Ascend and other hardware."
+       "The reference setup needs eight GPUs with about 240 GB of memory each; vLLM-Omni offers quantized options for cards with 80 GB or more.",
+       "QbitAI reports an Elo of 1165 and first place at launch in Artificial Analysis's image-to-video with audio test."
       ],
       "link_ids": [
        241,
        124
       ],
       "verified": [
-       15,
-       21
+       13,
+       16
       ]
      },
      {
-      "title": "MiniMax M4 reaches about 900 tokens/s on InferenceX, weights still pending",
-      "summary": "MiniMax M4, a 2.74T-parameter model with 66B active per token, ran at about 900 tokens/s per user in a single session on Nvidia's GB300 NVL72, according to digests citing SemiAnalysis. The promised open weights are not out yet.",
+      "title": "MOBIUS-1 Flash: a 9B open model that returns decisions instead of text",
+      "summary": "The vLLM Semantic Router team released MOBIUS-1 Flash under Apache-2.0. It reads text, images, video or PDFs and returns probabilities for yes/no, multiple-choice and scoring questions. It scores 93.1% on Decision Bench in the team's own tests.",
+      "category": "Models",
+      "news_ids": [
+       124
+      ],
+      "link_refs": [
+       32,
+       33,
+       34
+      ],
+      "detail": [
+       "It answered 64 questions about a 2,000-token text in 222 ms on one AMD Instinct MI325X.",
+       "The INT4 build is 6.4 GiB and scores 92.3% on the same benchmark."
+      ],
+      "link_ids": [
+       124
+      ],
+      "digest_only": true,
+      "verified": [
+       25
+      ]
+     },
+     {
+      "title": "MiniMax M4 posts about 900 tokens per second per user ahead of open weights",
+      "summary": "According to AI Pulse and AINews, MiniMax M4 reached about 900 tokens per second in a single session on Nvidia's GB300 NVL72 in SemiAnalysis's InferenceX benchmark. It kept 130 or more per user at 960 concurrent sessions. The open weights are not out yet.",
       "category": "Models",
       "news_ids": [
        143,
@@ -199,8 +170,8 @@
        65
       ],
       "detail": [
-       "Throughput held above 130 tokens/s per user at 960 concurrent sessions.",
-       "MiniMax says weights will follow internal and third-party safety evaluations."
+       "M4 is a mixture-of-experts model with 2.74T parameters, 66B of them active per token.",
+       "Its MSA2 attention cuts the KV cache per token per layer by four times against M3."
       ],
       "link_ids": [
        143,
@@ -208,39 +179,13 @@
       ],
       "digest_only": true,
       "verified": [
-       13,
-       22
-      ]
-     },
-     {
-      "title": "Codex Cloud adds live iPhone and iPad app previews",
-      "summary": "OpenAI's Codex Cloud can now build and interactively preview iPhone and iPad apps on desktop or mobile without Xcode, for ChatGPT Plus, Pro and Business users. Signing an app and installing it on a device still requires a Mac with Xcode.",
-      "category": "Product updates",
-      "news_ids": [
-       242,
-       124
-      ],
-      "link_refs": [
-       90,
-       91,
-       92
-      ],
-      "detail": [
-       "The preview reportedly supports only part of SwiftUI, so some apps may not render fully.",
-       "Android and Apple Watch previews are not supported."
-      ],
-      "link_ids": [
-       242,
-       124
-      ],
-      "verified": [
-       18,
-       14
+       37,
+       40
       ]
      },
      {
       "title": "OpenAI claims a proof of the full Birch and Swinnerton-Dyer conjecture",
-      "summary": "OpenAI published eight manuscripts claiming an AI-generated proof of the full conjecture over number fields, days after a December 19 claim covering the rank part. Mathematicians have not validated it.",
+      "summary": "OpenAI's maths repository now holds eight manuscripts, dated December 25, that claim the full conjecture for abelian varieties over number fields. The claim has not been independently verified.",
       "category": "Research",
       "news_ids": [
        124
@@ -252,47 +197,116 @@
        27
       ],
       "detail": [
-       "The papers reportedly total 2,478 pages and come with computer-checkable code.",
-       "One report said 70 of 88 formal checks had passed by December 27, with the main verification still running.",
-       "The Clay Institute requires publication and two years of scrutiny before considering a prize."
+       "It goes beyond OpenAI's December 19 claim, which covered the rank part for elliptic curves over the rationals.",
+       "Outside checks of the accompanying Lean formalizations were still unfinished on December 28, according to Ultrathink.",
+       "The repository says its results are at different stages of verification."
       ],
       "link_ids": [
        124
       ],
       "digest_only": true,
       "verified": [
-       19,
-       17
+       43,
+       19
       ]
      },
      {
-      "title": "Foldseek co-creator says Claude blocks his research while Anthropic seeks a patent",
-      "summary": "Seoul National University's Martin Steinegger says Anthropic used his open-source Foldseek tool in work behind a patent application on FRIDGE enzymes while Claude blocks his own biology questions. Anthropic's write-up reportedly confirms both the Foldseek use and the patent filing.",
+      "title": "LLaDA3.0-Live: open speech model that listens while it talks",
+      "summary": "LLaDA3.0-Live is an open-source speech-to-speech model that handles interruptions in real time and hands search or computer-use tasks to background agents. It scores 94.3 on Artificial Analysis's Conversational Dynamics benchmark with a 7.9B backbone, 1.3B of it active.",
+      "category": "Research",
+      "news_ids": [
+       295
+      ],
+      "link_refs": [],
+      "detail": [
+       "It responds to interruptions in 600 ms.",
+       "The authors say the compact backbone may limit reasoning on long, complex tasks; it scores 18.6% on τ-Voice against 23.4% for AmphionLive 9B."
+      ],
+      "link_ids": [
+       295
+      ]
+     },
+     {
+      "title": "ReDAPT turns finished reasoning models into looped ones",
+      "summary": "ReDAPT converts already trained Transformers into models that reuse their layers, through fine-tuning and distillation. Across six converted models, accuracy rose by an average of 13.4 points on competition maths and 19.3 points on code.",
+      "category": "Research",
+      "news_ids": [
+       315
+      ],
+      "link_refs": [],
+      "detail": [
+       "The models come from the Qwen3, OLMo 3 and Ministral 3 families, from 1.7B dense to a 30B mixture of experts.",
+       "Looped versions also beat non-looped versions trained with the same recipe."
+      ],
+      "link_ids": [
+       315
+      ],
+      "verified": [
+       9
+      ]
+     },
+     {
+      "title": "SpeedCUA doubles computer-use speed with a small and a large model",
+      "summary": "SpeedCUA pairs a fast 4B executor with a 27B supervisor. On OSWorld-Verified it scores 65.6% at 146 seconds per task, against 62.6% and 313 seconds for the 27B model alone.",
+      "category": "Research",
+      "news_ids": [
+       298
+      ],
+      "link_refs": [],
+      "detail": [
+       "On the harder OSWorld 2.0 it is 1.67 times faster but scores about two points lower."
+      ],
+      "link_ids": [
+       298
+      ],
+      "verified": [
+       27,
+       10
+      ]
+     },
+     {
+      "title": "Benchmark tests agents moving CUDA kernels to Huawei Ascend",
+      "summary": "C2A-Kernel-Bench gives coding agents 115 real kernel migration tasks from Nvidia GPUs to Ascend 910B3 chips. The four best of ten frontier models pass 91% to 97% of tasks, but the speed of their final kernels varies widely.",
+      "category": "Research",
+      "news_ids": [
+       300
+      ],
+      "link_refs": [],
+      "detail": [
+       "Those four reach a first working version in a median of 10% to 23% of the time budget, then speed it up by 2.41 to 4.05 times."
+      ],
+      "link_ids": [
+       300
+      ],
+      "verified": [
+       11
+      ]
+     },
+     {
+      "title": "Singapore charges Megaspeed over $161.8 million of Nvidia servers",
+      "summary": "Singapore prosecutors filed two charges against Megaspeed International over 576 servers containing Nvidia chips, worth $161.8 million, that were allegedly diverted. The charges fall under a law on the proceeds of crime.",
       "category": "Industry",
       "news_ids": [
        124
       ],
       "link_refs": [
-       119,
-       20,
-       21
+       143
       ],
       "detail": [
-       "He says his application for vetted researcher access is still pending.",
-       "Foldseek's GPL-3.0 license permits commercial use, and he does not appear to allege a breach.",
-       "A separate claim that Anthropic staff drew on ideas he discussed in Claude is unproven."
+       "The servers were allegedly diverted in a conspiracy with Aperia International, Al Jazeera reports."
       ],
       "link_ids": [
        124
       ],
       "digest_only": true,
       "verified": [
-       16
+       38,
+       22
       ]
      },
      {
       "title": "DeepSeek engineer describes teaching models to write Huawei chip kernels",
-      "summary": "DeepSeek's Liu Shengyu says his work is now training models to write low-level kernels for Huawei accelerators. The December 14 version of V4.1 Flash solved 65.3% of an Ascend 950DT kernel-writing test, against 6.7% for V4 Pro, QbitAI reports.",
+      "summary": "DeepSeek's Liu Shengyu says he now spends his time building training data so models can write chip kernels themselves. QbitAI reports the solve rate on a Huawei Ascend 950DT kernel test rose from 6.7% with V4 Pro to 65.3% with December's V4.1 Flash.",
       "category": "Industry",
       "news_ids": [
        244,
@@ -303,8 +317,8 @@
        83
       ],
       "detail": [
-       "His team pushed Huawei chips past 95% of peak utilization, and one attention kernel exceeded 98% tensor-unit use.",
-       "V4.1 Flash was reportedly trained on both Nvidia GPUs and Ascend 950DT chips."
+       "His team pushed operators on Huawei hardware above 95% of peak compute use.",
+       "DeepSeek says the new V4.1 Flash was trained on both Nvidia GPUs and Huawei Ascend 950DT, according to QbitAI."
       ],
       "link_ids": [
        244,
@@ -312,32 +326,42 @@
       ]
      },
      {
-      "title": "TRACE Act would require ID checks for Chinese open-weight models",
-      "summary": "H.R. 11301, a bipartisan House bill now in committee, would make platforms such as Hugging Face and GitHub collect verified identity details from people downloading models from China and other designated countries. It would also cover derived models, including quantizations and fine-tunes.",
+      "title": "Anthropic details its Claude device check and removes the code",
+      "summary": "Anthropic says the check ran from December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop. It admits the code was broader than the test needed and could have allowed access to data it did not collect. Updating the desktop app removes the module, known as Umber Finch.",
       "category": "Policy and safety",
       "news_ids": [
+       544,
+       542,
+       1239,
        124
       ],
       "link_refs": [
-       139,
-       140
+       11,
+       12,
+       115
       ],
       "detail": [
-       "Reported fines run up to $50,000 for platforms.",
-       "Uploaders of derived models would need identity verification, according to a post cited by AINews."
+       "It collected hashed device identifiers, hardware details, antivirus and encryption status, and VPN or proxy use, but not chats, documents or typed text, Anthropic says.",
+       "Related iOS and Android tests are off, and collected data is being deleted unless the law requires keeping it; Team, Enterprise and API accounts were excluded.",
+       "Users report two more fingerprinting tools in the desktop app: Sift, a third-party fraud script said to be active, and Glistening Summit, which appears inactive; OfficeChai found no Anthropic statement on the latter."
       ],
+      "update_of": {
+       "date": "2026-12-28",
+       "title": "Anthropic confirms and turns off hidden device check in Claude Desktop"
+      },
+      "whats_new": "Anthropic published the test's dates, reach and collected data, acknowledged related iOS and Android tests, and released app versions that remove the desktop code.",
       "link_ids": [
+       544,
+       1239,
        124
       ],
-      "digest_only": true,
       "verified": [
-       23,
-       20
+       26
       ]
      },
      {
-      "title": "California rule on hosting generative models starts January 1",
-      "summary": "From January 1, 2027, California's AB 853 prohibits platforms that offer model weights or source code from knowingly hosting generative AI systems that lack required disclosures. Reddit users are debating whether Hugging Face would have to remove some image, video and audio models.",
+      "title": "California rule for model hosting platforms starts January 1",
+      "summary": "From January 1, 2027, California's AB 853 bars sites that offer model weights or source code for download from knowingly hosting generative AI systems that lack required AI-content disclosures. A Reddit discussion says this could force Hugging Face to remove some image, video and audio models.",
       "category": "Policy and safety",
       "news_ids": [
        124
@@ -347,57 +371,123 @@
        162
       ],
       "detail": [
-       "Violations carry civil penalties of $5,000 each.",
-       "Commenters dispute whether weights alone count as a generative AI system under the law."
+       "The penalty is $5,000 per violation, and each day counts as a separate violation, according to law firm Mayer Brown.",
+       "Commenters dispute whether weights without inference code count as a generative AI system."
       ],
       "link_ids": [
        124
       ],
       "digest_only": true,
       "verified": [
-       24
+       32
       ]
      },
      {
-      "title": "Osano AI essay urges companies to reconsider relying on Claude",
-      "summary": "Arlo Gilbert argues that Anthropic can change, restrict or monitor its product without notice, leaving customers unable to verify their own work. The essay drew 766 points on Hacker News, though many of its claims rest on social posts and secondhand reports.",
-      "category": "Commentary",
+      "title": "TRACE Act would require ID checks to download some foreign open models",
+      "summary": "H.R. 11301 would make platforms such as Hugging Face register people who download or upload open-weight models tied to China, Russia, Iran or North Korea. It was referred to a House committee on December 9 and lapses if not passed before this Congress ends on January 3.",
+      "category": "Policy and safety",
       "news_ids": [
-       1942
+       124
       ],
-      "link_refs": [],
+      "link_refs": [
+       139,
+       140
+      ],
       "detail": [
-       "It cites Anthropic's December admission that a June safeguard weakened responses without telling users, which the company called the wrong choice.",
-       "It advises leaving if feasible, pausing renewals, and writing contracts that account for silent changes."
+       "Platforms could be fined up to $50,000 per violation, and users who knowingly give false details up to $10,000, PPC Land reports.",
+       "According to AINews, it also covers derived models such as quantized versions, fine-tunes and merges."
       ],
       "link_ids": [
-       1942
-      ]
-     },
-     {
-      "title": "Gary Marcus: Anthropic has lost the plot",
-      "summary": "Marcus argues that the desktop monitoring, an employee's deleted posts on AI and killing, disputes with scientists and weak oversight of internal agents add up to a serious breach of trust. Much of the evidence is social media posts that have not been independently verified.",
-      "category": "Commentary",
-      "news_ids": [
-       543
+       124
       ],
-      "link_refs": [],
-      "detail": [
-       "He cites a report in The Information that Anthropic researchers struggle to keep up with the company's own AI agents."
-      ],
-      "link_ids": [
-       543
+      "digest_only": true,
+      "verified": [
+       23
       ]
      }
     ]
    },
    {
     "tier": "low",
-    "summary": "Routine llama.cpp, Ollama and LangChain releases, a widely discussed X post about needing a lawyer when talking to Claude, and year-end reviews from Interconnects and Google.",
+    "summary": "Opinion pieces criticising Anthropic and an unproven claim about a researcher's ideas drew attention, alongside Kimi K3.2 Flash in Command Code, new llama.cpp builds and Google's year-end recaps.",
     "items": [
      {
-      "title": "RoboScience launches Dodopod for teaching robot skills",
-      "summary": "The free web platform lets users teach an SO ARM robot arm new skills through conversation, without coding.",
+      "title": "Kimi K3.2 Flash arrives in Command Code",
+      "summary": "The Command Code coding agent now offers Moonshot AI's Kimi K3.2 Flash, whose API access was reported yesterday.",
+      "category": "Models",
+      "news_ids": [
+       135,
+       139,
+       140,
+       124
+      ],
+      "link_refs": [
+       28
+      ],
+      "detail": [],
+      "update_of": {
+       "date": "2026-12-28",
+       "title": "Kimi K3.2 Flash opens on the Kimi API at $0.30 per million input tokens"
+      },
+      "whats_new": "",
+      "link_ids": [
+       135,
+       140,
+       124
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "More coverage of Codex Cloud's iPhone app previews",
+      "summary": "QbitAI covers OpenAI's feature for building and previewing iOS apps from a phone without a Mac.",
+      "category": "Product updates",
+      "news_ids": [
+       242,
+       124
+      ],
+      "link_refs": [
+       90,
+       91
+      ],
+      "detail": [],
+      "update_of": {
+       "date": "2026-12-28",
+       "title": "Codex Cloud adds live iPhone and iPad app previews"
+      },
+      "whats_new": "",
+      "link_ids": [
+       124
+      ]
+     },
+     {
+      "title": "Google lists 60 of its biggest AI announcements of 2026",
+      "summary": "The month-by-month recap includes Gemini 4, Gemini Omni and Pixel 11.",
+      "category": "Product updates",
+      "news_ids": [
+       878
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       878
+      ]
+     },
+     {
+      "title": "Google recaps its December AI updates",
+      "summary": "Google published its monthly roundup of AI announcements for December 2026.",
+      "category": "Product updates",
+      "news_ids": [
+       879
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       879
+      ]
+     },
+     {
+      "title": "RoboScience opens Dodopod for teaching robots by conversation",
+      "summary": "The free web platform lets users teach new skills to an SO ARM robotic arm without writing code, QbitAI reports.",
       "category": "Product updates",
       "news_ids": [
        243
@@ -409,92 +499,8 @@
       ]
      },
      {
-      "title": "Gemini app adds simple image restyling",
-      "summary": "Users can restyle photos from the Images tab or the Create images option without writing complex prompts, according to AI Pulse.",
-      "category": "Product updates",
-      "news_ids": [
-       141
-      ],
-      "link_refs": [],
-      "detail": [],
-      "link_ids": [
-       141
-      ],
-      "digest_only": true
-     },
-     {
-      "title": "Gemini agent cancels an appointment by phone",
-      "summary": "A user reported that the Gemini app's agent placed a call and canceled an appointment that was hard to cancel by email, according to AI Pulse.",
-      "category": "Product updates",
-      "news_ids": [
-       1671
-      ],
-      "link_refs": [],
-      "detail": [],
-      "link_ids": [
-       1671
-      ],
-      "digest_only": true
-     },
-     {
-      "title": "Muse Voice comes to Apple CarPlay",
-      "summary": "Muse's voice agent can now be used hands-free in the car through CarPlay, according to AI Pulse.",
-      "category": "Product updates",
-      "news_ids": [
-       903
-      ],
-      "link_refs": [],
-      "detail": [],
-      "link_ids": [
-       903
-      ],
-      "digest_only": true
-     },
-     {
-      "title": "SubQ Snap 1.3 decision model added to Command Code",
-      "summary": "Command Code added the decision model to its coding agent platform without giving pricing or benchmarks, according to AI Pulse.",
-      "category": "Product updates",
-      "news_ids": [
-       1394
-      ],
-      "link_refs": [],
-      "detail": [],
-      "link_ids": [
-       1394
-      ],
-      "digest_only": true
-     },
-     {
-      "title": "TypeSafe AI halves the price of jev-1.16.0 until year-end",
-      "summary": "The model costs 2.1 cents per million tokens until the end of the year, according to AI Pulse.",
-      "category": "Product updates",
-      "news_ids": [
-       1672
-      ],
-      "link_refs": [],
-      "detail": [],
-      "link_ids": [
-       1672
-      ],
-      "digest_only": true
-     },
-     {
-      "title": "B.AI discounts 16 models by up to 50%",
-      "summary": "B.AI launched a discount menu of 16 models from multiple providers, according to AI Pulse.",
-      "category": "Product updates",
-      "news_ids": [
-       138
-      ],
-      "link_refs": [],
-      "detail": [],
-      "link_ids": [
-       138
-      ],
-      "digest_only": true
-     },
-     {
-      "title": "llama.cpp ships 14 builds, b13793 to b13810",
-      "summary": "The day's builds add BitNet b1.58 2B4T support, multi-token prediction for K-EXAONE, a Spark2.6 chat template, faster CUDA prompt kernels and owner-only permissions on disk prompt cache files.",
+      "title": "llama.cpp b13793 to b13810 add BitNet support",
+      "summary": "The day's builds add Microsoft BitNet b1.58 2B4T, multi-token prediction for K-EXAONE and a Spark2.6 chat template, and create disk prompt cache files that only their owner can read.",
       "category": "Open source and tools",
       "news_ids": [
        263,
@@ -514,6 +520,11 @@
       ],
       "link_refs": [],
       "detail": [],
+      "update_of": {
+       "date": "2026-12-28",
+       "title": "llama.cpp b13792 fixes flash attention on Intel GPUs"
+      },
+      "whats_new": "Builds b13793 to b13810 add Microsoft BitNet b1.58 support, faster CUDA prompt kernels and tighter permissions on disk prompt cache files.",
       "link_ids": [
        263,
        262,
@@ -532,22 +543,46 @@
       ]
      },
      {
-      "title": "Hugging Face updates its Training Agents course",
-      "summary": "Three new units cover building reinforcement learning environments with OpenEnv, asynchronous GRPO and training inside a real agent harness, according to AI Pulse.",
+      "title": "Hy4.1 Flash draws over 40% more community builds than its predecessor",
+      "summary": "Five days after release, Hugging Face hosts GGUF, MLX, EXL3, EXLR8 and NVFP4 versions of Tencent's model, according to AI Pulse.",
       "category": "Open source and tools",
       "news_ids": [
-       2080
+       136
       ],
       "link_refs": [],
       "detail": [],
+      "update_of": {
+       "date": "2026-12-28",
+       "title": "Community builds bring Tencent Hy4.1 Flash to local hardware"
+      },
+      "whats_new": "AI Pulse reports that Hy4.1 Flash drew over 40% more community builds in five days than Hy4 Flash.",
       "link_ids": [
-       2080
+       136
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Bit Face opens model submissions",
+      "summary": "Developers can now submit open models for peer-to-peer distribution after verification, according to AI Pulse.",
+      "category": "Open source and tools",
+      "news_ids": [
+       137
+      ],
+      "link_refs": [],
+      "detail": [],
+      "update_of": {
+       "date": "2026-12-28",
+       "title": "Bit Face shares open models over BitTorrent"
+      },
+      "whats_new": "Bit Face has opened a submission process for model developers.",
+      "link_ids": [
+       137
       ],
       "digest_only": true
      },
      {
       "title": "LiteLLM merges a one-command local mode",
-      "summary": "The litellm --local command runs the gateway on your own machine with your cloud API keys or Ollama models, and is due in a future release, according to AI Pulse.",
+      "summary": "A coming release will let litellm --local run the gateway on a user's own machine with cloud API keys or Ollama models, according to AI Pulse.",
       "category": "Open source and tools",
       "news_ids": [
        142
@@ -556,12 +591,59 @@
       "detail": [],
       "link_ids": [
        142
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Unsloth releases Dynamic v3.5 quantized builds of Qwen4-35B",
+      "summary": "Unsloth says the new GGUF files run in 16 GB of RAM and shorten the model's thinking by 10% to 20%.",
+      "category": "Open source and tools",
+      "news_ids": [
+       124
+      ],
+      "link_refs": [
+       51,
+       150,
+       152,
+       153
+      ],
+      "detail": [],
+      "link_ids": [
+       124
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Skydive controls a Mac with a local open model",
+      "summary": "The open-source proof of concept is under 1 MB and runs on HCompany's 22 GB Holo4 model without the cloud, according to AI Pulse.",
+      "category": "Open source and tools",
+      "news_ids": [
+       2081
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       2081
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Hugging Face adds agent training units to its course",
+      "summary": "Three new units of the Training Agents course cover OpenEnv environments, asynchronous GRPO and training inside a real agent harness, according to AI Pulse.",
+      "category": "Open source and tools",
+      "news_ids": [
+       2080
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       2080
       ],
       "digest_only": true
      },
      {
       "title": "Ollama v0.41.0-rc0",
-      "summary": "The release candidate replaces the duplicate macOS executable with a small launcher.",
+      "summary": "The release candidate replaces a duplicate macOS executable with a small launcher.",
       "category": "Open source and tools",
       "news_ids": [
        3428
@@ -573,63 +655,31 @@
       ]
      },
      {
-      "title": "langchain-core 1.9.8",
-      "summary": "The patch keeps declared message fields when converting message dicts.",
-      "category": "Open source and tools",
+      "title": "Biologist drops Claude over unproven concern about his research ideas",
+      "summary": "Martin Steinegger says emails from Anthropic staff overlapped with unpublished ideas he had entered in Claude; the claim is unverified, and he says he cannot prove a causal link.",
+      "category": "Policy and safety",
       "news_ids": [
-       275
+       124
       ],
-      "link_refs": [],
-      "detail": [],
-      "link_ids": [
-       275
-      ]
-     },
-     {
-      "title": "Skydive: a small local agent that controls a Mac",
-      "summary": "This open-source proof of concept under 1 MB runs entirely on-device using HCompany's 22 GB Holo4 model, according to AI Pulse.",
-      "category": "Open source and tools",
-      "news_ids": [
-       2081
+      "link_refs": [
+       20,
+       21,
+       119
       ],
-      "link_refs": [],
       "detail": [],
+      "update_of": {
+       "date": "2026-12-28",
+       "title": "Unverified claim that Anthropic steals researchers' work"
+      },
+      "whats_new": "The claim now has a named source, Seoul National University's Martin Steinegger, who says he is dropping Claude but cannot prove a causal link.",
       "link_ids": [
-       2081
+       124
       ],
       "digest_only": true
      },
      {
-      "title": "Hy4.1 Flash gains community builds",
-      "summary": "Five days after release, Hy4.1 Flash has over 40% more community builds on Hugging Face than Hy4 Flash, across GGUF, MLX and other formats, according to AI Pulse.",
-      "category": "Open source and tools",
-      "news_ids": [
-       136
-      ],
-      "link_refs": [],
-      "detail": [],
-      "link_ids": [
-       136
-      ],
-      "digest_only": true
-     },
-     {
-      "title": "Bit Face opens submissions for peer-to-peer model distribution",
-      "summary": "The B.AI and BitTorrent project now lets developers submit open models for verification and decentralized download, according to AI Pulse.",
-      "category": "Open source and tools",
-      "news_ids": [
-       137
-      ],
-      "link_refs": [],
-      "detail": [],
-      "link_ids": [
-       137
-      ],
-      "digest_only": true
-     },
-     {
-      "title": "Hugging Face and Anchorage Digital used open-weight models for security work",
-      "summary": "Both companies say frontier model guardrails blocked legitimate defensive work, and Hugging Face analyzed its incident logs with the open-weight GLM 5.2 instead, according to AI Pulse.",
+      "title": "Security teams turn to open-weight models when guardrails block defence work",
+      "summary": "According to AI Pulse, Hugging Face analysed attack logs with GLM 5.2 after a frontier model's guardrails blocked its responders, and Anchorage Digital reports the same problem.",
       "category": "Policy and safety",
       "news_ids": [
        2082,
@@ -647,8 +697,55 @@
       "digest_only": true
      },
      {
-      "title": "X post on needing a lawyer when talking to Claude",
-      "summary": "A post by X user dennisivy11 saying he is starting to feel he needs a lawyer present when talking to Claude drew 1,006 points on Hacker News; its full text could not be opened.",
+      "title": "AINews: the DeClaude backlash is a warning sign for Anthropic",
+      "summary": "Latent Space's newsletter argues that individual complaints may be overreactions but together show developer sentiment turning, even as it puts Anthropic's market value above $2 trillion.",
+      "category": "Commentary",
+      "news_ids": [
+       124
+      ],
+      "link_refs": [
+       17
+      ],
+      "detail": [],
+      "update_of": {
+       "date": "2026-12-28",
+       "title": "DeClaude campaign urges users to cancel Claude"
+      },
+      "whats_new": "",
+      "link_ids": [
+       124
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Osano AI essay calls Anthropic an untrustworthy vendor",
+      "summary": "Arlo Gilbert of Osano AI, which sells privacy and vendor-risk products, criticises Anthropic over account bans, device checks, data retention and lobbying, mixing official documents with unverified social media accounts.",
+      "category": "Commentary",
+      "news_ids": [
+       1942
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       1942
+      ]
+     },
+     {
+      "title": "Gary Marcus: Anthropic has lost the plot",
+      "summary": "Marcus criticises Anthropic over the device check, an employee's deleted post and scientists' complaints, relying mostly on social media posts and claims that remain unverified.",
+      "category": "Commentary",
+      "news_ids": [
+       543
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       543
+      ]
+     },
+     {
+      "title": "X post: needing a lawyer present when talking to Claude",
+      "summary": "A post with this complaint circulated on Hacker News; only its title could be read for this briefing.",
       "category": "Commentary",
       "news_ids": [
        540
@@ -660,8 +757,8 @@
       ]
      },
      {
-      "title": "Essay: Why is everyone excited to be unemployed?",
-      "summary": "The author argues that LLMs erode software developers' bargaining power and that only collective action can counter it.",
+      "title": "Essay: why is everyone excited to be unemployed?",
+      "summary": "The author argues that AI-written code erodes developers' bargaining power and that they should join other workers in rejecting generative AI.",
       "category": "Commentary",
       "news_ids": [
        3447
@@ -670,47 +767,85 @@
       "detail": [],
       "link_ids": [
        3447
-      ]
-     },
-     {
-      "title": "Interconnects 2026 year in review",
-      "summary": "Nathan Lambert looks back on 73 posts, his move from Ai2 to Trillium Labs and his growing focus on policy, with his report from China's AI labs the most read.",
-      "category": "Commentary",
-      "news_ids": [
-       2550
-      ],
-      "link_refs": [],
-      "detail": [],
-      "link_ids": [
-       2550
-      ]
-     },
-     {
-      "title": "Google recaps 60 AI announcements from 2026",
-      "summary": "Google published a month-by-month timeline of its main 2026 AI launches, including Gemini 4, Gemini Omni and Pixel 11.",
-      "category": "Commentary",
-      "news_ids": [
-       878
-      ],
-      "link_refs": [],
-      "detail": [],
-      "link_ids": [
-       878
       ]
      }
     ]
    }
   ],
-  "papers": [],
+  "papers": [
+   {
+    "news_id": 295,
+    "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+    "summary": "An open-source speech model with a 7.9B backbone (1.3B active) listens and speaks at once and delegates tasks to background agents. It scores 94.3 on Artificial Analysis's Conversational Dynamics benchmark, with 600 ms interruption latency.",
+    "upvotes": 79,
+    "tier": "medium"
+   },
+   {
+    "news_id": 296,
+    "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+    "summary": "A shared predictive model coordinates several robots while each keeps its own replaceable controller. It averages 86.8% success on RoboFactory and 73.5% on RoboTwin 2.0 two-arm tasks, ahead of both centralized and decentralized baselines.",
+    "upvotes": 36
+   },
+   {
+    "news_id": 297,
+    "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+    "summary": "TerraWeld builds lasting 3D scenes from a few generated panoramas by fixing the geometry first and then refining detail one location at a time. On 50 scenes it beats the compared baselines on mean visual quality, taking about five minutes per scene on RTX 4090 GPUs, eight of them for the refinement stage.",
+    "upvotes": 30
+   },
+   {
+    "news_id": 298,
+    "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+    "summary": "SpeedCUA pairs a fast 4B executor with a 27B supervisor for computer use. It scores 65.6% on OSWorld-Verified in 146 seconds per task, 2.14 times faster than the 27B model alone, which scores 62.6%.",
+    "upvotes": 24,
+    "tier": "medium"
+   },
+   {
+    "news_id": 299,
+    "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+    "summary": "FileMem stores what an assistant has seen in personal files at several levels of detail and rechecks the source only when needed. It nearly doubles ChatGPT Desktop's file retrieval score (65.6 against 35.3 File F1) at similar answer accuracy.",
+    "upvotes": 22
+   },
+   {
+    "news_id": 304,
+    "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+    "summary": "Code2Pref creates preference data for image models from visual code such as SVG, where executable rules decide which picture is better. Reward models trained on it beat counterparts trained on human preference data in overall accuracy across five benchmarks.",
+    "upvotes": 21
+   },
+   {
+    "news_id": 302,
+    "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+    "summary": "OmniStream adapts models that handle text, audio and video to spoken, multi-turn conversation using synthetic data and verified fine-tuning. Multi-turn accuracy on Qwen3-Omni rises from 20.1% to 42.6%.",
+    "upvotes": 18
+   },
+   {
+    "news_id": 300,
+    "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+    "summary": "This benchmark has agents migrate 115 real kernels from CUDA or Triton to Huawei Ascend chips and then optimise them. The top four models pass 91% to 97% of tasks, yet final kernel speed varies widely, so correctness alone says little.",
+    "upvotes": 16,
+    "tier": "medium"
+   },
+   {
+    "news_id": 301,
+    "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+    "summary": "GIFGen-Bench tests image models on making GIFs across 205 cases and 19 dimensions; no model exceeds 68.9 on loop continuity. The GIFGen workflow raises overall scores by 8.1 points on average without changing the image model.",
+    "upvotes": 15
+   },
+   {
+    "news_id": 303,
+    "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+    "summary": "Chronicle is an open framework for training and testing voice agents that talk in real time while a second model does the work. Its trained model completes 54.7% of single tasks end to end, against 38.5% for the base model, and matches closed voice models.",
+    "upvotes": 12
+   }
+  ],
   "left_out": {
    "off_topic": [
     {
-     "id": 134,
-     "title": "Bloodshot: One-Person Media Production Built with Blood"
-    },
-    {
      "id": 133,
      "title": "Transfuse: A 1.7 MB Postman Alternative Built in Blood"
+    },
+    {
+     "id": 134,
+     "title": "Bloodshot: One-Person Media Production Built with Blood"
     },
     {
      "id": 1449,
@@ -719,19 +854,61 @@
    ],
    "low_cap": [
     {
-     "title": "Google's December 2026 AI recap",
+     "title": "langchain-core 1.9.8",
      "news_ids": [
-      879
+      275
      ]
     },
     {
-     "title": "Simon Willison on 25 days of Datasette videos",
+     "title": "Gemini app restyles photos without complex prompts",
+     "news_ids": [
+      141
+     ]
+    },
+    {
+     "title": "User reports Gemini agent cancelled an appointment by phone",
+     "news_ids": [
+      1671
+     ]
+    },
+    {
+     "title": "Muse Voice comes to Apple CarPlay",
+     "news_ids": [
+      903
+     ]
+    },
+    {
+     "title": "TypeSafe AI halves the price of jev-1.16.0 until year-end",
+     "news_ids": [
+      1672
+     ]
+    },
+    {
+     "title": "B.AI discounts 16 models by up to 50%",
+     "news_ids": [
+      138
+     ]
+    },
+    {
+     "title": "Command Code adds the SubQ Snap 1.3 decision model",
+     "news_ids": [
+      1394
+     ]
+    },
+    {
+     "title": "Interconnects reviews its 2026",
+     "news_ids": [
+      2550
+     ]
+    },
+    {
+     "title": "Simon Willison on making 25 Datasette videos",
      "news_ids": [
       2130
      ]
     }
    ],
-   "papers": 0
+   "papers": 5
   }
  },
  "items": [
@@ -748,6 +925,140 @@
      "url": "https://news.ycombinator.com/item?id=51092087"
     }
    ]
+  },
+  {
+   "id": 295,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+   "url": "https://huggingface.co/papers/2612.44721",
+   "published_at": "2026-12-29T00:00:00Z",
+   "extra": [
+    {
+     "label": "Code",
+     "url": "https://github.com/inclusionAI/LLaDA3.0-Live"
+    }
+   ]
+  },
+  {
+   "id": 296,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+   "url": "https://huggingface.co/papers/2612.45387",
+   "published_at": "2026-12-29T00:00:00Z",
+   "extra": [
+    {
+     "label": "Code",
+     "url": "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally"
+    }
+   ]
+  },
+  {
+   "id": 297,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+   "url": "https://huggingface.co/papers/2612.42213",
+   "published_at": "2026-12-29T00:00:00Z",
+   "extra": []
+  },
+  {
+   "id": 298,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+   "url": "https://huggingface.co/papers/2612.41976",
+   "published_at": "2026-12-29T00:00:00Z",
+   "extra": []
+  },
+  {
+   "id": 299,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+   "url": "https://huggingface.co/papers/2612.42665",
+   "published_at": "2026-12-29T00:00:00Z",
+   "extra": [
+    {
+     "label": "Code",
+     "url": "https://github.com/synvo-ai/FileMem"
+    }
+   ]
+  },
+  {
+   "id": 300,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+   "url": "https://huggingface.co/papers/2612.44332",
+   "published_at": "2026-12-29T00:00:00Z",
+   "extra": [
+    {
+     "label": "Code",
+     "url": "https://github.com/TinyTigerPan/C2A-Kernel-Bench"
+    }
+   ]
+  },
+  {
+   "id": 301,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+   "url": "https://huggingface.co/papers/2612.44940",
+   "published_at": "2026-12-29T00:00:00Z",
+   "extra": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Met4physics/GIFGen"
+    }
+   ]
+  },
+  {
+   "id": 302,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+   "url": "https://huggingface.co/papers/2612.31986",
+   "published_at": "2026-12-29T00:00:00Z",
+   "extra": [
+    {
+     "label": "Code",
+     "url": "https://github.com/facebookresearch/Omnistream"
+    }
+   ]
+  },
+  {
+   "id": 303,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+   "url": "https://huggingface.co/papers/2612.41890",
+   "published_at": "2026-12-29T00:00:00Z",
+   "extra": [
+    {
+     "label": "Code",
+     "url": "https://github.com/NARUTO-2024/Chronicle"
+    }
+   ]
+  },
+  {
+   "id": 304,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+   "url": "https://huggingface.co/papers/2612.45136",
+   "published_at": "2026-12-29T00:00:00Z",
+   "extra": []
+  },
+  {
+   "id": 315,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+   "url": "https://huggingface.co/papers/2612.44397",
+   "published_at": "2026-12-29T00:00:00Z",
+   "extra": []
   },
   {
    "id": 544,
@@ -779,24 +1090,6 @@
    "title": "LiteLLM Adds One-Command Local Mode for Cloud and Ollama Models",
    "url": "https://rss.bz/post/litellm-local-mode-ollama-models",
    "published_at": "2026-12-29T01:58:53Z",
-   "extra": []
-  },
-  {
-   "id": 275,
-   "source": "GitHub: langchain-ai/langchain",
-   "label": "GitHub: langchain-ai/langchain",
-   "title": "langchain-core==1.9.8",
-   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8",
-   "published_at": "2026-12-29T02:04:14Z",
-   "extra": []
-  },
-  {
-   "id": 141,
-   "source": "AI Pulse",
-   "label": "AI Pulse",
-   "title": "Gemini Adds One-Tap Image Restyling via Images Tab",
-   "url": "https://rss.bz/post/gemini-one-tap-image-restyling",
-   "published_at": "2026-12-29T02:05:34Z",
    "extra": []
   },
   {
@@ -860,15 +1153,6 @@
    "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
    "url": "https://www.qbitai.com/2026/12/520025.html",
    "published_at": "2026-12-29T06:47:36Z",
-   "extra": []
-  },
-  {
-   "id": 138,
-   "source": "AI Pulse",
-   "label": "AI Pulse",
-   "title": "B.AI Launches Discount Menu: 16 Models, Up to 50% Off",
-   "url": "https://rss.bz/post/b-ai-discount-menu-16-models",
-   "published_at": "2026-12-29T07:33:10Z",
    "extra": []
   },
   {
@@ -1018,6 +1302,15 @@
    "extra": []
   },
   {
+   "id": 879,
+   "source": "Google AI (The Keyword)",
+   "label": "Google AI (The Keyword)",
+   "title": "The latest AI news we announced in December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "published_at": "2026-12-29T15:00:00Z",
+   "extra": []
+  },
+  {
    "id": 1239,
    "source": "Hacker News",
    "label": "reddit.com",
@@ -1059,15 +1352,6 @@
    "extra": []
   },
   {
-   "id": 903,
-   "source": "AI Pulse",
-   "label": "AI Pulse",
-   "title": "Muse Voice Now Available on Apple CarPlay",
-   "url": "https://rss.bz/post/muse-voice-apple-carplay",
-   "published_at": "2026-12-29T17:34:40Z",
-   "extra": []
-  },
-  {
    "id": 981,
    "source": "GitHub: ggml-org/llama.cpp",
    "label": "GitHub: ggml-org/llama.cpp",
@@ -1089,33 +1373,6 @@
      "url": "https://news.ycombinator.com/item?id=51107845"
     }
    ]
-  },
-  {
-   "id": 1394,
-   "source": "AI Pulse",
-   "label": "AI Pulse",
-   "title": "SubQ Snap 1.3 Decision Model Added to Command Code",
-   "url": "https://rss.bz/post/subq-snap-1-3-command-code",
-   "published_at": "2026-12-29T18:39:51Z",
-   "extra": []
-  },
-  {
-   "id": 1672,
-   "source": "AI Pulse",
-   "label": "AI Pulse",
-   "title": "TypeSafe AI Offers 50% Off Jev 1.16.0 Until Year-End at 2.1 Cents per Million Tokens",
-   "url": "https://rss.bz/post/jev-1-16-0-50-off-pricing",
-   "published_at": "2026-12-29T19:27:27Z",
-   "extra": []
-  },
-  {
-   "id": 1671,
-   "source": "AI Pulse",
-   "label": "AI Pulse",
-   "title": "Gemini Agent Makes Phone Calls to Cancel Appointments",
-   "url": "https://rss.bz/post/gemini-agent-phone-calls-cancel-appointments",
-   "published_at": "2026-12-29T19:39:14Z",
-   "extra": []
   },
   {
    "id": 2082,
@@ -1142,15 +1399,6 @@
    "title": "Hugging Face's Training Agents Course Adds Agentic RL Units with OpenEnv and Async GRPO",
    "url": "https://rss.bz/post/hugging-face-agentic-rl-openenv-async-grpo",
    "published_at": "2026-12-29T20:04:25Z",
-   "extra": []
-  },
-  {
-   "id": 2550,
-   "source": "Interconnects",
-   "label": "Interconnects",
-   "title": "2026 Interconnects year in review",
-   "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
-   "published_at": "2026-12-29T21:40:05Z",
    "extra": []
   },
   {
@@ -1221,10 +1469,10 @@
    "text": "Anthropic MTS Addy Osmani",
    "news_id": 124
   },
-  "15": {
-   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-   "host": "support.claude.com",
-   "text": "Anthropic’s disclosure",
+  "17": {
+   "url": "https://de-claude.net/",
+   "host": "de-claude.net",
+   "text": "Time to DeClaude",
    "news_id": 124
   },
   "20": {
@@ -1287,6 +1535,30 @@
    "text": "hardware support",
    "news_id": 124
   },
+  "32": {
+   "url": "https://x.com/XunzhuoLiu/status/2137520806909673636",
+   "host": "x.com",
+   "text": "announcement",
+   "news_id": 124
+  },
+  "33": {
+   "url": "https://x.com/getsuperintel/status/2137560555380515305",
+   "host": "x.com",
+   "text": "summary",
+   "news_id": 124
+  },
+  "34": {
+   "url": "https://x.com/vllm_project/status/2137540469546754534",
+   "host": "x.com",
+   "text": "vLLM",
+   "news_id": 124
+  },
+  "51": {
+   "url": "https://x.com/UnslothAI/status/2137572385423606208",
+   "host": "x.com",
+   "text": "UnslothAI",
+   "news_id": 124
+  },
   "63": {
    "url": "https://x.com/SemiAnalysis_/status/2137604729249362291",
    "host": "x.com",
@@ -1327,12 +1599,6 @@
    "url": "https://x.com/OpenAIDevs/status/2137619269257191865",
    "host": "x.com",
    "text": "availability",
-   "news_id": 124
-  },
-  "92": {
-   "url": "https://x.com/gdb/status/2137635018843603293",
-   "host": "x.com",
-   "text": "Brockman",
    "news_id": 124
   },
   "115": {
@@ -1383,6 +1649,30 @@
    "text": "thdxr",
    "news_id": 124
   },
+  "143": {
+   "url": "https://x.com/nytimes/status/2137439303303066102",
+   "host": "x.com",
+   "text": "nytimes",
+   "news_id": 124
+  },
+  "150": {
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yvptcd/introducing_qwen4_dynamic_v35_unsloth_ggufs/",
+   "host": "reddit.com",
+   "text": "Introducing Qwen4 Dynamic v3.5 Unsloth GGUFs",
+   "news_id": 124
+  },
+  "152": {
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "host": "huggingface.co",
+   "text": "Hugging Face",
+   "news_id": 124
+  },
+  "153": {
+   "url": "https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs",
+   "host": "unsloth.ai",
+   "text": "Unsloth Dynamic 3.5 docs",
+   "news_id": 124
+  },
   "161": {
    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yuka58/new_california_law_may_force_huggingface_to/",
    "host": "reddit.com",
@@ -1398,100 +1688,112 @@
  },
  "pages": {
   "4": {
-   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-   "host": "platform.kimi.ai"
-  },
-  "5": {
    "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
    "host": "sec.gov"
   },
-  "6": {
-   "url": "https://chipdispatch.com/articles/house-passes-s-6088-export-controls-bill-331-0-sending-it-to-trump",
-   "host": "chipdispatch.com"
-  },
   "9": {
-   "url": "https://datastudios.org/post/trump-ai-chip-export-bill-law-without-signature-january-1",
-   "host": "datastudios.org"
+   "url": "https://arxiv.org/abs/2612.44397",
+   "host": "arxiv.org"
+  },
+  "10": {
+   "url": "https://arxiv.org/abs/2612.41976",
+   "host": "arxiv.org"
+  },
+  "11": {
+   "url": "https://arxiv.org/abs/2612.44332",
+   "host": "arxiv.org"
   },
   "13": {
-   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "host": "github.com"
+   "url": "https://huggingface.co/sand-ai/MAGI-2",
+   "host": "huggingface.co"
   },
   "14": {
-   "url": "https://www.igeeksblog.com/codex-cloud-iphone-app-previews/",
-   "host": "igeeksblog.com"
+   "url": "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/",
+   "host": "troutman.com"
   },
   "15": {
+   "url": "https://www.wral.com/news/ap/c71d4-trump-says-he-won-t-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+   "host": "wral.com"
+  },
+  "16": {
    "url": "https://github.com/SandAI-org/MAGI-2",
    "host": "github.com"
   },
-  "16": {
-   "url": "https://officechai.com/ai/anthropic-used-foldseek-to-find-patent-pending-dna-enzymes-but-its-co-creator-martin-steinegger-says-claude-now-blocks-his-research/",
-   "host": "officechai.com"
-  },
-  "17": {
-   "url": "https://maccus.fr/en/openai-full-bsd-proof/",
-   "host": "maccus.fr"
-  },
-  "18": {
-   "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
-   "host": "help.openai.com"
-  },
   "19": {
-   "url": "https://github.com/openai/math/blob/main/history.md",
-   "host": "github.com"
-  },
-  "20": {
-   "url": "https://cellcog.ai/blog/trace-act-open-weight-models/",
-   "host": "cellcog.ai"
-  },
-  "21": {
-   "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
-   "host": "vllm.ai"
+   "url": "https://www.datastudios.org/post/openai-full-birch-swinnerton-dyer-proof-claim-8-papers-lean",
+   "host": "datastudios.org"
   },
   "22": {
-   "url": "https://www.orcarouter.ai/blog/minimax-m4-agentx-preview-leak",
-   "host": "orcarouter.ai"
+   "url": "https://siliconangle.com/2026/12/28/singapore-charges-megaspeed-over-nvidia-server-shipments/",
+   "host": "siliconangle.com"
   },
   "23": {
-   "url": "https://leanzero.net/blog/trace-act-open-weight-models",
-   "host": "leanzero.net"
+   "url": "https://ppc.land/hugging-face-could-face-50-000-fines-over-anonymous-chinese-ai-downloads/",
+   "host": "ppc.land"
   },
-  "24": {
-   "url": "https://mayerbrown.com/en/insights/publications/2025/10/new-obligations-under-the-california-ai-transparency-act-and-companion-chatbot-law-add-to-the-compliance-list",
+  "25": {
+   "url": "https://huggingface.co/vllm-sr/mobius-1-flash",
+   "host": "huggingface.co"
+  },
+  "26": {
+   "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+   "host": "thenextweb.com"
+  },
+  "27": {
+   "url": "https://arxiv.org/html/2612.41976",
+   "host": "arxiv.org"
+  },
+  "32": {
+   "url": "https://www.mayerbrown.com/en/insights/publications/2025/10/new-obligations-under-the-california-ai-transparency-act-and-companion-chatbot-law-add-to-the-compliance-list",
    "host": "mayerbrown.com"
+  },
+  "37": {
+   "url": "https://arxiv.org/abs/2612.11484",
+   "host": "arxiv.org"
+  },
+  "38": {
+   "url": "https://stockanalysis.com/news/singapore-charges-megaspeed-nvidia-servers/",
+   "host": "stockanalysis.com"
+  },
+  "40": {
+   "url": "https://remio.ai/articles/minimax-m4-inferencex-results-preview-speed",
+   "host": "remio.ai"
+  },
+  "43": {
+   "url": "https://maccus.fr/en/openai-full-bsd-proof/",
+   "host": "maccus.fr"
   }
  },
  "run": {
-  "cost_usd": 1.7884,
-  "web_searches": 24,
-  "web_fetches": 49,
+  "cost_usd": 3.2428,
+  "web_searches": 41,
+  "web_fetches": 104,
   "steps": {
    "writer": {
-    "cost_usd": 0.9713969,
-    "turns": 28,
-    "duration_s": 104,
-    "web_searches": 11,
-    "web_fetches": 15
+    "cost_usd": 1.7738550999999996,
+    "turns": 72,
+    "duration_s": 192,
+    "web_searches": 19,
+    "web_fetches": 51
    },
    "verifier": {
-    "cost_usd": 0.8170062,
-    "turns": 49,
-    "duration_s": 87,
-    "web_searches": 13,
-    "web_fetches": 34
+    "cost_usd": 1.4689296000000003,
+    "turns": 77,
+    "duration_s": 156,
+    "web_searches": 22,
+    "web_fetches": 53
    }
   },
   "seconds": {
    "select": 0,
-   "write": 105,
-   "verify": 88
+   "write": 194,
+   "verify": 156
   }
  },
  "verification": {
   "status": "verified",
-  "checked_at": "2026-12-30T20:46:16Z",
-  "corrections": 1,
+  "checked_at": "2026-12-30T21:08:57Z",
+  "corrections": 2,
   "removed": 0,
   "skipped": 0
  }
