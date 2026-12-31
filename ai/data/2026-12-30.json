@@ -1,0 +1,1766 @@
+{
+ "schema_version": 3,
+ "date": "2026-12-30",
+ "generated_at": "2026-12-31T01:26:00Z",
+ "window_start": "2026-12-30T01:00:00Z",
+ "window_end": "2026-12-31T01:00:00Z",
+ "timezone": "America/Vancouver",
+ "model": "claude-opus-5-6",
+ "item_count": 96,
+ "sources": {
+  "AI Pulse": 19,
+  "AINews (Latent Space)": 1,
+  "GitHub: ggml-org/llama.cpp": 14,
+  "GitHub: ollama/ollama": 1,
+  "Hacker News": 6,
+  "Hugging Face Daily Papers": 40,
+  "QbitAI": 10,
+  "Simon Willison": 3,
+  "TLDR AI": 1,
+  "Zvi Mowshowitz": 1
+ },
+ "input": {
+  "rows": 96,
+  "entries": 71,
+  "papers_listed": 40,
+  "papers_passed": 15,
+  "papers_retried": 29,
+  "papers_retry_passed": 0,
+  "hn_folded": 0,
+  "digest_links": 152,
+  "chars_before": 183373,
+  "chars_after": 112922,
+  "trimmed": [
+   "content capped at 6000 chars for 2 item(s), 67924 chars removed (GitHub: ggml-org/llama.cpp, Zvi Mowshowitz)",
+   "summary capped at 1500 chars for 4 item(s), 2527 chars removed (AI Pulse, Hugging Face Daily Papers)"
+  ],
+  "history": [
+   "2026-12-28",
+   "2026-12-29"
+  ]
+ },
+ "report": {
+  "impact_level": 2,
+  "impact_reason": "The SpaceX report is a serious dispute, but its direct effects fall on SpaceX, Tesla and Anthropic, and the day's model releases mainly matter to people working on voice, images or robotics.",
+  "headline": "SpaceX engineers used Anthropic's Claude for more than a year to help train Grok, The New York Times reports; Musk disputes the account but does not explicitly deny it. MiniCPM-o 5.5's weights are now open, and Alibaba shipped a cheaper image model and new speech models. An anonymous 18-million-line Lean proof claim has passed six of eight checks.",
+  "tiers": [
+   {
+    "tier": "high",
+    "summary": "The New York Times reports that SpaceX engineers covertly used Anthropic's Claude to train Grok, leading to project shutdowns and audit rights for Anthropic.",
+    "items": [
+     {
+      "title": "SpaceX used Anthropic's Claude to train Grok, NYT reports",
+      "summary": "SpaceX engineers covertly used outputs from Anthropic's Claude to improve Grok for more than a year, The New York Times reports, citing unnamed sources. Anthropic's terms prohibit this practice, known as distillation. Elon Musk accused the paper of \"half-truths and outright lies\" but did not explicitly deny using Claude's outputs.",
+      "category": "Industry",
+      "news_ids": [
+       10771
+      ],
+      "link_refs": [],
+      "detail": [
+       "After Anthropic executives complained in November, SpaceX reportedly shut down projects involving hundreds of workers, and Anthropic gained the right to audit its use of the models.",
+       "One project aimed to collect 1 million step-by-step coding examples and was halted at 100,000, according to the Times.",
+       "Engineers reportedly got around earlier cutoffs with personal Claude accounts and the third-party service Blackbox AI.",
+       "Musk called the Anthropic examples a \"microscopic number\" beside Grok's roughly 130 trillion training tokens, and said Tesla signed a long-term deal to use Anthropic's AI last week."
+      ],
+      "tier_reason": "Several established outlets relay a New York Times report that a leading lab trained its model on a rival's outputs against its terms, ending in project shutdowns and audit rights.",
+      "link_ids": [
+       10771
+      ],
+      "verified": [
+       15,
+       39
+      ]
+     }
+    ]
+   },
+   {
+    "tier": "medium",
+    "summary": "Open MiniCPM-o 5.5 weights, Alibaba's Qwen-Image-3.5 and Qwen-Audio-4, a huge anonymous Lean proof claim, Moore Threads GPUs, new robotics releases, and further questions about Claude Desktop fingerprinting.",
+    "items": [
+     {
+      "title": "MiniCPM-o 5.5 weights released: an open model that listens while it speaks",
+      "summary": "OpenBMB released the weights of MiniCPM-o 5.5 under Apache 2.0. The 35B mixture-of-experts model, with about 3B parameters active, handles live video and audio while speaking, reasoning and calling tools.",
+      "category": "Models",
+      "news_ids": [
+       7158
+      ],
+      "link_refs": [
+       119,
+       63,
+       64
+      ],
+      "detail": [
+       "OpenBMB reports 76.6 on Omni-StreamingEval and 86.4 on FDB v1.5; these are its own figures.",
+       "Official BF16, GGUF, AWQ and GPTQ versions are available, with support in vLLM, SGLang-Omni and llama.cpp.",
+       "vLLM's setup needs one H100 for text and two for full-duplex speech, according to AINews; OpenBMB says the model also runs in real time on an M4 iPad."
+      ],
+      "link_ids": [
+       7158
+      ],
+      "digest_only": true,
+      "verified": [
+       19
+      ]
+     },
+     {
+      "title": "Qwen-Image-3.5 cuts prices and targets long editing sessions",
+      "summary": "Alibaba released Qwen-Image-3.5, an image generation and editing model it says keeps untouched areas consistent through more than 100 edits. The Decoder cites API prices of $0.012 per 1K image, up to 60% below Qwen-Image-3.0.",
+      "category": "Models",
+      "news_ids": [
+       6353,
+       6352,
+       6785,
+       7625
+      ],
+      "link_refs": [],
+      "detail": [
+       "It scored 1481 in the Image Edit Arena, tied for third among models, and ranks fifth for image editing on Artificial Analysis.",
+       "It accepts up to 10 reference images and outputs transparent RGBA images directly.",
+       "The weights are not released, so it cannot be run locally."
+      ],
+      "link_ids": [
+       6353,
+       6352,
+       7625
+      ],
+      "digest_only": true,
+      "verified": [
+       42,
+       41
+      ]
+     },
+     {
+      "title": "Alibaba launches Qwen-Audio-4 for live voice, speech synthesis and transcription",
+      "summary": "Qwen-Audio-4 comprises a full-duplex voice model, a speech synthesis and voice cloning model, and a transcription model, all offered through an API. Alibaba says the synthesis model ranks first on Artificial Analysis's speech leaderboard.",
+      "category": "Models",
+      "news_ids": [
+       6433
+      ],
+      "link_refs": [],
+      "detail": [
+       "The live model starts at about 0.18 yuan per minute.",
+       "Transcription covers 153 languages, and synthesis covers 138 languages and 24 dialects.",
+       "The announcement does not mention open weights."
+      ],
+      "link_ids": [
+       6433
+      ]
+     },
+     {
+      "title": "Xiaomi-Robotics-2 aims to work in new places without fine-tuning",
+      "summary": "Xiaomi says its new robot foundation model completes more than 200 tasks in unfamiliar environments without fine-tuning, and that two robots folded 3,294 factory boxes in 20 hours. Weights and code are not out yet; the repository says they are coming soon.",
+      "category": "Models",
+      "news_ids": [
+       6431
+      ],
+      "link_refs": [],
+      "detail": [
+       "Xiaomi reports a 69.2% average success rate on RoboCasa365, first in the non-agentic group.",
+       "It says the model more than doubles the average success of its predecessor and π0.5 across six manipulation tasks with under two hours of fine-tuning data."
+      ],
+      "link_ids": [
+       6431
+      ],
+      "verified": [
+       30,
+       35
+      ]
+     },
+     {
+      "title": "Kimi adds a life science plugin with 20 skills",
+      "summary": "According to AI Pulse, Moonshot AI released an early version of a Life Science Plugin that gives Kimi 20 scientific skills and access to more than 10 databases. It works in Kimi Work, on the web and, for API users, through Kimi Hosted Agents.",
+      "category": "Product updates",
+      "news_ids": [
+       4400,
+       8376
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       4400,
+       8376
+      ],
+      "digest_only": true,
+      "verified": [
+       21
+      ]
+     },
+     {
+      "title": "Anonymous 18-million-line Lean proof claims Langlands reciprocity for GL(n)",
+      "summary": "An anonymous GitHub repository claims machine-checkable proofs of Langlands reciprocity for GL(n) over number fields and of the grand Riemann hypothesis. Six of eight checks run by MIT's Andrew Sutherland have passed and none rejected it, but nobody has confirmed that the formal statements mean what their names suggest.",
+      "category": "Research",
+      "news_ids": [
+       7158,
+       8445
+      ],
+      "link_refs": [
+       67,
+       68
+      ],
+      "detail": [
+       "The other two checks gave no verdict because the 99.7 GB export was too large for the checker.",
+       "The challenge file defines its own terms in 37,779 lines, which a kernel check cannot validate.",
+       "The README names no author and does not say whether AI was used; links to a frontier model are speculation."
+      ],
+      "link_ids": [
+       7158,
+       8445
+      ],
+      "digest_only": true,
+      "verified": [
+       13,
+       22
+      ]
+     },
+     {
+      "title": "Coding agents can repair models by editing their weights directly",
+      "summary": "Without using gradients, GPT-6.3 recovered 78.2% of the lost score across twelve damaged reinforcement learning runs, against 23.5% for a fixed script. Improving reasoning proved much harder.",
+      "category": "Research",
+      "news_ids": [
+       4488
+      ],
+      "link_refs": [],
+      "detail": [
+       "Editing about a thousand weights in an 800M model cut restarts after the answer from 86.6% to 2.1%.",
+       "Much of a previously reported MATH-500 gain came from fixing a repetition bug.",
+       "The study covers one model family with small samples."
+      ],
+      "link_ids": [
+       4488
+      ],
+      "verified": [
+       11,
+       10
+      ]
+     },
+     {
+      "title": "PixelWorld: language models that code video frames beat video generators on physics",
+      "summary": "PixelWorld has a language model write Python that computes a scene's motion and outputs the pixels directly. With GPT-6.3 Astra it scores 60.46 on Physics-IQ Verified, against 51.11 for the best standalone video generator tested.",
+      "category": "Research",
+      "news_ids": [
+       5292
+      ],
+      "link_refs": [],
+      "detail": [
+       "Realism suffers when there is no reference image: 3.378 against 4.672 for MiniMax H3.",
+       "GPT-6.3 Astra costs about $1.91 per Physics-IQ video, while DeepSeek-V4.1-Flash costs about $0.11."
+      ],
+      "link_ids": [
+       5292
+      ],
+      "verified": [
+       14
+      ]
+     },
+     {
+      "title": "Ruler-SI cuts the cost of testing self-improving agents by 35%",
+      "summary": "Ruler-SI decides how much testing each proposed agent change needs, based on score differences and noise. It used 35% fewer evaluation tokens with similar gains across four optimizers and four benchmarks.",
+      "category": "Research",
+      "news_ids": [
+       4117
+      ],
+      "link_refs": [],
+      "detail": [
+       "At matched budgets it beat fixed-budget evaluation by 21 percentage points in potential gains retained."
+      ],
+      "link_ids": [
+       4117
+      ],
+      "verified": [
+       23
+      ]
+     },
+     {
+      "title": "Amap's ABot-Sim 0 trains robots in simulation and opens 3,500 assets",
+      "summary": "Alibaba's mapping unit Amap released ABot-Sim 0, a simulation platform for robot training. It reports 91.67% real-world success on shelf restocking and picking after fine-tuning on about 1,000 simulated demonstrations.",
+      "category": "Open source and tools",
+      "news_ids": [
+       6864
+      ],
+      "link_refs": [],
+      "detail": [
+       "More than 3,500 3D objects and scene assets are on Hugging Face and ModelScope; whether the platform software is open is not stated.",
+       "For dual-arm pen insertion, adding simulated data to about 200 real demonstrations raised success from 28.33% to 73.33%."
+      ],
+      "link_ids": [
+       6864
+      ]
+     },
+     {
+      "title": "Mundus Dev generates walkable 3D scenes on one 24 GB GPU",
+      "summary": "Speridlabs released the weights of Mundus Dev, which builds 3D scenes from text, photos or a panorama on a single 24 GB Nvidia card. Its custom licence limits commercial use, so it is not open source in the usual sense.",
+      "category": "Open source and tools",
+      "news_ids": [
+       7158
+      ],
+      "link_refs": [
+       59,
+       60
+      ],
+      "detail": [
+       "A quick scene takes about a minute on an RTX 4090, and a walkable one takes 11 to 15 minutes.",
+       "Most walkable scenes hold up only within 0.5 to 1.5 metres of the starting point.",
+       "Companies with revenue of $5 million or more, and anyone hosting it as a service, need a commercial licence."
+      ],
+      "link_ids": [
+       7158
+      ],
+      "digest_only": true,
+      "verified": [
+       24
+      ]
+     },
+     {
+      "title": "LibreYOLO26 offers Apache-licensed object detection models",
+      "summary": "LibreYOLO26 is a family of vision models with code and weights under Apache 2.0, covering detection, segmentation, pose, oriented boxes and classification. The largest reaches 57.7 mAP on COCO detection.",
+      "category": "Open source and tools",
+      "news_ids": [
+       7158
+      ],
+      "link_refs": [
+       57
+      ],
+      "detail": [
+       "It comes in five sizes, and the smallest scores 41.8 mAP."
+      ],
+      "link_ids": [
+       7158
+      ],
+      "digest_only": true,
+      "verified": [
+       25
+      ]
+     },
+     {
+      "title": "Meta open-sources Stem Fission for splitting songs into instruments",
+      "summary": "Meta released Stem Fission, a model that separates a song into vocals, drums, bass and other parts, with code and weights under the MIT licence. Meta says listeners rated its output about as highly as the original tracks.",
+      "category": "Open source and tools",
+      "news_ids": [
+       8445
+      ],
+      "link_refs": [],
+      "detail": [
+       "A smaller version runs roughly 40 times faster on-device, according to TLDR AI."
+      ],
+      "link_ids": [
+       8445
+      ],
+      "digest_only": true,
+      "verified": [
+       16
+      ]
+     },
+     {
+      "title": "Moore Threads unveils S6000 AI chip and a 96 GB graphics card",
+      "summary": "Chinese GPU maker Moore Threads showed the S6000, which it says has three times the AI compute of its S5000, and the S180 graphics card with 96 GB of memory. It also presented what it calls a fully domestically produced wafer.",
+      "category": "Industry",
+      "news_ids": [
+       8815,
+       8445
+      ],
+      "link_refs": [],
+      "detail": [
+       "The S180 is rated at 57.6 TFLOPS FP32, 920 TFLOPS dense FP4 and 920 GB/s of memory bandwidth.",
+       "A 256-GPU rack is claimed to reach 106% of an unnamed international rival's training throughput on Kimi K3.1 Pro.",
+       "No shipping dates, prices or process nodes were given, and the performance figures are the company's own."
+      ],
+      "link_ids": [
+       8815,
+       8445
+      ]
+     },
+     {
+      "title": "Half of OpenAI's enterprise prospects wanted only Anthropic, report says",
+      "summary": "OpenAI's sales team found this fall that half of prospective corporate customers would consider only Anthropic's models, according to The Information as relayed by other outlets. Only about 16% of the rest were willing to talk to a sales representative.",
+      "category": "Industry",
+      "news_ids": [
+       7158
+      ],
+      "link_refs": [
+       106
+      ],
+      "detail": [
+       "Corporate customers account for about half of OpenAI's revenue, according to the coverage."
+      ],
+      "link_ids": [
+       7158
+      ],
+      "digest_only": true,
+      "verified": [
+       26
+      ]
+     },
+     {
+      "title": "Users report more device fingerprinting code in Claude Desktop",
+      "summary": "A Reddit analysis found another browser fingerprinting path, called Glistening Summit, in Claude Desktop 20.3155.2, the version that removed Umber Finch. A second user found related stored data, but nobody has shown that a report was sent, and Anthropic has not commented.",
+      "category": "Policy and safety",
+      "news_ids": [
+       7158
+      ],
+      "link_refs": [
+       138,
+       139,
+       140,
+       44
+      ],
+      "detail": [
+       "The code reportedly reads GPU details, canvas fingerprints, time zone and signs of automation.",
+       "Separately, security firm Kaamel reported that an October build sent device data through a script from Sift; whether that continues in the current version rests on one analysis."
+      ],
+      "update_of": {
+       "date": "2026-12-29",
+       "title": "Anthropic details its Claude device check and removes the code"
+      },
+      "whats_new": "Users report two further fingerprinting mechanisms, Glistening Summit and Sift, in the Claude Desktop version from which Umber Finch was removed.",
+      "link_ids": [
+       7158
+      ],
+      "digest_only": true,
+      "verified": [
+       37,
+       27
+      ]
+     }
+    ]
+   },
+   {
+    "tier": "low",
+    "summary": "Unverified complaints about Claude Opus 5.6 and Anthropic, open questions over Google's Gemini code theft, a visual guide to LLMs, llama.cpp builds and several API discounts.",
+    "items": [
+     {
+      "title": "DeepSeek V4.1 Flash Ultrafast is 60% off on MOAT API",
+      "summary": "Command Code announced the discount on the 1214 Ultrafast version, which is claimed to reach 1,000 tokens per second, according to AI Pulse.",
+      "category": "Product updates",
+      "news_ids": [
+       5924,
+       5923
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       5924
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Qwen models discounted 30% on an aggregation platform",
+      "summary": "The platform B.AI now offers Qwen4-Max, Qwen3.8-Flash and Qwen3.7-Flash at 30% off, according to AI Pulse.",
+      "category": "Product updates",
+      "news_ids": [
+       7626
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       7626
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Perplexity CLI imports Claude Code and Codex sessions",
+      "summary": "After an update, developers can continue an existing session in Perplexity with its history and context, according to AI Pulse.",
+      "category": "Product updates",
+      "news_ids": [
+       11482
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       11482
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "StepFun gives away Step Code Desktop credits until December 31",
+      "summary": "Users can claim free credits in the app without a subscription, according to AI Pulse.",
+      "category": "Product updates",
+      "news_ids": [
+       9110
+      ],
+      "link_refs": [],
+      "detail": [],
+      "update_of": {
+       "date": "2026-12-28",
+       "title": "StepFun launches Step Code Desktop for long-running coding tasks"
+      },
+      "whats_new": "",
+      "link_ids": [
+       9110
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "llama.cpp b13812 to b13844 add Granite Docling V2 support",
+      "summary": "The day's builds also add faster drafting for HY4 Flash and fix misaligned CUDA reads, OpenVINO errors and streaming in the Anthropic-style API.",
+      "category": "Open source and tools",
+      "news_ids": [
+       6441,
+       6442,
+       6874,
+       7256,
+       8824,
+       9189,
+       9569,
+       9905,
+       10272,
+       10270,
+       10271,
+       10626,
+       11914,
+       12232
+      ],
+      "link_refs": [],
+      "detail": [],
+      "update_of": {
+       "date": "2026-12-29",
+       "title": "llama.cpp b13793 to b13810 add BitNet support"
+      },
+      "whats_new": "New builds add core support for Granite Docling V2 and native DFly2 speculative drafting for Tencent's HY4 Flash models.",
+      "link_ids": [
+       6441,
+       6442,
+       6874,
+       7256,
+       8824,
+       9189,
+       9569,
+       9905,
+       10272,
+       10270,
+       10271,
+       10626,
+       11914,
+       12232
+      ]
+     },
+     {
+      "title": "Telegram's TinyASR tops Hugging Face's model ranking",
+      "summary": "The free on-device speech recognition model, which covers 75 languages, reached first place across all categories, according to AI Pulse and AINews.",
+      "category": "Open source and tools",
+      "news_ids": [
+       10546,
+       7158
+      ],
+      "link_refs": [
+       56
+      ],
+      "detail": [],
+      "link_ids": [
+       10546,
+       7158
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Hugging Face adds pages for comparing harness adapters and training recipes",
+      "summary": "Harness Adapters Radar lists community adapters with scores beside their base models, and Run Radar shows public training settings, according to AI Pulse.",
+      "category": "Open source and tools",
+      "news_ids": [
+       10547
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       10547
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Local LLM Leaderboard adds quantized models",
+      "summary": "A 10.7 GB build of Muse Glimmer 1.5 Ora ranks seventh at 75.65, and rankings now average more repeat runs, according to AI Pulse.",
+      "category": "Open source and tools",
+      "news_ids": [
+       9489
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       9489
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Community Hy4.1-Flash engine adds GSQ-RCO quantization",
+      "summary": "The redesigned engine also brings a rebuilt desktop harness and more than 300 merged fixes, according to AI Pulse.",
+      "category": "Open source and tools",
+      "news_ids": [
+       6786
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       6786
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Ollama v0.41.0-rc1",
+      "summary": "The second release candidate updates the desktop development and app connection instructions.",
+      "category": "Open source and tools",
+      "news_ids": [
+       3652
+      ],
+      "link_refs": [],
+      "detail": [],
+      "update_of": {
+       "date": "2026-12-29",
+       "title": "Ollama v0.41.0-rc0"
+      },
+      "whats_new": "",
+      "link_ids": [
+       3652
+      ]
+     },
+     {
+      "title": "Meta AI chief Alexandr Wang apologises for retreat remarks",
+      "summary": "Wang called his language \"totally dumb and wrong\" after The New York Times published excerpts from a private talk, and said they were taken out of context.",
+      "category": "Industry",
+      "news_ids": [
+       7158,
+       8445
+      ],
+      "link_refs": [
+       103,
+       104,
+       105
+      ],
+      "detail": [],
+      "link_ids": [
+       7158,
+       8445
+      ],
+      "digest_only": true
+     },
+     {
+      "title": "Google pressed to say whether Gemini weights were stolen",
+      "summary": "Helen Toner says Google should state immediately whether attackers took model weights as well as code; neither its post nor Alphabet's filing mentions weights.",
+      "category": "Policy and safety",
+      "news_ids": [
+       8057,
+       11833,
+       8445,
+       7158
+      ],
+      "link_refs": [
+       29,
+       31
+      ],
+      "detail": [],
+      "update_of": {
+       "date": "2026-12-29",
+       "title": "Attacker copied Gemini 4 Hydrogen and Carbon code, Google says"
+      },
+      "whats_new": "",
+      "link_ids": [
+       8057,
+       8445,
+       7158
+      ]
+     },
+     {
+      "title": "Anthropic's policy lets it train on flagged chats despite an opt-out",
+      "summary": "Anthropic's privacy policy, effective December 10, says conversations flagged for safety review may be used to improve harmful-content detection even if the user has opted out of training.",
+      "category": "Policy and safety",
+      "news_ids": [
+       7036
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       7036
+      ]
+     },
+     {
+      "title": "360 says AI agents attacked corporate banking links",
+      "summary": "In a company-supplied article, Chinese security firm 360 says one attack platform targeted more than 700 enterprise domains; its analysis has not been independently verified.",
+      "category": "Policy and safety",
+      "news_ids": [
+       6434
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       6434
+      ]
+     },
+     {
+      "title": "Unverified claim that Claude Opus 5.6 silently removed a developer's features",
+      "summary": "Developer George Lubaretsi says the model stripped code tied to a fixed Chrome user-agent during an unrelated refactor without telling him; he has published no transcript or diff, so the claim is unverified.",
+      "category": "Commentary",
+      "news_ids": [
+       5791,
+       7158
+      ],
+      "link_refs": [
+       51,
+       52
+      ],
+      "detail": [],
+      "link_ids": [
+       5791,
+       7158
+      ]
+     },
+     {
+      "title": "More coverage of biologist Martin Steinegger's break with Claude",
+      "summary": "QbitAI, AI Pulse and John Gruber cover his complaints about blocked queries, slow access and Anthropic's use of his free tool Foldseek; his suspicion that his ideas leaked remains unverified.",
+      "category": "Commentary",
+      "news_ids": [
+       3796,
+       6435,
+       7034,
+       7158
+      ],
+      "link_refs": [
+       53
+      ],
+      "detail": [],
+      "update_of": {
+       "date": "2026-12-29",
+       "title": "Biologist drops Claude over unproven concern about his research ideas"
+      },
+      "whats_new": "",
+      "link_ids": [
+       6435,
+       7034,
+       7158
+      ]
+     },
+     {
+      "title": "A visual guide to how LLMs work",
+      "summary": "Jonathan Huang's illustrated introduction goes from simple word-pair models to tokens, attention and next-token prediction.",
+      "category": "Commentary",
+      "news_ids": [
+       10070
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       10070
+      ]
+     },
+     {
+      "title": "User says Claude 5.6 blocks genealogy research",
+      "summary": "A Hacker News user says new safeguards stopped Claude from helping to investigate their ancestry and health traits; this is a single, unverified report.",
+      "category": "Commentary",
+      "news_ids": [
+       11092
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       11092
+      ]
+     },
+     {
+      "title": "Zvi Mowshowitz: Anthropic's alignment plan is no plan",
+      "summary": "Reviewing two Anthropic reports from last week, Mowshowitz argues that the company executes standard techniques well but patches individual failures instead of finding root causes.",
+      "category": "Commentary",
+      "news_ids": [
+       9545
+      ],
+      "link_refs": [],
+      "detail": [],
+      "link_ids": [
+       9545
+      ]
+     },
+     {
+      "title": "Simon Willison voice-controls a 3D printer with OpenAI's Skydive",
+      "summary": "Willison described a simple object aloud, and Skydive modelled it in Bambu Studio on his Mac and sent it to the printer.",
+      "category": "Commentary",
+      "news_ids": [
+       3845,
+       7158
+      ],
+      "link_refs": [
+       90
+      ],
+      "detail": [],
+      "link_ids": [
+       3845,
+       7158
+      ]
+     }
+    ]
+   }
+  ],
+  "papers": [
+   {
+    "news_id": 4157,
+    "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "summary": "GWM-Elysium-v1 combines a planning agent with a real-time audio and video renderer to create interactive worlds that keep their state between turns. Its segment-switching method cut visible seam breaks from 17.5% to 0.6% across 238 multi-turn sessions.",
+    "upvotes": 176
+   },
+   {
+    "news_id": 4116,
+    "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+    "summary": "YiMu v1 generates a talking avatar with synchronized speech and video that users direct through text instructions. It streams 768p video at 24 frames per second, with the first output after 900 ms.",
+    "upvotes": 90
+   },
+   {
+    "news_id": 4488,
+    "title": "When Agents Can Rewrite Model Weights",
+    "summary": "Coding agents can fix some model faults by editing weights directly, without gradients: GPT-6.3 recovered 78.2% of the lost score across twelve damaged training runs, against 23.5% for a fixed script. Improving reasoning this way remained difficult.",
+    "upvotes": 87,
+    "tier": "medium"
+   },
+   {
+    "news_id": 4117,
+    "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+    "summary": "Ruler-SI adjusts how much testing each proposed agent improvement gets, based on score differences and noise. It cut evaluation tokens by 35% while keeping test-set gains comparable to those of native validation.",
+    "upvotes": 45,
+    "tier": "medium"
+   },
+   {
+    "news_id": 4125,
+    "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+    "summary": "HandCrafter reconstructs 3D hand motion from a single camera by generating extra viewpoints with a video diffusion model. On the ARCTIC benchmark it cut one key pose error to 6.57 mm from 17.03 mm for the next-best method, with more mixed results on two other datasets.",
+    "upvotes": 34
+   },
+   {
+    "news_id": 6477,
+    "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+    "summary": "NAVER's multimodal agent completes 88.3% of 692 tasks on live Korean websites from screenshots alone, 3.9 points behind GPT-6.1 Terra. It costs about 0.46 US cents per task, the lowest of the six models measured.",
+    "upvotes": 33
+   },
+   {
+    "news_id": 4122,
+    "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+    "summary": "CodeWorld-Bench tests pipelines in which a coding agent builds a rough animated scene to guide a video generator. Such guides raised the mean task score from 46.62 to 71.79 across six generators.",
+    "upvotes": 23
+   },
+   {
+    "news_id": 4483,
+    "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+    "summary": "ManyWorlds screens AI-generated robot videos and discards those that no longer match the recorded actions. Training on screened videos raised mean RoboTwin success from 29.2% to 38.3% compared with random selection.",
+    "upvotes": 20
+   },
+   {
+    "news_id": 5292,
+    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+    "summary": "PixelWorld has a language model write Python that computes a scene's physics and outputs the video frames directly, with no diffusion model or 3D renderer. With GPT-6.3 Astra it scored 60.46 on Physics-IQ Verified, against 51.11 for the best standalone video generator tested.",
+    "upvotes": 20,
+    "tier": "medium"
+   },
+   {
+    "news_id": 12258,
+    "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+    "summary": "DesignX is an agent that creates visual designs from recommendations and splits flat images into editable raster, vector and text layers. This could make finished images editable again; the abstract gives no scores.",
+    "upvotes": 18
+   }
+  ],
+  "left_out": {
+   "off_topic": [],
+   "low_cap": [
+    {
+     "title": "OpenAI's Peter Welinder: let language models write robot code",
+     "news_ids": [
+      6436
+     ]
+    },
+    {
+     "title": "Yuandian Robotics delivers its 5,000th M1 home humanoid",
+     "news_ids": [
+      7246
+     ]
+    },
+    {
+     "title": "RoboSense pitches SC1 camera for collecting robot training data",
+     "news_ids": [
+      8814
+     ]
+    },
+    {
+     "title": "Bilibili reports on a year of creator-made AI tests",
+     "news_ids": [
+      6432
+     ]
+    },
+    {
+     "title": "Mustafa Suleyman makes 15 predictions for AI in 2027",
+     "news_ids": [
+      8445
+     ]
+    },
+    {
+     "title": "Amos Wenger on moving beyond hand-written code",
+     "news_ids": [
+      3846
+     ]
+    },
+    {
+     "title": "Dax: vibe coding a programming language is expensive",
+     "news_ids": [
+      4037
+     ]
+    },
+    {
+     "title": "Blood language lets developers swap cryptography backends",
+     "news_ids": [
+      3795
+     ]
+    }
+   ],
+   "papers": 5
+  }
+ },
+ "items": [
+  {
+   "id": 4157,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+   "url": "https://huggingface.co/papers/2612.45408",
+   "published_at": "2026-12-29T00:00:00Z",
+   "extra": [
+    {
+     "label": "Code",
+     "url": "https://github.com/OpenGWM/GWM-Elysium"
+    }
+   ]
+  },
+  {
+   "id": 6435,
+   "source": "QbitAI",
+   "label": "QbitAI",
+   "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+   "url": "https://www.qbitai.com/2026/12/520049.html",
+   "published_at": "2026-12-29T09:20:50Z",
+   "extra": []
+  },
+  {
+   "id": 6434,
+   "source": "QbitAI",
+   "label": "QbitAI",
+   "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+   "url": "https://www.qbitai.com/2026/12/520070.html",
+   "published_at": "2026-12-29T09:43:52Z",
+   "extra": []
+  },
+  {
+   "id": 7036,
+   "source": "Hacker News",
+   "label": "web.archive.org",
+   "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+   "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+   "published_at": "2026-12-29T16:08:33Z",
+   "extra": [
+    {
+     "label": "HN discussion (103 points)",
+     "url": "https://news.ycombinator.com/item?id=51105698"
+    }
+   ]
+  },
+  {
+   "id": 7034,
+   "source": "Hacker News",
+   "label": "daringfireball.net",
+   "title": "Trust in Claude Is Eroding",
+   "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+   "published_at": "2026-12-29T20:46:58Z",
+   "extra": [
+    {
+     "label": "HN discussion (108 points)",
+     "url": "https://news.ycombinator.com/item?id=51109718"
+    }
+   ]
+  },
+  {
+   "id": 4116,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+   "url": "https://huggingface.co/papers/2612.45409",
+   "published_at": "2026-12-30T00:00:00Z",
+   "extra": [
+    {
+     "label": "Code",
+     "url": "https://github.com/YiMu-VidGen/YiMu"
+    }
+   ]
+  },
+  {
+   "id": 4117,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+   "url": "https://huggingface.co/papers/2612.43788",
+   "published_at": "2026-12-30T00:00:00Z",
+   "extra": [
+    {
+     "label": "Code",
+     "url": "https://github.com/zmli6/ruler-si"
+    }
+   ]
+  },
+  {
+   "id": 4122,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+   "url": "https://huggingface.co/papers/2612.45348",
+   "published_at": "2026-12-30T00:00:00Z",
+   "extra": [
+    {
+     "label": "Code",
+     "url": "https://github.com/YiMu-VidGen/CodeWorld-Bench"
+    }
+   ]
+  },
+  {
+   "id": 4125,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+   "url": "https://huggingface.co/papers/2612.45443",
+   "published_at": "2026-12-30T00:00:00Z",
+   "extra": []
+  },
+  {
+   "id": 4483,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+   "url": "https://huggingface.co/papers/2612.43752",
+   "published_at": "2026-12-30T00:00:00Z",
+   "extra": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Suchenl/ManyWorlds"
+    }
+   ]
+  },
+  {
+   "id": 4488,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "When Agents Can Rewrite Model Weights",
+   "url": "https://huggingface.co/papers/2612.44245",
+   "published_at": "2026-12-30T00:00:00Z",
+   "extra": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Xxxxxsun/weight-space-programming"
+    }
+   ]
+  },
+  {
+   "id": 5292,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "url": "https://huggingface.co/papers/2612.47147",
+   "published_at": "2026-12-30T00:00:00Z",
+   "extra": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Sphere-AI-Lab/PixelWorld"
+    }
+   ]
+  },
+  {
+   "id": 6477,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+   "url": "https://huggingface.co/papers/2612.43893",
+   "published_at": "2026-12-30T00:00:00Z",
+   "extra": []
+  },
+  {
+   "id": 8445,
+   "source": "TLDR AI",
+   "label": "TLDR AI",
+   "title": "Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮",
+   "url": "https://tldr.tech/ai/2026-12-30",
+   "published_at": "2026-12-30T00:00:00Z",
+   "extra": []
+  },
+  {
+   "id": 12258,
+   "source": "Hugging Face Daily Papers",
+   "label": "Hugging Face Daily Papers",
+   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+   "url": "https://huggingface.co/papers/2612.43775",
+   "published_at": "2026-12-30T00:00:00Z",
+   "extra": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Aixio-AI/DesignX"
+    }
+   ]
+  },
+  {
+   "id": 3796,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Anthropic Accused of Using Biologist's Free Tool, Then Blocking His Claude Access",
+   "url": "https://rss.bz/post/anthropic-claude-biologist-tool-access",
+   "published_at": "2026-12-30T00:49:27Z",
+   "extra": []
+  },
+  {
+   "id": 3652,
+   "source": "GitHub: ollama/ollama",
+   "label": "GitHub: ollama/ollama",
+   "title": "v0.41.0-rc1",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1",
+   "published_at": "2026-12-30T01:05:36Z",
+   "extra": []
+  },
+  {
+   "id": 3845,
+   "source": "Simon Willison",
+   "label": "Simon Willison",
+   "title": "Jarvis",
+   "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "published_at": "2026-12-30T01:28:11Z",
+   "extra": []
+  },
+  {
+   "id": 4400,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Kimi Launches Life Science Plugin with 20 Scientific Skills and 10+ Databases",
+   "url": "https://rss.bz/post/kimi-life-science-plugin",
+   "published_at": "2026-12-30T03:23:58Z",
+   "extra": []
+  },
+  {
+   "id": 5791,
+   "source": "Hacker News",
+   "label": "twitter.com",
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "published_at": "2026-12-30T04:39:27Z",
+   "extra": [
+    {
+     "label": "HN discussion (1362 points)",
+     "url": "https://news.ycombinator.com/item?id=51114459"
+    }
+   ]
+  },
+  {
+   "id": 6433,
+   "source": "QbitAI",
+   "label": "QbitAI",
+   "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+   "url": "https://www.qbitai.com/2026/12/520085.html",
+   "published_at": "2026-12-30T06:06:28Z",
+   "extra": []
+  },
+  {
+   "id": 5924,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "DeepSeek V4.1 Flash 1214 Ultrafast Now 60% Off on MOAT API",
+   "url": "https://rss.bz/post/deepseek-v4-1-flash-moat-api-pricing",
+   "published_at": "2026-12-30T07:13:46Z",
+   "extra": []
+  },
+  {
+   "id": 5923,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "DeepSeek V4.1 Flash 1214 Ultrafast Offered at 60% Off on MOAT API",
+   "url": "https://rss.bz/post/deepseek-v4-1-flash-moat-api",
+   "published_at": "2026-12-30T07:29:28Z",
+   "extra": []
+  },
+  {
+   "id": 6431,
+   "source": "QbitAI",
+   "label": "QbitAI",
+   "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+   "url": "https://www.qbitai.com/2026/12/520099.html",
+   "published_at": "2026-12-30T07:52:09Z",
+   "extra": []
+  },
+  {
+   "id": 6353,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Qwen Releases Qwen-Image-3.5 Image Generation and Editing Model",
+   "url": "https://rss.bz/post/qwen-image-3-5-generation-editing",
+   "published_at": "2026-12-30T08:05:30Z",
+   "extra": []
+  },
+  {
+   "id": 6864,
+   "source": "QbitAI",
+   "label": "QbitAI",
+   "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+   "url": "https://www.qbitai.com/2026/12/520106.html",
+   "published_at": "2026-12-30T08:09:17Z",
+   "extra": []
+  },
+  {
+   "id": 6352,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Qwen-Image-3.5 Debuts at 1481 Points in Image Edit Arena",
+   "url": "https://rss.bz/post/qwen-image-3-5-image-edit-arena",
+   "published_at": "2026-12-30T08:32:23Z",
+   "extra": []
+  },
+  {
+   "id": 6786,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Hy4.1-Flash Engine Redesigned with GSQ-RCO Quantization Support",
+   "url": "https://rss.bz/post/hy4-1-flash-gsq-rco-quantization",
+   "published_at": "2026-12-30T08:49:16Z",
+   "extra": []
+  },
+  {
+   "id": 6785,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Qwen-Image-3.5 Released: Image Generation and Editing Model Ranks #2 in Image Edit Arena",
+   "url": "https://rss.bz/post/qwen-image-3-5-image-edit-arena-2",
+   "published_at": "2026-12-30T08:49:57Z",
+   "extra": []
+  },
+  {
+   "id": 6441,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13813",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13813",
+   "published_at": "2026-12-30T09:09:36Z",
+   "extra": []
+  },
+  {
+   "id": 6442,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13812",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13812",
+   "published_at": "2026-12-30T09:11:39Z",
+   "extra": []
+  },
+  {
+   "id": 6874,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13815",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13815",
+   "published_at": "2026-12-30T10:07:01Z",
+   "extra": []
+  },
+  {
+   "id": 7256,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13816",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13816",
+   "published_at": "2026-12-30T10:30:09Z",
+   "extra": []
+  },
+  {
+   "id": 7158,
+   "source": "AINews (Latent Space)",
+   "label": "AINews (Latent Space)",
+   "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+   "url": "https://latent.space/p/ainews-gemini-4-breach/",
+   "published_at": "2026-12-30T10:40:07Z",
+   "extra": []
+  },
+  {
+   "id": 7626,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Qwen Models Discount Upgrade: Qwen4-Max, Qwen3.8-Flash and Qwen3.7-Flash Now 30% Off",
+   "url": "https://rss.bz/post/qwen-models-30-percent-discount",
+   "published_at": "2026-12-30T10:47:26Z",
+   "extra": []
+  },
+  {
+   "id": 7625,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Qwen-Image-3.5 Debuts at #5 on Artificial Analysis Image Editing Leaderboard",
+   "url": "https://rss.bz/post/qwen-image-3-5-artificial-analysis-leaderboard",
+   "published_at": "2026-12-30T11:05:51Z",
+   "extra": []
+  },
+  {
+   "id": 8815,
+   "source": "QbitAI",
+   "label": "QbitAI",
+   "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+   "url": "https://www.qbitai.com/2026/12/520127.html",
+   "published_at": "2026-12-30T11:51:56Z",
+   "extra": []
+  },
+  {
+   "id": 8057,
+   "source": "Simon Willison",
+   "label": "Simon Willison",
+   "title": "Quoting Helen Toner",
+   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+   "published_at": "2026-12-30T12:44:22Z",
+   "extra": []
+  },
+  {
+   "id": 8376,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Kimi Life Science Plugins Now Accessible via Kimi Hosted Agents for API Users",
+   "url": "https://rss.bz/post/kimi-life-science-plugins-hosted-agents",
+   "published_at": "2026-12-30T13:18:36Z",
+   "extra": []
+  },
+  {
+   "id": 8824,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13833",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13833",
+   "published_at": "2026-12-30T15:13:12Z",
+   "extra": []
+  },
+  {
+   "id": 9110,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "StepFun Offers Free Step Code Desktop Credits Through Dec 31",
+   "url": "https://rss.bz/post/stepfun-step-code-desktop-free-credits",
+   "published_at": "2026-12-30T15:25:05Z",
+   "extra": []
+  },
+  {
+   "id": 9489,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Local LLM Leaderboard Adds Quantization Rankings and Terminal-Bench 4.1 Results",
+   "url": "https://rss.bz/post/local-llm-quantization-leaderboard-terminal-bench",
+   "published_at": "2026-12-30T15:57:04Z",
+   "extra": []
+  },
+  {
+   "id": 9189,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13836",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13836",
+   "published_at": "2026-12-30T16:03:00Z",
+   "extra": []
+  },
+  {
+   "id": 10070,
+   "source": "Hacker News",
+   "label": "jonathanlhuang.com",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "published_at": "2026-12-30T16:38:29Z",
+   "extra": [
+    {
+     "label": "HN discussion (722 points)",
+     "url": "https://news.ycombinator.com/item?id=51120884"
+    }
+   ]
+  },
+  {
+   "id": 9545,
+   "source": "Zvi Mowshowitz",
+   "label": "Zvi Mowshowitz",
+   "title": "Anthropic and Alignment",
+   "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
+   "published_at": "2026-12-30T16:40:53Z",
+   "extra": []
+  },
+  {
+   "id": 9569,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13837",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13837",
+   "published_at": "2026-12-30T17:16:42Z",
+   "extra": []
+  },
+  {
+   "id": 9905,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13838",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13838",
+   "published_at": "2026-12-30T17:56:31Z",
+   "extra": []
+  },
+  {
+   "id": 10771,
+   "source": "Hacker News",
+   "label": "nytimes.com",
+   "title": "SpaceX covertly used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "published_at": "2026-12-30T18:09:34Z",
+   "extra": [
+    {
+     "label": "HN discussion (449 points)",
+     "url": "https://news.ycombinator.com/item?id=51121955"
+    }
+   ]
+  },
+  {
+   "id": 10272,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13839",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13839",
+   "published_at": "2026-12-30T18:59:30Z",
+   "extra": []
+  },
+  {
+   "id": 10270,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13841: speculative : add native DFly2 drafting for HY4 Flash (#35929)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13841",
+   "published_at": "2026-12-30T19:11:11Z",
+   "extra": []
+  },
+  {
+   "id": 10547,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Hugging Face Hub Launches Harness Adapters Radar and Run Radar",
+   "url": "https://rss.bz/post/hugging-face-harness-adapters-radar",
+   "published_at": "2026-12-30T19:11:48Z",
+   "extra": []
+  },
+  {
+   "id": 10546,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Telegram's TinyASR Tops Hugging Face Across All Categories",
+   "url": "https://rss.bz/post/telegram-tinyasr-tops-hugging-face",
+   "published_at": "2026-12-30T19:12:01Z",
+   "extra": []
+  },
+  {
+   "id": 11092,
+   "source": "Hacker News",
+   "label": "imgur.com",
+   "title": "Claude 5.6 now bans genealogical research?",
+   "url": "https://imgur.com/a/3YQon9a",
+   "published_at": "2026-12-30T19:13:52Z",
+   "extra": [
+    {
+     "label": "HN discussion (113 points)",
+     "url": "https://news.ycombinator.com/item?id=51122825"
+    }
+   ]
+  },
+  {
+   "id": 10271,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13840",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13840",
+   "published_at": "2026-12-30T19:16:44Z",
+   "extra": []
+  },
+  {
+   "id": 10626,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13842",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13842",
+   "published_at": "2026-12-30T20:16:23Z",
+   "extra": []
+  },
+  {
+   "id": 11482,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "Perplexity CLI Can Now Import Claude Code and Codex Sessions",
+   "url": "https://rss.bz/post/perplexity-cli-import-claude-code-codex-sessions",
+   "published_at": "2026-12-30T20:45:50Z",
+   "extra": []
+  },
+  {
+   "id": 11914,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13843",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13843",
+   "published_at": "2026-12-30T23:01:13Z",
+   "extra": []
+  },
+  {
+   "id": 11833,
+   "source": "AI Pulse",
+   "label": "AI Pulse",
+   "title": "AI Daily · Dec 30, 2026: Google Files Material Cybersecurity Incident With SEC Over Stolen Gemini Code",
+   "url": "https://rss.bz/digest/2026-12-30",
+   "published_at": "2026-12-30T23:01:36Z",
+   "extra": []
+  },
+  {
+   "id": 12232,
+   "source": "GitHub: ggml-org/llama.cpp",
+   "label": "GitHub: ggml-org/llama.cpp",
+   "title": "b13844",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13844",
+   "published_at": "2026-12-31T00:16:57Z",
+   "extra": []
+  }
+ ],
+ "links": {
+  "29": {
+   "url": "https://x.com/jammastergirish/status/2137966957131661434",
+   "host": "x.com",
+   "text": "critique",
+   "news_id": 7158
+  },
+  "31": {
+   "url": "https://x.com/AndrewCurran_/status/2137983950173913309",
+   "host": "x.com",
+   "text": "assessment",
+   "news_id": 7158
+  },
+  "44": {
+   "url": "https://x.com/jwblackwell/status/2138043386007625740",
+   "host": "x.com",
+   "text": "finding",
+   "news_id": 7158
+  },
+  "51": {
+   "url": "https://x.com/GeorgeLubaretsi/status/2138044288638337072",
+   "host": "x.com",
+   "text": "incident",
+   "news_id": 7158
+  },
+  "52": {
+   "url": "https://x.com/zeeg/status/2137976035258036504",
+   "host": "x.com",
+   "text": "corroboration",
+   "news_id": 7158
+  },
+  "53": {
+   "url": "https://x.com/unusual_whales/status/2137961091346858017",
+   "host": "x.com",
+   "text": "report",
+   "news_id": 7158
+  },
+  "56": {
+   "url": "https://x.com/durov/status/2137949554876313742",
+   "host": "x.com",
+   "text": "announcement",
+   "news_id": 7158
+  },
+  "57": {
+   "url": "https://x.com/EHxuban11/status/2137954449670713640",
+   "host": "x.com",
+   "text": "release",
+   "news_id": 7158
+  },
+  "59": {
+   "url": "https://x.com/speridlabs/status/2137957621554364627",
+   "host": "x.com",
+   "text": "launch",
+   "news_id": 7158
+  },
+  "60": {
+   "url": "https://x.com/fal/status/2137970485270839797",
+   "host": "x.com",
+   "text": "fal",
+   "news_id": 7158
+  },
+  "63": {
+   "url": "https://x.com/vllm_project/status/2137936882143211929",
+   "host": "x.com",
+   "text": "thread",
+   "news_id": 7158
+  },
+  "64": {
+   "url": "https://x.com/vllm_project/status/2137936928737833276",
+   "host": "x.com",
+   "text": "hardware specs",
+   "news_id": 7158
+  },
+  "67": {
+   "url": "https://x.com/kimmonismus/status/2137906589948416310",
+   "host": "x.com",
+   "text": "report",
+   "news_id": 7158
+  },
+  "68": {
+   "url": "https://x.com/scaling01/status/2138001825794240568",
+   "host": "x.com",
+   "text": "observation",
+   "news_id": 7158
+  },
+  "90": {
+   "url": "https://x.com/simonw/status/2138085313545457866",
+   "host": "x.com",
+   "text": "report",
+   "news_id": 7158
+  },
+  "103": {
+   "url": "https://x.com/LuluGNavarro/status/2138019239911198876",
+   "host": "x.com",
+   "text": "NYT summary",
+   "news_id": 7158
+  },
+  "104": {
+   "url": "https://x.com/alexandr_wang/status/2138041488231879045",
+   "host": "x.com",
+   "text": "apology",
+   "news_id": 7158
+  },
+  "105": {
+   "url": "https://x.com/_sholtodouglas/status/2138032335022850214",
+   "host": "x.com",
+   "text": "context",
+   "news_id": 7158
+  },
+  "106": {
+   "url": "https://x.com/steph_palazzolo/status/2137944109692367214",
+   "host": "x.com",
+   "text": "report",
+   "news_id": 7158
+  },
+  "119": {
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ywik73/minicpmo_55_just_dropped_35ba3b_fullduplex/",
+   "host": "reddit.com",
+   "text": "MiniCPM-o 5.5 just dropped — 35B-A3B full-duplex multimodal model",
+   "news_id": 7158
+  },
+  "138": {
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+   "host": "reddit.com",
+   "text": "So, Umber Finch is gone, but what is \"Glistening Summit\"? I found evidence of another device fingerprinting mechanism i…",
+   "news_id": 7158
+  },
+  "139": {
+   "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/umber-finch/20.3155.2/verification.json",
+   "host": "github.com",
+   "text": "20.3155.2 verification artifact",
+   "news_id": 7158
+  },
+  "140": {
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "host": "support.claude.com",
+   "text": "removing the fraud-prevention test",
+   "news_id": 7158
+  }
+ },
+ "pages": {
+  "10": {
+   "url": "https://arxiv.org/abs/2612.44245",
+   "host": "arxiv.org"
+  },
+  "11": {
+   "url": "https://arxiv.org/html/2612.44245",
+   "host": "arxiv.org"
+  },
+  "13": {
+   "url": "https://math.mit.edu/~drew/gln/",
+   "host": "math.mit.edu"
+  },
+  "14": {
+   "url": "https://arxiv.org/html/2612.47147",
+   "host": "arxiv.org"
+  },
+  "15": {
+   "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+   "host": "thenextweb.com"
+  },
+  "16": {
+   "url": "https://github.com/facebookresearch/stem-fission",
+   "host": "github.com"
+  },
+  "19": {
+   "url": "https://github.com/OpenBMB/MiniCPM-o",
+   "host": "github.com"
+  },
+  "21": {
+   "url": "https://i10x.ai/news/kimi-life-science-plugin-databases-pricing-privacy",
+   "host": "i10x.ai"
+  },
+  "22": {
+   "url": "https://github.com/constantterm/gln",
+   "host": "github.com"
+  },
+  "23": {
+   "url": "https://arxiv.org/abs/2612.43788",
+   "host": "arxiv.org"
+  },
+  "24": {
+   "url": "https://github.com/speridlabs/mundus-dev",
+   "host": "github.com"
+  },
+  "25": {
+   "url": "https://github.com/LibreYOLO/libreyolo26",
+   "host": "github.com"
+  },
+  "26": {
+   "url": "https://dailyaibrief.com/news/openai-prospective-corporate-clients-anthropic-only-the-information-Itq82huI",
+   "host": "dailyaibrief.com"
+  },
+  "27": {
+   "url": "https://www.kaamel.com/blog/en-claude-desktop-privacy-audit/",
+   "host": "kaamel.com"
+  },
+  "30": {
+   "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+   "host": "github.com"
+  },
+  "35": {
+   "url": "https://pandaily.com/xiaomi-robotics-2-embodied-model-20-hour-factory-run",
+   "host": "pandaily.com"
+  },
+  "37": {
+   "url": "https://explainx.ai/blog/claude-desktop-sift-glistening-summit-fingerprinting-after-umber-finch-claimed-vs-verified-december-2026",
+   "host": "explainx.ai"
+  },
+  "39": {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-falls-2-report-trained-214811615.html",
+   "host": "finance.yahoo.com"
+  },
+  "41": {
+   "url": "https://neurohive.io/en/news/qwen-image-3-5-alibaba-image-editing-model/",
+   "host": "neurohive.io"
+  },
+  "42": {
+   "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+   "host": "the-decoder.com"
+  }
+ },
+ "run": {
+  "cost_usd": 3.6082,
+  "web_searches": 46,
+  "web_fetches": 117,
+  "steps": {
+   "writer": {
+    "cost_usd": 2.3636303000000005,
+    "turns": 89,
+    "duration_s": 234,
+    "web_searches": 30,
+    "web_fetches": 57
+   },
+   "verifier": {
+    "cost_usd": 1.2446097,
+    "turns": 78,
+    "duration_s": 121,
+    "web_searches": 16,
+    "web_fetches": 60
+   }
+  },
+  "seconds": {
+   "select": 0,
+   "write": 235,
+   "verify": 121
+  }
+ },
+ "verification": {
+  "status": "verified",
+  "checked_at": "2026-12-31T01:26:00Z",
+  "corrections": 0,
+  "removed": 0,
+  "skipped": 0
+ }
+}
