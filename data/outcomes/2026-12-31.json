@@ -1,0 +1,357 @@
+{
+ "schema_version": 7,
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T13:53:22Z",
+ "window_start": "2026-12-30T13:45:00Z",
+ "window_end": "2026-12-31T13:45:00Z",
+ "model": "claude-opus-5-6",
+ "prompts": {
+  "writer": "2026-12-30.c5c34a7a",
+  "forecaster": "2026-12-30.72dcc25c",
+  "verifier": "2026-12-30.317d81ba"
+ },
+ "news_impact_level": 3,
+ "overall_tilt": "negative",
+ "items": {
+  "critical": 0,
+  "high": 2,
+  "medium": 15,
+  "low": 51
+ },
+ "article_count": 81,
+ "story_count": 68,
+ "flat_band_pct": 0.3,
+ "session": {
+  "date": null,
+  "market_closed": false,
+  "holiday": null
+ },
+ "flags": {
+  "scored": null,
+  "not_scored_reason": null,
+  "in_track_record": null,
+  "not_in_record_reason": null
+ },
+ "indexes": [
+  {
+   "index": "sp500",
+   "name": "S&P 500",
+   "symbol": "^GSPC",
+   "forecast": {
+    "tilt": "negative",
+    "expected_move_level": 2,
+    "reason": "SPY was down 0.28% at 8:50 AM, after jobless claims, reflecting the oil jump and higher Treasury yields, so the odds lean down; the small gap and only minor events left trim the extreme band, while an undecided Iran strike keeps large moves possible.",
+    "band_probs": [
+     0.23,
+     0.44,
+     0.19,
+     0.09,
+     0.05
+    ],
+    "direction_probs": {
+     "up": 0.31,
+     "down": 0.47,
+     "flat": 0.22
+    }
+   },
+   "inputs": {
+    "typical_move_pct": 0.6,
+    "sessions_used": 60,
+    "default_used": false,
+    "band_edges_pct": [
+     0.3,
+     0.9,
+     1.5,
+     2.4
+    ],
+    "base_rate_bands_pct": [
+     20,
+     43,
+     18,
+     10,
+     8
+    ],
+    "base_rate_direction_pct": {
+     "up": 38,
+     "down": 42,
+     "flat": 20
+    },
+    "flat_band_pct": 0.3,
+    "futures_change_pct": -0.2796,
+    "futures_quote_time": "2026-12-31T13:50:08Z",
+    "futures_symbol": "SPY",
+    "futures_age_minutes": 0,
+    "events_ahead": 7,
+    "major_events_ahead": 0
+   },
+   "review": {
+    "small_band_flag": null
+   },
+   "scores": {
+    "rps_size": null,
+    "brier_direction": null,
+    "baseline_base_rate_rps_size": null,
+    "baseline_base_rate_brier_direction": null,
+    "baseline_futures_brier_direction": null,
+    "baseline_futures_rps_size": null
+   },
+   "actual": {
+    "prev_close": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "close": null,
+    "volume": null,
+    "change_pct": null,
+    "change_pct_graded": null,
+    "multiple_of_typical": null,
+    "actual_move_level": null
+   },
+   "verdicts": {
+    "direction": null,
+    "size": null,
+    "size_error_levels": null
+   }
+  },
+  {
+   "index": "nasdaq",
+   "name": "Nasdaq Composite",
+   "symbol": "^IXIC",
+   "forecast": {
+    "tilt": "negative",
+    "expected_move_level": 2,
+    "reason": "QQQ was down 0.40% at 8:50 AM as the 10-year yield topped 5.1%, which weighs on this technology-heavy index; that gap is small against its 1.09% typical move and only minor releases remain, so size shifts slightly toward the smaller bands.",
+    "band_probs": [
+     0.29,
+     0.48,
+     0.14,
+     0.06,
+     0.03
+    ],
+    "direction_probs": {
+     "up": 0.35,
+     "down": 0.5,
+     "flat": 0.15
+    }
+   },
+   "inputs": {
+    "typical_move_pct": 1.09,
+    "sessions_used": 60,
+    "default_used": false,
+    "band_edges_pct": [
+     0.55,
+     1.64,
+     2.73,
+     4.36
+    ],
+    "base_rate_bands_pct": [
+     25,
+     50,
+     13,
+     7,
+     5
+    ],
+    "base_rate_direction_pct": {
+     "up": 42,
+     "down": 47,
+     "flat": 12
+    },
+    "flat_band_pct": 0.3,
+    "futures_change_pct": -0.4002,
+    "futures_quote_time": "2026-12-31T13:50:08Z",
+    "futures_symbol": "QQQ",
+    "futures_age_minutes": 0,
+    "events_ahead": 7,
+    "major_events_ahead": 0
+   },
+   "review": {
+    "small_band_flag": null
+   },
+   "scores": {
+    "rps_size": null,
+    "brier_direction": null,
+    "baseline_base_rate_rps_size": null,
+    "baseline_base_rate_brier_direction": null,
+    "baseline_futures_brier_direction": null,
+    "baseline_futures_rps_size": null
+   },
+   "actual": {
+    "prev_close": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "close": null,
+    "volume": null,
+    "change_pct": null,
+    "change_pct_graded": null,
+    "multiple_of_typical": null,
+    "actual_move_level": null
+   },
+   "verdicts": {
+    "direction": null,
+    "size": null,
+    "size_error_levels": null
+   }
+  },
+  {
+   "index": "dow",
+   "name": "Dow Jones Industrial Average",
+   "symbol": "^DJI",
+   "forecast": {
+    "tilt": "negative",
+    "expected_move_level": 2,
+    "reason": "DIA was down 0.41% at 8:18 AM, before jobless claims, as oil and yields rose, tilting this industrial- and financial-heavy index down; the reading is old, so the shift is moderate, and a modest gap with only minor events left trims the extreme band.",
+    "band_probs": [
+     0.25,
+     0.41,
+     0.19,
+     0.1,
+     0.05
+    ],
+    "direction_probs": {
+     "up": 0.29,
+     "down": 0.46,
+     "flat": 0.25
+    }
+   },
+   "inputs": {
+    "typical_move_pct": 0.56,
+    "sessions_used": 60,
+    "default_used": false,
+    "band_edges_pct": [
+     0.28,
+     0.84,
+     1.4,
+     2.24
+    ],
+    "base_rate_bands_pct": [
+     25,
+     38,
+     18,
+     12,
+     7
+    ],
+    "base_rate_direction_pct": {
+     "up": 37,
+     "down": 37,
+     "flat": 27
+    },
+    "flat_band_pct": 0.3,
+    "futures_change_pct": -0.407,
+    "futures_quote_time": "2026-12-31T13:18:00Z",
+    "futures_symbol": "DIA",
+    "futures_age_minutes": 32,
+    "events_ahead": 7,
+    "major_events_ahead": 0
+   },
+   "review": {
+    "small_band_flag": null
+   },
+   "scores": {
+    "rps_size": null,
+    "brier_direction": null,
+    "baseline_base_rate_rps_size": null,
+    "baseline_base_rate_brier_direction": null,
+    "baseline_futures_brier_direction": null,
+    "baseline_futures_rps_size": null
+   },
+   "actual": {
+    "prev_close": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "close": null,
+    "volume": null,
+    "change_pct": null,
+    "change_pct_graded": null,
+    "multiple_of_typical": null,
+    "actual_move_level": null
+   },
+   "verdicts": {
+    "direction": null,
+    "size": null,
+    "size_error_levels": null
+   }
+  },
+  {
+   "index": "russell2000",
+   "name": "Russell 2000",
+   "symbol": "^RUT",
+   "forecast": {
+    "tilt": "negative",
+    "expected_move_level": 2,
+    "reason": "IWM was down 0.35% at 8:49 AM, after jobless claims, as the 10-year yield topped 5.1%, a burden for small companies and regional banks; the modest gap and only minor events left slightly trim the extreme band, with Iran still unresolved.",
+    "band_probs": [
+     0.25,
+     0.41,
+     0.21,
+     0.08,
+     0.05
+    ],
+    "direction_probs": {
+     "up": 0.34,
+     "down": 0.46,
+     "flat": 0.2
+    }
+   },
+   "inputs": {
+    "typical_move_pct": 0.69,
+    "sessions_used": 60,
+    "default_used": false,
+    "band_edges_pct": [
+     0.34,
+     1.03,
+     1.72,
+     2.76
+    ],
+    "base_rate_bands_pct": [
+     25,
+     38,
+     22,
+     7,
+     8
+    ],
+    "base_rate_direction_pct": {
+     "up": 42,
+     "down": 38,
+     "flat": 20
+    },
+    "flat_band_pct": 0.3,
+    "futures_change_pct": -0.3544,
+    "futures_quote_time": "2026-12-31T13:49:21Z",
+    "futures_symbol": "IWM",
+    "futures_age_minutes": 1,
+    "events_ahead": 7,
+    "major_events_ahead": 0
+   },
+   "review": {
+    "small_band_flag": null
+   },
+   "scores": {
+    "rps_size": null,
+    "brier_direction": null,
+    "baseline_base_rate_rps_size": null,
+    "baseline_base_rate_brier_direction": null,
+    "baseline_futures_brier_direction": null,
+    "baseline_futures_rps_size": null
+   },
+   "actual": {
+    "prev_close": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "close": null,
+    "volume": null,
+    "change_pct": null,
+    "change_pct_graded": null,
+    "multiple_of_typical": null,
+    "actual_move_level": null
+   },
+   "verdicts": {
+    "direction": null,
+    "size": null,
+    "size_error_levels": null
+   }
+  }
+ ]
+}

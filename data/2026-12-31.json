@@ -1,0 +1,2497 @@
+{
+ "schema_version": 2,
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T13:53:22Z",
+ "window_start": "2026-12-30T13:45:00Z",
+ "window_end": "2026-12-31T13:45:00Z",
+ "timezone": "America/New_York",
+ "display_timezone": "America/New_York",
+ "model": "claude-opus-5-6",
+ "item_count": 81,
+ "sources": {
+  "CNBC Top": 22,
+  "Fed": 1,
+  "MarketWatch Top": 23,
+  "PR Newswire M&A": 7,
+  "WSJ Markets": 28
+ },
+ "index_bands": {
+  "multiples": [
+   0.5,
+   1.5,
+   2.5,
+   4.0
+  ],
+  "flat_band_pct": 0.3,
+  "indexes": {
+   "sp500": {
+    "typical": 0.6,
+    "sessions": 60,
+    "edges": [
+     0.3,
+     0.9,
+     1.5,
+     2.4
+    ],
+    "shares": [
+     20,
+     43,
+     18,
+     10,
+     8
+    ],
+    "direction_shares": {
+     "up": 38,
+     "down": 42,
+     "flat": 20
+    }
+   },
+   "nasdaq": {
+    "typical": 1.09,
+    "sessions": 60,
+    "edges": [
+     0.55,
+     1.64,
+     2.73,
+     4.36
+    ],
+    "shares": [
+     25,
+     50,
+     13,
+     7,
+     5
+    ],
+    "direction_shares": {
+     "up": 42,
+     "down": 47,
+     "flat": 12
+    }
+   },
+   "dow": {
+    "typical": 0.56,
+    "sessions": 60,
+    "edges": [
+     0.28,
+     0.84,
+     1.4,
+     2.24
+    ],
+    "shares": [
+     25,
+     38,
+     18,
+     12,
+     7
+    ],
+    "direction_shares": {
+     "up": 37,
+     "down": 37,
+     "flat": 27
+    }
+   },
+   "russell2000": {
+    "typical": 0.69,
+    "sessions": 60,
+    "edges": [
+     0.34,
+     1.03,
+     1.72,
+     2.76
+    ],
+    "shares": [
+     25,
+     38,
+     22,
+     7,
+     8
+    ],
+    "direction_shares": {
+     "up": 42,
+     "down": 38,
+     "flat": 20
+    }
+   }
+  }
+ },
+ "forecast_cutoff": "2026-12-31T13:50:10Z",
+ "futures": {
+  "source": "yfinance ETF 1m",
+  "mode": "live",
+  "fetched_at": "2026-12-31T13:50:10Z",
+  "note": null,
+  "quotes": {
+   "sp500": {
+    "symbol": "SPY",
+    "name": "SPY, an S&P 500 ETF",
+    "source": "yfinance ETF 1m",
+    "instrument": "etf",
+    "price": 727.57,
+    "prior_settle": 729.61,
+    "change_pct": -0.2796,
+    "quote_time": "2026-12-31T13:50:08Z",
+    "time_label": "8:50 AM EST on Thursday, December 31",
+    "age_minutes": 0,
+    "after_data": true,
+    "stale": false
+   },
+   "nasdaq": {
+    "symbol": "QQQ",
+    "name": "QQQ, a Nasdaq-100 ETF",
+    "source": "yfinance ETF 1m",
+    "instrument": "etf",
+    "price": 666.95,
+    "prior_settle": 669.63,
+    "change_pct": -0.4002,
+    "quote_time": "2026-12-31T13:50:08Z",
+    "time_label": "8:50 AM EST on Thursday, December 31",
+    "age_minutes": 0,
+    "after_data": true,
+    "stale": false
+   },
+   "dow": {
+    "symbol": "DIA",
+    "name": "DIA, a Dow ETF",
+    "source": "yfinance ETF 1m",
+    "instrument": "etf",
+    "price": 496.77,
+    "prior_settle": 498.8,
+    "change_pct": -0.407,
+    "quote_time": "2026-12-31T13:18:00Z",
+    "time_label": "8:18 AM EST on Thursday, December 31",
+    "age_minutes": 32,
+    "after_data": false,
+    "stale": true
+   },
+   "russell2000": {
+    "symbol": "IWM",
+    "name": "IWM, a Russell 2000 ETF",
+    "source": "yfinance ETF 1m",
+    "instrument": "etf",
+    "price": 261.52,
+    "prior_settle": 262.45,
+    "change_pct": -0.3544,
+    "quote_time": "2026-12-31T13:49:21Z",
+    "time_label": "8:49 AM EST on Thursday, December 31",
+    "age_minutes": 1,
+    "after_data": true,
+    "stale": false
+   }
+  },
+  "readings": {
+   "sp500": [
+    {
+     "symbol": "SPY",
+     "name": "SPY, an S&P 500 ETF",
+     "source": "yfinance ETF 1m",
+     "instrument": "etf",
+     "price": 727.57,
+     "prior_settle": 729.61,
+     "change_pct": -0.2796,
+     "quote_time": "2026-12-31T13:50:08Z",
+     "time_label": "8:50 AM EST on Thursday, December 31",
+     "age_minutes": 0,
+     "after_data": true,
+     "stale": false
+    },
+    {
+     "symbol": "ES=F",
+     "name": "S&P 500 futures",
+     "source": "yfinance",
+     "instrument": "future",
+     "price": 7349.25,
+     "prior_settle": 7391.5,
+     "change_pct": -0.5716,
+     "quote_time": "2026-12-31T13:04:59Z",
+     "time_label": "8:04 AM EST on Thursday, December 31",
+     "age_minutes": 45,
+     "after_data": false,
+     "stale": true
+    }
+   ],
+   "nasdaq": [
+    {
+     "symbol": "QQQ",
+     "name": "QQQ, a Nasdaq-100 ETF",
+     "source": "yfinance ETF 1m",
+     "instrument": "etf",
+     "price": 666.95,
+     "prior_settle": 669.63,
+     "change_pct": -0.4002,
+     "quote_time": "2026-12-31T13:50:08Z",
+     "time_label": "8:50 AM EST on Thursday, December 31",
+     "age_minutes": 0,
+     "after_data": true,
+     "stale": false
+    },
+    {
+     "symbol": "NQ=F",
+     "name": "Nasdaq-100 futures",
+     "source": "yfinance",
+     "instrument": "future",
+     "price": 27601.5,
+     "prior_settle": 27819.25,
+     "change_pct": -0.7827,
+     "quote_time": "2026-12-31T13:04:59Z",
+     "time_label": "8:04 AM EST on Thursday, December 31",
+     "age_minutes": 45,
+     "after_data": false,
+     "stale": true
+    }
+   ],
+   "dow": [
+    {
+     "symbol": "DIA",
+     "name": "DIA, a Dow ETF",
+     "source": "yfinance ETF 1m",
+     "instrument": "etf",
+     "price": 496.77,
+     "prior_settle": 498.8,
+     "change_pct": -0.407,
+     "quote_time": "2026-12-31T13:18:00Z",
+     "time_label": "8:18 AM EST on Thursday, December 31",
+     "age_minutes": 32,
+     "after_data": false,
+     "stale": true
+    },
+    {
+     "symbol": "YM=F",
+     "name": "Dow futures",
+     "source": "yfinance",
+     "instrument": "future",
+     "price": 50039.0,
+     "prior_settle": 50315.0,
+     "change_pct": -0.5485,
+     "quote_time": "2026-12-31T13:04:59Z",
+     "time_label": "8:04 AM EST on Thursday, December 31",
+     "age_minutes": 45,
+     "after_data": false,
+     "stale": true
+    }
+   ],
+   "russell2000": [
+    {
+     "symbol": "IWM",
+     "name": "IWM, a Russell 2000 ETF",
+     "source": "yfinance ETF 1m",
+     "instrument": "etf",
+     "price": 261.52,
+     "prior_settle": 262.45,
+     "change_pct": -0.3544,
+     "quote_time": "2026-12-31T13:49:21Z",
+     "time_label": "8:49 AM EST on Thursday, December 31",
+     "age_minutes": 1,
+     "after_data": true,
+     "stale": false
+    },
+    {
+     "symbol": "RTY=F",
+     "name": "Russell 2000 futures",
+     "source": "yfinance",
+     "instrument": "future",
+     "price": 2648.9,
+     "prior_settle": 2663.5,
+     "change_pct": -0.5482,
+     "quote_time": "2026-12-31T13:04:59Z",
+     "time_label": "8:04 AM EST on Thursday, December 31",
+     "age_minutes": 45,
+     "after_data": false,
+     "stale": true
+    }
+   ]
+  }
+ },
+ "prompts": {
+  "writer": "2026-12-30.c5c34a7a",
+  "forecaster": "2026-12-30.72dcc25c",
+  "verifier": "2026-12-30.317d81ba"
+ },
+ "report": {
+  "impact_level": 3,
+  "tilt": "negative",
+  "index_impact": [
+   {
+    "index": "sp500",
+    "tilt": "negative",
+    "level": 2,
+    "reason": "SPY was down 0.28% at 8:50 AM, after jobless claims, reflecting the oil jump and higher Treasury yields, so the odds lean down; the small gap and only minor events left trim the extreme band, while an undecided Iran strike keeps large moves possible.",
+    "band_probs": [
+     0.23,
+     0.44,
+     0.19,
+     0.09,
+     0.05
+    ],
+    "direction_probs": {
+     "up": 0.31,
+     "down": 0.47,
+     "flat": 0.22
+    }
+   },
+   {
+    "index": "nasdaq",
+    "tilt": "negative",
+    "level": 2,
+    "reason": "QQQ was down 0.40% at 8:50 AM as the 10-year yield topped 5.1%, which weighs on this technology-heavy index; that gap is small against its 1.09% typical move and only minor releases remain, so size shifts slightly toward the smaller bands.",
+    "band_probs": [
+     0.29,
+     0.48,
+     0.14,
+     0.06,
+     0.03
+    ],
+    "direction_probs": {
+     "up": 0.35,
+     "down": 0.5,
+     "flat": 0.15
+    }
+   },
+   {
+    "index": "dow",
+    "tilt": "negative",
+    "level": 2,
+    "reason": "DIA was down 0.41% at 8:18 AM, before jobless claims, as oil and yields rose, tilting this industrial- and financial-heavy index down; the reading is old, so the shift is moderate, and a modest gap with only minor events left trims the extreme band.",
+    "band_probs": [
+     0.25,
+     0.41,
+     0.19,
+     0.1,
+     0.05
+    ],
+    "direction_probs": {
+     "up": 0.29,
+     "down": 0.46,
+     "flat": 0.25
+    }
+   },
+   {
+    "index": "russell2000",
+    "tilt": "negative",
+    "level": 2,
+    "reason": "IWM was down 0.35% at 8:49 AM, after jobless claims, as the 10-year yield topped 5.1%, a burden for small companies and regional banks; the modest gap and only minor events left slightly trim the extreme band, with Iran still unresolved.",
+    "band_probs": [
+     0.25,
+     0.41,
+     0.21,
+     0.08,
+     0.05
+    ],
+    "direction_probs": {
+     "up": 0.34,
+     "down": 0.46,
+     "flat": 0.2
+    }
+   }
+  ],
+  "headline": "As of 8:30 a.m. ET Thursday, a report that Trump was weighing major new strikes on Iran had sent oil up about 6% and the 10-year Treasury yield above 5.1% in early trading. S&P 500 futures were down about 0.4% pre-market, after the index fell 0.8% Wednesday, its third straight loss.",
+  "tiers": [
+   {
+    "tier": "high",
+    "summary": "Oil jumped about 6% on a report that Trump was weighing major new strikes on Iran, and the 10-year Treasury yield rose 8 basis points to 5.139%.",
+    "items": [
+     {
+      "title": "Oil jumps about 6% on report Trump is weighing new Iran strikes",
+      "summary": "Brent rose 5.9% to $89.31 a barrel and WTI 5.9% to $80.88 by 5:30 a.m. ET Thursday, after the New York Times reported that Trump was seriously considering a return to major strikes on Iran. The jump revived inflation worries and weighed on stock futures.",
+      "tilt": "negative",
+      "tickers": [
+       "XOM",
+       "CVX",
+       "OXY",
+       "UAL",
+       "AAL"
+      ],
+      "news_ids": [
+       107421,
+       104329,
+       105487,
+       107974,
+       108248
+      ],
+      "detail": [
+       "No final decision had been made, and the timing and scale of any strikes were unclear, according to the report, which cited U.S. and Israeli officials.",
+       "Pre-market, Dow futures were down 0.5%, S&P 500 futures 0.4% and Nasdaq-100 futures 0.5%.",
+       "United and American Airlines each fell more than 2% pre-market as fuel costs rose, while oil producers gained.",
+       "The move more than reversed Wednesday's 3.3% drop in WTI to $76.36, which followed a surprise rise in U.S. crude stockpiles.",
+       "Attacks on ships in the Strait of Hormuz have constrained supply this year, and efforts to end the roughly 10-month war have stalled.",
+       "Brent was on track for a 47% gain in 2026 and WTI for 41%, the biggest annual rises in five years."
+      ],
+      "extra_sources": [
+       {
+        "title": "CNBC: Stock futures fall as traders limp into final trading day of 2026: Live updates",
+        "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+       },
+       {
+        "title": "Investrade: Morning Preview, December 31, 2026",
+        "url": "https://investrade.com/morning-preview-december-31-2026/"
+       },
+       {
+        "title": "StockAnalysis: US crude falls 3.3% to $76.36 after surprise 5M-barrel rise in stockpiles",
+        "url": "https://stockanalysis.com/news/oil-falls-us-crude-inventories-build-december-2026/"
+       }
+      ],
+      "tier_reason": "Brent and WTI futures were each up 5.9% by 5:30 a.m. ET Thursday, to $89.31 and $80.88, after the New York Times report late Wednesday; oil matters now because it feeds inflation while the Fed is raising rates.",
+      "link_ids": [
+       107421,
+       104329,
+       105487,
+       107974,
+       108248
+      ]
+     },
+     {
+      "title": "10-year Treasury yield tops 5.1% as oil fuels inflation worries",
+      "summary": "The 10-year Treasury yield rose 8 basis points to 5.139% early Thursday as higher oil prices added to inflation and rate-hike concerns. Higher yields raise borrowing costs and reduce what investors will pay for stocks.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       107571,
+       107239,
+       108699
+      ],
+      "detail": [
+       "The 30-year yield also rose 8 basis points, to 5.555%, and the 2-year rose 5 basis points to 4.814%.",
+       "Trading was thinned by the holiday, which can exaggerate moves.",
+       "If the level holds, it would likely be the first year-end close above 5% since 2001.",
+       "Weekly jobless claims, released at 8:30 a.m. ET, came in at 188,000, matching the consensus forecast; no yield reaction to them was found in the sources.",
+       "CNBC also cited two broader pressures on yields: federal debt above $40 trillion and AI companies competing for capital."
+      ],
+      "extra_sources": [
+       {
+        "title": "Premarket Daily: WTI crude jumps 4.4% on Iran strike report",
+        "url": "https://premarketdaily.com/2026/12/31/wti-crude-jumps-4-4-on-report-trump-is-weighing-new-strikes-on-iran/"
+       },
+       {
+        "title": "PANews: US Initial Jobless Claims for Week Ending Dec 26: 188,000",
+        "url": "https://panews.io/articles/01a2cc57-032b-717f-8b46-d455a5586d82"
+       }
+      ],
+      "tier_reason": "The 10-year yield rose 8 basis points to 5.139% early Thursday from about 5.06% at Wednesday's close as oil jumped, raising the rate used to value stocks and price loans.",
+      "link_ids": [
+       107571,
+       107239,
+       108699
+      ]
+     }
+    ]
+   },
+   {
+    "tier": "medium",
+    "summary": "Fed minutes pointed to more rate hikes, a 15% refined copper tariff lifted Freeport-McMoRan 13% pre-market, SpaceX fell about 2%, and Snap settled with states for up to $500 million.",
+    "items": [
+     {
+      "title": "Fed minutes point to more rate hikes; stocks fall for a third day",
+      "summary": "Almost all Fed officials expected further rate hikes to be appropriate, and some said larger moves could be needed, minutes of the December 8-9 meeting showed. The S&P 500 closed down 0.84% Wednesday, though it was already falling before the 2 p.m. ET release.",
+      "tilt": "negative",
+      "tickers": [
+       "NVDA",
+       "META"
+      ],
+      "news_ids": [
+       101591,
+       101387,
+       100380,
+       102431
+      ],
+      "detail": [
+       "The December vote for a quarter-point hike, to a 4%-4.25% range, was unanimous, but a couple of officials had favored a half point.",
+       "Futures put the odds of another quarter-point hike at the January 26-27 meeting at about 85%.",
+       "Most officials said progress toward 2% inflation had stalled, citing data center demand, energy prices and tariffs.",
+       "The Dow fell 0.98% and the Nasdaq 0.83% Wednesday, with all 11 S&P 500 sector funds lower.",
+       "The WSJ linked the losses to the minutes; other reports pointed to weakness in big tech and AI chip stocks, with Nvidia and Meta each down more than 2%.",
+       "The 10-year Treasury yield ended Wednesday about 1 basis point lower, at 5.06%."
+      ],
+      "extra_sources": [
+       {
+        "title": "StockTitan: Stock Market Today, December 30, 2026",
+        "url": "https://stocktitan.net/articles/stock-market-today-live-december-30-2026"
+       },
+       {
+        "title": "The Korea Times: US stocks slide for third straight day in final days of 2026",
+        "url": "https://koreatimes.co.kr/world/20261231/us-stocks-slide-for-third-straight-day-in-final-days-of-2026"
+       },
+       {
+        "title": "Premarket Daily: December 31, 2026",
+        "url": "https://premarketdaily.com/2026/12/31/wti-crude-jumps-4-4-on-report-trump-is-weighing-new-strikes-on-iran/"
+       }
+      ],
+      "link_ids": [
+       101591,
+       101387,
+       100380,
+       102431
+      ]
+     },
+     {
+      "title": "Copper and miners surge on 15% U.S. refined copper tariff",
+      "summary": "U.S. copper futures were up about 8% at 7:45 a.m. ET Thursday, after rising as much as 11% overnight, on a new 15% tariff on refined copper imports. Freeport-McMoRan jumped about 13% pre-market.",
+      "tilt": "mixed",
+      "tickers": [
+       "FCX",
+       "SCCO",
+       "TECK",
+       "RIO",
+       "BHP"
+      ],
+      "news_ids": [
+       109319,
+       106963,
+       107947
+      ],
+      "detail": [
+       "The tariff starts January 1, 2027 and rises to 30% on January 1, 2028.",
+       "Teck Resources rose about 6% and Southern Copper 5.2% pre-market.",
+       "Copper users face higher costs, and MarketWatch reported that homebuilders edged lower.",
+       "The U.S. imported an estimated 57% of the refined copper it consumed in 2025, with Chile the largest supplier.",
+       "The administration plans talks with trading partners, which could lead to country exemptions, and will propose adding more copper products in the coming weeks."
+      ],
+      "extra_sources": [
+       {
+        "title": "CNBC: Stock market live updates",
+        "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+       }
+      ],
+      "link_ids": [
+       109319,
+       106963,
+       107947
+      ]
+     },
+     {
+      "title": "SpaceX falls about 2% after report on its use of Anthropic models",
+      "summary": "SpaceX closed down about 2.3% at $151.00 on Wednesday after the New York Times reported that it secretly used Anthropic's AI models to train its Grok chatbot. Elon Musk disputed the account.",
+      "tilt": "negative",
+      "tickers": [
+       "SPCX"
+      ],
+      "news_ids": [
+       101749
+      ],
+      "detail": [
+       "The Times said Anthropic then cut off SpaceX's access; Musk said he was the one who stopped the usage, over \"tainted data.\"",
+       "Musk said the dispute was resolved rapidly and access was restored within days.",
+       "Anthropic is a large customer: its amended S-1 cites up to $120.5 billion of spending on computing capacity through 2029, which either side can cancel after initial periods ending in January and March 2027."
+      ],
+      "extra_sources": [
+       {
+        "title": "HeyGoTrade: SpaceX Stock (SPCX) Falls 2.3% on Reports of Claude Cutoff",
+        "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-31-2026/"
+       }
+      ],
+      "link_ids": [
+       101749
+      ]
+     },
+     {
+      "title": "Alphabet calls Gemini code theft material without saying why",
+      "summary": "Alphabet told the SEC that the theft of code from two Gemini AI models was a material event, but gave no financial or competitive impact. Its shares were down 1.6% on Wednesday as of about 1:30 p.m. ET.",
+      "tilt": "negative",
+      "tickers": [
+       "GOOGL",
+       "GOOG"
+      ],
+      "news_ids": [
+       100729
+      ],
+      "detail": [
+       "The breach over Christmas was disclosed Tuesday and involved Gemini 4 Hydrogen and Gemini 4 Carbon.",
+       "The filing does not say whether model weights, the core of a trained AI model, were taken.",
+       "Google said its products work normally, customer data appears untouched and there is no evidence of tampering.",
+       "Experts told CNBC the filing may reflect the value of the stolen technology and longer-term competitive risk."
+      ],
+      "extra_sources": [
+       {
+        "title": "The Korea Times: US stocks slide for third straight day",
+        "url": "https://koreatimes.co.kr/world/20261231/us-stocks-slide-for-third-straight-day-in-final-days-of-2026"
+       }
+      ],
+      "link_ids": [
+       100729
+      ]
+     },
+     {
+      "title": "Palo Alto hits a record as cybersecurity stocks rally",
+      "summary": "Palo Alto Networks hit an all-time high Wednesday, rising as much as about 5% intraday, as Google's breach disclosure lifted cybersecurity stocks. The CIBR cybersecurity fund gained 3.03% on a day when most stocks fell.",
+      "tilt": "positive",
+      "tickers": [
+       "PANW",
+       "CRWD",
+       "RBRK",
+       "S",
+       "OKTA",
+       "NRG",
+       "GEV"
+      ],
+      "news_ids": [
+       100736
+      ],
+      "detail": [
+       "Rubrik rose 10.17%, SentinelOne 7.74% and Okta 4.76%, while CrowdStrike was up more than 4% in afternoon trading.",
+       "Palo Alto rose despite a StoneX downgrade to hold, which cited valuation and its pending $4.5 billion all-stock purchase of Applied Compute.",
+       "Separately, NRG Energy signed a long-term power deal with an unnamed cloud company and plans to use GE Vernova equipment; GE Vernova gave up early gains and traded slightly lower."
+      ],
+      "extra_sources": [
+       {
+        "title": "StockTitan: Stock Market Today, December 30, 2026",
+        "url": "https://stocktitan.net/articles/stock-market-today-live-december-30-2026"
+       },
+       {
+        "title": "CNBC Investing Club: Homestretch, December 30",
+        "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html"
+       }
+      ],
+      "link_ids": [
+       100736
+      ]
+     },
+     {
+      "title": "Surprise 5 million barrel rise in U.S. crude stockpiles",
+      "summary": "U.S. crude inventories rose by 5 million barrels last week, when analysts had expected a decline, and WTI settled down 3.3% at $76.36 on Wednesday. The drop was reversed overnight by the Iran report.",
+      "tilt": "negative",
+      "tickers": [
+       "CVX",
+       "XOM",
+       "COP",
+       "OXY"
+      ],
+      "news_ids": [
+       100274
+      ],
+      "detail": [
+       "Forecasts were for a fall of 900,000 barrels in the WSJ survey and 2.1 million in a Reuters poll.",
+       "Stockpiles reached 428.3 million barrels in the week ended December 25, the second weekly increase in a row.",
+       "Energy stocks slipped Wednesday: Chevron fell 1.0%, ExxonMobil 0.7% and the XLE energy fund 0.8%."
+      ],
+      "extra_sources": [
+       {
+        "title": "StockAnalysis: US crude falls 3.3% to $76.36 after surprise 5M-barrel rise in stockpiles",
+        "url": "https://stockanalysis.com/news/oil-falls-us-crude-inventories-build-december-2026/"
+       }
+      ],
+      "link_ids": [
+       100274
+      ]
+     },
+     {
+      "title": "Bitcoin tops $51,000 on hopes for a quantum security fix",
+      "summary": "Bitcoin rose about 6% to above $51,000 early Thursday after developers showed signs of agreeing on how to protect it from quantum-computer attacks. Crypto-linked stocks rose with it before the open.",
+      "tilt": "positive",
+      "tickers": [
+       "MSTR",
+       "COIN",
+       "MARA",
+       "CRCL",
+       "BMNR"
+      ],
+      "news_ids": [
+       106822,
+       108677
+      ],
+      "detail": [
+       "Pre-market, Strategy was up about 7%, Coinbase 4.2% and Circle 4%.",
+       "The fix is not in place: reports describe a compromise between rival developer camps, with no activation date.",
+       "Bitcoin was still down about 42% for 2026."
+      ],
+      "extra_sources": [
+       {
+        "title": "Investrade: Morning Preview, December 31, 2026",
+        "url": "https://investrade.com/morning-preview-december-31-2026/"
+       },
+       {
+        "title": "CNBC: Crypto hack losses in 2026",
+        "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+       },
+       {
+        "title": "Blockonomi: Bitcoin Price Tops $51K as Developers Revise Quantum Upgrade",
+        "url": "https://blockonomi.com/bitcoin-price-tops-51k-as-developers-revise-quantum-upgrade/"
+       }
+      ],
+      "link_ids": [
+       106822,
+       108677
+      ]
+     },
+     {
+      "title": "Dollar ends 2026 near its highs",
+      "summary": "The dollar index touched a 22-month high above 107.20 in thin year-end trade before easing to just above 107.00. Saxo Markets cited expectations of Fed hikes, solid U.S. growth and safe-haven demand.",
+      "tilt": "mixed",
+      "tickers": [],
+      "news_ids": [
+       104772
+      ],
+      "detail": [
+       "The euro dipped toward $1.0550, its weakest since March 2025, before recovering to about $1.06.",
+       "Saxo tied the safe-haven demand to tensions in the Middle East and Cuba."
+      ],
+      "extra_sources": [
+       {
+        "title": "Global-View: US Session Ahead: Year-End Oil Jump Lifts Yields Before Claims",
+        "url": "https://global-view.com/market-desk/us-session-ahead-year-end-oil-jump/"
+       }
+      ],
+      "link_ids": [
+       104772
+      ]
+     },
+     {
+      "title": "Snap settles child safety case with states for up to $500 million",
+      "summary": "Snap agreed to pay up to $500 million to settle claims by a coalition of 38 attorneys general over children's use of Snapchat. Its shares rose 5.7% Wednesday.",
+      "tilt": "positive",
+      "tickers": [
+       "SNAP"
+      ],
+      "news_ids": [
+       100441
+      ],
+      "detail": [
+       "About $350 million is payable in eight yearly installments, rising to $500 million if more states or territories join.",
+       "Snap will keep teen chats for seven days by default instead of 24 hours, and will expand parental controls.",
+       "The bill is far below the $16.7 billion Meta agreed to pay in a similar case in August.",
+       "The settlement takes effect February 1, with payments subject to court approval in each state."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       100441
+      ]
+     },
+     {
+      "title": "Oura drops price and size from IPO filing",
+      "summary": "Smart ring maker Oura filed updated IPO papers with the price range and share count left blank. It had earlier sought up to $2.2 billion at a valuation of about $15.6 billion.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       101270
+      ],
+      "detail": [
+       "Oura postponed the listing on September 29, citing uncertainty in the IPO market, and gave no new timetable.",
+       "Revenue rose 92% to $1.747 billion in the fiscal year ended September 30, with net income of $136.5 million.",
+       "It still plans to list on Nasdaq under the symbol OURA."
+      ],
+      "extra_sources": [
+       {
+        "title": "StockAnalysis: Oura blanks out IPO price range in new filing",
+        "url": "https://stockanalysis.com/news/oura-ipo-filing-drops-price-range/"
+       }
+      ],
+      "link_ids": [
+       101270
+      ]
+     },
+     {
+      "title": "Palantir's Pentagon AI revenue seen doubling in 2027",
+      "summary": "Palantir's Maven military AI system has passed $1 billion in annualized revenue and will likely reach $2 billion next year, William Blair analyst Louie DiPalma said.",
+      "tilt": "positive",
+      "tickers": [
+       "PLTR"
+      ],
+      "news_ids": [
+       101970
+      ],
+      "detail": [
+       "This is an analyst estimate, not company guidance.",
+       "Only the headline and feed summary were available, and no share price reaction was found."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       101970
+      ]
+     },
+     {
+      "title": "OppFi and BNCCORP call off bank merger",
+      "summary": "Online lender OppFi and North Dakota bank holding company BNCCORP agreed to end their April merger agreement, leaving OppFi without the bank it had sought to buy.",
+      "tilt": "negative",
+      "tickers": [
+       "OPFI",
+       "BNCC"
+      ],
+      "news_ids": [
+       103258
+      ],
+      "detail": [
+       "OppFi paid BNCCORP $1,462,500 in cash, and no termination fee remains payable.",
+       "OppFi had withdrawn its applications with the OCC, the Federal Reserve and the FDIC on November 3.",
+       "The release gives no reason for the termination."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       103258
+      ]
+     },
+     {
+      "title": "Trinzic and Caris to join S&P SmallCap 600; Papa John's removed",
+      "summary": "Trinzic will replace Papa John's and Caris Life Sciences will replace NCR Atleos in the S&P SmallCap 600 in early January. Funds tracking the index must buy the additions and sell the removals.",
+      "tilt": "mixed",
+      "tickers": [
+       "TZIC",
+       "CAI",
+       "PZZA",
+       "NATL",
+       "KBR",
+       "BCO"
+      ],
+      "news_ids": [
+       103259
+      ],
+      "detail": [
+       "Trinzic joins before the open on January 4, the day its spin-off from KBR is expected to be completed.",
+       "Papa John's leaves on January 5 because S&P says it no longer represents the small-cap market.",
+       "Caris also joins on January 5, as Brink's is expected to complete its purchase of NCR Atleos soon."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       103259
+      ]
+     },
+     {
+      "title": "American Industrial Technologies to go public through SIM Acquisition",
+      "summary": "American Industrial Technologies, which distributes connected devices for telecom carriers, agreed to go public by merging with blank-check company SIM Acquisition Corp. I in a $450 million all-stock deal.",
+      "tilt": "neutral",
+      "tickers": [
+       "SIMA"
+      ],
+      "news_ids": [
+       102681
+      ],
+      "detail": [
+       "Owners will receive 45 million shares at $10.00 each, and an entity tied to the CEO can earn up to 18 million more by the end of 2029.",
+       "Closing is expected in the first quarter of 2027, subject to shareholder votes and Nasdaq approval.",
+       "The company, renamed AIT Group, is expected to trade on Nasdaq as AITG."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       102681
+      ]
+     },
+     {
+      "title": "Blueport shareholders approve merger with SingAuto",
+      "summary": "Shareholders of blank-check company Blueport Acquisition approved its $1.2 billion all-stock merger with SingAuto, a Singapore maker of refrigerated electric trucks.",
+      "tilt": "neutral",
+      "tickers": [
+       "BPAC"
+      ],
+      "news_ids": [
+       107634
+      ],
+      "detail": [
+       "SingAuto holders will receive 120 million shares of the new company, NeoCryo, valued at $10.00 each.",
+       "No closing date was given, and Nasdaq must still approve the listing under the ticker NYO."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       107634
+      ]
+     }
+    ]
+   },
+   {
+    "tier": "low",
+    "summary": "China's factory activity shrank for a third month, Democrats prepared Wall Street measures, restaurant bankruptcies hit a record, and many outlets published 2027 outlooks and personal finance columns.",
+    "items": [
+     {
+      "title": "Valvoline Global completes Luval purchase",
+      "summary": "Valvoline Global Operations completed its acquisition of Luval S.A., expanding in Latin America.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       100647
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Deals",
+      "link_ids": [
+       100647
+      ]
+     },
+     {
+      "title": "Total Military Management sold to Third Harbor Partners",
+      "summary": "Third Harbor Partners bought Total Military Management, a logistics platform for military relocations.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       102535
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Deals",
+      "link_ids": [
+       102535
+      ]
+     },
+     {
+      "title": "Luminate Bank to buy Interlinc Mortgage assets",
+      "summary": "Luminate Bank agreed to acquire strategic assets of Houston-based lender Interlinc Mortgage Services.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       103114
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Deals",
+      "link_ids": [
+       103114
+      ]
+     },
+     {
+      "title": "Restaurant bankruptcies hit a record in 2026",
+      "summary": "At least 790 restaurant bankruptcies were filed in 2026, a record, according to BankruptcyData.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       99860
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       99860
+      ]
+     },
+     {
+      "title": "Cyber insurance prices set to rise in 2027",
+      "summary": "Mounting hacking claims and a tighter reinsurance market are pushing up the cost of cyber insurance.",
+      "tilt": "mixed",
+      "tickers": [],
+      "news_ids": [
+       102129
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       102129
+      ]
+     },
+     {
+      "title": "EHang cleared to operate air taxis in Sri Lanka",
+      "summary": "Chinese air taxi maker EHang received an operator certificate from Sri Lanka, its first outside China.",
+      "tilt": "positive",
+      "tickers": [
+       "EH"
+      ],
+      "news_ids": [
+       103337
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       103337
+      ]
+     },
+     {
+      "title": "Weil Gotshal wind-down gets messy",
+      "summary": "Former partners of law firm Weil Gotshal are hiring lawyers over concern that not everyone will be paid in its wind-down.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       104448
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       104448
+      ]
+     },
+     {
+      "title": "Crypto hack losses hit a record in 2026",
+      "summary": "Crypto hack losses more than tripled to a record $9.1 billion in 2026, most of it from Binance.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       105079
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Corporate",
+      "link_ids": [
+       105079
+      ]
+     },
+     {
+      "title": "China factory activity shrinks for a third month",
+      "summary": "China's official manufacturing index contracted for a third straight month, while the non-manufacturing gauge rose to 50 from 49.7.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       104350
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       104350
+      ]
+     },
+     {
+      "title": "Democrats prepare Wall Street agenda",
+      "summary": "Democrats are preparing actions on credit cards, private equity and housing as they take control of Congress.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       100391,
+       108700
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       100391,
+       108700
+      ]
+     },
+     {
+      "title": "U.S. urges faster exit from older encryption",
+      "summary": "The NSA and cybersecurity agencies confirmed that AI has identified potential weaknesses in a type of encryption used by web browsers and bitcoin.",
+      "tilt": "mixed",
+      "tickers": [],
+      "news_ids": [
+       104044
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       104044
+      ]
+     },
+     {
+      "title": "Gold dips in early Asian trade after Fed minutes",
+      "summary": "Gold fell early in the Asian session as the Fed minutes likely raised expectations of rate hikes.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       103751
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       103751
+      ]
+     },
+     {
+      "title": "Natural gas futures steady",
+      "summary": "U.S. natural gas futures were steady as forecasts called for a milder-than-usual start to the new year.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       99544
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       99544
+      ]
+     },
+     {
+      "title": "Prediction markets split on 2027 rate hikes",
+      "summary": "Prediction market traders see similar odds of 25, 50 or 75 basis points of Fed hikes next year.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       101884
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       101884
+      ]
+     },
+     {
+      "title": "U.S. uses Venezuelan oil to pressure Cuba",
+      "summary": "Cuba's crude imports have collapsed this year under U.S. pressure, with little sign so far of wider shipping disruption.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       100726
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       100726
+      ]
+     },
+     {
+      "title": "Pentagon says China rehearsed keeping U.S. out of a Taiwan conflict",
+      "summary": "A Pentagon report said China has expanded its options to strike, blockade or seize Taiwan.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       106106
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       106106
+      ]
+     },
+     {
+      "title": "10-year yield set to end the year above 5%: what it has meant for stocks",
+      "summary": "MarketWatch reviewed how stocks have performed after the 10-year Treasury yield ended a year above 5%, last seen in 2001.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       101243
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       101243
+      ]
+     },
+     {
+      "title": "Wall Street stays optimistic for 2027",
+      "summary": "Investors and analysts still expect double-digit stock gains in 2027 despite a bruising quarter and cooler earnings growth, the WSJ reported.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       104447
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       104447
+      ]
+     },
+     {
+      "title": "VIX at its lowest since October",
+      "summary": "MarketWatch said the VIX, Wall Street's fear gauge, was signaling complacency at its lowest level since October.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       101389
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       101389
+      ]
+     },
+     {
+      "title": "Value stocks set to beat growth by most since 2000",
+      "summary": "The Russell 1000 Value Index was on track for its widest annual lead over the Russell growth index since 2000.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       99946
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       99946
+      ]
+     },
+     {
+      "title": "Stocks got cheaper in 2026 without falling",
+      "summary": "MarketWatch examined how stocks looked cheaper on some measures yet more overvalued on others after a year of gains.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       101968
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       101968
+      ]
+     },
+     {
+      "title": "Cybersecurity stocks' outlook for 2027",
+      "summary": "MarketWatch looked at cybersecurity stocks after triple-digit gains for Palo Alto and CrowdStrike in 2026.",
+      "tilt": "positive",
+      "tickers": [
+       "PANW",
+       "CRWD",
+       "OKTA"
+      ],
+      "news_ids": [
+       102990
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       102990
+      ]
+     },
+     {
+      "title": "Pharma stocks face a testing 2027",
+      "summary": "Pharma stocks enter 2027 with high valuations, looming patent expirations and cheaper obesity drugs.",
+      "tilt": "mixed",
+      "tickers": [
+       "LLY",
+       "NVO"
+      ],
+      "news_ids": [
+       106255
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       106255
+      ]
+     },
+     {
+      "title": "Analysts expect Micron to recover in 2027",
+      "summary": "Micron's stock has more than doubled in 2026 despite a sharp second-half selloff, and analysts remain positive on it.",
+      "tilt": "positive",
+      "tickers": [
+       "MU"
+      ],
+      "news_ids": [
+       109116
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       109116
+      ]
+     },
+     {
+      "title": "Musk's $1 trillion SpaceX revenue target examined",
+      "summary": "A MarketWatch column argued that Elon Musk's $1 trillion revenue target for SpaceX in 2027 is less outlandish than it sounds.",
+      "tilt": "positive",
+      "tickers": [
+       "SPCX"
+      ],
+      "news_ids": [
+       108822
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       108822
+      ]
+     },
+     {
+      "title": "Yorkville Ives on tech stocks in 2027",
+      "summary": "Yorkville Ives said tech stocks could have a strong 2027 despite volatility.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       105340
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       105340
+      ]
+     },
+     {
+      "title": "Wall Street's 21 favorite stocks for 2027",
+      "summary": "A MarketWatch newsletter listed 21 stocks analysts favor for 2027, including one down 47% this year.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       109115
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       109115
+      ]
+     },
+     {
+      "title": "Columnist sees a buy signal despite the 'death cross'",
+      "summary": "A MarketWatch columnist argued that a market signal favors overlooked companies that benefit from AI-powered trading.",
+      "tilt": "positive",
+      "tickers": [],
+      "news_ids": [
+       109114
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       109114
+      ]
+     },
+     {
+      "title": "CNBC's top 10 things to watch Wednesday",
+      "summary": "CNBC's Wednesday preview noted that futures pointed to a small S&P 500 gain at the open, before stocks went on to fall.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       99424
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       99424
+      ]
+     },
+     {
+      "title": "Commercial real estate outlook for 2027",
+      "summary": "CNBC surveyed where investors see opportunity in commercial real estate in 2027.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       99861
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       99861
+      ]
+     },
+     {
+      "title": "Bitcoin's difficult year",
+      "summary": "A WSJ column said bitcoin has yet to deliver on its many promises after a tough 2026.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       108249
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       108249
+      ]
+     },
+     {
+      "title": "Options trader's view on Nike",
+      "summary": "Mike Khouw told CNBC that the worst might be over for Nike's stock.",
+      "tilt": "positive",
+      "tickers": [
+       "NKE"
+      ],
+      "news_ids": [
+       109614
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       109614
+      ]
+     },
+     {
+      "title": "Hong Kong IPO market faces a harder 2027",
+      "summary": "Hong Kong had another strong IPO year but faces tougher regulation and more volatile markets.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       105341
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       105341
+      ]
+     },
+     {
+      "title": "Gold's slide puts India's gold-loan lenders at risk",
+      "summary": "Gold's worst drop since 2013 threatens Indian gold-loan lenders backed by Bain Capital, Blackstone and MUFG.",
+      "tilt": "negative",
+      "tickers": [
+       "BX",
+       "MUFG"
+      ],
+      "news_ids": [
+       103773
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       103773
+      ]
+     },
+     {
+      "title": "Kering CEO's remarks on luxury shoppers criticized",
+      "summary": "A MarketWatch column said comments by Kering's CEO show the luxury industry is losing touch with its wealthiest customers.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       103712
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       103712
+      ]
+     },
+     {
+      "title": "WSJ financial services roundup",
+      "summary": "The WSJ's Market Talk column covered U.S. starter-home sales and bitcoin.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       100833
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       100833
+      ]
+     },
+     {
+      "title": "WSJ energy and utilities roundup",
+      "summary": "The WSJ's Market Talk column covered oil futures and Seatrium.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       102740
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Market commentary",
+      "link_ids": [
+       102740
+      ]
+     },
+     {
+      "title": "New Year market hours",
+      "summary": "U.S. markets are open Thursday and closed Friday for New Year's Day.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       105753
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Other",
+      "link_ids": [
+       105753
+      ]
+     },
+     {
+      "title": "Opinion: Delaware may give companies another reason to flee",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       103023
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       103023
+      ]
+     },
+     {
+      "title": "Is a $100,000-a-year college degree worth it?",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       99268
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       99268
+      ]
+     },
+     {
+      "title": "Should I use my 401(k) to pay credit-card debt?",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       99211
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       99211
+      ]
+     },
+     {
+      "title": "Internet costs keep older people offline",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       100092
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       100092
+      ]
+     },
+     {
+      "title": "How do you stack up financially against your peers?",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       100381
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       100381
+      ]
+     },
+     {
+      "title": "In-person career fairs in the age of AI",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       101165
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       101165
+      ]
+     },
+     {
+      "title": "Most-read Dollar Signs columns of 2026",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       101681
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       101681
+      ]
+     },
+     {
+      "title": "'I have no financial safety net' at 66",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       101969
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       101969
+      ]
+     },
+     {
+      "title": "7 celebrities who bought homes for their parents",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       107946
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       107946
+      ]
+     },
+     {
+      "title": "A simple step to avoid IRA and 401(k) catastrophes",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       108261
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       108261
+      ]
+     },
+     {
+      "title": "More student loan help at work in 2027",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       108886
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       108886
+      ]
+     },
+     {
+      "title": "Is a 12% return in my 60s realistic?",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       109407
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       109407
+      ]
+     },
+     {
+      "title": "Most popular retirement stories of 2026",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       109552
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       109552
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": 102129,
+   "source": "WSJ Markets",
+   "title": "Businesses Face Rising Prices for Cyber Insurance in 2027",
+   "url": "https://www.wsj.com/pro/cybersecurity/businesses-face-rising-prices-for-cyber-insurance-in-2027-ab730918?mod=rss_markets_main",
+   "published_at": "2026-12-29T10:30:00Z"
+  },
+  {
+   "id": 99268,
+   "source": "WSJ Markets",
+   "title": "Is a $100,000-a-Year College Degree Worth It? How One Family Made the Decision",
+   "url": "https://www.wsj.com/personal-finance/is-a-100-000-a-year-college-degree-worth-it-how-one-family-made-the-decision-96efc342?mod=rss_markets_main",
+   "published_at": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": 99211,
+   "source": "MarketWatch Top",
+   "title": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
+   "url": "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories",
+   "published_at": "2026-12-30T14:00:00Z"
+  },
+  {
+   "id": 99424,
+   "source": "CNBC Top",
+   "title": "Our top 10 things to watch in the stock market Wednesday",
+   "url": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+   "published_at": "2026-12-30T14:17:33Z"
+  },
+  {
+   "id": 99544,
+   "source": "WSJ Markets",
+   "title": "U.S. Natural Gas Futures Steady With February As Front Month",
+   "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-with-february-as-front-month-b9890fc1?mod=rss_markets_main",
+   "published_at": "2026-12-30T14:30:00Z"
+  },
+  {
+   "id": 99860,
+   "source": "CNBC Top",
+   "title": "Restaurant bankruptcies hit record high in 2026",
+   "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+   "published_at": "2026-12-30T14:42:56Z"
+  },
+  {
+   "id": 99861,
+   "source": "CNBC Top",
+   "title": "Where investors see opportunity in commercial real estate in 2027",
+   "url": "https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html",
+   "published_at": "2026-12-30T15:15:09Z"
+  },
+  {
+   "id": 99946,
+   "source": "MarketWatch Top",
+   "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
+   "url": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+   "published_at": "2026-12-30T15:33:00Z"
+  },
+  {
+   "id": 100092,
+   "source": "MarketWatch Top",
+   "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+   "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+   "published_at": "2026-12-30T16:04:00Z"
+  },
+  {
+   "id": 100274,
+   "source": "WSJ Markets",
+   "title": "U.S. Crude Oil Stockpiles Post Large Weekly Increase",
+   "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78?mod=rss_markets_main",
+   "published_at": "2026-12-30T16:11:00Z"
+  },
+  {
+   "id": 100441,
+   "source": "CNBC Top",
+   "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+   "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+   "published_at": "2026-12-30T16:26:04Z"
+  },
+  {
+   "id": 100391,
+   "source": "WSJ Markets",
+   "title": "How the Democrats Plan to Level Their Sights on Wall Street",
+   "url": "https://www.wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9?mod=rss_markets_main",
+   "published_at": "2026-12-30T16:29:00Z"
+  },
+  {
+   "id": 100381,
+   "source": "MarketWatch Top",
+   "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+   "published_at": "2026-12-30T16:34:00Z"
+  },
+  {
+   "id": 100726,
+   "source": "CNBC Top",
+   "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+   "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+   "published_at": "2026-12-30T16:35:48Z"
+  },
+  {
+   "id": 100380,
+   "source": "MarketWatch Top",
+   "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
+   "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+   "published_at": "2026-12-30T16:41:00Z"
+  },
+  {
+   "id": 100736,
+   "source": "CNBC Top",
+   "title": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
+   "url": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
+   "published_at": "2026-12-30T16:43:50Z"
+  },
+  {
+   "id": 100647,
+   "source": "PR Newswire M&A",
+   "title": "Valvoline™ Global Operations Completes Acquisition of Luval S.A.",
+   "url": "https://www.prnewswire.com/news-releases/valvoline-global-operations-completes-acquisition-of-luval-sa-302976495.html",
+   "published_at": "2026-12-30T17:00:00Z"
+  },
+  {
+   "id": 100729,
+   "source": "CNBC Top",
+   "title": "Google says the Gemini hack was material. It hasn’t said why",
+   "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+   "published_at": "2026-12-30T17:20:35Z"
+  },
+  {
+   "id": 100833,
+   "source": "WSJ Markets",
+   "title": "Financial Services Roundup: Market Talk",
+   "url": "https://www.wsj.com/economy/financial-services-roundup-market-talk-30494fd4?mod=rss_markets_main",
+   "published_at": "2026-12-30T17:34:00Z"
+  },
+  {
+   "id": 101165,
+   "source": "CNBC Top",
+   "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+   "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+   "published_at": "2026-12-30T18:14:38Z"
+  },
+  {
+   "id": 101243,
+   "source": "MarketWatch Top",
+   "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+   "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+   "published_at": "2026-12-30T18:34:00Z"
+  },
+  {
+   "id": 101270,
+   "source": "WSJ Markets",
+   "title": "Oura Removes Pricing, Size from IPO Filing",
+   "url": "https://www.wsj.com/business/oura-removes-pricing-size-from-ipo-filing-2b14c0cc?mod=rss_markets_main",
+   "published_at": "2026-12-30T18:39:00Z"
+  },
+  {
+   "id": 101387,
+   "source": "Fed",
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "published_at": "2026-12-30T19:00:00Z"
+  },
+  {
+   "id": 101389,
+   "source": "MarketWatch Top",
+   "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
+   "url": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+   "published_at": "2026-12-30T19:01:00Z"
+  },
+  {
+   "id": 101591,
+   "source": "CNBC Top",
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "published_at": "2026-12-30T19:22:34Z"
+  },
+  {
+   "id": 101681,
+   "source": "MarketWatch Top",
+   "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+   "url": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
+   "published_at": "2026-12-30T19:28:00Z"
+  },
+  {
+   "id": 101749,
+   "source": "CNBC Top",
+   "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+   "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+   "published_at": "2026-12-30T19:43:26Z"
+  },
+  {
+   "id": 101884,
+   "source": "CNBC Top",
+   "title": "Prediction market traders are split on rate outlook for 2027",
+   "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+   "published_at": "2026-12-30T19:47:49Z"
+  },
+  {
+   "id": 101970,
+   "source": "MarketWatch Top",
+   "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+   "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+   "published_at": "2026-12-30T20:11:00Z"
+  },
+  {
+   "id": 101969,
+   "source": "MarketWatch Top",
+   "title": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
+   "url": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
+   "published_at": "2026-12-30T20:15:00Z"
+  },
+  {
+   "id": 101968,
+   "source": "MarketWatch Top",
+   "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+   "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+   "published_at": "2026-12-30T20:21:00Z"
+  },
+  {
+   "id": 102535,
+   "source": "PR Newswire M&A",
+   "title": "BGL Announces the Sale of Total Military Management to Third Harbor Partners",
+   "url": "https://www.prnewswire.com/news-releases/bgl-announces-the-sale-of-total-military-management-to-third-harbor-partners-302976623.html",
+   "published_at": "2026-12-30T21:19:00Z"
+  },
+  {
+   "id": 102431,
+   "source": "WSJ Markets",
+   "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
+   "url": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main",
+   "published_at": "2026-12-30T21:23:00Z"
+  },
+  {
+   "id": 102681,
+   "source": "PR Newswire M&A",
+   "title": "American Industrial Technologies Executes Definitive Merger Agreement to Go Public on Nasdaq Through $450 Million Merger with SIM Acquisition Corp. I",
+   "url": "https://www.prnewswire.com/news-releases/american-industrial-technologies-executes-definitive-merger-agreement-to-go-public-on-nasdaq-through-450-million-merger-with-sim-acquisition-corp-i-302976632.html",
+   "published_at": "2026-12-30T21:45:00Z"
+  },
+  {
+   "id": 102740,
+   "source": "WSJ Markets",
+   "title": "Energy & Utilities Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-70a1be12?mod=rss_markets_main",
+   "published_at": "2026-12-30T21:54:00Z"
+  },
+  {
+   "id": 103023,
+   "source": "WSJ Markets",
+   "title": "Opinion | Delaware May Give Companies Another Reason to Flee",
+   "url": "https://www.wsj.com/opinion/delaware-may-give-companies-another-reason-to-flee-af76d189?mod=rss_markets_main",
+   "published_at": "2026-12-30T22:26:00Z"
+  },
+  {
+   "id": 102990,
+   "source": "MarketWatch Top",
+   "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+   "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+   "published_at": "2026-12-30T22:42:00Z"
+  },
+  {
+   "id": 103114,
+   "source": "PR Newswire M&A",
+   "title": "Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform",
+   "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
+   "published_at": "2026-12-30T22:45:00Z"
+  },
+  {
+   "id": 103259,
+   "source": "PR Newswire M&A",
+   "title": "Trinzic and Caris Life Sciences Set to Join S&P SmallCap 600",
+   "url": "https://www.prnewswire.com/news-releases/trinzic-and-caris-life-sciences-set-to-join-sp-smallcap-600-302976693.html",
+   "published_at": "2026-12-30T22:57:00Z"
+  },
+  {
+   "id": 103258,
+   "source": "PR Newswire M&A",
+   "title": "BNCCORP and OppFi Mutually Terminate Acquisition Agreement",
+   "url": "https://www.prnewswire.com/news-releases/bnccorp-and-oppfi-mutually-terminate-acquisition-agreement-302976697.html",
+   "published_at": "2026-12-30T23:01:00Z"
+  },
+  {
+   "id": 103337,
+   "source": "CNBC Top",
+   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+   "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+   "published_at": "2026-12-30T23:13:14Z"
+  },
+  {
+   "id": 103751,
+   "source": "WSJ Markets",
+   "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
+   "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
+   "published_at": "2026-12-31T00:05:00Z"
+  },
+  {
+   "id": 103712,
+   "source": "MarketWatch Top",
+   "title": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+   "url": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+   "published_at": "2026-12-31T00:22:00Z"
+  },
+  {
+   "id": 103773,
+   "source": "CNBC Top",
+   "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+   "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+   "published_at": "2026-12-31T00:24:13Z"
+  },
+  {
+   "id": 104044,
+   "source": "WSJ Markets",
+   "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
+   "url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c?mod=rss_markets_main",
+   "published_at": "2026-12-31T00:50:00Z"
+  },
+  {
+   "id": 104329,
+   "source": "WSJ Markets",
+   "title": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes",
+   "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
+   "published_at": "2026-12-31T01:31:00Z"
+  },
+  {
+   "id": 104350,
+   "source": "CNBC Top",
+   "title": "China's factory activity contracts for a third straight month",
+   "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+   "published_at": "2026-12-31T01:38:29Z"
+  },
+  {
+   "id": 104447,
+   "source": "WSJ Markets",
+   "title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
+   "url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main",
+   "published_at": "2026-12-31T02:00:00Z"
+  },
+  {
+   "id": 104448,
+   "source": "WSJ Markets",
+   "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
+   "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main",
+   "published_at": "2026-12-31T02:00:00Z"
+  },
+  {
+   "id": 104772,
+   "source": "WSJ Markets",
+   "title": "Hawkish Fed, Haven Demand Lift Dollar Into Year-End",
+   "url": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
+   "published_at": "2026-12-31T02:43:00Z"
+  },
+  {
+   "id": 105079,
+   "source": "CNBC Top",
+   "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+   "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+   "published_at": "2026-12-31T03:26:20Z"
+  },
+  {
+   "id": 105341,
+   "source": "WSJ Markets",
+   "title": "Hong Kong’s IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder",
+   "url": "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main",
+   "published_at": "2026-12-31T03:45:00Z"
+  },
+  {
+   "id": 105340,
+   "source": "WSJ Markets",
+   "title": "Tech Stocks Could Still Have a Strong Year in 2027",
+   "url": "https://www.wsj.com/finance/stocks/tech-stocks-could-still-have-a-strong-year-in-2027-49d1e3f0?mod=rss_markets_main",
+   "published_at": "2026-12-31T03:53:00Z"
+  },
+  {
+   "id": 105487,
+   "source": "WSJ Markets",
+   "title": "Asian Stocks Fall, Oil Gains as Trump Weighs Iran Strikes",
+   "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
+   "published_at": "2026-12-31T04:07:00Z"
+  },
+  {
+   "id": 105753,
+   "source": "MarketWatch Top",
+   "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+   "url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+   "published_at": "2026-12-31T05:01:00Z"
+  },
+  {
+   "id": 106106,
+   "source": "CNBC Top",
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "published_at": "2026-12-31T05:39:43Z"
+  },
+  {
+   "id": 106255,
+   "source": "CNBC Top",
+   "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+   "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+   "published_at": "2026-12-31T06:00:01Z"
+  },
+  {
+   "id": 106822,
+   "source": "WSJ Markets",
+   "title": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes",
+   "url": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main",
+   "published_at": "2026-12-31T07:17:00Z"
+  },
+  {
+   "id": 106963,
+   "source": "WSJ Markets",
+   "title": "Copper Jumps After U.S. Imposes New Tariff",
+   "url": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main",
+   "published_at": "2026-12-31T07:37:00Z"
+  },
+  {
+   "id": 107239,
+   "source": "WSJ Markets",
+   "title": "Treasury Yields Jump as Oil Prices Rise",
+   "url": "https://www.wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+   "published_at": "2026-12-31T08:13:00Z"
+  },
+  {
+   "id": 107421,
+   "source": "CNBC Top",
+   "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "published_at": "2026-12-31T08:40:01Z"
+  },
+  {
+   "id": 107571,
+   "source": "CNBC Top",
+   "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+   "published_at": "2026-12-31T08:59:05Z"
+  },
+  {
+   "id": 107634,
+   "source": "PR Newswire M&A",
+   "title": "Blueport Acquisition Ltd and SINGAUTO Inc. Announce Shareholder Approval of Business Combination",
+   "url": "https://www.prnewswire.com/news-releases/blueport-acquisition-ltd-and-singauto-inc-announce-shareholder-approval-of-business-combination-302976778.html",
+   "published_at": "2026-12-31T09:00:00Z"
+  },
+  {
+   "id": 107974,
+   "source": "WSJ Markets",
+   "title": "Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026",
+   "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
+   "published_at": "2026-12-31T09:44:00Z"
+  },
+  {
+   "id": 107947,
+   "source": "MarketWatch Top",
+   "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
+   "url": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
+   "published_at": "2026-12-31T09:59:00Z"
+  },
+  {
+   "id": 107946,
+   "source": "MarketWatch Top",
+   "title": "7 celebrities who celebrated their success by buying homes for their parents",
+   "url": "https://www.marketwatch.com/story/7-celebrities-who-celebrated-their-success-by-buying-homes-for-their-parents-0f94b6fc?mod=mw_rss_topstories",
+   "published_at": "2026-12-31T10:02:00Z"
+  },
+  {
+   "id": 108248,
+   "source": "WSJ Markets",
+   "title": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
+   "published_at": "2026-12-31T10:06:36Z"
+  },
+  {
+   "id": 108249,
+   "source": "WSJ Markets",
+   "title": "Bitcoin Has Flunked Every Test",
+   "url": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee?mod=rss_markets_main",
+   "published_at": "2026-12-31T10:30:00Z"
+  },
+  {
+   "id": 108261,
+   "source": "WSJ Markets",
+   "title": "This Simple Step Can Help You Avoid IRA and 401(k) Catastrophes",
+   "url": "https://www.wsj.com/personal-finance/retirement/this-simple-step-can-help-you-avoid-ira-and-401-k-catastrophes-1d5b4f78?mod=rss_markets_main",
+   "published_at": "2026-12-31T10:30:00Z"
+  },
+  {
+   "id": 108677,
+   "source": "MarketWatch Top",
+   "title": "Quantum of solace? Bitcoin’s year-end rally bursts through $50,000 on cryptography hopes",
+   "url": "https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories",
+   "published_at": "2026-12-31T11:28:00Z"
+  },
+  {
+   "id": 108700,
+   "source": "WSJ Markets",
+   "title": "Democrats Taking Control of Congress to Put Critical Focus on Wall Street",
+   "url": "https://www.wsj.com/finance/investing/democrats-taking-control-of-congress-to-put-critical-focus-on-wall-street-5d2343ff?mod=rss_markets_main",
+   "published_at": "2026-12-31T11:33:00Z"
+  },
+  {
+   "id": 108699,
+   "source": "WSJ Markets",
+   "title": "U.S. Treasury Yields Rise Due to High Expectations of Fed Rate Rises",
+   "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+   "published_at": "2026-12-31T11:35:00Z"
+  },
+  {
+   "id": 108822,
+   "source": "MarketWatch Top",
+   "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
+   "url": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
+   "published_at": "2026-12-31T12:00:00Z"
+  },
+  {
+   "id": 108886,
+   "source": "CNBC Top",
+   "title": "You may qualify for more student loan assistance at work in 2027. Here's how",
+   "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
+   "published_at": "2026-12-31T12:00:01Z"
+  },
+  {
+   "id": 109116,
+   "source": "MarketWatch Top",
+   "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
+   "url": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories",
+   "published_at": "2026-12-31T12:30:00Z"
+  },
+  {
+   "id": 109114,
+   "source": "MarketWatch Top",
+   "title": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
+   "url": "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
+   "published_at": "2026-12-31T12:31:00Z"
+  },
+  {
+   "id": 109115,
+   "source": "MarketWatch Top",
+   "title": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
+   "url": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
+   "published_at": "2026-12-31T12:31:00Z"
+  },
+  {
+   "id": 109319,
+   "source": "CNBC Top",
+   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "published_at": "2026-12-31T12:52:18Z"
+  },
+  {
+   "id": 109407,
+   "source": "MarketWatch Top",
+   "title": "My financial planner is targeting a 12% return in my 60s. Is that realistic?",
+   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+   "published_at": "2026-12-31T13:15:00Z"
+  },
+  {
+   "id": 109614,
+   "source": "CNBC Top",
+   "title": "Nike: Just buy it — for less, says Mike Khouw",
+   "url": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+   "published_at": "2026-12-31T13:28:05Z"
+  },
+  {
+   "id": 109552,
+   "source": "MarketWatch Top",
+   "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+   "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+   "published_at": "2026-12-31T13:30:00Z"
+  }
+ ],
+ "forecast": {
+  "status": "ok",
+  "error": null,
+  "generated_at": "2026-12-31T13:54:31Z",
+  "missing": [],
+  "small_band_review": null,
+  "mode": "live",
+  "web_searches": 0,
+  "web_fetches": 0,
+  "inputs": {
+   "date_label": "Thursday, December 31, 2026",
+   "session": {
+    "type": "regular",
+    "close": "4:00 PM ET"
+   },
+   "cutoff": {
+    "label": "Thursday, December 31, 2026, 8:50 AM EST",
+    "after_window": true
+   },
+   "web": true,
+   "report": {
+    "headline": "As of 8:30 a.m. ET Thursday, a report that Trump was weighing major new strikes on Iran had sent oil up about 6% and the 10-year Treasury yield above 5.1% in early trading. S&P 500 futures were down about 0.4% pre-market, after the index fell 0.8% Wednesday, its third straight loss.",
+    "news_impact_level": 3,
+    "items": [
+     {
+      "tier": "high",
+      "title": "Oil jumps about 6% on report Trump is weighing new Iran strikes",
+      "summary": "Brent rose 5.9% to $89.31 a barrel and WTI 5.9% to $80.88 by 5:30 a.m. ET Thursday, after the New York Times reported that Trump was seriously considering a return to major strikes on Iran. The jump revived inflation worries and weighed on stock futures.",
+      "published_at": "2026-12-31T10:06:36Z",
+      "tier_reason": "Brent and WTI futures were each up 5.9% by 5:30 a.m. ET Thursday, to $89.31 and $80.88, after the New York Times report late Wednesday; oil matters now because it feeds inflation while the Fed is raising rates."
+     },
+     {
+      "tier": "high",
+      "title": "10-year Treasury yield tops 5.1% as oil fuels inflation worries",
+      "summary": "The 10-year Treasury yield rose 8 basis points to 5.139% early Thursday as higher oil prices added to inflation and rate-hike concerns. Higher yields raise borrowing costs and reduce what investors will pay for stocks.",
+      "published_at": "2026-12-31T11:35:00Z",
+      "tier_reason": "The 10-year yield rose 8 basis points to 5.139% early Thursday from about 5.06% at Wednesday's close as oil jumped, raising the rate used to value stocks and price loans."
+     },
+     {
+      "tier": "medium",
+      "title": "Fed minutes point to more rate hikes; stocks fall for a third day",
+      "summary": "Almost all Fed officials expected further rate hikes to be appropriate, and some said larger moves could be needed, minutes of the December 8-9 meeting showed. The S&P 500 closed down 0.84% Wednesday, though it was already falling before the 2 p.m. ET release.",
+      "published_at": "2026-12-30T21:23:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Copper and miners surge on 15% U.S. refined copper tariff",
+      "summary": "U.S. copper futures were up about 8% at 7:45 a.m. ET Thursday, after rising as much as 11% overnight, on a new 15% tariff on refined copper imports. Freeport-McMoRan jumped about 13% pre-market.",
+      "published_at": "2026-12-31T12:52:18Z"
+     },
+     {
+      "tier": "medium",
+      "title": "SpaceX falls about 2% after report on its use of Anthropic models",
+      "summary": "SpaceX closed down about 2.3% at $151.00 on Wednesday after the New York Times reported that it secretly used Anthropic's AI models to train its Grok chatbot. Elon Musk disputed the account.",
+      "published_at": "2026-12-30T19:43:26Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Alphabet calls Gemini code theft material without saying why",
+      "summary": "Alphabet told the SEC that the theft of code from two Gemini AI models was a material event, but gave no financial or competitive impact. Its shares were down 1.6% on Wednesday as of about 1:30 p.m. ET.",
+      "published_at": "2026-12-30T17:20:35Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Palo Alto hits a record as cybersecurity stocks rally",
+      "summary": "Palo Alto Networks hit an all-time high Wednesday, rising as much as about 5% intraday, as Google's breach disclosure lifted cybersecurity stocks. The CIBR cybersecurity fund gained 3.03% on a day when most stocks fell.",
+      "published_at": "2026-12-30T16:43:50Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Surprise 5 million barrel rise in U.S. crude stockpiles",
+      "summary": "U.S. crude inventories rose by 5 million barrels last week, when analysts had expected a decline, and WTI settled down 3.3% at $76.36 on Wednesday. The drop was reversed overnight by the Iran report.",
+      "published_at": "2026-12-30T16:11:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Bitcoin tops $51,000 on hopes for a quantum security fix",
+      "summary": "Bitcoin rose about 6% to above $51,000 early Thursday after developers showed signs of agreeing on how to protect it from quantum-computer attacks. Crypto-linked stocks rose with it before the open.",
+      "published_at": "2026-12-31T11:28:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Dollar ends 2026 near its highs",
+      "summary": "The dollar index touched a 22-month high above 107.20 in thin year-end trade before easing to just above 107.00. Saxo Markets cited expectations of Fed hikes, solid U.S. growth and safe-haven demand.",
+      "published_at": "2026-12-31T02:43:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Snap settles child safety case with states for up to $500 million",
+      "summary": "Snap agreed to pay up to $500 million to settle claims by a coalition of 38 attorneys general over children's use of Snapchat. Its shares rose 5.7% Wednesday.",
+      "published_at": "2026-12-30T16:26:04Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Oura drops price and size from IPO filing",
+      "summary": "Smart ring maker Oura filed updated IPO papers with the price range and share count left blank. It had earlier sought up to $2.2 billion at a valuation of about $15.6 billion.",
+      "published_at": "2026-12-30T18:39:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Palantir's Pentagon AI revenue seen doubling in 2027",
+      "summary": "Palantir's Maven military AI system has passed $1 billion in annualized revenue and will likely reach $2 billion next year, William Blair analyst Louie DiPalma said.",
+      "published_at": "2026-12-30T20:11:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "OppFi and BNCCORP call off bank merger",
+      "summary": "Online lender OppFi and North Dakota bank holding company BNCCORP agreed to end their April merger agreement, leaving OppFi without the bank it had sought to buy.",
+      "published_at": "2026-12-30T23:01:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Trinzic and Caris to join S&P SmallCap 600; Papa John's removed",
+      "summary": "Trinzic will replace Papa John's and Caris Life Sciences will replace NCR Atleos in the S&P SmallCap 600 in early January. Funds tracking the index must buy the additions and sell the removals.",
+      "published_at": "2026-12-30T22:57:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "American Industrial Technologies to go public through SIM Acquisition",
+      "summary": "American Industrial Technologies, which distributes connected devices for telecom carriers, agreed to go public by merging with blank-check company SIM Acquisition Corp. I in a $450 million all-stock deal.",
+      "published_at": "2026-12-30T21:45:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Blueport shareholders approve merger with SingAuto",
+      "summary": "Shareholders of blank-check company Blueport Acquisition approved its $1.2 billion all-stock merger with SingAuto, a Singapore maker of refrigerated electric trucks.",
+      "published_at": "2026-12-31T09:00:00Z"
+     }
+    ]
+   },
+   "earlier": null,
+   "schedule": {
+    "status": "ok",
+    "error": null,
+    "collected_at": "2026-12-31T13:54:24Z",
+    "collected_after": false,
+    "prompt_version": "2026-12-30.96f37846",
+    "events": [
+     {
+      "time_et": "08:30",
+      "kind": "economic_release",
+      "name": "Weekly jobless claims, week ended December 26",
+      "url": "https://www.newyorkfed.org/research/calendars/nationalecon_cal",
+      "major": false,
+      "resolved": true
+     },
+     {
+      "time_et": "10:00",
+      "kind": "treasury_auction",
+      "name": "4-week Treasury bill auction",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/announced?format=json",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "10:00",
+      "kind": "treasury_auction",
+      "name": "8-week Treasury bill auction",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/announced?format=json",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "10:30",
+      "kind": "economic_release",
+      "name": "EIA weekly natural gas storage report, week ended December 25",
+      "url": "https://ir.eia.gov/ngs/schedule.html",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "11:30",
+      "kind": "fed",
+      "name": "New York Fed Weekly Economic Index",
+      "url": "https://www.newyorkfed.org/research/calendars/nationalecon_cal",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "12:00",
+      "kind": "economic_release",
+      "name": "Freddie Mac weekly mortgage rate survey",
+      "url": "https://www.freddiemac.com/pmms",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "12:45",
+      "kind": "fed",
+      "name": "New York Fed Staff Nowcast",
+      "url": "https://www.newyorkfed.org/research/calendars/nationalecon_cal",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "13:00",
+      "kind": "fed",
+      "name": "Federal Reserve commercial paper release",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "major": false,
+      "resolved": false
+     }
+    ]
+   }
+  }
+ },
+ "verification": {
+  "status": "verified",
+  "checked_at": "2026-12-31T13:55:57Z",
+  "corrections": 0,
+  "removed": 0,
+  "after_window": 0,
+  "skipped": 0,
+  "regraded": 0
+ },
+ "run": {
+  "cost_usd": 2.4573,
+  "web_searches": 25,
+  "web_fetches": 94,
+  "steps": {
+   "write": {
+    "cost_usd": 1.3225,
+    "web_searches": 16,
+    "web_fetches": 30
+   },
+   "schedule": {
+    "cost_usd": 0.3503,
+    "web_searches": 4,
+    "web_fetches": 27
+   },
+   "forecast": {
+    "cost_usd": 0.0917,
+    "web_searches": 0,
+    "web_fetches": 0
+   },
+   "verify": {
+    "cost_usd": 0.6927,
+    "web_searches": 5,
+    "web_fetches": 37
+   }
+  },
+  "seconds": {
+   "select": 0,
+   "futures": 2,
+   "write": 190,
+   "schedule": 61,
+   "forecast": 7,
+   "verify": 86
+  }
+ }
+}
