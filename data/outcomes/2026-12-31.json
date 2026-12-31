@@ -22,14 +22,14 @@
  "story_count": 68,
  "flat_band_pct": 0.3,
  "session": {
-  "date": null,
+  "date": "2026-12-31",
   "market_closed": false,
   "holiday": null
  },
  "flags": {
-  "scored": null,
+  "scored": true,
   "not_scored_reason": null,
-  "in_track_record": null,
+  "in_track_record": true,
   "not_in_record_reason": null
  },
  "indexes": [
@@ -88,29 +88,29 @@
     "small_band_flag": null
    },
    "scores": {
-    "rps_size": null,
-    "brier_direction": null,
-    "baseline_base_rate_rps_size": null,
-    "baseline_base_rate_brier_direction": null,
-    "baseline_futures_brier_direction": null,
-    "baseline_futures_rps_size": null
+    "rps_size": 0.13097499999999998,
+    "brier_direction": 0.42540000000000006,
+    "baseline_base_rate_rps_size": 0.1213396592184471,
+    "baseline_base_rate_brier_direction": 0.5208000000000002,
+    "baseline_futures_brier_direction": 2.0,
+    "baseline_futures_rps_size": 0.5
    },
    "actual": {
-    "prev_close": null,
-    "open": null,
-    "high": null,
-    "low": null,
-    "close": null,
-    "volume": null,
-    "change_pct": null,
-    "change_pct_graded": null,
-    "multiple_of_typical": null,
-    "actual_move_level": null
+    "prev_close": 7331.44,
+    "open": 7314.37,
+    "high": 7322.6,
+    "low": 7217.92,
+    "close": 7265.61,
+    "volume": 2137971000,
+    "change_pct": -0.8979136431587764,
+    "change_pct_graded": -0.9,
+    "multiple_of_typical": 1.5,
+    "actual_move_level": 3
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
-    "size_error_levels": null
+    "direction": "matched",
+    "size": "close",
+    "size_error_levels": -1
    }
   },
   {
@@ -168,29 +168,29 @@
     "small_band_flag": null
    },
    "scores": {
-    "rps_size": null,
-    "brier_direction": null,
-    "baseline_base_rate_rps_size": null,
-    "baseline_base_rate_brier_direction": null,
-    "baseline_futures_brier_direction": null,
-    "baseline_futures_rps_size": null
+    "rps_size": 0.0365,
+    "brier_direction": 0.39499999999999996,
+    "baseline_base_rate_rps_size": 0.035475,
+    "baseline_base_rate_brier_direction": 0.4728948142338987,
+    "baseline_futures_brier_direction": 0.0,
+    "baseline_futures_rps_size": 0.25
    },
    "actual": {
-    "prev_close": null,
-    "open": null,
-    "high": null,
-    "low": null,
-    "close": null,
-    "volume": null,
-    "change_pct": null,
-    "change_pct_graded": null,
-    "multiple_of_typical": null,
-    "actual_move_level": null
+    "prev_close": 24729.82,
+    "open": 24691.88,
+    "high": 24704.32,
+    "low": 24283.2,
+    "close": 24493.17,
+    "volume": 5780298000,
+    "change_pct": -0.9569418620920089,
+    "change_pct_graded": -0.96,
+    "multiple_of_typical": 0.8807339449541284,
+    "actual_move_level": 2
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
-    "size_error_levels": null
+    "direction": "matched",
+    "size": "exact",
+    "size_error_levels": 0
    }
   },
   {
@@ -248,29 +248,29 @@
     "small_band_flag": null
    },
    "scores": {
-    "rps_size": null,
-    "brier_direction": null,
-    "baseline_base_rate_rps_size": null,
-    "baseline_base_rate_brier_direction": null,
-    "baseline_futures_brier_direction": null,
-    "baseline_futures_rps_size": null
+    "rps_size": 0.130775,
+    "brier_direction": 0.43820000000000003,
+    "baseline_base_rate_rps_size": 0.1251,
+    "baseline_base_rate_brier_direction": 0.6071953730026468,
+    "baseline_futures_brier_direction": 0.0,
+    "baseline_futures_rps_size": 0.25
    },
    "actual": {
-    "prev_close": null,
-    "open": null,
-    "high": null,
-    "low": null,
-    "close": null,
-    "volume": null,
-    "change_pct": null,
-    "change_pct_graded": null,
-    "multiple_of_typical": null,
-    "actual_move_level": null
+    "prev_close": 49962.51,
+    "open": 49843.87,
+    "high": 49843.87,
+    "low": 49236.86,
+    "close": 49520.78,
+    "volume": 373145990,
+    "change_pct": -0.8841229153619401,
+    "change_pct_graded": -0.88,
+    "multiple_of_typical": 1.5714285714285714,
+    "actual_move_level": 3
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
-    "size_error_levels": null
+    "direction": "matched",
+    "size": "close",
+    "size_error_levels": -1
    }
   },
   {
@@ -328,29 +328,29 @@
     "small_band_flag": null
    },
    "scores": {
-    "rps_size": null,
-    "brier_direction": null,
-    "baseline_base_rate_rps_size": null,
-    "baseline_base_rate_brier_direction": null,
-    "baseline_futures_brier_direction": null,
-    "baseline_futures_rps_size": null
+    "rps_size": 0.049375000000000016,
+    "brier_direction": 0.44720000000000004,
+    "baseline_base_rate_rps_size": 0.057075,
+    "baseline_base_rate_brier_direction": 0.6008,
+    "baseline_futures_brier_direction": 0.0,
+    "baseline_futures_rps_size": 0.0
    },
    "actual": {
-    "prev_close": null,
-    "open": null,
-    "high": null,
-    "low": null,
-    "close": null,
+    "prev_close": 2645.18,
+    "open": 2638.03,
+    "high": 2638.35,
+    "low": 2600.33,
+    "close": 2621.44,
     "volume": null,
-    "change_pct": null,
-    "change_pct_graded": null,
-    "multiple_of_typical": null,
-    "actual_move_level": null
+    "change_pct": -0.897481456838467,
+    "change_pct_graded": -0.9,
+    "multiple_of_typical": 1.3043478260869568,
+    "actual_move_level": 2
    },
    "verdicts": {
-    "direction": null,
-    "size": null,
-    "size_error_levels": null
+    "direction": "matched",
+    "size": "exact",
+    "size_error_levels": 0
    }
   }
  ]
