@@ -15,7 +15,7 @@ the index did, and how the forecast was graded.
 source of truth. Do not edit them; a re-render overwrites them, and the same inputs always give
 the same files.
 
-`schema_version` is 7. Field names are stable: a rename, a removal or a change of meaning
+`schema_version` is 8. Field names are stable: a rename, a removal or a change of meaning
 raises the version; new fields may be added without raising it.
 
 ## Conventions
@@ -49,7 +49,16 @@ raises the version; new fields may be added without raising it.
   most probable direction when it leads the next by the tilt margin in config, otherwise neutral;
   the verdicts below are computed from those two derived values. Reports from before this have
   a level and a tilt but no probabilities.
-- **Base rates and futures.** The forecaster starts from the base rates of the index's sessions
+- **Statistical model.** Since the forecaster prompt version of Jan 1, 2027 the size forecast starts
+  from a statistical model's band probabilities (`model_prob_band_*`), made from market data up to
+  the last close, and the forecaster moves them only for the news (`shift_band_*` is how far).
+  `condition` is the label Python sets from `model_large_or_bigger`. On a morning the model could
+  not run (`model_status` is `unavailable`) the forecaster starts from the base rates. The model
+  is scored on its own as `baseline_model_rps_size`. Direction starts from `model_prob_up`,
+  `model_prob_down` and `model_prob_flat`: flat is the part of the model's size probabilities
+  inside the flat band, and the rest is split like the base rates for up and down; that starting
+  point is scored as `baseline_model_brier_direction`.
+- **Base rates and futures.** Before that, the forecaster started from the base rates of the index's sessions
   before the report day (`base_rate_band_*`, `base_rate_up`, `base_rate_down`, `base_rate_flat`,
   counted with `forecast_flat_band_pct`) and is given the freshest pre-market
   reading, a future or an ETF, with its time and age (`futures_*`), and the day's scheduled events
@@ -139,6 +148,22 @@ grouped.
 | `base_rate_down` | percent | The same for sessions that closed down. | `indexes[].inputs.base_rate_direction_pct.down` |
 | `base_rate_flat` | percent | The same for sessions inside the flat band. | `indexes[].inputs.base_rate_direction_pct.flat` |
 | `forecast_flat_band_pct` | percent | The flat band the direction base rates were counted with and the direction probabilities are scored against: the config value on the morning of the report. | `indexes[].inputs.flat_band_pct` |
+| `model_status` | text | The statistical size model on that morning: ok, or unavailable when it could not run (the forecaster then started from the base rates, and the day is not in the model's record). Empty for reports from before the model. | `indexes[].model.status` |
+| `model_prob_band_1` | probability | The statistical model's probability that the size of the move falls in band 1 (Very small): the forecaster's starting point. From market data through the prior close only. The five sum to 1. | `indexes[].model.band_probs[0]` |
+| `model_prob_band_2` | probability | The statistical model's probability that the size of the move falls in band 2 (Typical): the forecaster's starting point. From market data through the prior close only. The five sum to 1. | `indexes[].model.band_probs[1]` |
+| `model_prob_band_3` | probability | The statistical model's probability that the size of the move falls in band 3 (Large): the forecaster's starting point. From market data through the prior close only. The five sum to 1. | `indexes[].model.band_probs[2]` |
+| `model_prob_band_4` | probability | The statistical model's probability that the size of the move falls in band 4 (Very large): the forecaster's starting point. From market data through the prior close only. The five sum to 1. | `indexes[].model.band_probs[3]` |
+| `model_prob_band_5` | probability | The statistical model's probability that the size of the move falls in band 5 (Extreme): the forecaster's starting point. From market data through the prior close only. The five sum to 1. | `indexes[].model.band_probs[4]` |
+| `model_large_or_bigger` | probability | The model's probability of a Large-or-bigger move: bands 3 to 5 together. | `indexes[].model.large_or_bigger` |
+| `model_prob_up` | probability | The direction starting point given to the forecaster when the model ran: what is left after model_prob_flat, split between up and down in the proportion of base_rate_up and base_rate_down. | `indexes[].model.direction_probs.up` |
+| `model_prob_down` | probability | The same for a close down. | `indexes[].model.direction_probs.down` |
+| `model_prob_flat` | probability | The probability of a flat close that agrees with the model's size probabilities: the part of them inside the flat band, taking moves as spread evenly inside a band. | `indexes[].model.direction_probs.flat` |
+| `condition` | label | Market conditions, set by Python from model_large_or_bigger with thresholds fixed on Jan 1, 2027 (25%, 40%, 55%): calm, normal, elevated or stressed. | `indexes[].model.condition` |
+| `shift_band_1` | probability | How far the forecaster moved band 1 from the model: prob_band_1 minus model_prob_band_1, as stored with the forecast. The five sum to 0. | `indexes[].model.shift[0]` |
+| `shift_band_2` | probability | How far the forecaster moved band 2 from the model: prob_band_2 minus model_prob_band_2, as stored with the forecast. The five sum to 0. | `indexes[].model.shift[1]` |
+| `shift_band_3` | probability | How far the forecaster moved band 3 from the model: prob_band_3 minus model_prob_band_3, as stored with the forecast. The five sum to 0. | `indexes[].model.shift[2]` |
+| `shift_band_4` | probability | How far the forecaster moved band 4 from the model: prob_band_4 minus model_prob_band_4, as stored with the forecast. The five sum to 0. | `indexes[].model.shift[3]` |
+| `shift_band_5` | probability | How far the forecaster moved band 5 from the model: prob_band_5 minus model_prob_band_5, as stored with the forecast. The five sum to 0. | `indexes[].model.shift[4]` |
 | `futures_change_pct` | percent | The pre-market reading given to the forecaster: the change of the index future from its prior settlement or, since schema 6, of an ETF on the index from its last 4:00 p.m. close, whichever was fresher. Empty when there was none. | `indexes[].inputs.futures_change_pct` |
 | `futures_quote_time` | UTC time | Time of that reading. | `indexes[].inputs.futures_quote_time` |
 | `futures_symbol` | text | What the reading is of: ES=F, NQ=F, YM=F or RTY=F (futures), or SPY, QQQ, DIA or IWM (ETFs). | `indexes[].inputs.futures_symbol` |
@@ -174,6 +199,8 @@ grouped.
 | `baseline_base_rate_brier_direction` | score | The same Brier score for a forecast equal to the direction base rates of that morning. | `indexes[].scores.baseline_base_rate_brier_direction` |
 | `baseline_futures_brier_direction` | score | The same Brier score for a forecast with all probability on the sign of the futures change, or on flat when that change is inside the flat band. Empty when there was no quote. | `indexes[].scores.baseline_futures_brier_direction` |
 | `baseline_futures_rps_size` | score | The same ranked probability score for a forecast with all probability on the band the size of the futures change falls in. Empty when there was no quote. | `indexes[].scores.baseline_futures_rps_size` |
+| `baseline_model_rps_size` | score | The same ranked probability score for the statistical model's probabilities (model_prob_band_1 to 5). Empty when the model did not run. | `indexes[].scores.baseline_model_rps_size` |
+| `baseline_model_brier_direction` | score | The same Brier score for the direction starting point (model_prob_up, model_prob_down, model_prob_flat). Empty when the model did not run. | `indexes[].scores.baseline_model_brier_direction` |
 | `size_error_levels` | levels | expected_move_level - actual_move_level when there is a size verdict: positive means the forecast was too high. | `indexes[].verdicts.size_error_levels` |
 | `scored` | true/false | True when the report has a forecast and was generated before the 9:30 ET open of session_date. | `flags.scored` |
 | `not_scored_reason` | text | written_after_open, no_forecast or market_closed_on_report_day; empty when scored. | `flags.not_scored_reason` |

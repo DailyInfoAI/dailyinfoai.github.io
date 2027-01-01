@@ -1,5 +1,5 @@
 {
- "schema_version": 7,
+ "schema_version": 8,
  "date": "2026-12-26",
  "generated_at": "2026-12-30T20:52:49Z",
  "window_start": "2026-12-25T13:45:00Z",
@@ -84,6 +84,30 @@
     "events_ahead": null,
     "major_events_ahead": null
    },
+   "model": {
+    "status": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "large_or_bigger": null,
+    "condition": null,
+    "shift": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    }
+   },
    "review": {
     "small_band_flag": null
    },
@@ -93,7 +117,9 @@
     "baseline_base_rate_rps_size": null,
     "baseline_base_rate_brier_direction": null,
     "baseline_futures_brier_direction": null,
-    "baseline_futures_rps_size": null
+    "baseline_futures_rps_size": null,
+    "baseline_model_rps_size": null,
+    "baseline_model_brier_direction": null
    },
    "actual": {
     "prev_close": null,
@@ -164,6 +190,30 @@
     "events_ahead": null,
     "major_events_ahead": null
    },
+   "model": {
+    "status": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "large_or_bigger": null,
+    "condition": null,
+    "shift": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    }
+   },
    "review": {
     "small_band_flag": null
    },
@@ -173,7 +223,9 @@
     "baseline_base_rate_rps_size": null,
     "baseline_base_rate_brier_direction": null,
     "baseline_futures_brier_direction": null,
-    "baseline_futures_rps_size": null
+    "baseline_futures_rps_size": null,
+    "baseline_model_rps_size": null,
+    "baseline_model_brier_direction": null
    },
    "actual": {
     "prev_close": null,
@@ -244,6 +296,30 @@
     "events_ahead": null,
     "major_events_ahead": null
    },
+   "model": {
+    "status": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "large_or_bigger": null,
+    "condition": null,
+    "shift": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    }
+   },
    "review": {
     "small_band_flag": null
    },
@@ -253,7 +329,9 @@
     "baseline_base_rate_rps_size": null,
     "baseline_base_rate_brier_direction": null,
     "baseline_futures_brier_direction": null,
-    "baseline_futures_rps_size": null
+    "baseline_futures_rps_size": null,
+    "baseline_model_rps_size": null,
+    "baseline_model_brier_direction": null
    },
    "actual": {
     "prev_close": null,
@@ -324,6 +402,30 @@
     "events_ahead": null,
     "major_events_ahead": null
    },
+   "model": {
+    "status": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "large_or_bigger": null,
+    "condition": null,
+    "shift": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    }
+   },
    "review": {
     "small_band_flag": null
    },
@@ -333,7 +435,9 @@
     "baseline_base_rate_rps_size": null,
     "baseline_base_rate_brier_direction": null,
     "baseline_futures_brier_direction": null,
-    "baseline_futures_rps_size": null
+    "baseline_futures_rps_size": null,
+    "baseline_model_rps_size": null,
+    "baseline_model_brier_direction": null
    },
    "actual": {
     "prev_close": null,

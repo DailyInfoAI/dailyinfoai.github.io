@@ -333,3 +333,15 @@ table.rec td.diag { background: var(--chip); font-weight: 700; }
 table.rec.scores td { white-space: normal; min-width: 9em; }
 table.rec.scores .beats { font-weight: 600; }
 table.rec.scores .nobeat { color: var(--muted); }
+
+/* Market conditions: the label Python sets from the statistical model, under the expected-move chips */
+.cond { margin: -.1em 0 .8em; }
+.condrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.cchip .cl { font-weight: 700; }
+.cchip .cl.calm, .cchip .cl.normal { font-weight: 600; }
+.cchip .cl.stressed { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 2px; }
+.cchip .cp { color: var(--muted); }
+.condnote { font-size: .78rem; color: var(--muted); margin: .35em 0 0; max-width: 62em; }
+.odds.muted { color: var(--muted); }
+details.oldrecord { margin-top: 1.4em; }
+details.oldrecord > summary { cursor: pointer; font-size: .88rem; color: var(--muted); }
