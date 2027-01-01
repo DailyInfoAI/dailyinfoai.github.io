@@ -345,3 +345,13 @@ table.rec.scores .nobeat { color: var(--muted); }
 .odds.muted { color: var(--muted); }
 details.oldrecord { margin-top: 1.4em; }
 details.oldrecord > summary { cursor: pointer; font-size: .88rem; color: var(--muted); }
+
+/* Replays: what the current method gives for a past day, made later; always under its marker */
+details.replay { margin: .2em 0 1em; padding: .5em .8em; border: 1px dashed var(--muted); border-radius: 6px; }
+details.replay > summary { cursor: pointer; font-size: .85rem; }
+.rnote { font-weight: 700; font-size: .85rem; font-family: inherit; margin: 0; }
+.rsum { color: var(--muted); }
+details.replay .charts { margin-top: .6em; }
+.rtag { font-size: .7rem; color: var(--muted); border: 1px dashed var(--muted); border-radius: 4px; padding: .1em .4em; white-space: nowrap; text-decoration: none; }
+.replayed { margin-top: 1.4em; padding-top: .6em; border-top: 1px dashed var(--muted); }
+.replayed h3 { font-size: .95rem; margin: 0 0 .3em; }

@@ -4835,5 +4835,228 @@
    "forecast": 8,
    "verify": 111
   }
+ },
+ "replay": {
+  "note": "Replayed after the fact, not published before the open",
+  "made_at": "2027-01-01T22:12:51Z",
+  "code": "(code e98ec22)",
+  "size_model": {
+   "status": "ok",
+   "version": 1,
+   "prior_session": "2026-12-21",
+   "fitted_before": "2026-12-01",
+   "fitted_on": 10972,
+   "thresholds": [
+    0.25,
+    0.4,
+    0.55
+   ],
+   "computed_at": "2027-01-01T22:02:32Z",
+   "indexes": {
+    "sp500": {
+     "band_probs": [
+      0.329532,
+      0.416921,
+      0.164288,
+      0.065127,
+      0.024131
+     ],
+     "large_or_bigger": 0.253546,
+     "condition": "normal",
+     "inputs": {
+      "implied_to_typical": 1.78,
+      "realised_5_to_typical": 2.59,
+      "realised_20_to_typical": 1.98,
+      "band_yesterday": 2,
+      "vix_change_1d_pct": -2.24,
+      "vix9d_to_vix": 0.87
+     },
+     "direction_probs": {
+      "up": 0.335234,
+      "down": 0.335234,
+      "flat": 0.329532
+     }
+    },
+    "nasdaq": {
+     "band_probs": [
+      0.432763,
+      0.387702,
+      0.120147,
+      0.043708,
+      0.01568
+     ],
+     "large_or_bigger": 0.179535,
+     "condition": "calm",
+     "inputs": {
+      "implied_to_typical": 1.32,
+      "realised_5_to_typical": 1.65,
+      "realised_20_to_typical": 1.55,
+      "band_yesterday": 1,
+      "vix_change_1d_pct": -2.24,
+      "vix9d_to_vix": 0.87
+     },
+     "direction_probs": {
+      "up": 0.379788,
+      "down": 0.379788,
+      "flat": 0.240424
+     }
+    },
+    "dow": {
+     "band_probs": [
+      0.307552,
+      0.419258,
+      0.175348,
+      0.071207,
+      0.026635
+     ],
+     "large_or_bigger": 0.273189,
+     "condition": "normal",
+     "inputs": {
+      "implied_to_typical": 1.86,
+      "realised_5_to_typical": 2.42,
+      "realised_20_to_typical": 1.94,
+      "band_yesterday": 2,
+      "vix_change_1d_pct": -2.24,
+      "vix9d_to_vix": 0.87
+     },
+     "direction_probs": {
+      "up": 0.307382,
+      "down": 0.333729,
+      "flat": 0.35889
+     }
+    },
+    "russell2000": {
+     "band_probs": [
+      0.304729,
+      0.419435,
+      0.176815,
+      0.07204,
+      0.026982
+     ],
+     "large_or_bigger": 0.275836,
+     "condition": "normal",
+     "inputs": {
+      "implied_to_typical": 1.65,
+      "realised_5_to_typical": 1.61,
+      "realised_20_to_typical": 1.47,
+      "band_yesterday": 1,
+      "vix_change_1d_pct": -2.24,
+      "vix9d_to_vix": 0.87
+     },
+     "direction_probs": {
+      "up": 0.388126,
+      "down": 0.342995,
+      "flat": 0.268879
+     }
+    }
+   }
+  },
+  "index_bands": {
+   "multiples": [
+    0.5,
+    1.5,
+    2.5,
+    4.0
+   ],
+   "flat_band_pct": 0.3,
+   "indexes": {
+    "sp500": {
+     "typical": 0.6,
+     "sessions": 60,
+     "edges": [
+      0.3,
+      0.9,
+      1.5,
+      2.4
+     ],
+     "shares": [
+      23,
+      40,
+      18,
+      10,
+      8
+     ],
+     "direction_shares": {
+      "up": 38,
+      "down": 38,
+      "flat": 23
+     }
+    },
+    "nasdaq": {
+     "typical": 1.08,
+     "sessions": 60,
+     "edges": [
+      0.54,
+      1.62,
+      2.7,
+      4.32
+     ],
+     "shares": [
+      28,
+      47,
+      13,
+      7,
+      5
+     ],
+     "direction_shares": {
+      "up": 42,
+      "down": 42,
+      "flat": 17
+     }
+    },
+    "dow": {
+     "typical": 0.49,
+     "sessions": 60,
+     "edges": [
+      0.24,
+      0.73,
+      1.23,
+      1.96
+     ],
+     "shares": [
+      22,
+      40,
+      17,
+      10,
+      12
+     ],
+     "direction_shares": {
+      "up": 35,
+      "down": 38,
+      "flat": 27
+     }
+    },
+    "russell2000": {
+     "typical": 0.69,
+     "sessions": 60,
+     "edges": [
+      0.34,
+      1.03,
+      1.72,
+      2.76
+     ],
+     "shares": [
+      23,
+      42,
+      20,
+      7,
+      8
+     ],
+     "direction_shares": {
+      "up": 43,
+      "down": 38,
+      "flat": 18
+     }
+    }
+   }
+  },
+  "futures": null,
+  "source": null,
+  "flags": [],
+  "forecaster_prompt_version": null,
+  "report_generated_at": null,
+  "forecast": null,
+  "no_forecast_note": "no report published before the open of this day was found to replay",
+  "inputs": null
  }
 }

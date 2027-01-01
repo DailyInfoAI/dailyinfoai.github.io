@@ -1714,5 +1714,686 @@
    "forecast": 7,
    "verify": 66
   }
+ },
+ "replay": {
+  "note": "Replayed after the fact, not published before the open",
+  "made_at": "2027-01-01T22:12:51Z",
+  "code": "(code e98ec22)",
+  "size_model": {
+   "status": "ok",
+   "version": 1,
+   "prior_session": "2026-12-28",
+   "fitted_before": "2026-12-01",
+   "fitted_on": 10972,
+   "thresholds": [
+    0.25,
+    0.4,
+    0.55
+   ],
+   "computed_at": "2027-01-01T21:30:05Z",
+   "indexes": {
+    "sp500": {
+     "band_probs": [
+      0.414319,
+      0.394746,
+      0.127183,
+      0.046861,
+      0.01689
+     ],
+     "large_or_bigger": 0.190934,
+     "condition": "calm",
+     "inputs": {
+      "implied_to_typical": 1.57,
+      "realised_5_to_typical": 0.9,
+      "realised_20_to_typical": 1.52,
+      "band_yesterday": 1,
+      "vix_change_1d_pct": 4.12,
+      "vix9d_to_vix": 0.87
+     },
+     "direction_probs": {
+      "up": 0.314499,
+      "down": 0.284547,
+      "flat": 0.400954
+     }
+    },
+    "nasdaq": {
+     "band_probs": [
+      0.518045,
+      0.34752,
+      0.091543,
+      0.031711,
+      0.011181
+     ],
+     "large_or_bigger": 0.134435,
+     "condition": "calm",
+     "inputs": {
+      "implied_to_typical": 1.21,
+      "realised_5_to_typical": 0.69,
+      "realised_20_to_typical": 1.19,
+      "band_yesterday": 1,
+      "vix_change_1d_pct": 4.12,
+      "vix9d_to_vix": 0.87
+     },
+     "direction_probs": {
+      "up": 0.366868,
+      "down": 0.350562,
+      "flat": 0.28257
+     }
+    },
+    "dow": {
+     "band_probs": [
+      0.350355,
+      0.413261,
+      0.154389,
+      0.059956,
+      0.022039
+     ],
+     "large_or_bigger": 0.236384,
+     "condition": "calm",
+     "inputs": {
+      "implied_to_typical": 1.78,
+      "realised_5_to_typical": 0.87,
+      "realised_20_to_typical": 1.56,
+      "band_yesterday": 1,
+      "vix_change_1d_pct": 4.12,
+      "vix9d_to_vix": 0.87
+     },
+     "direction_probs": {
+      "up": 0.31183,
+      "down": 0.287212,
+      "flat": 0.400958
+     }
+    },
+    "russell2000": {
+     "band_probs": [
+      0.367133,
+      0.409396,
+      0.146802,
+      0.056149,
+      0.020521
+     ],
+     "large_or_bigger": 0.223471,
+     "condition": "calm",
+     "inputs": {
+      "implied_to_typical": 1.61,
+      "realised_5_to_typical": 0.66,
+      "realised_20_to_typical": 1.15,
+      "band_yesterday": 2,
+      "vix_change_1d_pct": 4.12,
+      "vix9d_to_vix": 0.87
+     },
+     "direction_probs": {
+      "up": 0.371008,
+      "down": 0.305051,
+      "flat": 0.323941
+     }
+    }
+   }
+  },
+  "index_bands": {
+   "multiples": [
+    0.5,
+    1.5,
+    2.5,
+    4.0
+   ],
+   "flat_band_pct": 0.3,
+   "indexes": {
+    "sp500": {
+     "typical": 0.62,
+     "sessions": 60,
+     "edges": [
+      0.31,
+      0.93,
+      1.55,
+      2.48
+     ],
+     "shares": [
+      22,
+      42,
+      18,
+      10,
+      8
+     ],
+     "direction_shares": {
+      "up": 42,
+      "down": 38,
+      "flat": 20
+     }
+    },
+    "nasdaq": {
+     "typical": 1.09,
+     "sessions": 60,
+     "edges": [
+      0.55,
+      1.64,
+      2.73,
+      4.36
+     ],
+     "shares": [
+      25,
+      50,
+      13,
+      7,
+      5
+     ],
+     "direction_shares": {
+      "up": 45,
+      "down": 43,
+      "flat": 12
+     }
+    },
+    "dow": {
+     "typical": 0.49,
+     "sessions": 60,
+     "edges": [
+      0.24,
+      0.73,
+      1.23,
+      1.96
+     ],
+     "shares": [
+      23,
+      38,
+      17,
+      10,
+      12
+     ],
+     "direction_shares": {
+      "up": 38,
+      "down": 35,
+      "flat": 27
+     }
+    },
+    "russell2000": {
+     "typical": 0.69,
+     "sessions": 60,
+     "edges": [
+      0.34,
+      1.03,
+      1.72,
+      2.76
+     ],
+     "shares": [
+      23,
+      42,
+      20,
+      7,
+      8
+     ],
+     "direction_shares": {
+      "up": 45,
+      "down": 37,
+      "flat": 18
+     }
+    }
+   }
+  },
+  "futures": {
+   "source": "yfinance ETF 1m",
+   "mode": "historical",
+   "fetched_at": "2027-01-01T22:11:20Z",
+   "note": null,
+   "quotes": {
+    "sp500": {
+     "symbol": "SPY",
+     "name": "SPY, an S&P 500 ETF",
+     "source": "yfinance ETF 1m",
+     "instrument": "etf",
+     "price": 738.18,
+     "prior_settle": 738.58,
+     "change_pct": -0.0542,
+     "quote_time": "2026-12-29T13:45:00Z",
+     "time_label": "8:45 AM EST on Tuesday, December 29",
+     "age_minutes": 0,
+     "after_data": true,
+     "stale": false
+    },
+    "nasdaq": {
+     "symbol": "QQQ",
+     "name": "QQQ, a Nasdaq-100 ETF",
+     "source": "yfinance ETF 1m",
+     "instrument": "etf",
+     "price": 676.83,
+     "prior_settle": 678.67,
+     "change_pct": -0.2711,
+     "quote_time": "2026-12-29T13:45:00Z",
+     "time_label": "8:45 AM EST on Tuesday, December 29",
+     "age_minutes": 0,
+     "after_data": true,
+     "stale": false
+    },
+    "dow": {
+     "symbol": "DIA",
+     "name": "DIA, a Dow ETF",
+     "source": "yfinance ETF 1m",
+     "instrument": "etf",
+     "price": 503.45,
+     "prior_settle": 504.08,
+     "change_pct": -0.125,
+     "quote_time": "2026-12-29T13:42:00Z",
+     "time_label": "8:42 AM EST on Tuesday, December 29",
+     "age_minutes": 3,
+     "after_data": true,
+     "stale": false
+    },
+    "russell2000": {
+     "symbol": "IWM",
+     "name": "IWM, a Russell 2000 ETF",
+     "source": "yfinance ETF 1m",
+     "instrument": "etf",
+     "price": 266.71,
+     "prior_settle": 267.21,
+     "change_pct": -0.1871,
+     "quote_time": "2026-12-29T13:45:00Z",
+     "time_label": "8:45 AM EST on Tuesday, December 29",
+     "age_minutes": 0,
+     "after_data": true,
+     "stale": false
+    }
+   },
+   "readings": {
+    "sp500": [
+     {
+      "symbol": "SPY",
+      "name": "SPY, an S&P 500 ETF",
+      "source": "yfinance ETF 1m",
+      "instrument": "etf",
+      "price": 738.18,
+      "prior_settle": 738.58,
+      "change_pct": -0.0542,
+      "quote_time": "2026-12-29T13:45:00Z",
+      "time_label": "8:45 AM EST on Tuesday, December 29",
+      "age_minutes": 0,
+      "after_data": true,
+      "stale": false
+     },
+     {
+      "symbol": "ES=F",
+      "name": "S&P 500 futures",
+      "source": "yfinance",
+      "instrument": "future",
+      "price": 7476.25,
+      "prior_settle": 7480.25,
+      "change_pct": -0.0535,
+      "quote_time": "2026-12-29T13:00:00Z",
+      "time_label": "8:00 AM EST on Tuesday, December 29",
+      "age_minutes": 45,
+      "after_data": false,
+      "stale": false
+     }
+    ],
+    "nasdaq": [
+     {
+      "symbol": "QQQ",
+      "name": "QQQ, a Nasdaq-100 ETF",
+      "source": "yfinance ETF 1m",
+      "instrument": "etf",
+      "price": 676.83,
+      "prior_settle": 678.67,
+      "change_pct": -0.2711,
+      "quote_time": "2026-12-29T13:45:00Z",
+      "time_label": "8:45 AM EST on Tuesday, December 29",
+      "age_minutes": 0,
+      "after_data": true,
+      "stale": false
+     },
+     {
+      "symbol": "NQ=F",
+      "name": "Nasdaq-100 futures",
+      "source": "yfinance",
+      "instrument": "future",
+      "price": 28125.25,
+      "prior_settle": 28184.75,
+      "change_pct": -0.2111,
+      "quote_time": "2026-12-29T13:00:00Z",
+      "time_label": "8:00 AM EST on Tuesday, December 29",
+      "age_minutes": 45,
+      "after_data": false,
+      "stale": false
+     }
+    ],
+    "dow": [
+     {
+      "symbol": "DIA",
+      "name": "DIA, a Dow ETF",
+      "source": "yfinance ETF 1m",
+      "instrument": "etf",
+      "price": 503.45,
+      "prior_settle": 504.08,
+      "change_pct": -0.125,
+      "quote_time": "2026-12-29T13:42:00Z",
+      "time_label": "8:42 AM EST on Tuesday, December 29",
+      "age_minutes": 3,
+      "after_data": true,
+      "stale": false
+     },
+     {
+      "symbol": "YM=F",
+      "name": "Dow futures",
+      "source": "yfinance",
+      "instrument": "future",
+      "price": 50808.0,
+      "prior_settle": 50840.0,
+      "change_pct": -0.0629,
+      "quote_time": "2026-12-29T13:00:00Z",
+      "time_label": "8:00 AM EST on Tuesday, December 29",
+      "age_minutes": 45,
+      "after_data": false,
+      "stale": false
+     }
+    ],
+    "russell2000": [
+     {
+      "symbol": "IWM",
+      "name": "IWM, a Russell 2000 ETF",
+      "source": "yfinance ETF 1m",
+      "instrument": "etf",
+      "price": 266.71,
+      "prior_settle": 267.21,
+      "change_pct": -0.1871,
+      "quote_time": "2026-12-29T13:45:00Z",
+      "time_label": "8:45 AM EST on Tuesday, December 29",
+      "age_minutes": 0,
+      "after_data": true,
+      "stale": false
+     },
+     {
+      "symbol": "RTY=F",
+      "name": "Russell 2000 futures",
+      "source": "yfinance",
+      "instrument": "future",
+      "price": 2706.1,
+      "prior_settle": 2712.0,
+      "change_pct": -0.2176,
+      "quote_time": "2026-12-29T13:00:00Z",
+      "time_label": "8:00 AM EST on Tuesday, December 29",
+      "age_minutes": 45,
+      "after_data": false,
+      "stale": false
+     }
+    ]
+   }
+  },
+  "source": "2027-01-01.37ebf7bd+original",
+  "flags": [
+   "bands_recomputed",
+   "futures_historical",
+   "schedule_afterwards",
+   "model_afterwards"
+  ],
+  "forecaster_prompt_version": "2027-01-01.37ebf7bd",
+  "report_generated_at": "2026-12-29T13:53:56Z",
+  "forecast": {
+   "status": "ok",
+   "index_impact": [
+    {
+     "index": "sp500",
+     "tilt": "neutral",
+     "level": 1,
+     "reason": "SPY is down only 0.05% at 8:45 AM with no major release pending, which slightly favors a small move; the 1:00 PM 7-year note auction, after weak debt sales pushed the 10-year yield to 5.08%, tilts direction marginally lower for this broad index.",
+     "band_probs": [
+      0.43,
+      0.39,
+      0.12,
+      0.045,
+      0.015
+     ],
+     "direction_probs": {
+      "up": 0.28,
+      "down": 0.3,
+      "flat": 0.42
+     }
+    },
+    {
+     "index": "nasdaq",
+     "tilt": "neutral",
+     "level": 1,
+     "reason": "QQQ is down 0.27% at 8:45 AM, moving direction toward a lower close; large technology stocks are exposed to yields above 5% and the pending 7-year note auction, while the size probabilities stay close to the starting ones.",
+     "band_probs": [
+      0.52,
+      0.355,
+      0.09,
+      0.027,
+      0.008
+     ],
+     "direction_probs": {
+      "up": 0.32,
+      "down": 0.4,
+      "flat": 0.28
+     }
+    },
+    {
+     "index": "dow",
+     "tilt": "neutral",
+     "level": 2,
+     "reason": "DIA is down just 0.12% at 8:42 AM with only minor releases ahead, which slightly favors a smaller move and a marginally lower close; the 7-year note auction could still move yields, to which the index's financial companies are exposed.",
+     "band_probs": [
+      0.36,
+      0.415,
+      0.155,
+      0.053,
+      0.017
+     ],
+     "direction_probs": {
+      "up": 0.28,
+      "down": 0.31,
+      "flat": 0.41
+     }
+    },
+    {
+     "index": "russell2000",
+     "tilt": "neutral",
+     "level": 2,
+     "reason": "IWM is down 0.19% at 8:45 AM, tilting direction lower; small domestic companies and regional banks are exposed to borrowing costs, and the 7-year note auction at 1:00 PM follows weak debt sales, so size probabilities stay near the starting ones.",
+     "band_probs": [
+      0.37,
+      0.415,
+      0.15,
+      0.048,
+      0.017
+     ],
+     "direction_probs": {
+      "up": 0.32,
+      "down": 0.36,
+      "flat": 0.32
+     }
+    }
+   ],
+   "missing": [],
+   "shift": {
+    "sp500": [
+     0.02,
+     0.0,
+     -0.01,
+     -0.005,
+     -0.005
+    ],
+    "nasdaq": [
+     0.0,
+     0.005,
+     0.0,
+     -0.003,
+     -0.002
+    ],
+    "dow": [
+     0.01,
+     0.005,
+     -0.005,
+     -0.007,
+     -0.003
+    ],
+    "russell2000": [
+     0.0,
+     0.005,
+     0.0,
+     -0.002,
+     -0.003
+    ]
+   },
+   "start": "model",
+   "web": false,
+   "cost_usd": 0.0647,
+   "seconds": 9.2
+  },
+  "no_forecast_note": "",
+  "inputs": {
+   "date_label": "Tuesday, December 29, 2026",
+   "session": {
+    "type": "regular",
+    "close": "4:00 PM ET"
+   },
+   "cutoff": {
+    "label": "Tuesday, December 29, 2026, 8:45 AM EST",
+    "after_window": false
+   },
+   "web": false,
+   "report": {
+    "headline": "As of 8:00 a.m. ET Tuesday, stock futures were slightly lower pre-market, with Nasdaq 100 contracts down 0.22%, as the 10-year Treasury yield held above 5%. On Monday, the S&P 500 had closed down just 0.16% despite a U.S. strike on Cuba and new curbs on AI chip exports to China.",
+    "news_impact_level": 3,
+    "items": [
+     {
+      "tier": "high",
+      "title": "10-year Treasury yield climbs further above 5% after weak auctions",
+      "summary": "The 10-year Treasury yield rose to about 5.08% pre-market Tuesday after soft government debt sales and renewed geopolitical worries. Yields at this level raise borrowing costs and weigh on stock valuations.",
+      "published_at": "2026-12-29T13:07:00Z",
+      "tier_reason": "The 10-year Treasury yield rose about 5 basis points to 5.08% pre-market Tuesday, staying above the 5% mark that raises borrowing costs and pressures stock valuations."
+     },
+     {
+      "tier": "high",
+      "title": "AI chip export curbs on China set to become law January 1",
+      "summary": "President Trump said he would let a bill banning sales of Nvidia's Blackwell chips to China become law without his signature. Chip stocks fell early Monday and then recovered, while rare earth stocks surged on the risk of Chinese retaliation.",
+      "published_at": "2026-12-29T03:55:19Z",
+      "tier_reason": "The Philadelphia Semiconductor Index opened down about 1.7% Monday before closing up 0.8%, while USA Rare Earth jumped 13% and Critical Metals 19% on fears of Chinese retaliation."
+     },
+     {
+      "tier": "high",
+      "title": "Oil holds near $90 as Hormuz attacks continue and Iran talks stall",
+      "summary": "Brent crude held near $90 a barrel after new tanker attacks around the Strait of Hormuz and Iran's refusal to negotiate on U.S. terms. High oil adds to inflation pressure and fuel costs.",
+      "published_at": "2026-12-29T03:59:33Z",
+      "tier_reason": "Brent crude traded at $90.07 a barrel early Tuesday, up nearly 50% this year, a level that feeds the inflation keeping the Fed in rate-raising mode."
+     },
+     {
+      "tier": "high",
+      "title": "U.S. strike on Cuba hits travel stocks, but broad market stays calm",
+      "summary": "U.S. jets bombed a Havana naval shipyard early Monday that Trump tied to a \"direct threat to our homeland.\" Cruise and airline shares fell, while the broad market barely moved on hopes the conflict will not grow.",
+      "published_at": "2026-12-29T11:02:00Z",
+      "tier_reason": "Cruise stocks fell Monday, with Norwegian down 3.1%, Royal Caribbean 2.3% and Carnival 1.9%, and four U.S. airlines were down more than 2% pre-market that day."
+     },
+     {
+      "tier": "medium",
+      "title": "Stock futures edge lower before Tuesday's open",
+      "summary": "S&P 500 futures were down 0.06% and Nasdaq 100 futures 0.22% at 8:00 a.m. ET Tuesday, erasing earlier gains as Treasury yields rose. Investors looked past Cuba but stayed wary of borrowing costs and the AI trade.",
+      "published_at": "2026-12-29T09:59:19Z"
+     },
+     {
+      "tier": "medium",
+      "title": "U.S. stocks closed slightly lower Monday",
+      "summary": "The S&P 500 fell 0.16% to 7,418.97 on Monday, recovering most of an early drop caused by the Cuba strike and chip export curbs.",
+      "published_at": "2026-12-28T21:39:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Natural gas plunges 13.3% on warmer weather forecasts",
+      "summary": "January natural gas futures settled down 13.3% at $2.987 per million Btu on Monday after forecasts turned warmer. Lower prices hurt gas producers and help heavy gas users.",
+      "published_at": "2026-12-28T19:10:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Coinbase falls after Christmas Day hack",
+      "summary": "Coinbase shares fell roughly 4% Monday after hackers used a software bug to take corporate cash, with losses estimated at $86 million.",
+      "published_at": "2026-12-28T17:31:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Axiom to replace Aptiv in S&P 500; IonQ joins MidCap 400",
+      "summary": "Axiom Solutions, a spin-off from Flex, will join the S&P 500 on January 4 and replace Aptiv. Funds that track the indexes will have to buy and sell the affected stocks.",
+      "published_at": "2026-12-28T22:54:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Trump calls the Fed America's biggest enemy",
+      "summary": "Trump called the Federal Reserve the country's most dangerous enemy and pushed for lower rates. MarketWatch reports that Wall Street has tuned out the attacks and that he cannot stop further increases.",
+      "published_at": "2026-12-28T20:59:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Housing sales slump while prices hold up",
+      "summary": "November new-home sales fell nearly 26% from a year earlier to a four-year low, yet the median price rose just over 2%. Weak sales are a drag on homebuilders and mortgage lenders.",
+      "published_at": "2026-12-28T18:35:11Z"
+     },
+     {
+      "tier": "medium",
+      "title": "OpenAI could lead the 2027 IPO wave",
+      "summary": "OpenAI may head the next group of large stock listings after a historic 2026, with Databricks, Lambda AI and Nscale also seen as candidates. More big offerings would compete for investors' money.",
+      "published_at": "2026-12-29T12:30:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "EigenQ completes SPAC merger, set to trade as EIGQ",
+      "summary": "Quantum security company EigenQ completed its merger with Silicon Valley Acquisition Corp. and expects to begin trading on Nasdaq on Tuesday under the ticker EIGQ.",
+      "published_at": "2026-12-28T21:05:00Z"
+     }
+    ]
+   },
+   "earlier": null,
+   "schedule": {
+    "status": "ok",
+    "error": null,
+    "collected_at": "2026-12-30T21:50:36Z",
+    "collected_after": true,
+    "prompt_version": "2026-12-30.96f37846",
+    "events": [
+     {
+      "time_et": "08:55",
+      "kind": "economic_release",
+      "name": "Johnson Redbook weekly retail sales",
+      "url": "https://www.eoption.com/weekly-event-calendar-12-27-2026-12-31-2026/",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "09:00",
+      "kind": "economic_release",
+      "name": "FHFA House Price Index, October",
+      "url": "https://waypointquant.com/calendar/this-week",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "09:00",
+      "kind": "economic_release",
+      "name": "S&P Case-Shiller Home Price Index, October",
+      "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--december-2026-.html",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "10:30",
+      "kind": "economic_release",
+      "name": "Dallas Fed Texas Service Sector Outlook Survey, December",
+      "url": "https://www.dallasfed.org/research/surveys/tssos",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "11:30",
+      "kind": "treasury_auction",
+      "name": "6-week Treasury bill auction",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/announced?format=json&days=14",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "13:00",
+      "kind": "treasury_auction",
+      "name": "7-year Treasury note auction",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/announced?format=json&days=14",
+      "major": false,
+      "resolved": false
+     }
+    ]
+   }
+  }
  }
 }

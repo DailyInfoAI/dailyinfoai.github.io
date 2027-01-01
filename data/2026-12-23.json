@@ -2764,5 +2764,783 @@
    "forecast": 12,
    "verify": 70
   }
+ },
+ "replay": {
+  "note": "Replayed after the fact, not published before the open",
+  "made_at": "2027-01-01T22:12:51Z",
+  "code": "(code e98ec22)",
+  "size_model": {
+   "status": "ok",
+   "version": 1,
+   "prior_session": "2026-12-22",
+   "fitted_before": "2026-12-01",
+   "fitted_on": 10972,
+   "thresholds": [
+    0.25,
+    0.4,
+    0.55
+   ],
+   "computed_at": "2027-01-01T21:30:04Z",
+   "indexes": {
+    "sp500": {
+     "band_probs": [
+      0.344489,
+      0.414425,
+      0.157122,
+      0.06136,
+      0.022604
+     ],
+     "large_or_bigger": 0.241086,
+     "condition": "calm",
+     "inputs": {
+      "implied_to_typical": 1.85,
+      "realised_5_to_typical": 2.34,
+      "realised_20_to_typical": 1.65,
+      "band_yesterday": 2,
+      "vix_change_1d_pct": 2.06,
+      "vix9d_to_vix": 0.86
+     },
+     "direction_probs": {
+      "up": 0.324302,
+      "down": 0.324302,
+      "flat": 0.351396
+     }
+    },
+    "nasdaq": {
+     "band_probs": [
+      0.463288,
+      0.374651,
+      0.109206,
+      0.03897,
+      0.013884
+     ],
+     "large_or_bigger": 0.162061,
+     "condition": "calm",
+     "inputs": {
+      "implied_to_typical": 1.37,
+      "realised_5_to_typical": 1.68,
+      "realised_20_to_typical": 1.29,
+      "band_yesterday": 2,
+      "vix_change_1d_pct": 2.06,
+      "vix9d_to_vix": 0.86
+     },
+     "direction_probs": {
+      "up": 0.373649,
+      "down": 0.373649,
+      "flat": 0.252703
+     }
+    },
+    "dow": {
+     "band_probs": [
+      0.317625,
+      0.418394,
+      0.1702,
+      0.068335,
+      0.025446
+     ],
+     "large_or_bigger": 0.263981,
+     "condition": "normal",
+     "inputs": {
+      "implied_to_typical": 1.9,
+      "realised_5_to_typical": 1.78,
+      "realised_20_to_typical": 1.63,
+      "band_yesterday": 1,
+      "vix_change_1d_pct": 2.06,
+      "vix9d_to_vix": 0.86
+     },
+     "direction_probs": {
+      "up": 0.306806,
+      "down": 0.324337,
+      "flat": 0.368857
+     }
+    },
+    "russell2000": {
+     "band_probs": [
+      0.328276,
+      0.417099,
+      0.164903,
+      0.065457,
+      0.024265
+     ],
+     "large_or_bigger": 0.254625,
+     "condition": "normal",
+     "inputs": {
+      "implied_to_typical": 1.72,
+      "realised_5_to_typical": 1.42,
+      "realised_20_to_typical": 1.27,
+      "band_yesterday": 2,
+      "vix_change_1d_pct": 2.06,
+      "vix9d_to_vix": 0.86
+     },
+     "direction_probs": {
+      "up": 0.377097,
+      "down": 0.333248,
+      "flat": 0.289655
+     }
+    }
+   }
+  },
+  "index_bands": {
+   "multiples": [
+    0.5,
+    1.5,
+    2.5,
+    4.0
+   ],
+   "flat_band_pct": 0.3,
+   "indexes": {
+    "sp500": {
+     "typical": 0.59,
+     "sessions": 60,
+     "edges": [
+      0.29,
+      0.89,
+      1.47,
+      2.36
+     ],
+     "shares": [
+      23,
+      40,
+      17,
+      12,
+      8
+     ],
+     "direction_shares": {
+      "up": 38,
+      "down": 38,
+      "flat": 23
+     }
+    },
+    "nasdaq": {
+     "typical": 1.09,
+     "sessions": 60,
+     "edges": [
+      0.55,
+      1.64,
+      2.73,
+      4.36
+     ],
+     "shares": [
+      28,
+      47,
+      13,
+      7,
+      5
+     ],
+     "direction_shares": {
+      "up": 42,
+      "down": 42,
+      "flat": 17
+     }
+    },
+    "dow": {
+     "typical": 0.49,
+     "sessions": 60,
+     "edges": [
+      0.24,
+      0.73,
+      1.23,
+      1.96
+     ],
+     "shares": [
+      23,
+      38,
+      17,
+      10,
+      12
+     ],
+     "direction_shares": {
+      "up": 35,
+      "down": 37,
+      "flat": 28
+     }
+    },
+    "russell2000": {
+     "typical": 0.69,
+     "sessions": 60,
+     "edges": [
+      0.34,
+      1.03,
+      1.72,
+      2.76
+     ],
+     "shares": [
+      23,
+      42,
+      20,
+      7,
+      8
+     ],
+     "direction_shares": {
+      "up": 43,
+      "down": 38,
+      "flat": 18
+     }
+    }
+   }
+  },
+  "futures": {
+   "source": "yfinance ETF 1m",
+   "mode": "historical",
+   "fetched_at": "2027-01-01T22:10:42Z",
+   "note": null,
+   "quotes": {
+    "sp500": {
+     "symbol": "SPY",
+     "name": "SPY, an S&P 500 ETF",
+     "source": "yfinance ETF 1m",
+     "instrument": "etf",
+     "price": 728.79,
+     "prior_settle": 728.7,
+     "change_pct": 0.0124,
+     "quote_time": "2026-12-23T13:45:00Z",
+     "time_label": "8:45 AM EST on Wednesday, December 23",
+     "age_minutes": 0,
+     "after_data": true,
+     "stale": false
+    },
+    "nasdaq": {
+     "symbol": "QQQ",
+     "name": "QQQ, a Nasdaq-100 ETF",
+     "source": "yfinance ETF 1m",
+     "instrument": "etf",
+     "price": 667.6,
+     "prior_settle": 669.19,
+     "change_pct": -0.2376,
+     "quote_time": "2026-12-23T13:45:00Z",
+     "time_label": "8:45 AM EST on Wednesday, December 23",
+     "age_minutes": 0,
+     "after_data": true,
+     "stale": false
+    },
+    "dow": {
+     "symbol": "DIA",
+     "name": "DIA, a Dow ETF",
+     "source": "yfinance ETF 1m",
+     "instrument": "etf",
+     "price": 498.46,
+     "prior_settle": 497.12,
+     "change_pct": 0.2696,
+     "quote_time": "2026-12-23T13:39:00Z",
+     "time_label": "8:39 AM EST on Wednesday, December 23",
+     "age_minutes": 6,
+     "after_data": true,
+     "stale": false
+    },
+    "russell2000": {
+     "symbol": "IWM",
+     "name": "IWM, a Russell 2000 ETF",
+     "source": "yfinance ETF 1m",
+     "instrument": "etf",
+     "price": 265.84,
+     "prior_settle": 265.58,
+     "change_pct": 0.0979,
+     "quote_time": "2026-12-23T13:45:00Z",
+     "time_label": "8:45 AM EST on Wednesday, December 23",
+     "age_minutes": 0,
+     "after_data": true,
+     "stale": false
+    }
+   },
+   "readings": {
+    "sp500": [
+     {
+      "symbol": "SPY",
+      "name": "SPY, an S&P 500 ETF",
+      "source": "yfinance ETF 1m",
+      "instrument": "etf",
+      "price": 728.79,
+      "prior_settle": 728.7,
+      "change_pct": 0.0124,
+      "quote_time": "2026-12-23T13:45:00Z",
+      "time_label": "8:45 AM EST on Wednesday, December 23",
+      "age_minutes": 0,
+      "after_data": true,
+      "stale": false
+     },
+     {
+      "symbol": "ES=F",
+      "name": "S&P 500 futures",
+      "source": "yfinance",
+      "instrument": "future",
+      "price": 7396.75,
+      "prior_settle": 7383.5,
+      "change_pct": 0.1795,
+      "quote_time": "2026-12-23T13:00:00Z",
+      "time_label": "8:00 AM EST on Wednesday, December 23",
+      "age_minutes": 45,
+      "after_data": false,
+      "stale": false
+     }
+    ],
+    "nasdaq": [
+     {
+      "symbol": "QQQ",
+      "name": "QQQ, a Nasdaq-100 ETF",
+      "source": "yfinance ETF 1m",
+      "instrument": "etf",
+      "price": 667.6,
+      "prior_settle": 669.19,
+      "change_pct": -0.2376,
+      "quote_time": "2026-12-23T13:45:00Z",
+      "time_label": "8:45 AM EST on Wednesday, December 23",
+      "age_minutes": 0,
+      "after_data": true,
+      "stale": false
+     },
+     {
+      "symbol": "NQ=F",
+      "name": "Nasdaq-100 futures",
+      "source": "yfinance",
+      "instrument": "future",
+      "price": 27832.25,
+      "prior_settle": 27814.5,
+      "change_pct": 0.0638,
+      "quote_time": "2026-12-23T13:00:00Z",
+      "time_label": "8:00 AM EST on Wednesday, December 23",
+      "age_minutes": 45,
+      "after_data": false,
+      "stale": false
+     }
+    ],
+    "dow": [
+     {
+      "symbol": "DIA",
+      "name": "DIA, a Dow ETF",
+      "source": "yfinance ETF 1m",
+      "instrument": "etf",
+      "price": 498.46,
+      "prior_settle": 497.12,
+      "change_pct": 0.2696,
+      "quote_time": "2026-12-23T13:39:00Z",
+      "time_label": "8:39 AM EST on Wednesday, December 23",
+      "age_minutes": 6,
+      "after_data": true,
+      "stale": false
+     },
+     {
+      "symbol": "YM=F",
+      "name": "Dow futures",
+      "source": "yfinance",
+      "instrument": "future",
+      "price": 50355.0,
+      "prior_settle": 50174.0,
+      "change_pct": 0.3607,
+      "quote_time": "2026-12-23T13:00:00Z",
+      "time_label": "8:00 AM EST on Wednesday, December 23",
+      "age_minutes": 45,
+      "after_data": false,
+      "stale": false
+     }
+    ],
+    "russell2000": [
+     {
+      "symbol": "IWM",
+      "name": "IWM, a Russell 2000 ETF",
+      "source": "yfinance ETF 1m",
+      "instrument": "etf",
+      "price": 265.84,
+      "prior_settle": 265.58,
+      "change_pct": 0.0979,
+      "quote_time": "2026-12-23T13:45:00Z",
+      "time_label": "8:45 AM EST on Wednesday, December 23",
+      "age_minutes": 0,
+      "after_data": true,
+      "stale": false
+     },
+     {
+      "symbol": "RTY=F",
+      "name": "Russell 2000 futures",
+      "source": "yfinance",
+      "instrument": "future",
+      "price": 2702.9,
+      "prior_settle": 2696.8,
+      "change_pct": 0.2262,
+      "quote_time": "2026-12-23T13:00:00Z",
+      "time_label": "8:00 AM EST on Wednesday, December 23",
+      "age_minutes": 45,
+      "after_data": false,
+      "stale": false
+     }
+    ]
+   }
+  },
+  "source": "2027-01-01.37ebf7bd+original",
+  "flags": [
+   "bands_recomputed",
+   "futures_historical",
+   "schedule_afterwards",
+   "model_afterwards"
+  ],
+  "forecaster_prompt_version": "2027-01-01.37ebf7bd",
+  "report_generated_at": "2026-12-23T13:54:03Z",
+  "forecast": {
+   "status": "ok",
+   "index_impact": [
+    {
+     "index": "sp500",
+     "tilt": "neutral",
+     "level": 2,
+     "reason": "SPY was up just 0.01% at 8:45 AM, after the hotter-than-expected PCE inflation report and GDP were out, so the day's major releases passed without a visible shock; that shifts a little probability to smaller moves and gives no lean in direction.",
+     "band_probs": [
+      0.38,
+      0.42,
+      0.14,
+      0.045,
+      0.015
+     ],
+     "direction_probs": {
+      "up": 0.315,
+      "down": 0.305,
+      "flat": 0.38
+     }
+    },
+    {
+     "index": "nasdaq",
+     "tilt": "neutral",
+     "level": 1,
+     "reason": "QQQ was down 0.24% at 8:45 AM, after hot PCE inflation, with chip stocks under pressure from the China export bill; that leans this technology-heavy index slightly lower, while the modest reaction to the major data trims the larger bands a little.",
+     "band_probs": [
+      0.47,
+      0.385,
+      0.1,
+      0.035,
+      0.01
+     ],
+     "direction_probs": {
+      "up": 0.34,
+      "down": 0.4,
+      "flat": 0.26
+     }
+    },
+    {
+     "index": "dow",
+     "tilt": "neutral",
+     "level": 2,
+     "reason": "DIA was up 0.27% at 8:39 AM, after the PCE and GDP releases, which leans this index higher; it is heavier in financials, health care and industrials than in chips, and the contained reaction to the data slightly trims the larger bands.",
+     "band_probs": [
+      0.33,
+      0.44,
+      0.16,
+      0.055,
+      0.015
+     ],
+     "direction_probs": {
+      "up": 0.37,
+      "down": 0.255,
+      "flat": 0.375
+     }
+    },
+    {
+     "index": "russell2000",
+     "tilt": "neutral",
+     "level": 2,
+     "reason": "IWM was up 0.10% at 8:45 AM, after hot PCE inflation, a muted reaction for an index of domestic companies and regional banks exposed to interest rates; that slightly trims the larger bands and barely moves direction from the starting probabilities.",
+     "band_probs": [
+      0.345,
+      0.425,
+      0.155,
+      0.06,
+      0.015
+     ],
+     "direction_probs": {
+      "up": 0.385,
+      "down": 0.32,
+      "flat": 0.295
+     }
+    }
+   ],
+   "missing": [],
+   "shift": {
+    "sp500": [
+     0.03,
+     0.01,
+     -0.02,
+     -0.015,
+     -0.005
+    ],
+    "nasdaq": [
+     0.01,
+     0.005,
+     -0.01,
+     -0.005,
+     0.0
+    ],
+    "dow": [
+     0.01,
+     0.02,
+     -0.01,
+     -0.015,
+     -0.005
+    ],
+    "russell2000": [
+     0.015,
+     0.005,
+     -0.005,
+     -0.01,
+     -0.005
+    ]
+   },
+   "start": "model",
+   "web": false,
+   "cost_usd": 0.0972,
+   "seconds": 10.6
+  },
+  "no_forecast_note": "",
+  "inputs": {
+   "date_label": "Wednesday, December 23, 2026",
+   "session": {
+    "type": "regular",
+    "close": "4:00 PM ET"
+   },
+   "cutoff": {
+    "label": "Wednesday, December 23, 2026, 8:45 AM EST",
+    "after_window": false
+   },
+   "web": false,
+   "report": {
+    "headline": "As of about 8:30 a.m. ET Wednesday, hot inflation and a chip rout weighed on the outlook. November core PCE hit 3.4%, supporting bets on a January Fed hike, though S&P 500 funds held about 0.2% higher pre-market. On Tuesday, chip stocks closed down 4.6% after Congress passed China export curbs; the S&P 500 lost 0.42%.",
+    "news_impact_level": 3,
+    "items": [
+     {
+      "tier": "high",
+      "title": "November PCE inflation ran hotter than expected",
+      "summary": "The Fed's preferred inflation gauge rose 3.8% from a year earlier in November, above the 3.7% forecast, and core reached 3.4%. That adds pressure on the Fed to keep raising rates in 2027.",
+      "published_at": "2026-12-23T13:37:35Z",
+      "tier_reason": "Core PCE inflation rose to 3.4% from 3.3%, its highest since November 2023, and Polymarket odds of a January Fed hike stood at 87%, up from 78% a week earlier."
+     },
+     {
+      "tier": "high",
+      "title": "China chip export bill hit chip stocks; Trump has not committed to signing",
+      "summary": "Chip stocks sold off Tuesday after Congress passed tighter limits on AI chip and chipmaking equipment exports to China. Trump said \"we'll see\" on signing and warned the bill could cause a \"large-scale trade war.\"",
+      "published_at": "2026-12-23T10:53:00Z",
+      "tier_reason": "The Philadelphia Semiconductor index fell 4.57% on Tuesday, with Cadence down 13.9%, Synopsys 10.7%, AMD 5.8% and Nvidia 4.6%."
+     },
+     {
+      "tier": "high",
+      "title": "10-year Treasury yield held above 5%",
+      "summary": "The 10-year Treasury yield was little changed at 5.024% early Wednesday, keeping borrowing costs high and pressure on stock valuations as investors priced in more Fed hikes.",
+      "published_at": "2026-12-23T10:06:04Z",
+      "tier_reason": "The 10-year Treasury yield edged up about 1 basis point to 5.024%, holding above 5% while markets put an 85% chance on a January Fed hike."
+     },
+     {
+      "tier": "high",
+      "title": "Oil jumped on tanker attacks, then fell back Wednesday",
+      "summary": "Brent crude settled up 3.6% at $93.90 on Tuesday as attacks on Gulf tankers mounted, adding to inflation worries. Prices fell early Wednesday after Trump said he had no immediate plan to strike Iran.",
+      "published_at": "2026-12-23T01:21:00Z",
+      "tier_reason": "Brent settled up 3.6% at $93.90 on Tuesday, its highest close in nearly three weeks and more than $11 above its December 15 low, as attacks threatened Middle East supply."
+     },
+     {
+      "tier": "high",
+      "title": "S&P cut Nvidia's credit rating to AA-",
+      "summary": "S&P lowered Nvidia's rating one notch to AA- from AA, citing potential export-control violations and weak executive oversight. Nvidia closed down 4.6% on a day chip stocks were already falling.",
+      "published_at": "2026-12-22T17:47:00Z",
+      "tier_reason": "Nvidia closed down 4.6% on Tuesday, though it was already falling on the export bill before the cut, and the yield on its 2031 bond rose about 8 basis points."
+     },
+     {
+      "tier": "medium",
+      "title": "US stocks fell Tuesday, ending a four-day run",
+      "summary": "The S&P 500 fell 0.42% to 7,318.07 on Tuesday, its first loss in five sessions, as chip stocks dropped and oil rose. Most of its stocks gained, so the damage was concentrated in tech.",
+      "published_at": "2026-12-23T12:05:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "SpaceX reportedly set to buy $250 billion of Nvidia chips in 2027",
+      "summary": "SpaceX is on track to spend about $250 billion on Nvidia chips next year, roughly a third of Nvidia's projected sales, The New York Times reported. The size would offset some worry about lost China sales.",
+      "published_at": "2026-12-23T12:20:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Largest US power grid fell a record 16.3 GW short in auction",
+      "summary": "PJM's capacity auction for 2029-2030 came in 16.3 gigawatts below its reliability target as AI data center demand outran new supply. Prices cleared at the regulatory cap.",
+      "published_at": "2026-12-23T11:52:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Trump said no immediate plan for new strikes on Iran",
+      "summary": "Trump said Tuesday night that the US and Israel had \"no immediate plan\" for new military action against Iran, which eased supply fears and helped push oil lower early Wednesday.",
+      "published_at": "2026-12-23T02:46:15Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Nvidia set up an emergency leadership team",
+      "summary": "CEO Jensen Huang said Nvidia was creating an \"interim chief operating team\" to run the company if he suddenly could not. It partly answers investor worries about succession after November's leadership crisis.",
+      "published_at": "2026-12-22T16:25:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Nvidia invested at least $70 billion in 2026",
+      "summary": "Nvidia put at least $70 billion into other companies in 2026, mostly in AI, deepening the sector's dependence on its money as well as its chips.",
+      "published_at": "2026-12-23T06:00:01Z"
+     },
+     {
+      "tier": "medium",
+      "title": "SpaceX recovered both Starship stages for the first time",
+      "summary": "SpaceX caught both the Starship booster and the upper stage from one test flight, a first. Full reuse is central to its plan for cheaper and more frequent launches.",
+      "published_at": "2026-12-22T21:00:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Xerox and Kodak surged on demand for hack-proof records",
+      "summary": "Xerox rose 9.6% pre-market Wednesday, on course for a fifth straight gain, as cyberattack fears drew traders to paper and microfilm. It had jumped about 43% on Monday.",
+      "published_at": "2026-12-23T12:59:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Bitcoin rose about 8% as quantum fears eased",
+      "summary": "Bitcoin climbed about 8% to $48,411 Tuesday evening after Anthropic research suggested quantum computing is not an immediate threat to its encryption. Crypto-linked stocks rose after hours.",
+      "published_at": "2026-12-22T23:20:25Z"
+     },
+     {
+      "tier": "medium",
+      "title": "AAR completed $1.7 billion purchase of 65% of MRO Holdings",
+      "summary": "AAR closed its purchase of a 65% stake in aircraft maintenance company MRO Holdings for about $1.7 billion, expanding its repair business in the Americas.",
+      "published_at": "2026-12-23T01:15:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Brookfield sold most of a $3.4 billion US hydro portfolio",
+      "summary": "ArcLight and the North Carolina Investment Authority bought 65% of a 714-megawatt Pennsylvania hydroelectric portfolio from Brookfield, valuing it at about $3.4 billion. It shows the price investors put on power contracted to AI data centers.",
+      "published_at": "2026-12-22T22:00:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Moderna is the S&P 500's top stock of 2026",
+      "summary": "Moderna is up more than 730% this year, making it the S&P 500's biggest gainer. The next major test is a US decision on its personalized cancer vaccine, which MarketWatch said is expected by June.",
+      "published_at": "2026-12-22T20:19:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "J&J leads race for new type of blood cancer drug",
+      "summary": "Johnson & Johnson's ramantamig is the first drug of its three-target type to reach late-stage trials in multiple myeloma. J&J sees peak annual sales above $15 billion.",
+      "published_at": "2026-12-23T12:00:01Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Nike ended Kevin Durant's lifetime contract",
+      "summary": "Nike terminated Kevin Durant's lifetime endorsement deal without giving a reason, and his lawyer said the company \"will have to answer\" for it, raising the risk of a legal fight.",
+      "published_at": "2026-12-22T16:44:57Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Starbucks brought back three viral drinks",
+      "summary": "Starbucks is selling three of its most viral 2026 drinks through its US app until January 18, betting that social media buzz will keep sales growing.",
+      "published_at": "2026-12-22T20:15:02Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Republican confidence in the economy dropped",
+      "summary": "Republican consumer confidence fell about 6% in December to its lowest in at least two years, the Conference Board found. Confidence fell across all parties, a warning sign for consumer spending.",
+      "published_at": "2026-12-23T13:00:01Z"
+     }
+    ]
+   },
+   "earlier": null,
+   "schedule": {
+    "status": "ok",
+    "error": null,
+    "collected_at": "2026-12-30T21:50:43Z",
+    "collected_after": true,
+    "prompt_version": "2026-12-30.96f37846",
+    "events": [
+     {
+      "time_et": "07:00",
+      "kind": "economic_release",
+      "name": "MBA weekly mortgage applications, week ending December 18",
+      "url": "https://tradingeconomics.com/united-states/mortgage-applications",
+      "major": false,
+      "resolved": true
+     },
+     {
+      "time_et": "08:00",
+      "kind": "economic_release",
+      "name": "Building permits, revised, November 2026",
+      "url": "https://www.census.gov/construction/bps/schedule.html",
+      "major": false,
+      "resolved": true
+     },
+     {
+      "time_et": "08:30",
+      "kind": "economic_release",
+      "name": "Durable goods orders, advance report, November 2026",
+      "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "major": false,
+      "resolved": true
+     },
+     {
+      "time_et": "08:30",
+      "kind": "economic_release",
+      "name": "GDP, third estimate, and corporate profits, Q3 2026",
+      "url": "https://www.bea.gov/news/schedule/full",
+      "major": true,
+      "resolved": true
+     },
+     {
+      "time_et": "08:30",
+      "kind": "economic_release",
+      "name": "Personal income and outlays, including PCE price index, November 2026",
+      "url": "https://www.bea.gov/news/schedule/full",
+      "major": true,
+      "resolved": true
+     },
+     {
+      "time_et": "08:30",
+      "kind": "economic_release",
+      "name": "Weekly jobless claims, week ending December 19",
+      "url": "https://www.briefs.co/news/holiday-shortened-week-fed-core-pce-and-final-q3-gdp-take-ce/",
+      "major": false,
+      "resolved": true
+     },
+     {
+      "time_et": "10:00",
+      "kind": "economic_release",
+      "name": "New home sales, November 2026",
+      "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "10:30",
+      "kind": "economic_release",
+      "name": "EIA weekly petroleum status report, week ending December 18",
+      "url": "https://www.actionforex.com/economic-calendar/664649-summary-12-21-12-25-2/",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "11:30",
+      "kind": "treasury_auction",
+      "name": "17-week bill auction",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=14",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "11:30",
+      "kind": "treasury_auction",
+      "name": "2-year floating rate note auction, reopening",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=14",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "12:00",
+      "kind": "economic_release",
+      "name": "EIA weekly natural gas storage report, week ending December 18",
+      "url": "https://ir.eia.gov/ngs/schedule.html",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "13:00",
+      "kind": "treasury_auction",
+      "name": "5-year TIPS auction, reopening",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=14",
+      "major": false,
+      "resolved": false
+     }
+    ]
+   }
+  }
  }
 }

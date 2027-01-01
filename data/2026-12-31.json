@@ -2493,5 +2493,721 @@
    "forecast": 7,
    "verify": 86
   }
+ },
+ "replay": {
+  "note": "Replayed after the fact, not published before the open",
+  "made_at": "2027-01-01T22:12:51Z",
+  "code": "(code e98ec22)",
+  "size_model": {
+   "status": "ok",
+   "version": 1,
+   "prior_session": "2026-12-30",
+   "fitted_before": "2026-12-01",
+   "fitted_on": 10972,
+   "thresholds": [
+    0.25,
+    0.4,
+    0.55
+   ],
+   "computed_at": "2027-01-01T21:30:05Z",
+   "indexes": {
+    "sp500": {
+     "band_probs": [
+      0.37068,
+      0.408481,
+      0.145241,
+      0.055381,
+      0.020217
+     ],
+     "large_or_bigger": 0.220838,
+     "condition": "calm",
+     "inputs": {
+      "implied_to_typical": 1.77,
+      "realised_5_to_typical": 0.96,
+      "realised_20_to_typical": 1.54,
+      "band_yesterday": 2,
+      "vix_change_1d_pct": 8.17,
+      "vix9d_to_vix": 0.88
+     },
+     "direction_probs": {
+      "up": 0.298927,
+      "down": 0.330393,
+      "flat": 0.37068
+     }
+    },
+    "nasdaq": {
+     "band_probs": [
+      0.491281,
+      0.361328,
+      0.099882,
+      0.035081,
+      0.012429
+     ],
+     "large_or_bigger": 0.147392,
+     "condition": "calm",
+     "inputs": {
+      "implied_to_typical": 1.33,
+      "realised_5_to_typical": 0.66,
+      "realised_20_to_typical": 1.13,
+      "band_yesterday": 2,
+      "vix_change_1d_pct": 8.17,
+      "vix9d_to_vix": 0.88
+     },
+     "direction_probs": {
+      "up": 0.345452,
+      "down": 0.386577,
+      "flat": 0.267971
+     }
+    },
+    "dow": {
+     "band_probs": [
+      0.420717,
+      0.392379,
+      0.124704,
+      0.04574,
+      0.016459
+     ],
+     "large_or_bigger": 0.186904,
+     "condition": "calm",
+     "inputs": {
+      "implied_to_typical": 1.63,
+      "realised_5_to_typical": 0.95,
+      "realised_20_to_typical": 1.43,
+      "band_yesterday": 3,
+      "vix_change_1d_pct": 8.17,
+      "vix9d_to_vix": 0.88
+     },
+     "direction_probs": {
+      "up": 0.282635,
+      "down": 0.282635,
+      "flat": 0.434731
+     }
+    },
+    "russell2000": {
+     "band_probs": [
+      0.331659,
+      0.416609,
+      0.163252,
+      0.064574,
+      0.023906
+     ],
+     "large_or_bigger": 0.251732,
+     "condition": "normal",
+     "inputs": {
+      "implied_to_typical": 1.76,
+      "realised_5_to_typical": 0.87,
+      "realised_20_to_typical": 1.23,
+      "band_yesterday": 3,
+      "vix_change_1d_pct": 8.17,
+      "vix9d_to_vix": 0.88
+     },
+     "direction_probs": {
+      "up": 0.371364,
+      "down": 0.335996,
+      "flat": 0.29264
+     }
+    }
+   }
+  },
+  "index_bands": {
+   "multiples": [
+    0.5,
+    1.5,
+    2.5,
+    4.0
+   ],
+   "flat_band_pct": 0.3,
+   "indexes": {
+    "sp500": {
+     "typical": 0.6,
+     "sessions": 60,
+     "edges": [
+      0.3,
+      0.9,
+      1.5,
+      2.4
+     ],
+     "shares": [
+      20,
+      43,
+      18,
+      10,
+      8
+     ],
+     "direction_shares": {
+      "up": 38,
+      "down": 42,
+      "flat": 20
+     }
+    },
+    "nasdaq": {
+     "typical": 1.09,
+     "sessions": 60,
+     "edges": [
+      0.55,
+      1.64,
+      2.73,
+      4.36
+     ],
+     "shares": [
+      25,
+      50,
+      13,
+      7,
+      5
+     ],
+     "direction_shares": {
+      "up": 42,
+      "down": 47,
+      "flat": 12
+     }
+    },
+    "dow": {
+     "typical": 0.56,
+     "sessions": 60,
+     "edges": [
+      0.28,
+      0.84,
+      1.4,
+      2.24
+     ],
+     "shares": [
+      25,
+      38,
+      18,
+      12,
+      7
+     ],
+     "direction_shares": {
+      "up": 37,
+      "down": 37,
+      "flat": 27
+     }
+    },
+    "russell2000": {
+     "typical": 0.69,
+     "sessions": 60,
+     "edges": [
+      0.34,
+      1.03,
+      1.72,
+      2.76
+     ],
+     "shares": [
+      25,
+      38,
+      22,
+      7,
+      8
+     ],
+     "direction_shares": {
+      "up": 42,
+      "down": 38,
+      "flat": 20
+     }
+    }
+   }
+  },
+  "futures": {
+   "source": "yfinance ETF 1m",
+   "mode": "live",
+   "fetched_at": "2026-12-31T13:50:10Z",
+   "note": null,
+   "quotes": {
+    "sp500": {
+     "symbol": "SPY",
+     "name": "SPY, an S&P 500 ETF",
+     "source": "yfinance ETF 1m",
+     "instrument": "etf",
+     "price": 727.57,
+     "prior_settle": 729.61,
+     "change_pct": -0.2796,
+     "quote_time": "2026-12-31T13:50:08Z",
+     "time_label": "8:50 AM EST on Thursday, December 31",
+     "age_minutes": 0,
+     "after_data": true,
+     "stale": false
+    },
+    "nasdaq": {
+     "symbol": "QQQ",
+     "name": "QQQ, a Nasdaq-100 ETF",
+     "source": "yfinance ETF 1m",
+     "instrument": "etf",
+     "price": 666.95,
+     "prior_settle": 669.63,
+     "change_pct": -0.4002,
+     "quote_time": "2026-12-31T13:50:08Z",
+     "time_label": "8:50 AM EST on Thursday, December 31",
+     "age_minutes": 0,
+     "after_data": true,
+     "stale": false
+    },
+    "dow": {
+     "symbol": "DIA",
+     "name": "DIA, a Dow ETF",
+     "source": "yfinance ETF 1m",
+     "instrument": "etf",
+     "price": 496.77,
+     "prior_settle": 498.8,
+     "change_pct": -0.407,
+     "quote_time": "2026-12-31T13:18:00Z",
+     "time_label": "8:18 AM EST on Thursday, December 31",
+     "age_minutes": 32,
+     "after_data": false,
+     "stale": true
+    },
+    "russell2000": {
+     "symbol": "IWM",
+     "name": "IWM, a Russell 2000 ETF",
+     "source": "yfinance ETF 1m",
+     "instrument": "etf",
+     "price": 261.52,
+     "prior_settle": 262.45,
+     "change_pct": -0.3544,
+     "quote_time": "2026-12-31T13:49:21Z",
+     "time_label": "8:49 AM EST on Thursday, December 31",
+     "age_minutes": 1,
+     "after_data": true,
+     "stale": false
+    }
+   },
+   "readings": {
+    "sp500": [
+     {
+      "symbol": "SPY",
+      "name": "SPY, an S&P 500 ETF",
+      "source": "yfinance ETF 1m",
+      "instrument": "etf",
+      "price": 727.57,
+      "prior_settle": 729.61,
+      "change_pct": -0.2796,
+      "quote_time": "2026-12-31T13:50:08Z",
+      "time_label": "8:50 AM EST on Thursday, December 31",
+      "age_minutes": 0,
+      "after_data": true,
+      "stale": false
+     },
+     {
+      "symbol": "ES=F",
+      "name": "S&P 500 futures",
+      "source": "yfinance",
+      "instrument": "future",
+      "price": 7349.25,
+      "prior_settle": 7391.5,
+      "change_pct": -0.5716,
+      "quote_time": "2026-12-31T13:04:59Z",
+      "time_label": "8:04 AM EST on Thursday, December 31",
+      "age_minutes": 45,
+      "after_data": false,
+      "stale": true
+     }
+    ],
+    "nasdaq": [
+     {
+      "symbol": "QQQ",
+      "name": "QQQ, a Nasdaq-100 ETF",
+      "source": "yfinance ETF 1m",
+      "instrument": "etf",
+      "price": 666.95,
+      "prior_settle": 669.63,
+      "change_pct": -0.4002,
+      "quote_time": "2026-12-31T13:50:08Z",
+      "time_label": "8:50 AM EST on Thursday, December 31",
+      "age_minutes": 0,
+      "after_data": true,
+      "stale": false
+     },
+     {
+      "symbol": "NQ=F",
+      "name": "Nasdaq-100 futures",
+      "source": "yfinance",
+      "instrument": "future",
+      "price": 27601.5,
+      "prior_settle": 27819.25,
+      "change_pct": -0.7827,
+      "quote_time": "2026-12-31T13:04:59Z",
+      "time_label": "8:04 AM EST on Thursday, December 31",
+      "age_minutes": 45,
+      "after_data": false,
+      "stale": true
+     }
+    ],
+    "dow": [
+     {
+      "symbol": "DIA",
+      "name": "DIA, a Dow ETF",
+      "source": "yfinance ETF 1m",
+      "instrument": "etf",
+      "price": 496.77,
+      "prior_settle": 498.8,
+      "change_pct": -0.407,
+      "quote_time": "2026-12-31T13:18:00Z",
+      "time_label": "8:18 AM EST on Thursday, December 31",
+      "age_minutes": 32,
+      "after_data": false,
+      "stale": true
+     },
+     {
+      "symbol": "YM=F",
+      "name": "Dow futures",
+      "source": "yfinance",
+      "instrument": "future",
+      "price": 50039.0,
+      "prior_settle": 50315.0,
+      "change_pct": -0.5485,
+      "quote_time": "2026-12-31T13:04:59Z",
+      "time_label": "8:04 AM EST on Thursday, December 31",
+      "age_minutes": 45,
+      "after_data": false,
+      "stale": true
+     }
+    ],
+    "russell2000": [
+     {
+      "symbol": "IWM",
+      "name": "IWM, a Russell 2000 ETF",
+      "source": "yfinance ETF 1m",
+      "instrument": "etf",
+      "price": 261.52,
+      "prior_settle": 262.45,
+      "change_pct": -0.3544,
+      "quote_time": "2026-12-31T13:49:21Z",
+      "time_label": "8:49 AM EST on Thursday, December 31",
+      "age_minutes": 1,
+      "after_data": true,
+      "stale": false
+     },
+     {
+      "symbol": "RTY=F",
+      "name": "Russell 2000 futures",
+      "source": "yfinance",
+      "instrument": "future",
+      "price": 2648.9,
+      "prior_settle": 2663.5,
+      "change_pct": -0.5482,
+      "quote_time": "2026-12-31T13:04:59Z",
+      "time_label": "8:04 AM EST on Thursday, December 31",
+      "age_minutes": 45,
+      "after_data": false,
+      "stale": true
+     }
+    ]
+   }
+  },
+  "source": "2027-01-01.37ebf7bd+original",
+  "flags": [
+   "model_afterwards"
+  ],
+  "forecaster_prompt_version": "2027-01-01.37ebf7bd",
+  "report_generated_at": "2026-12-31T13:53:22Z",
+  "forecast": {
+   "status": "ok",
+   "index_impact": [
+    {
+     "index": "sp500",
+     "tilt": "negative",
+     "level": 2,
+     "reason": "SPY was down 0.28% at 8:50 a.m., after jobless claims, reflecting the oil jump and a 10-year yield above 5.1%; that tilts this broad index lower, and a still-open decision on Iran strikes slightly raises the chance of a larger move.",
+     "band_probs": [
+      0.33,
+      0.43,
+      0.16,
+      0.06,
+      0.02
+     ],
+     "direction_probs": {
+      "up": 0.24,
+      "down": 0.43,
+      "flat": 0.33
+     }
+    },
+    {
+     "index": "nasdaq",
+     "tilt": "negative",
+     "level": 1,
+     "reason": "QQQ was down 0.40% at 8:50 a.m. as the 10-year yield topped 5.1%, which weighs on the large technology companies that dominate this index; the unresolved Iran strike decision adds a little probability to larger moves.",
+     "band_probs": [
+      0.45,
+      0.39,
+      0.11,
+      0.04,
+      0.01
+     ],
+     "direction_probs": {
+      "up": 0.29,
+      "down": 0.47,
+      "flat": 0.24
+     }
+    },
+    {
+     "index": "dow",
+     "tilt": "neutral",
+     "level": 2,
+     "reason": "DIA was down 0.41% at 8:18 a.m., an older reading taken before jobless claims, so the downward tilt is moderate; higher oil and yields pressure its industrial and consumer companies, and the Iran decision remains open.",
+     "band_probs": [
+      0.37,
+      0.42,
+      0.14,
+      0.05,
+      0.02
+     ],
+     "direction_probs": {
+      "up": 0.22,
+      "down": 0.39,
+      "flat": 0.39
+     }
+    },
+    {
+     "index": "russell2000",
+     "tilt": "negative",
+     "level": 2,
+     "reason": "IWM was down 0.35% at 8:49 a.m., after jobless claims, as the 10-year yield rose to 5.139%; higher borrowing costs matter for small domestic companies and regional banks, and the open Iran decision slightly widens the range.",
+     "band_probs": [
+      0.31,
+      0.43,
+      0.17,
+      0.07,
+      0.02
+     ],
+     "direction_probs": {
+      "up": 0.3,
+      "down": 0.44,
+      "flat": 0.26
+     }
+    }
+   ],
+   "missing": [],
+   "shift": {
+    "sp500": [
+     -0.04,
+     0.02,
+     0.02,
+     0.0,
+     0.0
+    ],
+    "nasdaq": [
+     -0.04,
+     0.03,
+     0.01,
+     0.0,
+     0.0
+    ],
+    "dow": [
+     -0.05,
+     0.03,
+     0.02,
+     0.0,
+     0.0
+    ],
+    "russell2000": [
+     -0.02,
+     0.01,
+     0.01,
+     0.0,
+     0.0
+    ]
+   },
+   "start": "model",
+   "web": false,
+   "cost_usd": 0.0661,
+   "seconds": 7.4
+  },
+  "no_forecast_note": "",
+  "inputs": {
+   "date_label": "Thursday, December 31, 2026",
+   "session": {
+    "type": "regular",
+    "close": "4:00 PM ET"
+   },
+   "cutoff": {
+    "label": "Thursday, December 31, 2026, 8:50 AM EST",
+    "after_window": true
+   },
+   "web": false,
+   "report": {
+    "headline": "As of 8:30 a.m. ET Thursday, a report that Trump was weighing major new strikes on Iran had sent oil up about 6% and the 10-year Treasury yield above 5.1% in early trading. S&P 500 futures were down about 0.4% pre-market, after the index fell 0.8% Wednesday, its third straight loss.",
+    "news_impact_level": 3,
+    "items": [
+     {
+      "tier": "high",
+      "title": "Oil jumps about 6% on report Trump is weighing new Iran strikes",
+      "summary": "Brent rose 5.9% to $89.31 a barrel and WTI 5.9% to $80.88 by 5:30 a.m. ET Thursday, after the New York Times reported that Trump was seriously considering a return to major strikes on Iran. The jump revived inflation worries and weighed on stock futures.",
+      "published_at": "2026-12-31T10:06:36Z",
+      "tier_reason": "Brent and WTI futures were each up 5.9% by 5:30 a.m. ET Thursday, to $89.31 and $80.88, after the New York Times report late Wednesday; oil matters now because it feeds inflation while the Fed is raising rates."
+     },
+     {
+      "tier": "high",
+      "title": "10-year Treasury yield tops 5.1% as oil fuels inflation worries",
+      "summary": "The 10-year Treasury yield rose 8 basis points to 5.139% early Thursday as higher oil prices added to inflation and rate-hike concerns. Higher yields raise borrowing costs and reduce what investors will pay for stocks.",
+      "published_at": "2026-12-31T11:35:00Z",
+      "tier_reason": "The 10-year yield rose 8 basis points to 5.139% early Thursday from about 5.06% at Wednesday's close as oil jumped, raising the rate used to value stocks and price loans."
+     },
+     {
+      "tier": "medium",
+      "title": "Fed minutes point to more rate hikes; stocks fall for a third day",
+      "summary": "Almost all Fed officials expected further rate hikes to be appropriate, and some said larger moves could be needed, minutes of the December 8-9 meeting showed. The S&P 500 closed down 0.84% Wednesday, though it was already falling before the 2 p.m. ET release.",
+      "published_at": "2026-12-30T21:23:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Copper and miners surge on 15% U.S. refined copper tariff",
+      "summary": "U.S. copper futures were up about 8% at 7:45 a.m. ET Thursday, after rising as much as 11% overnight, on a new 15% tariff on refined copper imports. Freeport-McMoRan jumped about 13% pre-market.",
+      "published_at": "2026-12-31T12:52:18Z"
+     },
+     {
+      "tier": "medium",
+      "title": "SpaceX falls about 2% after report on its use of Anthropic models",
+      "summary": "SpaceX closed down about 2.3% at $151.00 on Wednesday after the New York Times reported that it secretly used Anthropic's AI models to train its Grok chatbot. Elon Musk disputed the account.",
+      "published_at": "2026-12-30T19:43:26Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Alphabet calls Gemini code theft material without saying why",
+      "summary": "Alphabet told the SEC that the theft of code from two Gemini AI models was a material event, but gave no financial or competitive impact. Its shares were down 1.6% on Wednesday as of about 1:30 p.m. ET.",
+      "published_at": "2026-12-30T17:20:35Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Palo Alto hits a record as cybersecurity stocks rally",
+      "summary": "Palo Alto Networks hit an all-time high Wednesday, rising as much as about 5% intraday, as Google's breach disclosure lifted cybersecurity stocks. The CIBR cybersecurity fund gained 3.03% on a day when most stocks fell.",
+      "published_at": "2026-12-30T16:43:50Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Surprise 5 million barrel rise in U.S. crude stockpiles",
+      "summary": "U.S. crude inventories rose by 5 million barrels last week, when analysts had expected a decline, and WTI settled down 3.3% at $76.36 on Wednesday. The drop was reversed overnight by the Iran report.",
+      "published_at": "2026-12-30T16:11:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Bitcoin tops $51,000 on hopes for a quantum security fix",
+      "summary": "Bitcoin rose about 6% to above $51,000 early Thursday after developers showed signs of agreeing on how to protect it from quantum-computer attacks. Crypto-linked stocks rose with it before the open.",
+      "published_at": "2026-12-31T11:28:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Dollar ends 2026 near its highs",
+      "summary": "The dollar index touched a 22-month high above 107.20 in thin year-end trade before easing to just above 107.00. Saxo Markets cited expectations of Fed hikes, solid U.S. growth and safe-haven demand.",
+      "published_at": "2026-12-31T02:43:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Snap settles child safety case with states for up to $500 million",
+      "summary": "Snap agreed to pay up to $500 million to settle claims by a coalition of 38 attorneys general over children's use of Snapchat. Its shares rose 5.7% Wednesday.",
+      "published_at": "2026-12-30T16:26:04Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Oura drops price and size from IPO filing",
+      "summary": "Smart ring maker Oura filed updated IPO papers with the price range and share count left blank. It had earlier sought up to $2.2 billion at a valuation of about $15.6 billion.",
+      "published_at": "2026-12-30T18:39:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Palantir's Pentagon AI revenue seen doubling in 2027",
+      "summary": "Palantir's Maven military AI system has passed $1 billion in annualized revenue and will likely reach $2 billion next year, William Blair analyst Louie DiPalma said.",
+      "published_at": "2026-12-30T20:11:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "OppFi and BNCCORP call off bank merger",
+      "summary": "Online lender OppFi and North Dakota bank holding company BNCCORP agreed to end their April merger agreement, leaving OppFi without the bank it had sought to buy.",
+      "published_at": "2026-12-30T23:01:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Trinzic and Caris to join S&P SmallCap 600; Papa John's removed",
+      "summary": "Trinzic will replace Papa John's and Caris Life Sciences will replace NCR Atleos in the S&P SmallCap 600 in early January. Funds tracking the index must buy the additions and sell the removals.",
+      "published_at": "2026-12-30T22:57:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "American Industrial Technologies to go public through SIM Acquisition",
+      "summary": "American Industrial Technologies, which distributes connected devices for telecom carriers, agreed to go public by merging with blank-check company SIM Acquisition Corp. I in a $450 million all-stock deal.",
+      "published_at": "2026-12-30T21:45:00Z"
+     },
+     {
+      "tier": "medium",
+      "title": "Blueport shareholders approve merger with SingAuto",
+      "summary": "Shareholders of blank-check company Blueport Acquisition approved its $1.2 billion all-stock merger with SingAuto, a Singapore maker of refrigerated electric trucks.",
+      "published_at": "2026-12-31T09:00:00Z"
+     }
+    ]
+   },
+   "earlier": null,
+   "schedule": {
+    "status": "ok",
+    "error": null,
+    "collected_at": "2026-12-31T13:54:24Z",
+    "collected_after": false,
+    "prompt_version": "2026-12-30.96f37846",
+    "events": [
+     {
+      "time_et": "08:30",
+      "kind": "economic_release",
+      "name": "Weekly jobless claims, week ended December 26",
+      "url": "https://www.newyorkfed.org/research/calendars/nationalecon_cal",
+      "major": false,
+      "resolved": true
+     },
+     {
+      "time_et": "10:00",
+      "kind": "treasury_auction",
+      "name": "4-week Treasury bill auction",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/announced?format=json",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "10:00",
+      "kind": "treasury_auction",
+      "name": "8-week Treasury bill auction",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/announced?format=json",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "10:30",
+      "kind": "economic_release",
+      "name": "EIA weekly natural gas storage report, week ended December 25",
+      "url": "https://ir.eia.gov/ngs/schedule.html",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "11:30",
+      "kind": "fed",
+      "name": "New York Fed Weekly Economic Index",
+      "url": "https://www.newyorkfed.org/research/calendars/nationalecon_cal",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "12:00",
+      "kind": "economic_release",
+      "name": "Freddie Mac weekly mortgage rate survey",
+      "url": "https://www.freddiemac.com/pmms",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "12:45",
+      "kind": "fed",
+      "name": "New York Fed Staff Nowcast",
+      "url": "https://www.newyorkfed.org/research/calendars/nationalecon_cal",
+      "major": false,
+      "resolved": false
+     },
+     {
+      "time_et": "13:00",
+      "kind": "fed",
+      "name": "Federal Reserve commercial paper release",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "major": false,
+      "resolved": false
+     }
+    ]
+   }
+  }
  }
 }

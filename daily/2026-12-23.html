@@ -7,8 +7,8 @@
 <meta name="description" content="As of 8:37 a.m. ET Wednesday, a China chip-export bill had cut chip stocks 4.6% on Tuesday, leaving the S&amp;P 500 down 0.4% at the close although nine of 11 sectors rose that afternoon. Brent settled 3.6% higher on Gulf attacks, then gave most of that back overnight. November PCE inflation came in at 3.8%, above the 3.7% forecast.">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="../favicon.ico" sizes="32x32">
-<link rel="stylesheet" href="../assets/style.css?v=1a881dd6">
-<script src="../assets/scale.js?v=1a881dd6" defer></script>
+<link rel="stylesheet" href="../assets/style.css?v=4965024b">
+<script src="../assets/scale.js?v=4965024b" defer></script>
 </head>
 <body>
 <header class="masthead">
@@ -126,6 +126,45 @@
 </div>
     <p class="chiphelp">Each chip: expected level and tilt → actual change (actual level)</p>
     
+    <details class="replay">
+  <summary><span class="rnote">Replayed after the fact, not published before the open</span><span class="rsum">: market conditions S&amp;P Calm, Nasdaq Calm, Dow Normal, Russell Normal, with the forecast the current method gives</span></summary>
+  <p class="condnote">What follows was made on Fri Jan 1 with the method in use now (forecaster version <code>2027-01-01.37ebf7bd</code>), from the report as it was first published that morning and market data up to the close before. Nobody could have read it before the open, so it is not in the track record. The forecast that was published that morning is above, unchanged.</p>
+  <div class="cond">
+  <div class="condrow"><span class="vlabel">Market conditions</span>
+<span class="chips"><span class="chip cchip"><span class="cname">S&amp;P 500</span> <span class="cl calm">Calm</span> <span class="cp">24%</span></span><span class="chip cchip"><span class="cname">Nasdaq</span> <span class="cl calm">Calm</span> <span class="cp">16%</span></span><span class="chip cchip"><span class="cname">Dow</span> <span class="cl normal">Normal</span> <span class="cp">26%</span></span><span class="chip cchip"><span class="cname">Russell 2000</span> <span class="cl normal">Normal</span> <span class="cp">25%</span></span></span>
+</div>
+<p class="condnote">The percentage is a statistical model’s chance of a Large-or-bigger move by the close: at least 1.50847 times the index’s typical day (S&amp;P ±0.89%, Nasdaq ±1.64%, Dow ±0.73%, Russell ±1.03%). Option prices for the next nine days imply 14% less volatility than those for the next month. The VIX rose 2.1% in the last session.</p>
+  <p class="condnote">The label comes from that chance, which the model works out from option prices and recent moves up to the last close, not from the news. From 2018 to 2026 a Large-or-bigger move followed on about 17% of Calm, 34% of Normal, 51% of Elevated, 68% of Stressed days.</p>
+</div>
+
+  <div class="charts">
+    <figure class="ichart">
+      <figcaption>S&amp;P 500 <span class="muted">replay</span></figcaption>
+      <dl class="io">
+        <div><dt>Expected</dt><dd><span class="clv l2">2</span> Typical <span class="tilt neutral">● Neutral</span></dd></div>
+<div><dt>Actual</dt><dd><span class="chg">+0.82%</span> <span class="clv l2">2</span> Typical</dd></div><div><dt>Size odds</dt><dd class="odds"><span><span class="bn l1">1</span> 38%</span><span><span class="bn l2">2</span> 42%</span><span><span class="bn l3">3</span> 14%</span><span><span class="bn l4">4</span> 4%</span><span><span class="bn l5">5</span> 2%</span></dd></div><div><dt>Model odds</dt><dd class="odds muted"><span><span class="bn l1">1</span> 34%</span><span><span class="bn l2">2</span> 41%</span><span><span class="bn l3">3</span> 16%</span><span><span class="bn l4">4</span> 6%</span><span><span class="bn l5">5</span> 2%</span></dd></div><div><dt>Direction odds</dt><dd class="odds"><span>up 32%</span><span>down 30%</span><span>flat 38%</span></dd></div><div><dt>Model direction</dt><dd class="odds muted"><span>up 32%</span><span>down 32%</span><span>flat 35%</span></dd></div>      </dl>
+<p class="iscore">Replay scores, lower is better: size 0.047 (base rates 0.059, model 0.046); direction 0.707 (base rates 0.581, model 0.685).</p><p class="ireason">SPY was up just 0.01% at 8:45 AM, after the hotter-than-expected PCE inflation report and GDP were out, so the day&#39;s major releases passed without a visible shock; that shifts a little probability to smaller moves and gives no lean in direction.</p>    </figure>
+    <figure class="ichart">
+      <figcaption>Nasdaq Composite <span class="muted">replay</span></figcaption>
+      <dl class="io">
+        <div><dt>Expected</dt><dd><span class="clv l1">1</span> Very small <span class="tilt neutral">● Neutral</span></dd></div>
+<div><dt>Actual</dt><dd><span class="chg">+1.14%</span> <span class="clv l2">2</span> Typical</dd></div><div><dt>Size odds</dt><dd class="odds"><span><span class="bn l1">1</span> 47%</span><span><span class="bn l2">2</span> 38%</span><span><span class="bn l3">3</span> 10%</span><span><span class="bn l4">4</span> 4%</span><span><span class="bn l5">5</span> 1%</span></dd></div><div><dt>Model odds</dt><dd class="odds muted"><span><span class="bn l1">1</span> 46%</span><span><span class="bn l2">2</span> 37%</span><span><span class="bn l3">3</span> 11%</span><span><span class="bn l4">4</span> 4%</span><span><span class="bn l5">5</span> 1%</span></dd></div><div><dt>Direction odds</dt><dd class="odds"><span>up 34%</span><span>down 40%</span><span>flat 26%</span></dd></div><div><dt>Model direction</dt><dd class="odds muted"><span>up 37%</span><span>down 37%</span><span>flat 25%</span></dd></div>      </dl>
+<p class="iscore">Replay scores, lower is better: size 0.061 (base rates 0.039, model 0.061); direction 0.663 (base rates 0.542, model 0.596).</p><p class="ireason">QQQ was down 0.24% at 8:45 AM, after hot PCE inflation, with chip stocks under pressure from the China export bill; that leans this technology-heavy index slightly lower, while the modest reaction to the major data trims the larger bands a little.</p>    </figure>
+    <figure class="ichart">
+      <figcaption>Dow Jones Industrial Average <span class="muted">replay</span></figcaption>
+      <dl class="io">
+        <div><dt>Expected</dt><dd><span class="clv l2">2</span> Typical <span class="tilt neutral">● Neutral</span></dd></div>
+<div><dt>Actual</dt><dd><span class="chg">+0.65%</span> <span class="clv l2">2</span> Typical</dd></div><div><dt>Size odds</dt><dd class="odds"><span><span class="bn l1">1</span> 33%</span><span><span class="bn l2">2</span> 44%</span><span><span class="bn l3">3</span> 16%</span><span><span class="bn l4">4</span> 6%</span><span><span class="bn l5">5</span> 2%</span></dd></div><div><dt>Model odds</dt><dd class="odds muted"><span><span class="bn l1">1</span> 32%</span><span><span class="bn l2">2</span> 42%</span><span><span class="bn l3">3</span> 17%</span><span><span class="bn l4">4</span> 7%</span><span><span class="bn l5">5</span> 3%</span></dd></div><div><dt>Direction odds</dt><dd class="odds"><span>up 37%</span><span>down 26%</span><span>flat 38%</span></dd></div><div><dt>Model direction</dt><dd class="odds muted"><span>up 31%</span><span>down 32%</span><span>flat 37%</span></dd></div>      </dl>
+<p class="iscore">Replay scores, lower is better: size 0.042 (base rates 0.067, model 0.045); direction 0.603 (base rates 0.638, model 0.722).</p><p class="ireason">DIA was up 0.27% at 8:39 AM, after the PCE and GDP releases, which leans this index higher; it is heavier in financials, health care and industrials than in chips, and the contained reaction to the data slightly trims the larger bands.</p>    </figure>
+    <figure class="ichart">
+      <figcaption>Russell 2000 <span class="muted">replay</span></figcaption>
+      <dl class="io">
+        <div><dt>Expected</dt><dd><span class="clv l2">2</span> Typical <span class="tilt neutral">● Neutral</span></dd></div>
+<div><dt>Actual</dt><dd><span class="chg">+0.44%</span> <span class="clv l2">2</span> Typical</dd></div><div><dt>Size odds</dt><dd class="odds"><span><span class="bn l1">1</span> 34%</span><span><span class="bn l2">2</span> 42%</span><span><span class="bn l3">3</span> 16%</span><span><span class="bn l4">4</span> 6%</span><span><span class="bn l5">5</span> 2%</span></dd></div><div><dt>Model odds</dt><dd class="odds muted"><span><span class="bn l1">1</span> 33%</span><span><span class="bn l2">2</span> 42%</span><span><span class="bn l3">3</span> 16%</span><span><span class="bn l4">4</span> 7%</span><span><span class="bn l5">5</span> 2%</span></dd></div><div><dt>Direction odds</dt><dd class="odds"><span>up 38%</span><span>down 32%</span><span>flat 30%</span></dd></div><div><dt>Model direction</dt><dd class="odds muted"><span>up 38%</span><span>down 33%</span><span>flat 29%</span></dd></div>      </dl>
+<p class="iscore">Replay scores, lower is better: size 0.044 (base rates 0.051, model 0.045); direction 0.568 (base rates 0.500, model 0.583).</p><p class="ireason">IWM was up 0.10% at 8:45 AM, after hot PCE inflation, a muted reaction for an index of domestic companies and regional banks exposed to interest rates; that slightly trims the larger bands and barely moves direction from the starting probabilities.</p>    </figure>
+  </div>
+</details>
+
     <p class="headline">As of 8:37 a.m. ET Wednesday, a China chip-export bill had cut chip stocks 4.6% on Tuesday, leaving the S&amp;P 500 down 0.4% at the close although nine of 11 sectors rose that afternoon. Brent settled 3.6% higher on Gulf attacks, then gave most of that back overnight. November PCE inflation came in at 3.8%, above the 3.7% forecast.</p>
     <p class="meta">
       Dec 22, 8:45 AM EST to Dec 23, 8:45 AM EST

@@ -7,8 +7,8 @@
 <meta name="description" content="As of 8:05 a.m. ET Wednesday, the news had moved individual companies more than the market. The S&amp;P 500 closed down 0.3% Tuesday as the 10-year Treasury yield reached about 5.06%. Micron fell 4.5% on a softer memory-price forecast, and Alphabet lost 1.6% after disclosing stolen Gemini code. S&amp;P 500 futures were up 0.2% pre-market ahead of the Fed minutes.">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="../favicon.ico" sizes="32x32">
-<link rel="stylesheet" href="../assets/style.css?v=1a881dd6">
-<script src="../assets/scale.js?v=1a881dd6" defer></script>
+<link rel="stylesheet" href="../assets/style.css?v=4965024b">
+<script src="../assets/scale.js?v=4965024b" defer></script>
 </head>
 <body>
 <header class="masthead">
@@ -121,6 +121,45 @@
 </div>
     <p class="chiphelp">Each chip: expected level and tilt → actual change (actual level)</p>
     
+    <details class="replay">
+  <summary><span class="rnote">Replayed after the fact, not published before the open</span><span class="rsum">: market conditions S&amp;P Calm, Nasdaq Calm, Dow Calm, Russell Calm, with the forecast the current method gives</span></summary>
+  <p class="condnote">What follows was made on Fri Jan 1 with the method in use now (forecaster version <code>2027-01-01.37ebf7bd</code>), from the report as it was first published that morning and market data up to the close before. Nobody could have read it before the open, so it is not in the track record. The forecast that was published that morning is above, unchanged.</p>
+  <div class="cond">
+  <div class="condrow"><span class="vlabel">Market conditions</span>
+<span class="chips"><span class="chip cchip"><span class="cname">S&amp;P 500</span> <span class="cl calm">Calm</span> <span class="cp">18%</span></span><span class="chip cchip"><span class="cname">Nasdaq</span> <span class="cl calm">Calm</span> <span class="cp">12%</span></span><span class="chip cchip"><span class="cname">Dow</span> <span class="cl calm">Calm</span> <span class="cp">22%</span></span><span class="chip cchip"><span class="cname">Russell 2000</span> <span class="cl calm">Calm</span> <span class="cp">23%</span></span></span>
+</div>
+<p class="condnote">The percentage is a statistical model’s chance of a Large-or-bigger move by the close: at least 1.5 times the index’s typical day (S&amp;P ±0.90%, Nasdaq ±1.64%, Dow ±0.73%, Russell ±1.02%). Option prices for the next nine days imply 16% less volatility than those for the next month. The VIX rose 0.8% in the last session.</p>
+  <p class="condnote">The label comes from that chance, which the model works out from option prices and recent moves up to the last close, not from the news. From 2018 to 2026 a Large-or-bigger move followed on about 17% of Calm, 34% of Normal, 51% of Elevated, 68% of Stressed days.</p>
+</div>
+
+  <div class="charts">
+    <figure class="ichart">
+      <figcaption>S&amp;P 500 <span class="muted">replay</span></figcaption>
+      <dl class="io">
+        <div><dt>Expected</dt><dd><span class="clv l1">1</span> Very small <span class="tilt neutral">● Neutral</span></dd></div>
+<div><dt>Actual</dt><dd><span class="chg">−0.84%</span> <span class="clv l2">2</span> Typical</dd></div><div><dt>Size odds</dt><dd class="odds"><span><span class="bn l1">1</span> 43%</span><span><span class="bn l2">2</span> 40%</span><span><span class="bn l3">3</span> 12%</span><span><span class="bn l4">4</span> 4%</span><span><span class="bn l5">5</span> 2%</span></dd></div><div><dt>Model odds</dt><dd class="odds muted"><span><span class="bn l1">1</span> 44%</span><span><span class="bn l2">2</span> 39%</span><span><span class="bn l3">3</span> 12%</span><span><span class="bn l4">4</span> 4%</span><span><span class="bn l5">5</span> 2%</span></dd></div><div><dt>Direction odds</dt><dd class="odds"><span>up 32%</span><span>down 25%</span><span>flat 43%</span></dd></div><div><dt>Model direction</dt><dd class="odds muted"><span>up 28%</span><span>down 28%</span><span>flat 44%</span></dd></div>      </dl>
+<p class="iscore">Replay scores, lower is better: size 0.054 (base rates 0.053, model 0.056); direction 0.850 (base rates 0.560, model 0.784).</p><p class="ireason">A 0.13% pre-market gain in SPY tilts direction slightly up, but sizes stay near the starting probabilities because the 2 p.m. Fed minutes are pending, with the 10-year yield near 5.08% and markets pricing roughly an 85% chance of a January hike.</p>    </figure>
+    <figure class="ichart">
+      <figcaption>Nasdaq Composite <span class="muted">replay</span></figcaption>
+      <dl class="io">
+        <div><dt>Expected</dt><dd><span class="clv l1">1</span> Very small <span class="tilt positive">▲ Positive</span></dd></div>
+<div><dt>Actual</dt><dd><span class="chg">−0.83%</span> <span class="clv l2">2</span> Typical</dd></div><div><dt>Size odds</dt><dd class="odds"><span><span class="bn l1">1</span> 52%</span><span><span class="bn l2">2</span> 36%</span><span><span class="bn l3">3</span> 8%</span><span><span class="bn l4">4</span> 2%</span><span><span class="bn l5">5</span> 1%</span></dd></div><div><dt>Model odds</dt><dd class="odds muted"><span><span class="bn l1">1</span> 54%</span><span><span class="bn l2">2</span> 33%</span><span><span class="bn l3">3</span> 8%</span><span><span class="bn l4">4</span> 3%</span><span><span class="bn l5">5</span> 1%</span></dd></div><div><dt>Direction odds</dt><dd class="odds"><span>up 47%</span><span>down 25%</span><span>flat 28%</span></dd></div><div><dt>Model direction</dt><dd class="odds muted"><span>up 34%</span><span>down 36%</span><span>flat 30%</span></dd></div>      </dl>
+<p class="iscore">Replay scores, lower is better: size 0.072 (base rates 0.035, model 0.078); direction 0.862 (base rates 0.502, model 0.616).</p><p class="ireason">QQQ up 0.47% pre-market points to a higher close and slightly fewer very small moves, in an index dominated by technology and chip stocks; the pending 2 p.m. Fed minutes could still reverse it with the 10-year yield near 5.08%.</p>    </figure>
+    <figure class="ichart">
+      <figcaption>Dow Jones Industrial Average <span class="muted">replay</span></figcaption>
+      <dl class="io">
+        <div><dt>Expected</dt><dd><span class="clv l2">2</span> Typical <span class="tilt neutral">● Neutral</span></dd></div>
+<div><dt>Actual</dt><dd><span class="chg">−0.98%</span> <span class="clv l3">3</span> Large</dd></div><div><dt>Size odds</dt><dd class="odds"><span><span class="bn l1">1</span> 38%</span><span><span class="bn l2">2</span> 42%</span><span><span class="bn l3">3</span> 14%</span><span><span class="bn l4">4</span> 4%</span><span><span class="bn l5">5</span> 2%</span></dd></div><div><dt>Model odds</dt><dd class="odds muted"><span><span class="bn l1">1</span> 38%</span><span><span class="bn l2">2</span> 41%</span><span><span class="bn l3">3</span> 14%</span><span><span class="bn l4">4</span> 5%</span><span><span class="bn l5">5</span> 2%</span></dd></div><div><dt>Direction odds</dt><dd class="odds"><span>up 29%</span><span>down 28%</span><span>flat 43%</span></dd></div><div><dt>Model direction</dt><dd class="odds muted"><span>up 29%</span><span>down 28%</span><span>flat 43%</span></dd></div>      </dl>
+<p class="iscore">Replay scores, lower is better: size 0.197 (base rates 0.125, model 0.191); direction 0.787 (base rates 0.638, model 0.791).</p><p class="ireason">Kept essentially at the starting probabilities: DIA is almost unchanged at 0.01% pre-market, giving no direction, and the 2 p.m. Fed minutes, which matter for the index&#39;s heavy financial weighting, are still to come.</p>    </figure>
+    <figure class="ichart">
+      <figcaption>Russell 2000 <span class="muted">replay</span></figcaption>
+      <dl class="io">
+        <div><dt>Expected</dt><dd><span class="clv l2">2</span> Typical <span class="tilt neutral">● Neutral</span></dd></div>
+<div><dt>Actual</dt><dd><span class="chg">−1.53%</span> <span class="clv l3">3</span> Large</dd></div><div><dt>Size odds</dt><dd class="odds"><span><span class="bn l1">1</span> 36%</span><span><span class="bn l2">2</span> 41%</span><span><span class="bn l3">3</span> 15%</span><span><span class="bn l4">4</span> 6%</span><span><span class="bn l5">5</span> 2%</span></dd></div><div><dt>Model odds</dt><dd class="odds muted"><span><span class="bn l1">1</span> 36%</span><span><span class="bn l2">2</span> 41%</span><span><span class="bn l3">3</span> 15%</span><span><span class="bn l4">4</span> 6%</span><span><span class="bn l5">5</span> 2%</span></dd></div><div><dt>Direction odds</dt><dd class="odds"><span>up 38%</span><span>down 30%</span><span>flat 32%</span></dd></div><div><dt>Model direction</dt><dd class="odds muted"><span>up 37%</span><span>down 32%</span><span>flat 32%</span></dd></div>      </dl>
+<p class="iscore">Replay scores, lower is better: size 0.182 (base rates 0.131, model 0.183); direction 0.737 (base rates 0.622, model 0.704).</p><p class="ireason">Sizes are kept at the starting probabilities and direction barely moves, since IWM is up only 0.10% pre-market; the pending 2 p.m. Fed minutes matter here because regional banks and small domestic companies are exposed to rate expectations.</p>    </figure>
+  </div>
+</details>
+
     <p class="headline">As of 8:05 a.m. ET Wednesday, the news had moved individual companies more than the market. The S&amp;P 500 closed down 0.3% Tuesday as the 10-year Treasury yield reached about 5.06%. Micron fell 4.5% on a softer memory-price forecast, and Alphabet lost 1.6% after disclosing stolen Gemini code. S&amp;P 500 futures were up 0.2% pre-market ahead of the Fed minutes.</p>
     <p class="meta">
       Dec 29, 8:45 AM EST to Dec 30, 8:45 AM EST
