@@ -253,6 +253,13 @@ table.rec td.diag { background: var(--chip); font-weight: 700; }
 .candles .day { fill: var(--accent); fill-opacity: .16; }
 .candles .day.pending { fill: none; stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 3; }
 .candles .hit { fill: transparent; }
+.candles .expect .band { fill: var(--accent); fill-opacity: .3; }
+.candles .expect .band.f1 { fill-opacity: .3; } .candles .expect .band.f2 { fill-opacity: .2; }
+.candles .expect .band.f3 { fill-opacity: .12; } .candles .expect .band.f4 { fill-opacity: .05; }
+.candles .expect .blim { stroke: var(--accent); stroke-width: 1.2; }
+.candles .expect .pclose { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 2 2; }
+.candles .day.ranged { fill-opacity: .06; }
+.candles g .cmark { stroke: var(--text); stroke-width: 1.4; }
 .candles .up line, .candles .up rect:not(.hit) { stroke: var(--pos); stroke-width: 1.2; fill: var(--surface); }   /* up: hollow */
 .candles .down line, .candles .down rect:not(.hit) { stroke: var(--neg); stroke-width: 1.2; fill: var(--neg); }   /* down: filled */
 
@@ -359,3 +366,15 @@ details.replay .charts { margin-top: .6em; }
 /* The pre-market line under the Market conditions row */
 .premkt .vlabel { margin-right: .4em; }
 .premkt .pm { white-space: nowrap; }
+
+/* one marker per index: level, name, arrow, and the size of move the level means that day */
+.mk { display: inline-flex; flex-wrap: wrap; gap: 2px 7px; align-items: baseline; font-weight: 700; }
+.mk .lname, .chip .lname { font-weight: 600; }
+.mrange { font-weight: 400; color: var(--muted); font-size: .85em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.markers { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: .6em 0; }
+.daycharts { margin: .4em 0 1em; }
+.iact { margin: .2em 0 0; font-size: .88rem; }
+.made { margin: 2em 0 1em; border-top: 1px solid var(--line); padding-top: .8em; font-size: .9rem; }
+.made > summary { cursor: pointer; font-weight: 700; }
+.made .charts { margin-top: 12px; }
+.plain { margin: .2em 0 1em; }
