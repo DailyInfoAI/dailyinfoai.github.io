@@ -1,0 +1,380 @@
+{
+ "schema_version": 2,
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T13:51:52Z",
+ "window_start": "2027-01-01T13:45:00Z",
+ "window_end": "2027-01-02T13:45:00Z",
+ "timezone": "America/New_York",
+ "display_timezone": "America/New_York",
+ "model": "claude-opus-5-6",
+ "item_count": 14,
+ "sources": {
+  "CNBC Technology": 1,
+  "CNBC Top": 4,
+  "MarketWatch Top": 6,
+  "PR Newswire M&A": 3
+ },
+ "index_bands": null,
+ "forecast_cutoff": null,
+ "futures": null,
+ "prompts": {
+  "writer": "2026-12-30.c5c34a7a",
+  "forecaster": null,
+  "verifier": "2026-12-30.317d81ba"
+ },
+ "report": {
+  "impact_level": 3,
+  "tilt": null,
+  "index_impact": [],
+  "headline": "As of early Saturday, new U.S. and Israeli strikes on Iran had sent oil sharply higher in offshore trading, with U.S. crude contracts on Hyperliquid up about 9% from Thursday's close. S&P 500-linked contracts there were down about 1.4%. Regulated U.S. markets were closed, so stocks and oil futures had not yet reacted.",
+  "tiers": [
+   {
+    "tier": "high",
+    "summary": "New U.S. and Israeli strikes on Iran lifted U.S. crude contracts about 9% in offshore trading, to roughly $88 a barrel, while regulated U.S. markets were closed.",
+    "items": [
+     {
+      "title": "U.S. and Israel resume strikes on Iran; oil jumps offshore",
+      "summary": "The U.S. and Israel launched new major strikes on Iran Friday evening, and crude contracts on the offshore platform Hyperliquid jumped: WTI-linked up 9.2% to $88.27 and Brent-linked up 7.5% to $97.13. Regulated U.S. markets were closed, so these thinly traded contracts are only an early signal.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       124112,
+       124615,
+       128766,
+       122993
+      ],
+      "detail": [
+       "Oil had already priced in some risk: on Thursday Brent rose 7% to $90.33 and WTI rose 5.9% to $80.87 after The New York Times reported that President Trump was considering major strikes.",
+       "S&P 500-linked contracts on Hyperliquid were down about 1.4%, and gold-linked contracts were down about 0.6%, showing no rush to that haven.",
+       "Bitcoin fell more than 4% to about $46,684 on the CoinDesk index.",
+       "Iran fired back at the UAE, Saudi Arabia, Kuwait, Bahrain and Qatar; it was unclear whether any Gulf energy facilities were hit.",
+       "QatarEnergy suspended all port operations and told vessels to clear Ras Laffan and Mesaieed, while Iran's Revolutionary Guard said it would bar oil tankers from docking in the Gulf from 5 p.m. local time Saturday.",
+       "Analysts quoted by CNBC said damage to energy infrastructure could push Brent to $100 a barrel or higher; Lipow Oil Associates put the effect of the strikes alone at about $5 a barrel.",
+       "The UK had withdrawn its embassy staff from Iran earlier on Friday, before the strikes were announced.",
+       "Trump scheduled a news conference for 9 a.m. ET Saturday, and U.S. oil and stock index futures reopen at 6 p.m. ET Sunday."
+      ],
+      "extra_sources": [
+       {
+        "title": "Oil-linked crypto futures surge on Hyperliquid after US-Israel strikes on Iran (Investing.com)",
+        "url": "https://in.investing.com/news/commodities-news/oillinked-crypto-futures-surge-on-hyperliquid-after-usisrael-strikes-on-iran-5778030"
+       },
+       {
+        "title": "WTI Crude Oil Rallies 8.93% as US and Israel Launch Attacks on Iran (FinScans)",
+        "url": "https://finscans.com/news/2027/01/02/wti-crude-oil-rallies-893-as-us-and-israel-launch-attacks"
+       },
+       {
+        "title": "Oil Jumps in Offshore Trading, Bitcoin Slides After New U.S.-Israeli Strikes on Iran",
+        "url": "https://political.org/2027/01/02/oil-jumps-in-offshore-trading-bitcoin-slides-after-new-u-s-israeli-strikes-on-iran"
+       },
+       {
+        "title": "Oil Rises 7%, Bitcoin Below $47,000 After Iran Strikes",
+        "url": "https://www.fxbrokertrust.com/insights/oil-rises-7-bitcoin-below-47000-after-iran-strikes"
+       }
+      ],
+      "tier_reason": "After the strikes were announced Friday evening, WTI-linked contracts on the offshore venue Hyperliquid rose 9.2% from Thursday's close to $88.27 a barrel by early Saturday, and Brent-linked contracts rose 7.5% to $97.13; oil at these levels feeds into inflation and energy costs across the market.",
+      "link_ids": [
+       124112,
+       124615,
+       128766,
+       122993
+      ]
+     }
+    ]
+   },
+   {
+    "tier": "medium",
+    "summary": "Airlines cancelled or diverted Middle East flights after the Iran strikes, and Baker Hughes' Chart unit completed a $220 million sale of LNG technology to Italy's Nextchem.",
+    "items": [
+     {
+      "title": "Middle East flights disrupted after Iran strikes",
+      "summary": "Airlines cancelled, delayed or diverted flights across the Middle East on Saturday after the strikes on Iran, adding to pressure on a travel industry already facing higher fuel prices. The sources show no U.S. airline stock reaction, as markets were closed.",
+      "tilt": "negative",
+      "tickers": [],
+      "news_ids": [
+       128055
+      ],
+      "detail": [
+       "Emirates briefly suspended check-in for Dubai departures before resuming, and several UAE-bound flights landed in Muscat, Oman.",
+       "Qatar Airways cancelled flights to several regional cities and nine flights linking Doha with cities including London, Paris and Dallas/Fort Worth between Saturday and Monday.",
+       "Saudia suspended flights to and from Kuwait, Abu Dhabi, Dubai, Doha and Bahrain until 3 a.m. ET Sunday, and Air France halted flights to and from Dubai, Tel Aviv and Beirut.",
+       "Iraq closed its airspace for 24 hours, and the U.S. Embassy raised its UAE advisory to Level 4, Do Not Travel."
+      ],
+      "extra_sources": [],
+      "link_ids": [
+       128055
+      ]
+     },
+     {
+      "title": "Baker Hughes unit Chart completes LNG technology sale to Nextchem",
+      "summary": "Nextchem, part of Italy's MAIRE, completed its $220 million cash purchase of LNG process technologies from Chart Industries, a Baker Hughes subsidiary. The sale meets a condition European regulators set for Baker Hughes' $13.6 billion purchase of Chart.",
+      "tilt": "neutral",
+      "tickers": [
+       "BKR"
+      ],
+      "news_ids": [
+       129538,
+       129680
+      ],
+      "detail": [
+       "The deal covers more than 90 patents and the IPSMR and small-scale LNG technologies, and took effect January 1, with cash settlement dated January 4.",
+       "Chart keeps a role as supplier through a 10-year agreement to provide cold boxes, a key piece of LNG equipment.",
+       "Nextchem expects the licensing business to generate EBITDA of at least $25 million in 2027.",
+       "The European Commission required the sale over concern that Baker Hughes could use its strength in LNG compressors to favor Chart's technology."
+      ],
+      "extra_sources": [
+       {
+        "title": "MAIRE to acquire Chart LNG process tech in $220m EU remedy (gasworld)",
+        "url": "https://www.gasworld.com/story/maire-to-acquire-chart-lng-process-tech-in-220m-eu-remedy/2264300.article/"
+       }
+      ],
+      "link_ids": [
+       129538
+      ]
+     }
+    ]
+   },
+   {
+    "tier": "low",
+    "summary": "RxWellness bought four Chicago clinics, MarketWatch reported a 160% rise in AI-driven layoffs in 2026, and personal finance columns covered inheritances, mortgages and retirement accounts.",
+    "items": [
+     {
+      "title": "RxWellness buys four Chicago clinics",
+      "summary": "RxWellness Spine & Health acquired Olympia Chiropractic & Physical Therapy, a four-clinic Chicago practice, as the first step in a national expansion.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       122635
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Deals",
+      "link_ids": [
+       122635
+      ]
+     },
+     {
+      "title": "AI-driven layoffs rose 160% in 2026",
+      "summary": "MarketWatch reported that AI-driven layoffs jumped 160% in 2026 and said weaker hiring is the bigger worry for job seekers in 2027.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       129700
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Macro and policy",
+      "link_ids": [
+       129700
+      ]
+     },
+     {
+      "title": "How industry experience can help you land an AI job",
+      "summary": "AI startups are hiring for industry knowledge as well as engineering skills, CNBC reported.",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       126670
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       126670
+      ]
+     },
+     {
+      "title": "Warren Buffett's 3 'magic beans' to grow your wealth",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       121396
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       121396
+      ]
+     },
+     {
+      "title": "I inherited an $850,000 IRA. Do I pay off my mortgage?",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       121395
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       121395
+      ]
+     },
+     {
+      "title": "My sister emptied my parents' $1.8 million estate",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       121677
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       121677
+      ]
+     },
+     {
+      "title": "Should my husband's kids get a share of his $650,000 401(k)?",
+      "summary": "",
+      "tilt": "neutral",
+      "tickers": [],
+      "news_ids": [
+       121676
+      ],
+      "detail": [],
+      "extra_sources": [],
+      "group": "Not market-related",
+      "link_ids": [
+       121676
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": 121396,
+   "source": "MarketWatch Top",
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "published_at": "2027-01-01T17:15:00Z"
+  },
+  {
+   "id": 121395,
+   "source": "MarketWatch Top",
+   "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "published_at": "2027-01-01T17:22:00Z"
+  },
+  {
+   "id": 121677,
+   "source": "MarketWatch Top",
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "published_at": "2027-01-01T18:00:00Z"
+  },
+  {
+   "id": 121676,
+   "source": "MarketWatch Top",
+   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+   "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+   "published_at": "2027-01-01T18:04:00Z"
+  },
+  {
+   "id": 122635,
+   "source": "PR Newswire M&A",
+   "title": "RxWellness Spine & Health Begins National Expansion With Acquisition of Olympia Chiropractic & Physical Therapy, Adding Four Chicago Clinics",
+   "url": "https://www.prnewswire.com/news-releases/rxwellness-spine--health-begins-national-expansion-with-acquisition-of-olympia-chiropractic--physical-therapy-adding-four-chicago-clinics-302975779.html",
+   "published_at": "2027-01-01T20:00:00Z"
+  },
+  {
+   "id": 122993,
+   "source": "CNBC Top",
+   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+   "published_at": "2027-01-01T21:01:48Z"
+  },
+  {
+   "id": 124112,
+   "source": "CNBC Top",
+   "title": "Trump says the U.S. has launched airstrikes against Iran",
+   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "published_at": "2027-01-01T23:38:42Z"
+  },
+  {
+   "id": 124615,
+   "source": "MarketWatch Top",
+   "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "published_at": "2027-01-02T00:57:00Z"
+  },
+  {
+   "id": 126670,
+   "source": "CNBC Technology",
+   "title": "Domain experts: How industry experience can help you land your dream AI job",
+   "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+   "published_at": "2027-01-02T05:01:01Z"
+  },
+  {
+   "id": 128055,
+   "source": "CNBC Top",
+   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "published_at": "2027-01-02T08:56:20Z"
+  },
+  {
+   "id": 128766,
+   "source": "CNBC Top",
+   "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+   "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+   "published_at": "2027-01-02T10:28:23Z"
+  },
+  {
+   "id": 129538,
+   "source": "PR Newswire M&A",
+   "title": "NEXTCHEM (MAIRE) COMPLETES THE ACQUISITION OF CHART INDUSTRIES' LNG PROCESS TECHNOLOGIES INCLUDING OVER 90 PATENTS, PROPRIETARY KNOW-HOW AND A 10-YEAR COLD BOX SUPPLY AGREEMENT, MARKING ITS ENTRY AS LICENSOR INTO THE LNG MARKET",
+   "url": "https://www.prnewswire.com/news-releases/nextchem-maire-completes-the-acquisition-of-chart-industries-lng-process-technologies-including-over-90-patents-proprietary-know-how-and-a-10-year-cold-box-supply-agreement-marking-its-entry-as-licensor-into-the-lng-market-302977286.html",
+   "published_at": "2027-01-02T12:18:00Z"
+  },
+  {
+   "id": 129680,
+   "source": "PR Newswire M&A",
+   "title": "NEXTCHEM (MAIRE) COMPLETES THE ACQUISITION OF CHART INDUSTRIES' LNG PROCESS TECHNOLOGIES INCLUDING OVER 90 PATENTS, PROPRIETARY KNOW-HOW AND A 10-YEAR COLD BOX SUPPLY AGREEMENT, MARKING ITS ENTRY AS LICENSOR INTO THE LNG MARKET",
+   "url": "https://www.prnewswire.com/news-releases/nextchem-maire-completes-the-acquisition-of-chart-industries-lng-process-technologies-including-over-90-patents-proprietary-know-how-and-a-10-year-cold-box-supply-agreement-marking-its-entry-as-licensor-into-the-lng-market-302977287.html",
+   "published_at": "2027-01-02T12:28:00Z"
+  },
+  {
+   "id": 129700,
+   "source": "MarketWatch Top",
+   "title": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
+   "url": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
+   "published_at": "2027-01-02T13:00:00Z"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "checked_at": "2027-01-02T13:52:55Z",
+  "corrections": 1,
+  "removed": 0,
+  "after_window": 0,
+  "skipped": 0,
+  "regraded": 0
+ },
+ "run": {
+  "cost_usd": 0.8716,
+  "web_searches": 6,
+  "web_fetches": 37,
+  "steps": {
+   "write": {
+    "cost_usd": 0.5124,
+    "web_searches": 4,
+    "web_fetches": 17
+   },
+   "verify": {
+    "cost_usd": 0.3591,
+    "web_searches": 2,
+    "web_fetches": 20
+   }
+  },
+  "seconds": {
+   "select": 0,
+   "write": 95,
+   "verify": 63
+  }
+ }
+}

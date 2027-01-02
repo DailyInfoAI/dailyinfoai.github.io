@@ -1,0 +1,541 @@
+{
+ "schema_version": 9,
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T13:51:52Z",
+ "window_start": "2027-01-01T13:45:00Z",
+ "window_end": "2027-01-02T13:45:00Z",
+ "model": "claude-opus-5-6",
+ "prompts": {
+  "writer": "2026-12-30.c5c34a7a",
+  "forecaster": null,
+  "verifier": "2026-12-30.317d81ba"
+ },
+ "news_impact_level": 3,
+ "overall_tilt": null,
+ "items": {
+  "critical": 0,
+  "high": 1,
+  "medium": 2,
+  "low": 7
+ },
+ "article_count": 14,
+ "story_count": 10,
+ "flat_band_pct": 0.3,
+ "session": {
+  "date": null,
+  "market_closed": true,
+  "holiday": null
+ },
+ "flags": {
+  "scored": false,
+  "not_scored_reason": "market_closed_on_report_day",
+  "in_track_record": false,
+  "not_in_record_reason": "market_closed_on_report_day"
+ },
+ "indexes": [
+  {
+   "index": "sp500",
+   "name": "S&P 500",
+   "symbol": "^GSPC",
+   "forecast": {
+    "tilt": null,
+    "expected_move_level": null,
+    "reason": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    }
+   },
+   "inputs": {
+    "typical_move_pct": null,
+    "sessions_used": null,
+    "default_used": null,
+    "band_edges_pct": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "base_rate_bands_pct": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "base_rate_direction_pct": {
+     "up": null,
+     "down": null,
+     "flat": null
+    },
+    "flat_band_pct": null,
+    "futures_change_pct": null,
+    "futures_quote_time": null,
+    "futures_symbol": null,
+    "futures_age_minutes": null,
+    "events_ahead": null,
+    "major_events_ahead": null
+   },
+   "model": {
+    "status": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "large_or_bigger": null,
+    "condition": null,
+    "shift": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    }
+   },
+   "morning": {
+    "status": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    },
+    "gap_pct": null,
+    "gap_to_typical": null,
+    "age_minutes": null
+   },
+   "review": {
+    "small_band_flag": null
+   },
+   "scores": {
+    "rps_size": null,
+    "brier_direction": null,
+    "baseline_base_rate_rps_size": null,
+    "baseline_base_rate_brier_direction": null,
+    "baseline_futures_brier_direction": null,
+    "baseline_futures_rps_size": null,
+    "baseline_model_rps_size": null,
+    "baseline_model_brier_direction": null,
+    "baseline_morning_rps_size": null,
+    "baseline_morning_brier_direction": null
+   },
+   "actual": {
+    "prev_close": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "close": null,
+    "volume": null,
+    "change_pct": null,
+    "change_pct_graded": null,
+    "multiple_of_typical": null,
+    "actual_move_level": null
+   },
+   "verdicts": {
+    "direction": "none",
+    "size": "none",
+    "size_error_levels": null
+   }
+  },
+  {
+   "index": "nasdaq",
+   "name": "Nasdaq Composite",
+   "symbol": "^IXIC",
+   "forecast": {
+    "tilt": null,
+    "expected_move_level": null,
+    "reason": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    }
+   },
+   "inputs": {
+    "typical_move_pct": null,
+    "sessions_used": null,
+    "default_used": null,
+    "band_edges_pct": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "base_rate_bands_pct": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "base_rate_direction_pct": {
+     "up": null,
+     "down": null,
+     "flat": null
+    },
+    "flat_band_pct": null,
+    "futures_change_pct": null,
+    "futures_quote_time": null,
+    "futures_symbol": null,
+    "futures_age_minutes": null,
+    "events_ahead": null,
+    "major_events_ahead": null
+   },
+   "model": {
+    "status": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "large_or_bigger": null,
+    "condition": null,
+    "shift": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    }
+   },
+   "morning": {
+    "status": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    },
+    "gap_pct": null,
+    "gap_to_typical": null,
+    "age_minutes": null
+   },
+   "review": {
+    "small_band_flag": null
+   },
+   "scores": {
+    "rps_size": null,
+    "brier_direction": null,
+    "baseline_base_rate_rps_size": null,
+    "baseline_base_rate_brier_direction": null,
+    "baseline_futures_brier_direction": null,
+    "baseline_futures_rps_size": null,
+    "baseline_model_rps_size": null,
+    "baseline_model_brier_direction": null,
+    "baseline_morning_rps_size": null,
+    "baseline_morning_brier_direction": null
+   },
+   "actual": {
+    "prev_close": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "close": null,
+    "volume": null,
+    "change_pct": null,
+    "change_pct_graded": null,
+    "multiple_of_typical": null,
+    "actual_move_level": null
+   },
+   "verdicts": {
+    "direction": "none",
+    "size": "none",
+    "size_error_levels": null
+   }
+  },
+  {
+   "index": "dow",
+   "name": "Dow Jones Industrial Average",
+   "symbol": "^DJI",
+   "forecast": {
+    "tilt": null,
+    "expected_move_level": null,
+    "reason": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    }
+   },
+   "inputs": {
+    "typical_move_pct": null,
+    "sessions_used": null,
+    "default_used": null,
+    "band_edges_pct": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "base_rate_bands_pct": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "base_rate_direction_pct": {
+     "up": null,
+     "down": null,
+     "flat": null
+    },
+    "flat_band_pct": null,
+    "futures_change_pct": null,
+    "futures_quote_time": null,
+    "futures_symbol": null,
+    "futures_age_minutes": null,
+    "events_ahead": null,
+    "major_events_ahead": null
+   },
+   "model": {
+    "status": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "large_or_bigger": null,
+    "condition": null,
+    "shift": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    }
+   },
+   "morning": {
+    "status": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    },
+    "gap_pct": null,
+    "gap_to_typical": null,
+    "age_minutes": null
+   },
+   "review": {
+    "small_band_flag": null
+   },
+   "scores": {
+    "rps_size": null,
+    "brier_direction": null,
+    "baseline_base_rate_rps_size": null,
+    "baseline_base_rate_brier_direction": null,
+    "baseline_futures_brier_direction": null,
+    "baseline_futures_rps_size": null,
+    "baseline_model_rps_size": null,
+    "baseline_model_brier_direction": null,
+    "baseline_morning_rps_size": null,
+    "baseline_morning_brier_direction": null
+   },
+   "actual": {
+    "prev_close": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "close": null,
+    "volume": null,
+    "change_pct": null,
+    "change_pct_graded": null,
+    "multiple_of_typical": null,
+    "actual_move_level": null
+   },
+   "verdicts": {
+    "direction": "none",
+    "size": "none",
+    "size_error_levels": null
+   }
+  },
+  {
+   "index": "russell2000",
+   "name": "Russell 2000",
+   "symbol": "^RUT",
+   "forecast": {
+    "tilt": null,
+    "expected_move_level": null,
+    "reason": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    }
+   },
+   "inputs": {
+    "typical_move_pct": null,
+    "sessions_used": null,
+    "default_used": null,
+    "band_edges_pct": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "base_rate_bands_pct": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "base_rate_direction_pct": {
+     "up": null,
+     "down": null,
+     "flat": null
+    },
+    "flat_band_pct": null,
+    "futures_change_pct": null,
+    "futures_quote_time": null,
+    "futures_symbol": null,
+    "futures_age_minutes": null,
+    "events_ahead": null,
+    "major_events_ahead": null
+   },
+   "model": {
+    "status": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "large_or_bigger": null,
+    "condition": null,
+    "shift": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    }
+   },
+   "morning": {
+    "status": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    },
+    "gap_pct": null,
+    "gap_to_typical": null,
+    "age_minutes": null
+   },
+   "review": {
+    "small_band_flag": null
+   },
+   "scores": {
+    "rps_size": null,
+    "brier_direction": null,
+    "baseline_base_rate_rps_size": null,
+    "baseline_base_rate_brier_direction": null,
+    "baseline_futures_brier_direction": null,
+    "baseline_futures_rps_size": null,
+    "baseline_model_rps_size": null,
+    "baseline_model_brier_direction": null,
+    "baseline_morning_rps_size": null,
+    "baseline_morning_brier_direction": null
+   },
+   "actual": {
+    "prev_close": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "close": null,
+    "volume": null,
+    "change_pct": null,
+    "change_pct_graded": null,
+    "multiple_of_typical": null,
+    "actual_move_level": null
+   },
+   "verdicts": {
+    "direction": "none",
+    "size": "none",
+    "size_error_levels": null
+   }
+  }
+ ]
+}
