@@ -4838,8 +4838,8 @@
  },
  "replay": {
   "note": "Replayed after the fact, not published before the open",
-  "made_at": "2027-01-01T22:12:51Z",
-  "code": "(code e98ec22)",
+  "made_at": "2027-01-02T00:18:44Z",
+  "code": "(code 7d0d19f)",
   "size_model": {
    "status": "ok",
    "version": 1,
@@ -4951,6 +4951,7 @@
     }
    }
   },
+  "morning_model": null,
   "index_bands": {
    "multiples": [
     0.5,

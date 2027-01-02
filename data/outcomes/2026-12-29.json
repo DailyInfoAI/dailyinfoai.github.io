@@ -1,5 +1,5 @@
 {
- "schema_version": 8,
+ "schema_version": 9,
  "date": "2026-12-29",
  "generated_at": "2026-12-30T20:59:41Z",
  "window_start": "2026-12-28T13:45:00Z",
@@ -108,6 +108,24 @@
      "flat": null
     }
    },
+   "morning": {
+    "status": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    },
+    "gap_pct": null,
+    "gap_to_typical": null,
+    "age_minutes": null
+   },
    "review": {
     "small_band_flag": null
    },
@@ -119,7 +137,9 @@
     "baseline_futures_brier_direction": null,
     "baseline_futures_rps_size": null,
     "baseline_model_rps_size": null,
-    "baseline_model_brier_direction": null
+    "baseline_model_brier_direction": null,
+    "baseline_morning_rps_size": null,
+    "baseline_morning_brier_direction": null
    },
    "actual": {
     "prev_close": 7418.97,
@@ -214,6 +234,24 @@
      "flat": null
     }
    },
+   "morning": {
+    "status": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    },
+    "gap_pct": null,
+    "gap_to_typical": null,
+    "age_minutes": null
+   },
    "review": {
     "small_band_flag": null
    },
@@ -225,7 +263,9 @@
     "baseline_futures_brier_direction": null,
     "baseline_futures_rps_size": null,
     "baseline_model_rps_size": null,
-    "baseline_model_brier_direction": null
+    "baseline_model_brier_direction": null,
+    "baseline_morning_rps_size": null,
+    "baseline_morning_brier_direction": null
    },
    "actual": {
     "prev_close": 25090.63,
@@ -320,6 +360,24 @@
      "flat": null
     }
    },
+   "morning": {
+    "status": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    },
+    "gap_pct": null,
+    "gap_to_typical": null,
+    "age_minutes": null
+   },
    "review": {
     "small_band_flag": null
    },
@@ -331,7 +389,9 @@
     "baseline_futures_brier_direction": null,
     "baseline_futures_rps_size": null,
     "baseline_model_rps_size": null,
-    "baseline_model_brier_direction": null
+    "baseline_model_brier_direction": null,
+    "baseline_morning_rps_size": null,
+    "baseline_morning_brier_direction": null
    },
    "actual": {
     "prev_close": 50481.92,
@@ -426,6 +486,24 @@
      "flat": null
     }
    },
+   "morning": {
+    "status": null,
+    "band_probs": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "direction_probs": {
+     "up": null,
+     "down": null,
+     "flat": null
+    },
+    "gap_pct": null,
+    "gap_to_typical": null,
+    "age_minutes": null
+   },
    "review": {
     "small_band_flag": null
    },
@@ -437,7 +515,9 @@
     "baseline_futures_brier_direction": null,
     "baseline_futures_rps_size": null,
     "baseline_model_rps_size": null,
-    "baseline_model_brier_direction": null
+    "baseline_model_brier_direction": null,
+    "baseline_morning_rps_size": null,
+    "baseline_morning_brier_direction": null
    },
    "actual": {
     "prev_close": 2692.19,

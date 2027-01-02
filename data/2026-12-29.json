@@ -1717,8 +1717,8 @@
  },
  "replay": {
   "note": "Replayed after the fact, not published before the open",
-  "made_at": "2027-01-01T22:12:51Z",
-  "code": "(code e98ec22)",
+  "made_at": "2027-01-02T00:18:44Z",
+  "code": "(code 7d0d19f)",
   "size_model": {
    "status": "ok",
    "version": 1,
@@ -1730,7 +1730,7 @@
     0.4,
     0.55
    ],
-   "computed_at": "2027-01-01T21:30:05Z",
+   "computed_at": "2027-01-01T22:38:59Z",
    "indexes": {
     "sp500": {
      "band_probs": [
@@ -1827,6 +1827,99 @@
       "down": 0.305051,
       "flat": 0.323941
      }
+    }
+   }
+  },
+  "morning_model": {
+   "max_age_minutes": 20,
+   "status": "ok",
+   "version": 1,
+   "fitted_before": "2026-12-01",
+   "fitted_on": 10972,
+   "indexes": {
+    "sp500": {
+     "status": "ok",
+     "band_probs": [
+      0.514014,
+      0.3618,
+      0.089923,
+      0.027338,
+      0.006925
+     ],
+     "direction_probs": {
+      "up": 0.249389,
+      "down": 0.253179,
+      "flat": 0.497432
+     },
+     "gap_pct": -0.0542,
+     "gap_to_typical": -0.0874,
+     "symbol": "SPY",
+     "quote_time": "2026-12-29T13:45:00Z",
+     "age_minutes": 0,
+     "after_data": true
+    },
+    "nasdaq": {
+     "status": "ok",
+     "band_probs": [
+      0.538357,
+      0.347695,
+      0.082773,
+      0.02489,
+      0.006285
+     ],
+     "direction_probs": {
+      "up": 0.303671,
+      "down": 0.40268,
+      "flat": 0.293649
+     },
+     "gap_pct": -0.2711,
+     "gap_to_typical": -0.2487,
+     "symbol": "QQQ",
+     "quote_time": "2026-12-29T13:45:00Z",
+     "age_minutes": 0,
+     "after_data": true
+    },
+    "dow": {
+     "status": "ok",
+     "band_probs": [
+      0.424475,
+      0.406545,
+      0.120565,
+      0.038514,
+      0.009902
+     ],
+     "direction_probs": {
+      "up": 0.229687,
+      "down": 0.296057,
+      "flat": 0.474256
+     },
+     "gap_pct": -0.125,
+     "gap_to_typical": -0.2551,
+     "symbol": "DIA",
+     "quote_time": "2026-12-29T13:42:00Z",
+     "age_minutes": 3,
+     "after_data": true
+    },
+    "russell2000": {
+     "status": "ok",
+     "band_probs": [
+      0.406927,
+      0.413703,
+      0.127515,
+      0.041219,
+      0.010636
+     ],
+     "direction_probs": {
+      "up": 0.294654,
+      "down": 0.346293,
+      "flat": 0.359053
+     },
+     "gap_pct": -0.1871,
+     "gap_to_typical": -0.2712,
+     "symbol": "IWM",
+     "quote_time": "2026-12-29T13:45:00Z",
+     "age_minutes": 0,
+     "after_data": true
     }
    }
   },
@@ -1932,7 +2025,7 @@
   "futures": {
    "source": "yfinance ETF 1m",
    "mode": "historical",
-   "fetched_at": "2027-01-01T22:11:20Z",
+   "fetched_at": "2027-01-01T22:40:05Z",
    "note": null,
    "quotes": {
     "sp500": {
@@ -2115,14 +2208,15 @@
     ]
    }
   },
-  "source": "2027-01-01.37ebf7bd+original",
+  "source": "2027-01-01.51a6498e+original",
   "flags": [
    "bands_recomputed",
    "futures_historical",
    "schedule_afterwards",
-   "model_afterwards"
+   "model_afterwards",
+   "morning_afterwards"
   ],
-  "forecaster_prompt_version": "2027-01-01.37ebf7bd",
+  "forecaster_prompt_version": "2027-01-01.51a6498e",
   "report_generated_at": "2026-12-29T13:53:56Z",
   "forecast": {
    "status": "ok",
@@ -2131,110 +2225,110 @@
      "index": "sp500",
      "tilt": "neutral",
      "level": 1,
-     "reason": "SPY is down only 0.05% at 8:45 AM with no major release pending, which slightly favors a small move; the 1:00 PM 7-year note auction, after weak debt sales pushed the 10-year yield to 5.08%, tilts direction marginally lower for this broad index.",
+     "reason": "Nearly the starting probabilities: the pre-market reading already includes yields, oil and Cuba; only the 1:00 PM 7-year Treasury auction, following weak sales that helped lift the 10-year yield to 5.08%, adds slight risk of a larger move, since higher yields pressure stock valuations.",
      "band_probs": [
-      0.43,
-      0.39,
-      0.12,
-      0.045,
-      0.015
+      0.5,
+      0.365,
+      0.095,
+      0.03,
+      0.01
      ],
      "direction_probs": {
-      "up": 0.28,
-      "down": 0.3,
-      "flat": 0.42
+      "up": 0.25,
+      "down": 0.26,
+      "flat": 0.49
      }
     },
     {
      "index": "nasdaq",
      "tilt": "neutral",
      "level": 1,
-     "reason": "QQQ is down 0.27% at 8:45 AM, moving direction toward a lower close; large technology stocks are exposed to yields above 5% and the pending 7-year note auction, while the size probabilities stay close to the starting ones.",
+     "reason": "Nearly the starting probabilities: the chip export curbs and yield rise are already in the QQQ reading; the pending 7-year auction, after weak earlier sales, adds a little risk because this index is dominated by large technology companies whose valuations are sensitive to yields.",
      "band_probs": [
-      0.52,
+      0.53,
       0.355,
-      0.09,
-      0.027,
-      0.008
+      0.085,
+      0.021,
+      0.009
      ],
      "direction_probs": {
-      "up": 0.32,
-      "down": 0.4,
-      "flat": 0.28
+      "up": 0.31,
+      "down": 0.405,
+      "flat": 0.285
      }
     },
     {
      "index": "dow",
      "tilt": "neutral",
-     "level": 2,
-     "reason": "DIA is down just 0.12% at 8:42 AM with only minor releases ahead, which slightly favors a smaller move and a marginally lower close; the 7-year note auction could still move yields, to which the index's financial companies are exposed.",
+     "level": 1,
+     "reason": "Almost unchanged from the starting probabilities, which include the DIA reading; the 1:00 PM 7-year auction after weak government debt sales adds only slight risk, through the index's heavier weight in financials and industrials that respond to borrowing costs.",
      "band_probs": [
-      0.36,
       0.415,
-      0.155,
-      0.053,
-      0.017
+      0.413,
+      0.122,
+      0.04,
+      0.01
      ],
      "direction_probs": {
-      "up": 0.28,
-      "down": 0.31,
-      "flat": 0.41
+      "up": 0.23,
+      "down": 0.305,
+      "flat": 0.465
      }
     },
     {
      "index": "russell2000",
      "tilt": "neutral",
      "level": 2,
-     "reason": "IWM is down 0.19% at 8:45 AM, tilting direction lower; small domestic companies and regional banks are exposed to borrowing costs, and the 7-year note auction at 1:00 PM follows weak debt sales, so size probabilities stay near the starting ones.",
+     "reason": "A slight shift to larger moves and a lower close: the 7-year auction is still pending after weak debt sales pushed the 10-year yield to 5.08%, and small companies and regional banks are exposed to borrowing costs; other news is already in the IWM reading.",
      "band_probs": [
-      0.37,
-      0.415,
-      0.15,
-      0.048,
-      0.017
+      0.4,
+      0.413,
+      0.135,
+      0.042,
+      0.01
      ],
      "direction_probs": {
-      "up": 0.32,
+      "up": 0.29,
       "down": 0.36,
-      "flat": 0.32
+      "flat": 0.35
      }
     }
    ],
    "missing": [],
    "shift": {
     "sp500": [
-     0.02,
-     0.0,
      -0.01,
-     -0.005,
-     -0.005
+     0.005,
+     0.005,
+     0.0,
+     0.0
     ],
     "nasdaq": [
-     0.0,
+     -0.01,
      0.005,
-     0.0,
-     -0.003,
-     -0.002
+     0.005,
+     0.001,
+     -0.001
     ],
     "dow": [
-     0.01,
-     0.005,
      -0.005,
-     -0.007,
-     -0.003
+     0.003,
+     0.002,
+     0.0,
+     0.0
     ],
     "russell2000": [
-     0.0,
+     -0.01,
+     0.003,
      0.005,
-     0.0,
-     -0.002,
-     -0.003
+     0.002,
+     0.0
     ]
    },
-   "start": "model",
+   "start": "morning_model",
    "web": false,
-   "cost_usd": 0.0647,
-   "seconds": 9.2
+   "cost_usd": 0.0625,
+   "seconds": 7.8
   },
   "no_forecast_note": "",
   "inputs": {

@@ -355,3 +355,7 @@ details.replay .charts { margin-top: .6em; }
 .rtag { font-size: .7rem; color: var(--muted); border: 1px dashed var(--muted); border-radius: 4px; padding: .1em .4em; white-space: nowrap; text-decoration: none; }
 .replayed { margin-top: 1.4em; padding-top: .6em; border-top: 1px dashed var(--muted); }
 .replayed h3 { font-size: .95rem; margin: 0 0 .3em; }
+
+/* The pre-market line under the Market conditions row */
+.premkt .vlabel { margin-right: .4em; }
+.premkt .pm { white-space: nowrap; }

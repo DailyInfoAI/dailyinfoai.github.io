@@ -2767,8 +2767,8 @@
  },
  "replay": {
   "note": "Replayed after the fact, not published before the open",
-  "made_at": "2027-01-01T22:12:51Z",
-  "code": "(code e98ec22)",
+  "made_at": "2027-01-02T00:18:44Z",
+  "code": "(code 7d0d19f)",
   "size_model": {
    "status": "ok",
    "version": 1,
@@ -2780,7 +2780,7 @@
     0.4,
     0.55
    ],
-   "computed_at": "2027-01-01T21:30:04Z",
+   "computed_at": "2027-01-01T22:38:58Z",
    "indexes": {
     "sp500": {
      "band_probs": [
@@ -2877,6 +2877,99 @@
       "down": 0.333248,
       "flat": 0.289655
      }
+    }
+   }
+  },
+  "morning_model": {
+   "max_age_minutes": 20,
+   "status": "ok",
+   "version": 1,
+   "fitted_before": "2026-12-01",
+   "fitted_on": 10972,
+   "indexes": {
+    "sp500": {
+     "status": "ok",
+     "band_probs": [
+      0.492015,
+      0.373906,
+      0.096781,
+      0.029741,
+      0.007558
+     ],
+     "direction_probs": {
+      "up": 0.25435,
+      "down": 0.247404,
+      "flat": 0.498246
+     },
+     "gap_pct": 0.0124,
+     "gap_to_typical": 0.021,
+     "symbol": "SPY",
+     "quote_time": "2026-12-23T13:45:00Z",
+     "age_minutes": 0,
+     "after_data": true
+    },
+    "nasdaq": {
+     "status": "ok",
+     "band_probs": [
+      0.520729,
+      0.357981,
+      0.087906,
+      0.026642,
+      0.006743
+     ],
+     "direction_probs": {
+      "up": 0.306932,
+      "down": 0.409034,
+      "flat": 0.284034
+     },
+     "gap_pct": -0.2376,
+     "gap_to_typical": -0.218,
+     "symbol": "QQQ",
+     "quote_time": "2026-12-23T13:45:00Z",
+     "age_minutes": 0,
+     "after_data": true
+    },
+    "dow": {
+     "status": "ok",
+     "band_probs": [
+      0.337415,
+      0.435082,
+      0.158871,
+      0.054354,
+      0.014277
+     ],
+     "direction_probs": {
+      "up": 0.402962,
+      "down": 0.206348,
+      "flat": 0.39069
+     },
+     "gap_pct": 0.2696,
+     "gap_to_typical": 0.5502,
+     "symbol": "DIA",
+     "quote_time": "2026-12-23T13:39:00Z",
+     "age_minutes": 6,
+     "after_data": true
+    },
+    "russell2000": {
+     "status": "ok",
+     "band_probs": [
+      0.417552,
+      0.409442,
+      0.123265,
+      0.039557,
+      0.010184
+     ],
+     "direction_probs": {
+      "up": 0.364427,
+      "down": 0.267145,
+      "flat": 0.368428
+     },
+     "gap_pct": 0.0979,
+     "gap_to_typical": 0.1419,
+     "symbol": "IWM",
+     "quote_time": "2026-12-23T13:45:00Z",
+     "age_minutes": 0,
+     "after_data": true
     }
    }
   },
@@ -2982,7 +3075,7 @@
   "futures": {
    "source": "yfinance ETF 1m",
    "mode": "historical",
-   "fetched_at": "2027-01-01T22:10:42Z",
+   "fetched_at": "2027-01-01T22:39:38Z",
    "note": null,
    "quotes": {
     "sp500": {
@@ -3165,14 +3258,15 @@
     ]
    }
   },
-  "source": "2027-01-01.37ebf7bd+original",
+  "source": "2027-01-01.51a6498e+original",
   "flags": [
    "bands_recomputed",
    "futures_historical",
    "schedule_afterwards",
-   "model_afterwards"
+   "model_afterwards",
+   "morning_afterwards"
   ],
-  "forecaster_prompt_version": "2027-01-01.37ebf7bd",
+  "forecaster_prompt_version": "2027-01-01.51a6498e",
   "report_generated_at": "2026-12-23T13:54:03Z",
   "forecast": {
    "status": "ok",
@@ -3180,111 +3274,111 @@
     {
      "index": "sp500",
      "tilt": "neutral",
-     "level": 2,
-     "reason": "SPY was up just 0.01% at 8:45 AM, after the hotter-than-expected PCE inflation report and GDP were out, so the day's major releases passed without a visible shock; that shifts a little probability to smaller moves and gives no lean in direction.",
+     "level": 1,
+     "reason": "Starting probabilities kept: the 8:45 AM SPY reading came after the hot PCE report and already reflects Tuesday's chip selloff, while Trump's decision on the China chip bill has no stated date and only minor releases remain.",
      "band_probs": [
-      0.38,
-      0.42,
-      0.14,
-      0.045,
-      0.015
+      0.49,
+      0.37,
+      0.1,
+      0.03,
+      0.01
      ],
      "direction_probs": {
-      "up": 0.315,
-      "down": 0.305,
-      "flat": 0.38
+      "up": 0.25,
+      "down": 0.25,
+      "flat": 0.5
      }
     },
     {
      "index": "nasdaq",
-     "tilt": "neutral",
+     "tilt": "negative",
      "level": 1,
-     "reason": "QQQ was down 0.24% at 8:45 AM, after hot PCE inflation, with chip stocks under pressure from the China export bill; that leans this technology-heavy index slightly lower, while the modest reaction to the major data trims the larger bands a little.",
+     "reason": "Starting probabilities kept: this chip-heavy index is the most exposed to the China export bill, but the 8:45 AM QQQ reading already includes that news and the hot PCE report, and no signing decision is scheduled for today.",
      "band_probs": [
-      0.47,
-      0.385,
-      0.1,
-      0.035,
+      0.52,
+      0.36,
+      0.09,
+      0.02,
       0.01
      ],
      "direction_probs": {
-      "up": 0.34,
-      "down": 0.4,
-      "flat": 0.26
+      "up": 0.31,
+      "down": 0.41,
+      "flat": 0.28
      }
     },
     {
      "index": "dow",
      "tilt": "neutral",
      "level": 2,
-     "reason": "DIA was up 0.27% at 8:39 AM, after the PCE and GDP releases, which leans this index higher; it is heavier in financials, health care and industrials than in chips, and the contained reaction to the data slightly trims the larger bands.",
+     "reason": "Starting probabilities kept: the 8:39 AM DIA gain, taken after the PCE and GDP releases, is already included, and it fits an index tilted to financials, health care and industrials rather than chips; no major event is pending.",
      "band_probs": [
-      0.33,
+      0.34,
       0.44,
       0.16,
-      0.055,
-      0.015
+      0.05,
+      0.01
      ],
      "direction_probs": {
-      "up": 0.37,
-      "down": 0.255,
-      "flat": 0.375
+      "up": 0.4,
+      "down": 0.21,
+      "flat": 0.39
      }
     },
     {
      "index": "russell2000",
      "tilt": "neutral",
-     "level": 2,
-     "reason": "IWM was up 0.10% at 8:45 AM, after hot PCE inflation, a muted reaction for an index of domestic companies and regional banks exposed to interest rates; that slightly trims the larger bands and barely moves direction from the starting probabilities.",
+     "level": 1,
+     "reason": "Starting probabilities kept: small domestic companies and regional banks are exposed to January Fed hike bets and a 10-year yield above 5%, but the 8:45 AM IWM reading followed the PCE report, and new home sales is only a minor release.",
      "band_probs": [
-      0.345,
-      0.425,
-      0.155,
-      0.06,
-      0.015
+      0.42,
+      0.41,
+      0.12,
+      0.04,
+      0.01
      ],
      "direction_probs": {
-      "up": 0.385,
-      "down": 0.32,
-      "flat": 0.295
+      "up": 0.36,
+      "down": 0.27,
+      "flat": 0.37
      }
     }
    ],
    "missing": [],
    "shift": {
     "sp500": [
-     0.03,
-     0.01,
-     -0.02,
-     -0.015,
-     -0.005
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
     ],
     "nasdaq": [
-     0.01,
-     0.005,
-     -0.01,
-     -0.005,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      0.0
     ],
     "dow": [
-     0.01,
-     0.02,
-     -0.01,
-     -0.015,
-     -0.005
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
     ],
     "russell2000": [
-     0.015,
-     0.005,
-     -0.005,
-     -0.01,
-     -0.005
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
     ]
    },
-   "start": "model",
+   "start": "morning_model",
    "web": false,
-   "cost_usd": 0.0972,
-   "seconds": 10.6
+   "cost_usd": 0.0933,
+   "seconds": 7.7
   },
   "no_forecast_note": "",
   "inputs": {

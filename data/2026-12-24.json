@@ -2432,8 +2432,8 @@
  },
  "replay": {
   "note": "Replayed after the fact, not published before the open",
-  "made_at": "2027-01-01T22:12:51Z",
-  "code": "(code e98ec22)",
+  "made_at": "2027-01-02T00:18:44Z",
+  "code": "(code 7d0d19f)",
   "size_model": {
    "status": "ok",
    "version": 1,
@@ -2445,7 +2445,7 @@
     0.4,
     0.55
    ],
-   "computed_at": "2027-01-01T21:30:05Z",
+   "computed_at": "2027-01-01T22:38:59Z",
    "indexes": {
     "sp500": {
      "band_probs": [
@@ -2542,6 +2542,99 @@
       "down": 0.293103,
       "flat": 0.350419
      }
+    }
+   }
+  },
+  "morning_model": {
+   "max_age_minutes": 20,
+   "status": "ok",
+   "version": 1,
+   "fitted_before": "2026-12-01",
+   "fitted_on": 10972,
+   "indexes": {
+    "sp500": {
+     "status": "ok",
+     "band_probs": [
+      0.418293,
+      0.409137,
+      0.122974,
+      0.039444,
+      0.010153
+     ],
+     "direction_probs": {
+      "up": 0.39519,
+      "down": 0.186518,
+      "flat": 0.418293
+     },
+     "gap_pct": 0.3186,
+     "gap_to_typical": 0.531,
+     "symbol": "SPY",
+     "quote_time": "2026-12-24T13:45:00Z",
+     "age_minutes": 0,
+     "after_data": true
+    },
+    "nasdaq": {
+     "status": "ok",
+     "band_probs": [
+      0.553719,
+      0.338442,
+      0.078482,
+      0.023447,
+      0.00591
+     ],
+     "direction_probs": {
+      "up": 0.421168,
+      "down": 0.276804,
+      "flat": 0.302028
+     },
+     "gap_pct": 0.3278,
+     "gap_to_typical": 0.3007,
+     "symbol": "QQQ",
+     "quote_time": "2026-12-24T13:45:00Z",
+     "age_minutes": 0,
+     "after_data": true
+    },
+    "dow": {
+     "status": "ok",
+     "band_probs": [
+      0.357983,
+      0.430061,
+      0.148901,
+      0.05,
+      0.013056
+     ],
+     "direction_probs": {
+      "up": 0.425807,
+      "down": 0.163549,
+      "flat": 0.410644
+     },
+     "gap_pct": 0.3559,
+     "gap_to_typical": 0.7263,
+     "symbol": "DIA",
+     "quote_time": "2026-12-24T13:37:00Z",
+     "age_minutes": 8,
+     "after_data": true
+    },
+    "russell2000": {
+     "status": "ok",
+     "band_probs": [
+      0.381613,
+      0.422877,
+      0.138188,
+      0.045511,
+      0.011811
+     ],
+     "direction_probs": {
+      "up": 0.460245,
+      "down": 0.203038,
+      "flat": 0.336717
+     },
+     "gap_pct": 0.3261,
+     "gap_to_typical": 0.4726,
+     "symbol": "IWM",
+     "quote_time": "2026-12-24T13:45:00Z",
+     "age_minutes": 0,
+     "after_data": true
     }
    }
   },
@@ -2647,7 +2740,7 @@
   "futures": {
    "source": "yfinance ETF 1m",
    "mode": "historical",
-   "fetched_at": "2027-01-01T22:10:55Z",
+   "fetched_at": "2027-01-01T22:39:48Z",
    "note": null,
    "quotes": {
     "sp500": {
@@ -2830,14 +2923,15 @@
     ]
    }
   },
-  "source": "2027-01-01.37ebf7bd+original",
+  "source": "2027-01-01.51a6498e+original",
   "flags": [
    "bands_recomputed",
    "futures_historical",
    "schedule_afterwards",
-   "model_afterwards"
+   "model_afterwards",
+   "morning_afterwards"
   ],
-  "forecaster_prompt_version": "2027-01-01.37ebf7bd",
+  "forecaster_prompt_version": "2027-01-01.51a6498e",
   "report_generated_at": "2026-12-24T13:54:08Z",
   "forecast": {
    "status": "ok",
@@ -2846,17 +2940,17 @@
      "index": "sp500",
      "tilt": "neutral",
      "level": 1,
-     "reason": "SPY's 0.32% pre-market gain, read after 8:30 AM, tilts direction up and already reflects Wednesday's chip rebound and the trade truce; only minor releases remain and no story is due for a decision in the session, so the largest bands are trimmed slightly.",
+     "reason": "Kept the starting probabilities: they already include SPY at +0.32%, read at the cutoff after the truce extension, cheaper oil and hot core PCE were known, and the only events still pending are minor releases and bill auctions.",
      "band_probs": [
-      0.43,
-      0.43,
-      0.1,
-      0.03,
+      0.42,
+      0.41,
+      0.12,
+      0.04,
       0.01
      ],
      "direction_probs": {
-      "up": 0.42,
-      "down": 0.16,
+      "up": 0.39,
+      "down": 0.19,
       "flat": 0.42
      }
     },
@@ -2864,54 +2958,54 @@
      "index": "nasdaq",
      "tilt": "positive",
      "level": 1,
-     "reason": "QQQ's 0.33% pre-market gain tilts direction up for this technology-heavy index; the reading sits inside the smallest band and already includes the Nvidia and Anthropic rebounds, and only minor releases are pending, which supports slightly more weight on a very small move.",
+     "reason": "Kept the starting probabilities: Wednesday's chip rebound and the U.S.-China truce matter most to this technology-heavy index, but both predate the QQQ reading of +0.33% already included, and the report gives no chip export bill decision due today.",
      "band_probs": [
-      0.58,
-      0.33,
-      0.06,
+      0.55,
+      0.34,
+      0.08,
       0.02,
       0.01
      ],
      "direction_probs": {
-      "up": 0.47,
-      "down": 0.22,
-      "flat": 0.31
+      "up": 0.42,
+      "down": 0.28,
+      "flat": 0.3
      }
     },
     {
      "index": "dow",
      "tilt": "neutral",
      "level": 2,
-     "reason": "DIA's 0.36% pre-market gain already sits in the typical band, moving weight there and toward an up close; only minor releases remain and no story affecting its large financial, health care and industrial members is due for a decision, trimming the extremes.",
+     "reason": "Kept the starting probabilities: they already include DIA at +0.36%, taken after 8:30 AM, and no later story or pending major event bears on the large financial, health care and industrial companies that weigh heavily in this index.",
      "band_probs": [
-      0.38,
-      0.44,
-      0.13,
-      0.04,
+      0.36,
+      0.43,
+      0.15,
+      0.05,
       0.01
      ],
      "direction_probs": {
-      "up": 0.41,
+      "up": 0.43,
       "down": 0.16,
-      "flat": 0.43
+      "flat": 0.41
      }
     },
     {
      "index": "russell2000",
      "tilt": "positive",
      "level": 2,
-     "reason": "IWM's 0.33% pre-market gain tilts direction up; rate-sensitive small companies and regional banks face a 5.02% Treasury yield, but that was known before the reading, and only minor releases such as the Freddie Mac mortgage survey remain, trimming the largest bands slightly.",
+     "reason": "Kept the starting probabilities: high yields, likely January Fed hike and weak new home sales matter to domestic small companies and regional banks, but all were known before the included IWM reading of +0.33%, and today's remaining releases are minor.",
      "band_probs": [
-      0.41,
+      0.38,
       0.42,
-      0.12,
-      0.04,
+      0.14,
+      0.05,
       0.01
      ],
      "direction_probs": {
-      "up": 0.47,
+      "up": 0.46,
       "down": 0.2,
-      "flat": 0.33
+      "flat": 0.34
      }
     }
    ],
@@ -2919,37 +3013,37 @@
    "shift": {
     "sp500": [
      0.0,
-     0.04,
-     -0.02,
-     -0.01,
-     -0.01
+     0.0,
+     0.0,
+     0.0,
+     0.0
     ],
     "nasdaq": [
-     0.03,
      0.0,
-     -0.02,
-     -0.01,
+     0.0,
+     0.0,
+     0.0,
      0.0
     ],
     "dow": [
-     -0.03,
-     0.05,
      0.0,
-     -0.01,
-     -0.01
+     0.0,
+     0.0,
+     0.0,
+     0.0
     ],
     "russell2000": [
-     0.01,
-     0.02,
-     -0.01,
-     -0.01,
-     -0.01
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
     ]
    },
-   "start": "model",
+   "start": "morning_model",
    "web": false,
-   "cost_usd": 0.0682,
-   "seconds": 7.5
+   "cost_usd": 0.0675,
+   "seconds": 6.8
   },
   "no_forecast_note": "",
   "inputs": {

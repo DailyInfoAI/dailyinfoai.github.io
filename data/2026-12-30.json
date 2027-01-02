@@ -2258,8 +2258,8 @@
  },
  "replay": {
   "note": "Replayed after the fact, not published before the open",
-  "made_at": "2027-01-01T22:12:51Z",
-  "code": "(code e98ec22)",
+  "made_at": "2027-01-02T00:18:44Z",
+  "code": "(code 7d0d19f)",
   "size_model": {
    "status": "ok",
    "version": 1,
@@ -2271,7 +2271,7 @@
     0.4,
     0.55
    ],
-   "computed_at": "2027-01-01T21:30:05Z",
+   "computed_at": "2027-01-01T22:39:00Z",
    "indexes": {
     "sp500": {
      "band_probs": [
@@ -2368,6 +2368,99 @@
       "down": 0.315294,
       "flat": 0.318282
      }
+    }
+   }
+  },
+  "morning_model": {
+   "max_age_minutes": 20,
+   "status": "ok",
+   "version": 1,
+   "fitted_before": "2026-12-01",
+   "fitted_on": 10972,
+   "indexes": {
+    "sp500": {
+     "status": "ok",
+     "band_probs": [
+      0.499654,
+      0.369775,
+      0.094355,
+      0.028884,
+      0.007332
+     ],
+     "direction_probs": {
+      "up": 0.284641,
+      "down": 0.215705,
+      "flat": 0.499654
+     },
+     "gap_pct": 0.1263,
+     "gap_to_typical": 0.2105,
+     "symbol": "SPY",
+     "quote_time": "2026-12-30T13:45:00Z",
+     "age_minutes": 0,
+     "after_data": true
+    },
+    "nasdaq": {
+     "status": "ok",
+     "band_probs": [
+      0.511828,
+      0.363031,
+      0.090587,
+      0.027568,
+      0.006986
+     ],
+     "direction_probs": {
+      "up": 0.453374,
+      "down": 0.267447,
+      "flat": 0.279179
+     },
+     "gap_pct": 0.4743,
+     "gap_to_typical": 0.4351,
+     "symbol": "QQQ",
+     "quote_time": "2026-12-30T13:44:00Z",
+     "age_minutes": 1,
+     "after_data": true
+    },
+    "dow": {
+     "status": "ok",
+     "band_probs": [
+      0.497255,
+      0.371081,
+      0.095111,
+      0.029151,
+      0.007402
+     ],
+     "direction_probs": {
+      "up": 0.239271,
+      "down": 0.218035,
+      "flat": 0.542694
+     },
+     "gap_pct": 0.0139,
+     "gap_to_typical": 0.0284,
+     "symbol": "DIA",
+     "quote_time": "2026-12-30T13:39:00Z",
+     "age_minutes": 6,
+     "after_data": true
+    },
+    "russell2000": {
+     "status": "ok",
+     "band_probs": [
+      0.425068,
+      0.406292,
+      0.120336,
+      0.038426,
+      0.009878
+     ],
+     "direction_probs": {
+      "up": 0.367162,
+      "down": 0.257778,
+      "flat": 0.37506
+     },
+     "gap_pct": 0.105,
+     "gap_to_typical": 0.1544,
+     "symbol": "IWM",
+     "quote_time": "2026-12-30T13:44:00Z",
+     "age_minutes": 1,
+     "after_data": true
     }
    }
   },
@@ -2473,7 +2566,7 @@
   "futures": {
    "source": "yfinance ETF 1m",
    "mode": "historical",
-   "fetched_at": "2027-01-01T22:11:30Z",
+   "fetched_at": "2027-01-01T22:40:14Z",
    "note": null,
    "quotes": {
     "sp500": {
@@ -2656,14 +2749,15 @@
     ]
    }
   },
-  "source": "2027-01-01.37ebf7bd+original",
+  "source": "2027-01-01.51a6498e+original",
   "flags": [
    "bands_recomputed",
    "futures_historical",
    "schedule_afterwards",
-   "model_afterwards"
+   "model_afterwards",
+   "morning_afterwards"
   ],
-  "forecaster_prompt_version": "2027-01-01.37ebf7bd",
+  "forecaster_prompt_version": "2027-01-01.51a6498e",
   "report_generated_at": "2026-12-30T13:53:38Z",
   "forecast": {
    "status": "ok",
@@ -2672,110 +2766,110 @@
      "index": "sp500",
      "tilt": "neutral",
      "level": 1,
-     "reason": "A 0.13% pre-market gain in SPY tilts direction slightly up, but sizes stay near the starting probabilities because the 2 p.m. Fed minutes are pending, with the 10-year yield near 5.08% and markets pricing roughly an 85% chance of a January hike.",
+     "reason": "Slightly more weight on larger moves: the 2 p.m. Fed minutes are still to come, with the 10-year yield near 5.08% and about an 85% chance of a January hike priced, which the report says is pressuring stock valuations; direction stays close to the start.",
      "band_probs": [
-      0.43,
-      0.4,
-      0.12,
-      0.035,
-      0.015
+      0.48,
+      0.38,
+      0.1,
+      0.03,
+      0.01
      ],
      "direction_probs": {
-      "up": 0.32,
-      "down": 0.25,
-      "flat": 0.43
+      "up": 0.285,
+      "down": 0.235,
+      "flat": 0.48
      }
     },
     {
      "index": "nasdaq",
      "tilt": "positive",
      "level": 1,
-     "reason": "QQQ up 0.47% pre-market points to a higher close and slightly fewer very small moves, in an index dominated by technology and chip stocks; the pending 2 p.m. Fed minutes could still reverse it with the 10-year yield near 5.08%.",
+     "reason": "Nearly the starting probabilities, which already include QQQ's 0.47% gain; a small shift to larger moves reflects the pending 2 p.m. Fed minutes, since the index is dominated by large technology and chip stocks whose valuations are pressured by yields near 5.08%.",
      "band_probs": [
-      0.52,
-      0.36,
-      0.085,
-      0.025,
+      0.5,
+      0.365,
+      0.095,
+      0.03,
       0.01
      ],
      "direction_probs": {
-      "up": 0.47,
-      "down": 0.25,
-      "flat": 0.28
+      "up": 0.45,
+      "down": 0.28,
+      "flat": 0.27
      }
     },
     {
      "index": "dow",
      "tilt": "neutral",
-     "level": 2,
-     "reason": "Kept essentially at the starting probabilities: DIA is almost unchanged at 0.01% pre-market, giving no direction, and the 2 p.m. Fed minutes, which matter for the index's heavy financial weighting, are still to come.",
+     "level": 1,
+     "reason": "Close to the starting probabilities, with a slight shift to larger moves because the 2 p.m. Fed minutes are unresolved while a January hike is about 85% priced; the Dow's heavier weight in financials and industrials exposes it to rate expectations.",
      "band_probs": [
+      0.485,
       0.38,
-      0.42,
-      0.14,
-      0.045,
-      0.015
+      0.097,
+      0.029,
+      0.009
      ],
      "direction_probs": {
-      "up": 0.29,
-      "down": 0.28,
-      "flat": 0.43
+      "up": 0.24,
+      "down": 0.23,
+      "flat": 0.53
      }
     },
     {
      "index": "russell2000",
      "tilt": "neutral",
      "level": 2,
-     "reason": "Sizes are kept at the starting probabilities and direction barely moves, since IWM is up only 0.10% pre-market; the pending 2 p.m. Fed minutes matter here because regional banks and small domestic companies are exposed to rate expectations.",
+     "reason": "Small shift to larger moves: the 2 p.m. Fed minutes could change January hike odds, now about 85%, with the 10-year yield near 5.08%, and this index's many regional banks and domestic small companies are exposed to rates; direction is little changed.",
      "band_probs": [
-      0.36,
-      0.41,
-      0.15,
-      0.06,
-      0.02
+      0.4,
+      0.415,
+      0.13,
+      0.044,
+      0.011
      ],
      "direction_probs": {
-      "up": 0.38,
-      "down": 0.3,
-      "flat": 0.32
+      "up": 0.37,
+      "down": 0.275,
+      "flat": 0.355
      }
     }
    ],
    "missing": [],
    "shift": {
     "sp500": [
-     0.0,
+     -0.02,
+     0.01,
      0.01,
      0.0,
-     -0.005,
-     -0.005
+     0.0
     ],
     "nasdaq": [
-     -0.03,
-     0.03,
+     -0.01,
      0.005,
-     -0.005,
+     0.005,
+     0.0,
      0.0
     ],
     "dow": [
-     0.0,
+     -0.015,
      0.01,
-     0.0,
-     -0.005,
-     -0.005
+     0.007,
+     -0.001,
+     -0.001
     ],
     "russell2000": [
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0
+     -0.02,
+     0.005,
+     0.01,
+     0.004,
+     0.001
     ]
    },
-   "start": "model",
+   "start": "morning_model",
    "web": false,
-   "cost_usd": 0.069,
-   "seconds": 7.3
+   "cost_usd": 0.0734,
+   "seconds": 9.2
   },
   "no_forecast_note": "",
   "inputs": {

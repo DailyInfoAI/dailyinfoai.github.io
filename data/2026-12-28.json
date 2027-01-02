@@ -1466,8 +1466,8 @@
  },
  "replay": {
   "note": "Replayed after the fact, not published before the open",
-  "made_at": "2027-01-01T22:12:51Z",
-  "code": "(code e98ec22)",
+  "made_at": "2027-01-02T00:18:44Z",
+  "code": "(code 7d0d19f)",
   "size_model": {
    "status": "ok",
    "version": 1,
@@ -1479,7 +1479,7 @@
     0.4,
     0.55
    ],
-   "computed_at": "2027-01-01T21:30:05Z",
+   "computed_at": "2027-01-01T22:38:59Z",
    "indexes": {
     "sp500": {
      "band_probs": [
@@ -1576,6 +1576,99 @@
       "down": 0.258562,
       "flat": 0.394226
      }
+    }
+   }
+  },
+  "morning_model": {
+   "max_age_minutes": 20,
+   "status": "ok",
+   "version": 1,
+   "fitted_before": "2026-12-01",
+   "fitted_on": 10972,
+   "indexes": {
+    "sp500": {
+     "status": "ok",
+     "band_probs": [
+      0.395157,
+      0.418146,
+      0.132379,
+      0.043154,
+      0.011164
+     ],
+     "direction_probs": {
+      "up": 0.166178,
+      "down": 0.451412,
+      "flat": 0.38241
+     },
+     "gap_pct": -0.5174,
+     "gap_to_typical": -0.8345,
+     "symbol": "SPY",
+     "quote_time": "2026-12-28T13:45:00Z",
+     "age_minutes": 0,
+     "after_data": true
+    },
+    "nasdaq": {
+     "status": "ok",
+     "band_probs": [
+      0.49914,
+      0.370055,
+      0.094516,
+      0.028941,
+      0.007347
+     ],
+     "direction_probs": {
+      "up": 0.222448,
+      "down": 0.505293,
+      "flat": 0.272258
+     },
+     "gap_pct": -0.7359,
+     "gap_to_typical": -0.6751,
+     "symbol": "QQQ",
+     "quote_time": "2026-12-28T13:45:00Z",
+     "age_minutes": 0,
+     "after_data": true
+    },
+    "dow": {
+     "status": "ok",
+     "band_probs": [
+      0.391202,
+      0.419571,
+      0.134051,
+      0.043827,
+      0.011348
+     ],
+     "direction_probs": {
+      "up": 0.160703,
+      "down": 0.396719,
+      "flat": 0.442578
+     },
+     "gap_pct": -0.3667,
+     "gap_to_typical": -0.7484,
+     "symbol": "DIA",
+     "quote_time": "2026-12-28T13:45:00Z",
+     "age_minutes": 0,
+     "after_data": true
+    },
+    "russell2000": {
+     "status": "ok",
+     "band_probs": [
+      0.389265,
+      0.420256,
+      0.134878,
+      0.044162,
+      0.01144
+     ],
+     "direction_probs": {
+      "up": 0.254047,
+      "down": 0.402484,
+      "flat": 0.343469
+     },
+     "gap_pct": -0.3954,
+     "gap_to_typical": -0.573,
+     "symbol": "IWM",
+     "quote_time": "2026-12-28T13:45:00Z",
+     "age_minutes": 0,
+     "after_data": true
     }
    }
   },
@@ -1681,7 +1774,7 @@
   "futures": {
    "source": "yfinance ETF 1m",
    "mode": "historical",
-   "fetched_at": "2027-01-01T22:11:04Z",
+   "fetched_at": "2027-01-01T22:39:56Z",
    "note": null,
    "quotes": {
     "sp500": {
@@ -1864,126 +1957,127 @@
     ]
    }
   },
-  "source": "2027-01-01.37ebf7bd+original",
+  "source": "2027-01-01.51a6498e+original",
   "flags": [
    "bands_recomputed",
    "futures_historical",
    "schedule_afterwards",
-   "model_afterwards"
+   "model_afterwards",
+   "morning_afterwards"
   ],
-  "forecaster_prompt_version": "2027-01-01.37ebf7bd",
+  "forecaster_prompt_version": "2027-01-01.51a6498e",
   "report_generated_at": "2026-12-28T13:52:45Z",
   "forecast": {
    "status": "ok",
    "index_impact": [
     {
      "index": "sp500",
-     "tilt": "negative",
+     "tilt": "neutral",
      "level": 2,
-     "reason": "SPY was down 0.52% at 8:45 AM, already past the very-small band, so probability moves toward a typical-sized decline; the Cuba strike and the chip-export bill explain the drop, and large technology companies carry the most weight in this index.",
+     "reason": "Kept the starting probabilities: they already include SPY's 0.52% pre-market drop at 8:45 a.m., taken after the Cuba strike, the chip-export news and the 8:30 data, and no story sets a market-moving decision for today's session.",
      "band_probs": [
-      0.35,
-      0.45,
-      0.15,
+      0.4,
+      0.42,
+      0.13,
       0.04,
       0.01
      ],
      "direction_probs": {
-      "up": 0.15,
-      "down": 0.56,
-      "flat": 0.29
+      "up": 0.17,
+      "down": 0.45,
+      "flat": 0.38
      }
     },
     {
      "index": "nasdaq",
      "tilt": "negative",
-     "level": 2,
-     "reason": "QQQ was down 0.74% at 8:45 AM, the weakest of the four readings, which favors a typical-sized decline; the chip-export bill explains it, with Nvidia, AMD, Intel and Micron lower pre-market and semiconductors a dominant group in this index.",
+     "level": 1,
+     "reason": "Kept the starting probabilities: the chip-export bill hits this semiconductor-heavy index hardest, with Nvidia, AMD, Intel and Micron lower, but QQQ's 0.74% pre-market drop at 8:45 a.m. came after that news and is already included.",
      "band_probs": [
-      0.42,
-      0.43,
-      0.115,
-      0.028,
-      0.007
+      0.5,
+      0.37,
+      0.09,
+      0.03,
+      0.01
      ],
      "direction_probs": {
-      "up": 0.17,
-      "down": 0.62,
-      "flat": 0.21
+      "up": 0.22,
+      "down": 0.51,
+      "flat": 0.27
      }
     },
     {
      "index": "dow",
-     "tilt": "negative",
+     "tilt": "neutral",
      "level": 2,
-     "reason": "DIA was down 0.37% at 8:45 AM, the smallest drop of the four, which tilts toward a modest decline; the Cuba strike hurt risk appetite, but financials, health care and industrials leave the index less exposed to the chip-export bill.",
+     "reason": "Kept the starting probabilities: DIA's 0.37% pre-market drop, already included, was taken after the Cuba strike and UnitedHealth's Surgery Partners bid, and the Dow's heavier financial, health care and industrial mix leaves it less exposed to the chip news.",
      "band_probs": [
-      0.35,
-      0.43,
-      0.165,
-      0.045,
+      0.39,
+      0.42,
+      0.14,
+      0.04,
       0.01
      ],
      "direction_probs": {
-      "up": 0.18,
-      "down": 0.49,
-      "flat": 0.33
+      "up": 0.16,
+      "down": 0.4,
+      "flat": 0.44
      }
     },
     {
      "index": "russell2000",
-     "tilt": "negative",
+     "tilt": "neutral",
      "level": 2,
-     "reason": "IWM was down 0.40% at 8:45 AM, just past the very-small band, which tilts toward a decline after the Cuba strike; mostly domestic small companies have less direct exposure to chip exports, so the downside shift is smaller than for the Nasdaq.",
+     "reason": "Kept the starting probabilities: IWM's 0.40% pre-market drop, already included, reflects the Cuba strike and a 10-year yield near 5%; the 2-year and 5-year auctions matter to rate-sensitive small companies, but no report gives evidence of an unusual result.",
      "band_probs": [
-      0.36,
+      0.39,
       0.42,
-      0.165,
-      0.045,
+      0.14,
+      0.04,
       0.01
      ],
      "direction_probs": {
-      "up": 0.23,
-      "down": 0.5,
-      "flat": 0.27
+      "up": 0.26,
+      "down": 0.4,
+      "flat": 0.34
      }
     }
    ],
    "missing": [],
    "shift": {
     "sp500": [
-     -0.15,
-     0.09,
-     0.05,
-     0.01,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      0.0
     ],
     "nasdaq": [
-     -0.19,
-     0.14,
-     0.045,
-     0.008,
-     -0.003
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
     ],
     "dow": [
-     -0.11,
-     0.05,
-     0.055,
-     0.005,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      0.0
     ],
     "russell2000": [
-     -0.09,
-     0.04,
-     0.045,
-     0.005,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      0.0
     ]
    },
-   "start": "model",
+   "start": "morning_model",
    "web": false,
-   "cost_usd": 0.0829,
-   "seconds": 14.3
+   "cost_usd": 0.0683,
+   "seconds": 7.2
   },
   "no_forecast_note": "",
   "inputs": {

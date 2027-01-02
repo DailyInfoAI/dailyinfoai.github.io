@@ -2496,8 +2496,8 @@
  },
  "replay": {
   "note": "Replayed after the fact, not published before the open",
-  "made_at": "2027-01-01T22:12:51Z",
-  "code": "(code e98ec22)",
+  "made_at": "2027-01-02T00:18:44Z",
+  "code": "(code 7d0d19f)",
   "size_model": {
    "status": "ok",
    "version": 1,
@@ -2509,7 +2509,7 @@
     0.4,
     0.55
    ],
-   "computed_at": "2027-01-01T21:30:05Z",
+   "computed_at": "2027-01-01T22:39:00Z",
    "indexes": {
     "sp500": {
      "band_probs": [
@@ -2606,6 +2606,82 @@
       "down": 0.335996,
       "flat": 0.29264
      }
+    }
+   }
+  },
+  "morning_model": {
+   "max_age_minutes": 20,
+   "status": "partial",
+   "version": 1,
+   "fitted_before": "2026-12-01",
+   "fitted_on": 10972,
+   "indexes": {
+    "sp500": {
+     "status": "ok",
+     "band_probs": [
+      0.395815,
+      0.417906,
+      0.132103,
+      0.043043,
+      0.011134
+     ],
+     "direction_probs": {
+      "up": 0.198605,
+      "down": 0.40558,
+      "flat": 0.395815
+     },
+     "gap_pct": -0.2796,
+     "gap_to_typical": -0.466,
+     "symbol": "SPY",
+     "quote_time": "2026-12-31T13:50:08Z",
+     "age_minutes": 0,
+     "after_data": true
+    },
+    "nasdaq": {
+     "status": "ok",
+     "band_probs": [
+      0.494164,
+      0.372751,
+      0.096094,
+      0.029497,
+      0.007494
+     ],
+     "direction_probs": {
+      "up": 0.259472,
+      "down": 0.470984,
+      "flat": 0.269544
+     },
+     "gap_pct": -0.4002,
+     "gap_to_typical": -0.3672,
+     "symbol": "QQQ",
+     "quote_time": "2026-12-31T13:50:08Z",
+     "age_minutes": 0,
+     "after_data": true
+    },
+    "dow": {
+     "status": "fallback",
+     "reason": "the reading of DIA was 32 minutes old, more than 20"
+    },
+    "russell2000": {
+     "status": "ok",
+     "band_probs": [
+      0.334976,
+      0.435595,
+      0.160096,
+      0.054901,
+      0.014432
+     ],
+     "direction_probs": {
+      "up": 0.2534,
+      "down": 0.451033,
+      "flat": 0.295567
+     },
+     "gap_pct": -0.3544,
+     "gap_to_typical": -0.5136,
+     "symbol": "IWM",
+     "quote_time": "2026-12-31T13:49:21Z",
+     "age_minutes": 1,
+     "after_data": true
     }
    }
   },
@@ -2894,66 +2970,67 @@
     ]
    }
   },
-  "source": "2027-01-01.37ebf7bd+original",
+  "source": "2027-01-01.51a6498e+original",
   "flags": [
-   "model_afterwards"
+   "model_afterwards",
+   "morning_afterwards"
   ],
-  "forecaster_prompt_version": "2027-01-01.37ebf7bd",
+  "forecaster_prompt_version": "2027-01-01.51a6498e",
   "report_generated_at": "2026-12-31T13:53:22Z",
   "forecast": {
    "status": "ok",
    "index_impact": [
     {
      "index": "sp500",
-     "tilt": "negative",
+     "tilt": "neutral",
      "level": 2,
-     "reason": "SPY was down 0.28% at 8:50 a.m., after jobless claims, reflecting the oil jump and a 10-year yield above 5.1%; that tilts this broad index lower, and a still-open decision on Iran strikes slightly raises the chance of a larger move.",
+     "reason": "Kept the starting probabilities: they already include SPY at -0.28%, taken after the Iran oil report, the rise in the 10-year yield and the 8:30 jobless claims; only minor events remain and no Iran decision is scheduled for today.",
      "band_probs": [
-      0.33,
-      0.43,
-      0.16,
-      0.06,
-      0.02
+      0.4,
+      0.42,
+      0.13,
+      0.04,
+      0.01
      ],
      "direction_probs": {
-      "up": 0.24,
-      "down": 0.43,
-      "flat": 0.33
+      "up": 0.2,
+      "down": 0.4,
+      "flat": 0.4
      }
     },
     {
      "index": "nasdaq",
      "tilt": "negative",
      "level": 1,
-     "reason": "QQQ was down 0.40% at 8:50 a.m. as the 10-year yield topped 5.1%, which weighs on the large technology companies that dominate this index; the unresolved Iran strike decision adds a little probability to larger moves.",
+     "reason": "Kept the starting probabilities: QQQ at -0.40%, already included, was read after the jump in oil and yields that weighs on highly valued technology shares, and no company announcement or major release is due during the session.",
      "band_probs": [
-      0.45,
-      0.39,
-      0.11,
-      0.04,
+      0.49,
+      0.37,
+      0.1,
+      0.03,
       0.01
      ],
      "direction_probs": {
-      "up": 0.29,
+      "up": 0.26,
       "down": 0.47,
-      "flat": 0.24
+      "flat": 0.27
      }
     },
     {
      "index": "dow",
      "tilt": "neutral",
      "level": 2,
-     "reason": "DIA was down 0.41% at 8:18 a.m., an older reading taken before jobless claims, so the downward tilt is moderate; higher oil and yields pressure its industrial and consumer companies, and the Iran decision remains open.",
+     "reason": "DIA at -0.41%, not in the starting probabilities, moves weight to a lower close and out of the smallest band; higher oil and yields explain it in an index heavy in financials and industrials. The shift is moderate because the reading predates 8:30 claims.",
      "band_probs": [
       0.37,
-      0.42,
-      0.14,
+      0.43,
+      0.13,
       0.05,
       0.02
      ],
      "direction_probs": {
-      "up": 0.22,
-      "down": 0.39,
+      "up": 0.19,
+      "down": 0.42,
       "flat": 0.39
      }
     },
@@ -2961,56 +3038,56 @@
      "index": "russell2000",
      "tilt": "negative",
      "level": 2,
-     "reason": "IWM was down 0.35% at 8:49 a.m., after jobless claims, as the 10-year yield rose to 5.139%; higher borrowing costs matter for small domestic companies and regional banks, and the open Iran decision slightly widens the range.",
+     "reason": "Kept the starting probabilities: IWM at -0.35%, already included, was read after the 10-year yield passed 5.1%, which matters for small companies' borrowing costs and regional banks, and only minor releases and bill auctions remain.",
      "band_probs": [
-      0.31,
-      0.43,
-      0.17,
-      0.07,
-      0.02
+      0.34,
+      0.44,
+      0.16,
+      0.05,
+      0.01
      ],
      "direction_probs": {
-      "up": 0.3,
-      "down": 0.44,
-      "flat": 0.26
+      "up": 0.25,
+      "down": 0.45,
+      "flat": 0.3
      }
     }
    ],
    "missing": [],
    "shift": {
     "sp500": [
-     -0.04,
-     0.02,
-     0.02,
+     0.0,
+     0.0,
+     0.0,
      0.0,
      0.0
     ],
     "nasdaq": [
-     -0.04,
-     0.03,
-     0.01,
+     0.0,
+     0.0,
+     0.0,
      0.0,
      0.0
     ],
     "dow": [
      -0.05,
-     0.03,
-     0.02,
+     0.04,
+     0.01,
      0.0,
      0.0
     ],
     "russell2000": [
-     -0.02,
-     0.01,
-     0.01,
+     0.0,
+     0.0,
+     0.0,
      0.0,
      0.0
     ]
    },
-   "start": "model",
+   "start": "morning_model",
    "web": false,
-   "cost_usd": 0.0661,
-   "seconds": 7.4
+   "cost_usd": 0.069,
+   "seconds": 8.3
   },
   "no_forecast_note": "",
   "inputs": {

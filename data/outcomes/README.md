@@ -15,7 +15,7 @@ the index did, and how the forecast was graded.
 source of truth. Do not edit them; a re-render overwrites them, and the same inputs always give
 the same files.
 
-`schema_version` is 8. Field names are stable: a rename, a removal or a change of meaning
+`schema_version` is 9. Field names are stable: a rename, a removal or a change of meaning
 raises the version; new fields may be added without raising it.
 
 ## Conventions
@@ -58,6 +58,13 @@ raises the version; new fields may be added without raising it.
   `model_prob_down` and `model_prob_flat`: flat is the part of the model's size probabilities
   inside the flat band, and the rest is split like the base rates for up and down; that starting
   point is scored as `baseline_model_brier_direction`.
+- **The morning model.** Where an index's ETF has a pre-market reading at most 20 minutes old at
+  the cutoff (`morning_status` is `ok`), the starting probabilities are the morning model's
+  (`morning_prob_*`): the same model with one more input, the size of that reading relative to
+  the typical move (`premarket_gap_to_typical`), and a direction split moved toward the reading's
+  side. Its coefficients are fitted in the evening on gaps at the open. The condition label stays
+  with the evening model. It is scored as `baseline_morning_rps_size` and
+  `baseline_morning_brier_direction`; `shift_band_*` is then measured from it.
 - **Base rates and futures.** Before that, the forecaster started from the base rates of the index's sessions
   before the report day (`base_rate_band_*`, `base_rate_up`, `base_rate_down`, `base_rate_flat`,
   counted with `forecast_flat_band_pct`) and is given the freshest pre-market
@@ -159,11 +166,23 @@ grouped.
 | `model_prob_down` | probability | The same for a close down. | `indexes[].model.direction_probs.down` |
 | `model_prob_flat` | probability | The probability of a flat close that agrees with the model's size probabilities: the part of them inside the flat band, taking moves as spread evenly inside a band. | `indexes[].model.direction_probs.flat` |
 | `condition` | label | Market conditions, set by Python from model_large_or_bigger with thresholds fixed on Jan 1, 2027 (25%, 40%, 55%): calm, normal, elevated or stressed. | `indexes[].model.condition` |
-| `shift_band_1` | probability | How far the forecaster moved band 1 from the model: prob_band_1 minus model_prob_band_1, as stored with the forecast. The five sum to 0. | `indexes[].model.shift[0]` |
-| `shift_band_2` | probability | How far the forecaster moved band 2 from the model: prob_band_2 minus model_prob_band_2, as stored with the forecast. The five sum to 0. | `indexes[].model.shift[1]` |
-| `shift_band_3` | probability | How far the forecaster moved band 3 from the model: prob_band_3 minus model_prob_band_3, as stored with the forecast. The five sum to 0. | `indexes[].model.shift[2]` |
-| `shift_band_4` | probability | How far the forecaster moved band 4 from the model: prob_band_4 minus model_prob_band_4, as stored with the forecast. The five sum to 0. | `indexes[].model.shift[3]` |
-| `shift_band_5` | probability | How far the forecaster moved band 5 from the model: prob_band_5 minus model_prob_band_5, as stored with the forecast. The five sum to 0. | `indexes[].model.shift[4]` |
+| `shift_band_1` | probability | How far the forecaster moved band 1 from its starting probability, as stored with the forecast: prob_band_1 minus morning_prob_band_1 where the morning model ran for the index, otherwise minus model_prob_band_1, each as shown to the forecaster in whole percent. The five sum to 0. | `indexes[].model.shift[0]` |
+| `shift_band_2` | probability | How far the forecaster moved band 2 from its starting probability, as stored with the forecast: prob_band_2 minus morning_prob_band_2 where the morning model ran for the index, otherwise minus model_prob_band_2, each as shown to the forecaster in whole percent. The five sum to 0. | `indexes[].model.shift[1]` |
+| `shift_band_3` | probability | How far the forecaster moved band 3 from its starting probability, as stored with the forecast: prob_band_3 minus morning_prob_band_3 where the morning model ran for the index, otherwise minus model_prob_band_3, each as shown to the forecaster in whole percent. The five sum to 0. | `indexes[].model.shift[2]` |
+| `shift_band_4` | probability | How far the forecaster moved band 4 from its starting probability, as stored with the forecast: prob_band_4 minus morning_prob_band_4 where the morning model ran for the index, otherwise minus model_prob_band_4, each as shown to the forecaster in whole percent. The five sum to 0. | `indexes[].model.shift[3]` |
+| `shift_band_5` | probability | How far the forecaster moved band 5 from its starting probability, as stored with the forecast: prob_band_5 minus morning_prob_band_5 where the morning model ran for the index, otherwise minus model_prob_band_5, each as shown to the forecaster in whole percent. The five sum to 0. | `indexes[].model.shift[4]` |
+| `morning_status` | text | The morning model for this index: ok when its starting probabilities include the pre-market reading, fallback when no reading of its ETF was recent enough (the index then started from the evening model), unavailable when the morning model could not run at all. Empty for reports from before the morning model. | `indexes[].morning.status` |
+| `morning_prob_band_1` | probability | The morning model's probability for band 1 (Very small): the evening model's six inputs plus the size of the pre-market reading relative to the typical move. The forecaster's starting point when morning_status is ok. | `indexes[].morning.band_probs[0]` |
+| `morning_prob_band_2` | probability | The morning model's probability for band 2 (Typical): the evening model's six inputs plus the size of the pre-market reading relative to the typical move. The forecaster's starting point when morning_status is ok. | `indexes[].morning.band_probs[1]` |
+| `morning_prob_band_3` | probability | The morning model's probability for band 3 (Large): the evening model's six inputs plus the size of the pre-market reading relative to the typical move. The forecaster's starting point when morning_status is ok. | `indexes[].morning.band_probs[2]` |
+| `morning_prob_band_4` | probability | The morning model's probability for band 4 (Very large): the evening model's six inputs plus the size of the pre-market reading relative to the typical move. The forecaster's starting point when morning_status is ok. | `indexes[].morning.band_probs[3]` |
+| `morning_prob_band_5` | probability | The morning model's probability for band 5 (Extreme): the evening model's six inputs plus the size of the pre-market reading relative to the typical move. The forecaster's starting point when morning_status is ok. | `indexes[].morning.band_probs[4]` |
+| `morning_prob_up` | probability | The morning model's direction starting point: what is left after morning_prob_flat, split between up and down like the base rates and moved toward the side of the pre-market reading. | `indexes[].morning.direction_probs.up` |
+| `morning_prob_down` | probability | The same for a close down. | `indexes[].morning.direction_probs.down` |
+| `morning_prob_flat` | probability | The part of the morning model's size probabilities inside the flat band. | `indexes[].morning.direction_probs.flat` |
+| `premarket_gap_pct` | percent | The pre-market reading the morning model used: the index's ETF against its last 4:00 PM ET close, less a dividend paid that day. | `indexes[].morning.gap_pct` |
+| `premarket_gap_to_typical` | ratio | premarket_gap_pct divided by typical_move_pct, with its sign. | `indexes[].morning.gap_to_typical` |
+| `premarket_age_minutes` | minutes | How old that reading was at the forecast cutoff. | `indexes[].morning.age_minutes` |
 | `futures_change_pct` | percent | The pre-market reading given to the forecaster: the change of the index future from its prior settlement or, since schema 6, of an ETF on the index from its last 4:00 p.m. close, whichever was fresher. Empty when there was none. | `indexes[].inputs.futures_change_pct` |
 | `futures_quote_time` | UTC time | Time of that reading. | `indexes[].inputs.futures_quote_time` |
 | `futures_symbol` | text | What the reading is of: ES=F, NQ=F, YM=F or RTY=F (futures), or SPY, QQQ, DIA or IWM (ETFs). | `indexes[].inputs.futures_symbol` |
@@ -201,6 +220,8 @@ grouped.
 | `baseline_futures_rps_size` | score | The same ranked probability score for a forecast with all probability on the band the size of the futures change falls in. Empty when there was no quote. | `indexes[].scores.baseline_futures_rps_size` |
 | `baseline_model_rps_size` | score | The same ranked probability score for the statistical model's probabilities (model_prob_band_1 to 5). Empty when the model did not run. | `indexes[].scores.baseline_model_rps_size` |
 | `baseline_model_brier_direction` | score | The same Brier score for the direction starting point (model_prob_up, model_prob_down, model_prob_flat). Empty when the model did not run. | `indexes[].scores.baseline_model_brier_direction` |
+| `baseline_morning_rps_size` | score | The same ranked probability score for the morning model's probabilities (morning_prob_band_1 to 5). Empty unless morning_status is ok. | `indexes[].scores.baseline_morning_rps_size` |
+| `baseline_morning_brier_direction` | score | The same Brier score for the morning model's direction (morning_prob_up, morning_prob_down, morning_prob_flat). Empty unless morning_status is ok. | `indexes[].scores.baseline_morning_brier_direction` |
 | `size_error_levels` | levels | expected_move_level - actual_move_level when there is a size verdict: positive means the forecast was too high. | `indexes[].verdicts.size_error_levels` |
 | `scored` | true/false | True when the report has a forecast and was generated before the 9:30 ET open of session_date. | `flags.scored` |
 | `not_scored_reason` | text | written_after_open, no_forecast or market_closed_on_report_day; empty when scored. | `flags.not_scored_reason` |
