@@ -378,3 +378,12 @@ details.replay .charts { margin-top: .6em; }
 .made > summary { cursor: pointer; font-weight: 700; }
 .made .charts { margin-top: 12px; }
 .plain { margin: .2em 0 1em; }
+
+.res { font-weight: 700; color: var(--muted); }
+.res.hit { color: var(--pos); }
+.res.miss { color: var(--neg); }
+.mlegend { font-size: .78rem; color: var(--muted); margin: -.2em 0 .8em; }
+.markers > span { white-space: nowrap; }
+details.replayed { margin: 2em 0 1em; border-top: 1px solid var(--line); padding-top: .8em; }
+details.replayed > summary { cursor: pointer; font-weight: 700; }
+.made details.replay { margin-top: 1.4em; }
