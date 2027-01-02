@@ -387,3 +387,10 @@ details.replay .charts { margin-top: .6em; }
 details.replayed { margin: 2em 0 1em; border-top: 1px solid var(--line); padding-top: .8em; }
 details.replayed > summary { cursor: pointer; font-weight: 700; }
 .made details.replay { margin-top: 1.4em; }
+
+/* market-data items: written by a program from stored market data, marked apart from the news */
+.item.mdata { border-left: 3px solid var(--accent); background: var(--surface); }
+.item.mdata .tags { margin: 0 0 .3em; }
+.tag.mtag { color: var(--accent); border: 1px solid var(--accent); background: transparent; text-transform: uppercase; letter-spacing: .05em; font-size: .68rem; }
+.mitems { margin: .3em 0 .8em; padding-left: 1.1em; font-size: .88rem; }
+.mitems li { margin: .35em 0; }

@@ -2496,8 +2496,8 @@
  },
  "replay": {
   "note": "Replayed after the fact, not published before the open",
-  "made_at": "2027-01-02T00:18:44Z",
-  "code": "(code 7d0d19f)",
+  "made_at": "2027-01-02T02:32:39Z",
+  "code": "(code 988f45c)",
   "size_model": {
    "status": "ok",
    "version": 1,
@@ -3285,6 +3285,15 @@
      }
     ]
    }
+  },
+  "market_items": {
+   "version": 1,
+   "status": "ok",
+   "items": [],
+   "fired": [],
+   "folded": [],
+   "skipped": [],
+   "dropped": []
   }
  }
 }
